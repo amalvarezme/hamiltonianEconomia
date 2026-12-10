@@ -1,0 +1,27 @@
+{
+  "project_name": "hamiltonianEconomia",
+  "active_tools": [
+    "claude",
+    "opencode",
+    "pi",
+    "antigravity",
+    "codex"
+  ],
+  "agent_models": {
+    "paper-ingestion": "sonnet",
+    "proposal-deliberator": "opus",
+    "math-auditor": "opus",
+    "code-materializer": "sonnet",
+    "remote-orchestrator": "haiku"
+  },
+  "execution_engine": {
+    "active_compute_target": "kaggle-gpu-pool",
+    "active_profile": "sweep_training",
+    "accounts_store_path": "skills/kaggle-accounts/store/accounts.json",
+    "ledger_path": ".papersmith/runs_ledger.jsonl",
+    "auto_retry_failed_shards": true,
+    "max_retries": 2
+  },
+  "created_at": "2026-12-10T14:45:37Z",
+  "updated_at": "2026-12-10T14:45:37Z"
+}
