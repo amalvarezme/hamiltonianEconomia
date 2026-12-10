@@ -1,0 +1,402 @@
+{
+ "version": 1,
+ "generated": "2026-12-10T17:50:56Z",
+ "workspace": "hamiltonianEconomia",
+ "languages": [
+  "en",
+  "es"
+ ],
+ "ai_history": false,
+ "entries": {
+  "/api/agents": {
+   "file": "snapshot/en/api/agents.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/agents?lang=es": {
+   "file": "snapshot/es/api/agents__0a4d7d9d82bd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F01-materials-and-methods.md": {
+   "file": "snapshot/en/api/artifact__4975c549cc90.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F02-experimental-setup.md": {
+   "file": "snapshot/en/api/artifact__af9fba9ce514.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F03-results-and-discussion.md": {
+   "file": "snapshot/en/api/artifact__2e3e0781f5d5.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F04-limitations.md": {
+   "file": "snapshot/en/api/artifact__bbd17d5e9c19.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F05-related-work.md": {
+   "file": "snapshot/en/api/artifact__0c3e4d8ecff7.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F06-introduction.md": {
+   "file": "snapshot/en/api/artifact__723a6e0d1f87.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F07-conclusions.md": {
+   "file": "snapshot/en/api/artifact__43c58f9e7765.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F08-abstract.md": {
+   "file": "snapshot/en/api/artifact__da7003ea9733.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F09-title-and-keywords.md": {
+   "file": "snapshot/en/api/artifact__49a05f806313.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F10-back-matter.md": {
+   "file": "snapshot/en/api/artifact__335eb307b2af.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sota-pool%2Fatlas.json": {
+   "file": "snapshot/en/api/artifact__8c3a94cfe6e5.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F01-materials-and-methods.md": {
+   "file": "snapshot/en/api/artifact__4975c549cc90.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F02-experimental-setup.md": {
+   "file": "snapshot/en/api/artifact__af9fba9ce514.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F03-results-and-discussion.md": {
+   "file": "snapshot/en/api/artifact__2e3e0781f5d5.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F04-limitations.md": {
+   "file": "snapshot/en/api/artifact__bbd17d5e9c19.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F05-related-work.md": {
+   "file": "snapshot/en/api/artifact__0c3e4d8ecff7.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F06-introduction.md": {
+   "file": "snapshot/en/api/artifact__723a6e0d1f87.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F07-conclusions.md": {
+   "file": "snapshot/en/api/artifact__43c58f9e7765.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F08-abstract.md": {
+   "file": "snapshot/en/api/artifact__da7003ea9733.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F09-title-and-keywords.md": {
+   "file": "snapshot/en/api/artifact__49a05f806313.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F10-back-matter.md": {
+   "file": "snapshot/en/api/artifact__335eb307b2af.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sota-pool%2Fatlas.json": {
+   "file": "snapshot/en/api/artifact__8c3a94cfe6e5.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/candidates/view": {
+   "file": "snapshot/en/api/atlas/candidates/view.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/atlas/candidates/view?lang=es": {
+   "file": "snapshot/es/api/atlas/candidates/view__0a4d7d9d82bd.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/atlas/cited-papers": {
+   "file": "snapshot/en/api/atlas/cited-papers.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/cited-papers?lang=es": {
+   "file": "snapshot/en/api/atlas/cited-papers.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/coverage": {
+   "file": "snapshot/en/api/atlas/coverage.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/coverage?lang=es": {
+   "file": "snapshot/en/api/atlas/coverage.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/manuscript": {
+   "file": "snapshot/en/api/atlas/manuscript.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/manuscript-graph": {
+   "file": "snapshot/en/api/atlas/manuscript-graph.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/manuscript-graph/view": {
+   "file": "snapshot/en/api/atlas/manuscript-graph/view.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/atlas/manuscript-graph/view?lang=es": {
+   "file": "snapshot/es/api/atlas/manuscript-graph/view__0a4d7d9d82bd.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/atlas/manuscript-graph?lang=es": {
+   "file": "snapshot/en/api/atlas/manuscript-graph.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/manuscript?lang=es": {
+   "file": "snapshot/en/api/atlas/manuscript.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/novelty/view": {
+   "file": "snapshot/en/api/atlas/novelty/view.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/atlas/novelty/view?lang=es": {
+   "file": "snapshot/es/api/atlas/novelty/view__0a4d7d9d82bd.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/atlas/view": {
+   "file": "snapshot/en/api/atlas/view.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/atlas/view?lang=es": {
+   "file": "snapshot/en/api/atlas/view.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/candidates": {
+   "file": "snapshot/en/api/candidates.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/candidates?lang=es": {
+   "file": "snapshot/en/api/candidates.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/citations": {
+   "file": "snapshot/en/api/citations.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/citations?lang=es": {
+   "file": "snapshot/en/api/citations.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/experiments": {
+   "file": "snapshot/en/api/experiments.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/experiments?lang=es": {
+   "file": "snapshot/en/api/experiments.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/flow": {
+   "file": "snapshot/en/api/flow.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/flow?lang=es": {
+   "file": "snapshot/en/api/flow.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/journals": {
+   "file": "snapshot/en/api/journals.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/journals?lang=es": {
+   "file": "snapshot/en/api/journals.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/model": {
+   "file": "snapshot/en/api/model.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/model/math": {
+   "file": "snapshot/en/api/model/math.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/model/math?lang=es": {
+   "file": "snapshot/en/api/model/math.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/model/steps": {
+   "file": "snapshot/en/api/model/steps.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/model/steps?lang=es": {
+   "file": "snapshot/en/api/model/steps.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/model?lang=es": {
+   "file": "snapshot/es/api/model__0a4d7d9d82bd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/novelty/status": {
+   "file": "snapshot/en/api/novelty/status.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/novelty/status?lang=es": {
+   "file": "snapshot/en/api/novelty/status.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/paper/qa": {
+   "file": "snapshot/en/api/paper/qa.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/paper/qa?lang=es": {
+   "file": "snapshot/en/api/paper/qa.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/pdf": {
+   "file": "snapshot/en/api/pdf.json",
+   "type": "application/json",
+   "status": 404
+  },
+  "/api/pdf/annotations": {
+   "file": "snapshot/en/api/pdf/annotations.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/pdf/annotations?lang=es": {
+   "file": "snapshot/en/api/pdf/annotations.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/pdf?lang=es": {
+   "file": "snapshot/en/api/pdf.json",
+   "type": "application/json",
+   "status": 404
+  },
+  "/api/section-translation?file=01-materials-and-methods.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__89dffa3b1b1a.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=02-experimental-setup.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__90124568da6f.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=03-results-and-discussion.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__62078028c72e.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=04-limitations.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__4bf8814d069b.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=05-related-work.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__9ae4580de6ff.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=06-introduction.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__25c8f80062b5.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=07-conclusions.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__c2b4c1be78c4.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=08-abstract.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__0cf9643d8d0a.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=09-title-and-keywords.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__532e030d5ee3.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=10-back-matter.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__5858c1cbabe0.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/status": {
+   "file": "snapshot/en/api/status.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/status?lang=es": {
+   "file": "snapshot/es/api/status__0a4d7d9d82bd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/venues": {
+   "file": "snapshot/en/api/venues.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/venues?lang=es": {
+   "file": "snapshot/en/api/venues.json",
+   "type": "application/json",
+   "status": 200
+  }
+ }
+}

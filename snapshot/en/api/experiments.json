@@ -1,0 +1,1 @@
+{"protocol": null, "products": [], "stage_comparison": [], "datasets": {"registry": null, "items": [], "searches": []}, "warnings": [], "flow": {"poc": 0, "poc_discussed": 0, "poc_decision": "pending", "gate": "PENDING", "citations": {"ideas": 0, "cited": 0, "owed": 0}}, "dashboard": {"startedVersion": "0.90.0", "workspaceVersion": "0.90.0", "stale": false}}

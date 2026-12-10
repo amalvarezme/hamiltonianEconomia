@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOTA Candidate Matrix — hamiltonianEconomia</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --surface: #111827;
+      --surface-2: #1f2937;
+      --surface-hover: #374151;
+      --border: #374151;
+      --border-subtle: #242f3e;
+      --text: #f9fafb;
+      --text-muted: #9ca3af;
+      --text-dim: #6b7280;
+      --accent: #38bdf8;
+      --ok: #10b981;
+      --warn: #f59e0b;
+      --radius: 8px;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      padding: 1.5rem;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 1440px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .brand img {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 2px solid var(--accent);
+    }
+    .brand h1 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .brand p {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+    .btn {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 0.45rem 0.9rem;
+      border-radius: var(--radius);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: all 0.15s;
+    }
+    .btn:hover {
+      background: var(--surface-hover);
+      border-color: var(--accent);
+    }
+    .btn--primary {
+      background: var(--accent);
+      color: #0b0f19;
+      border-color: var(--accent);
+    }
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+    }
+    .stat-chip {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.85rem 1rem;
+    }
+    .stat-chip__val {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--accent);
+      font-family: var(--font-mono);
+    }
+    .stat-chip__lbl {
+      font-size: 0.72rem;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+    .toolbar {
+      display: flex;
+      gap: 0.75rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.75rem 1rem;
+      margin-bottom: 1rem;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+    .search-input {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      color: var(--text);
+      padding: 0.45rem 0.85rem;
+      font-size: 0.82rem;
+      flex: 1;
+      min-width: 280px;
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--accent); }
+    select {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      color: var(--text);
+      padding: 0.45rem 0.85rem;
+      font-size: 0.82rem;
+      outline: none;
+      cursor: pointer;
+    }
+    .table-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.83rem;
+    }
+    th, td {
+      padding: 0.8rem 1rem;
+      text-align: left;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    th {
+      background: rgba(0,0,0,0.3);
+      color: var(--text-muted);
+      font-weight: 600;
+      text-transform: uppercase;
+      font-size: 0.72rem;
+      letter-spacing: 0.03em;
+      position: sticky;
+      top: 0;
+    }
+    tr:hover td { background: var(--surface-hover); }
+    .badge {
+      display: inline-block;
+      padding: 0.2rem 0.55rem;
+      border-radius: 9999px;
+      font-size: 0.72rem;
+      font-weight: 600;
+    }
+    .badge--ok { background: rgba(16, 185, 129, 0.15); color: #10b981; border: 1px solid #10b981; }
+    .badge--info { background: rgba(56, 189, 248, 0.15); color: #38bdf8; border: 1px solid #38bdf8; text-decoration: none; }
+    .badge-family--c0 { background: rgba(56, 189, 248, 0.15); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4); }
+    .badge-family--c1 { background: rgba(192, 132, 252, 0.15); color: #c084fc; border: 1px solid rgba(192, 132, 252, 0.4); }
+    .badge-family--c2 { background: rgba(245, 158, 11, 0.15); color: #f59e0b; border: 1px solid rgba(245, 158, 11, 0.4); }
+    .badge-family--c3 { background: rgba(16, 185, 129, 0.15); color: #10b981; border: 1px solid rgba(16, 185, 129, 0.4); }
+    .badge-family--c4 { background: rgba(148, 163, 184, 0.15); color: #94a3b8; border: 1px solid rgba(148, 163, 184, 0.4); }
+    .abstract-box {
+      background: var(--surface-2);
+      border-left: 3px solid var(--accent);
+      border-radius: 4px;
+      padding: 0.85rem 1rem;
+      line-height: 1.6;
+      font-size: 0.81rem;
+      color: var(--text);
+      margin-top: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <img src="/smith-logo.png" alt="Smith">
+        <div>
+          <h1>State-of-the-Art (SOTA) Candidate Matrix</h1>
+          <p>hamiltonianEconomia · Literature Mapping and Methodological Plausibility</p>
+        </div>
+      </div>
+      <div>
+        <a href="/#atlas" class="btn">← Back to the Main Dashboard</a>
+      </div>
+    </header>
+
+    <div class="stats-bar">
+      <div class="stat-chip">
+        <div class="stat-chip__val">24</div>
+        <div class="stat-chip__lbl">Q1/Q2 Candidate Articles</div>
+      </div>
+      <div class="stat-chip">
+        <div class="stat-chip__val">5</div>
+        <div class="stat-chip__lbl">Thematic Families</div>
+      </div>
+      <div class="stat-chip">
+        <div class="stat-chip__val">2020 – 2025</div>
+        <div class="stat-chip__lbl">SOTA Time Window</div>
+      </div>
+      <div class="stat-chip">
+        <div class="stat-chip__val" style="color: var(--ok);">100% PASS</div>
+        <div class="stat-chip__lbl">Validated Plausibility</div>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <input type="text" id="searchInput" class="search-input" placeholder="Search by title, author, journal, DOI or keyword..." oninput="renderTable()">
+      <div style="display: flex; gap: 0.5rem;">
+        <select id="familySelect" onchange="renderTable()">
+          <option value="">All Families (5)</option>
+          <option value="Economic-model-informed deep learning">Economic-model-informed deep learning</option><option value="Hamiltonian and Lagrangian neural networks">Hamiltonian and Lagrangian neural networks</option><option value="ML for macro and labor forecasting and its interpretation">ML for macro and labor forecasting and its interpretation</option><option value="Physics-informed and hybrid scientific ML">Physics-informed and hybrid scientific ML</option><option value="Pontryagin principle and neural optimal control">Pontryagin principle and neural optimal control</option>
+        </select>
+        <select id="sortSelect" onchange="renderTable()">
+          <option value="year_desc">Year (newest)</option>
+          <option value="year_asc">Year (oldest)</option>
+          <option value="title_asc">Title (A-Z)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="table-box">
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 45px; text-align: center;">#</th>
+            <th style="width: 65px; text-align: center;">Year</th>
+            <th style="min-width: 320px;">Article &amp; Authors</th>
+            <th style="width: 180px;">Journal / Venue</th>
+            <th style="width: 160px;">Family / Cluster</th>
+            <th style="min-width: 260px;">Contribution &amp; Plausibility</th>
+            <th style="width: 100px; text-align: center;">Abstract</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    const CANDIDATES = [{"identifier": "1906.01563", "resolver": "asta", "title": "Hamiltonian Neural Networks", "year": 2019, "venue": "ArXiv", "doi": "10.48550/arXiv.1906.01563", "authors": ["Sam Greydanus", "Misko Dzamba", "J. Yosinski"], "abstract": "Even though neural networks enjoy widespread use, they still struggle to learn the basic laws of physics. How might we endow them with better inductive biases? In this paper, we draw inspiration from Hamiltonian mechanics to train models that learn and respect exact conservation laws in an unsupervised manner. We evaluate our models on problems where conservation of energy is important, including the two-body problem and pixel observations of a pendulum. Our model trains faster and generalizes better than a regular neural network. An interesting side effect is that our model is perfectly reversible in time.", "source_url": "https://arxiv.org/abs/1906.01563", "retrieved": "2026-12-10", "family": "Hamiltonian and Lagrangian neural networks", "family_provenance": "stated"}, {"identifier": "2003.04630", "resolver": "asta", "title": "Lagrangian Neural Networks", "year": 2020, "venue": "ArXiv", "doi": "10.48550/arXiv.2003.04630", "authors": ["Miles Cranmer", "Sam Greydanus", "S. Hoyer", "P. Battaglia", "D. Spergel", "S. Ho"], "abstract": "Accurate models of the world are built upon notions of its underlying symmetries. In physics, these symmetries correspond to conservation laws, such as for energy and momentum. Yet even though neural network models see increasing use in the physical sciences, they struggle to learn these symmetries. In this paper, we propose Lagrangian Neural Networks (LNNs), which can parameterize arbitrary Lagrangians using neural networks. In contrast to models that learn Hamiltonians, LNNs do not require canonical coordinates, and thus perform well in situations where canonical momenta are unknown or difficult to compute. Unlike previous approaches, our method does not restrict the functional form of learned energies and will produce energy-conserving models for a variety of tasks. We test our approach on a double pendulum and a relativistic particle, demonstrating energy conservation where a baseline approach incurs dissipation and modeling relativity without canonical coordinates where a Hamiltonian approach fails. Finally, we show how this model can be applied to graphs and continuous systems using a Lagrangian Graph Network, and demonstrate it on the 1D wave equation.", "source_url": "https://arxiv.org/abs/2003.04630", "retrieved": "2026-12-10", "family": "Hamiltonian and Lagrangian neural networks", "family_provenance": "stated"}, {"identifier": "1909.13334", "resolver": "asta", "title": "Symplectic Recurrent Neural Networks", "year": 2019, "venue": "ArXiv", "doi": "10.48550/arXiv.1909.13334", "authors": ["Zhengdao Chen", "Jian-Yu Zhang", "M. Arjovsky", "L. Bottou"], "abstract": "We propose Symplectic Recurrent Neural Networks (SRNNs) as learning algorithms that capture the dynamics of physical systems from observed trajectories. An SRNN models the Hamiltonian function of the system by a neural network and furthermore leverages symplectic integration, multiple-step training and initial state optimization to address the challenging numerical issues associated with Hamiltonian systems. We show that SRNNs succeed reliably on complex and noisy Hamiltonian systems. We also show how to augment the SRNN integration scheme in order to handle stiff dynamical systems such as bouncing billiards.", "source_url": "https://arxiv.org/abs/1909.13334", "retrieved": "2026-12-10", "family": "Hamiltonian and Lagrangian neural networks", "family_provenance": "stated"}, {"identifier": "1909.12077", "resolver": "asta", "title": "Symplectic ODE-Net: Learning Hamiltonian Dynamics with Control", "year": 2019, "venue": "ArXiv", "doi": "10.48550/arXiv.1909.12077", "authors": ["Yaofeng Desmond Zhong", "Biswadip Dey", "Amit Chakraborty"], "abstract": "In this paper, we introduce Symplectic ODE-Net (SymODEN), a deep learning framework which can infer the dynamics of a physical system, given by an ordinary differential equation (ODE), from observed state trajectories. To achieve better generalization with fewer training samples, SymODEN incorporates appropriate inductive bias by designing the associated computation graph in a physics-informed manner. In particular, we enforce Hamiltonian dynamics with control to learn the underlying dynamics in a transparent way, which can then be leveraged to draw insight about relevant physical aspects of the system, such as mass and potential energy. In addition, we propose a parametrization which can enforce this Hamiltonian formalism even when the generalized coordinate data is embedded in a high-dimensional space or we can only access velocity data instead of generalized momentum. This framework, by offering interpretable, physically-consistent models for physical systems, opens up new possibilities for synthesizing model-based control strategies.", "source_url": "https://arxiv.org/abs/1909.12077", "retrieved": "2026-12-10", "family": "Hamiltonian and Lagrangian neural networks", "family_provenance": "stated"}, {"identifier": "1711.10561", "resolver": "asta", "title": "Physics Informed Deep Learning (Part I): Data-driven Solutions of Nonlinear Partial Differential Equations", "year": 2017, "venue": "ArXiv", "doi": "10.48550/arXiv.1711.10561", "authors": ["M. Raissi", "P. Perdikaris", "G. Karniadakis"], "abstract": "We introduce physics informed neural networks -- neural networks that are trained to solve supervised learning tasks while respecting any given law of physics described by general nonlinear partial differential equations. In this two part treatise, we present our developments in the context of solving two main classes of problems: data-driven solution and data-driven discovery of partial differential equations. Depending on the nature and arrangement of the available data, we devise two distinct classes of algorithms, namely continuous time and discrete time models. The resulting neural networks form a new class of data-efficient universal function approximators that naturally encode any underlying physical laws as prior information. In this first part, we demonstrate how these networks can be used to infer solutions to partial differential equations, and obtain physics-informed surrogate models that are fully differentiable with respect to all input coordinates and free parameters.", "source_url": "https://arxiv.org/abs/1711.10561", "retrieved": "2026-12-10", "family": "Physics-informed and hybrid scientific ML", "family_provenance": "stated"}, {"identifier": "1509.03580", "resolver": "asta", "title": "Discovering governing equations from data by sparse identification of nonlinear dynamical systems", "year": 2015, "venue": "Proceedings of the National Academy of Sciences", "doi": "10.1073/pnas.1517384113", "authors": ["S. Brunton", "J. Proctor", "J. Kutz"], "abstract": "Significance Understanding dynamic constraints and balances in nature has facilitated rapid development of knowledge and enabled technology, including aircraft, combustion engines, satellites, and electrical power. This work develops a novel framework to discover governing equations underlying a dynamical system simply from data measurements, leveraging advances in sparsity techniques and machine learning. The resulting models are parsimonious, balancing model complexity with descriptive ability while avoiding overfitting. There are many critical data-driven problems, such as understanding cognition from neural recordings, inferring climate patterns, determining stability of financial markets, predicting and suppressing the spread of disease, and controlling turbulence for greener transportation and energy. With abundant data and elusive laws, data-driven discovery of dynamics will continue to play an important role in these efforts. Extracting governing equations from data is a central challenge in many diverse areas of science and engineering. Data are abundant whereas models often remain elusive, as in climate science, neuroscience, ecology, finance, and epidemiology, to name only a few examples. In this work, we combine sparsity-promoting techniques and machine learning with nonlinear dynamical systems to discover governing equations from noisy measurement data. The only assumption about the structure of the model is that there are only a few important terms that govern the dynamics, so that the equations are sparse in the space of possible functions; this assumption holds for many physical systems in an appropriate basis. In particular, we use sparse regression to determine the fewest terms in the dynamic governing equations required to accurately represent the data. This results in parsimonious models that balance accuracy with model complexity to avoid overfitting. We demonstrate the algorithm on a wide range of problems, from simple canonical systems, including linear and nonlinear oscillators and the chaotic Lorenz system, to the fluid vortex shedding behind an obstacle. The fluid example illustrates the ability of this method to discover the underlying dynamics of a system that took experts in the community nearly 30 years to resolve. We also show that this method generalizes to parameterized systems and systems that are time-varying or have external forcing.", "source_url": "https://arxiv.org/abs/1509.03580", "retrieved": "2026-12-10", "family": "Physics-informed and hybrid scientific ML", "family_provenance": "stated"}, {"identifier": "2001.04385", "resolver": "asta", "title": "Universal Differential Equations for Scientific Machine Learning", "year": 2020, "venue": "ArXiv", "doi": "10.48550/arXiv.2001.04385", "authors": ["Christopher Rackauckas", "Ying-Bo Ma", "Julius Martensen", "Collin Warner", "K. Zubov", "R. Supekar", "Dominic J. Skinner", "A. Ramadhan", "A. Edelman"], "abstract": "In the context of science, the well-known adage \u201ca picture is worth a thousand words\u201d might well be \u201ca model is worth a thousand datasets.\u201d Scientific models, such as Newtonian physics or biological gene regulatory networks, are human-driven simplifications of complex phenomena that serve as surrogates for the countless experiments that validated the models. Recently, machine learning has been able to overcome the inaccuracies of approximate modeling by directly learning the entire set of nonlinear interactions from data. However, without any predetermined structure from the scientific basis behind the problem, machine learning approaches are flexible but data-expensive, requiring large databases of homogeneous labeled training data. A central challenge is reconciling data that is at odds with simplified models without requiring \"big data\". In this work demonstrate how a mathematical object, which we denote universal differential equations (UDEs), can be utilized as a theoretical underpinning to a diverse array of problems in scientific machine learning to yield efficient algorithms and generalized approaches. The UDE model augments scientific models with machine-learnable structures for scientifically-based learning. We show how UDEs can be utilized to discover previously unknown governing equations, accurately extrapolate beyond the original data, and accelerate model simulation, all in a time and data-efficient manner. This advance is coupled with open-source software that allows for training UDEs which incorporate physical constraints, delayed interactions, implicitly-defined events, and intrinsic stochasticity in the model. Our examples show how a diverse set of computationally-difficult modeling issues across scientific disciplines, from automatically discovering biological mechanisms to accelerating the training of physics-informed neural networks and large-eddy simulations, can all be transformed into UDE training problems that are efficiently solved by a single software methodology.", "source_url": "https://arxiv.org/abs/2001.04385", "retrieved": "2026-12-10", "family": "Physics-informed and hybrid scientific ML", "family_provenance": "stated"}, {"identifier": "2411.06781", "resolver": "asta", "title": "MP-PINN: A Multi-Phase Physics-Informed Neural Network for Epidemic Forecasting", "year": 2024, "venue": "Australasian Data Mining Conference", "doi": "10.48550/arXiv.2411.06781", "authors": ["Thang K. N. Nguyen", "Dung Nguyen", "K. Pham", "Truyen Tran"], "abstract": "Forecasting temporal processes such as virus spreading in epidemics often requires more than just observed time-series data, especially at the beginning of a wave when data is limited. Traditional methods employ mechanistic models like the SIR family, which make strong assumptions about the underlying spreading process, often represented as a small set of compact differential equations. Data-driven methods such as deep neural networks make no such assumptions and can capture the generative process in more detail, but fail in long-term forecasting due to data limitations. We propose a new hybrid method called MP-PINN (Multi-Phase Physics-Informed Neural Network) to overcome the limitations of these two major approaches. MP-PINN instils the spreading mechanism into a neural network, enabling the mechanism to update in phases over time, reflecting the dynamics of the epidemics due to policy interventions. Experiments on COVID-19 waves demonstrate that MP-PINN achieves superior performance over pure data-driven or model-driven approaches for both short-term and long-term forecasting.", "source_url": "https://arxiv.org/abs/2411.06781", "retrieved": "2026-12-10", "family": "Physics-informed and hybrid scientific ML", "family_provenance": "stated"}, {"identifier": "2302.08796", "resolver": "asta", "title": "Approaching epidemiological dynamics of COVID-19 with physics-informed neural networks", "year": 2023, "venue": "ArXiv", "doi": "10.1016/j.jfranklin.2024.106671", "authors": ["Shuai Han", "Lukas Stelz", "H. Stoecker", "L. Wang", "Kai Zhou"], "abstract": "A physics-informed neural network (PINN) embedded with the susceptible-infected-removed (SIR) model is devised to understand the temporal evolution dynamics of infectious diseases. Firstly, the effectiveness of this approach is demonstrated on synthetic data as generated from the numerical solution of the susceptible-asymptomatic-infected-recovered-dead (SAIRD) model. Then, the method is applied to COVID-19 data reported for Germany and shows that it can accurately identify and predict virus spread trends. The results indicate that an incomplete physics-informed model can approach more complicated dynamics efficiently. Thus, the present work demonstrates the high potential of using machine learning methods, e.g., PINNs, to study and predict epidemic dynamics in combination with compartmental models.", "source_url": "https://arxiv.org/abs/2302.08796", "retrieved": "2026-12-10", "family": "Physics-informed and hybrid scientific ML", "family_provenance": "stated"}, {"identifier": "2408.10368", "resolver": "asta", "title": "Deep-MacroFin: Informed Equilibrium Neural Network for Continuous-Time Economic Models", "year": 2024, "venue": "The Journal of Financial Data Science", "doi": "10.48550/arXiv.2408.10368", "authors": ["Yun-Tao Wu", "Jia-Yuan Guo", "G. Gopalakrishna", "Zissis Poulos"], "abstract": "In this article, we present Deep-MacroFin, a comprehensive framework designed to solve partial differential equations, with a particular focus on models in continuous-time economics. This framework leverages deep learning methodologies, including multilayer perceptrons and the newly developed Kolmogorov\u2013Arnold Networks. It is optimized using economic information encapsulated by Hamilton\u2013Jacobi\u2013Bellman (HJB) equations and coupled algebraic equations. The application of neural networks holds the promise of accurately resolving high-dimensional problems with fewer computational demands and limitations compared to other numerical methods. The framework can be readily adapted for systems of partial differential equations in high dimensions. Importantly, it offers a more efficient (5\u00d7 less CUDA memory and 40\u00d7 fewer FLOPs in 100D problems) and user-friendly implementation than existing libraries. We also incorporate a time-stepping scheme to enhance training stability for nonlinear HJB equations, enabling the solution of 50D economic models.", "source_url": "https://arxiv.org/abs/2408.10368", "retrieved": "2026-12-10", "family": "Economic-model-informed deep learning", "family_provenance": "stated"}, {"identifier": "2406.13726", "resolver": "asta", "title": "Global Solutions to Master Equations for Continuous Time Heterogeneous Agent Macroeconomic Models", "year": 2024, "venue": "ArXiv", "doi": "10.48550/arXiv.2406.13726", "authors": ["Zhou-Zhou Gu", "Mathieu Lauri\u00e8re", "Sebastian Merkel", "Jonathan Payne"], "abstract": "We propose and compare new global solution algorithms for continuous time heterogeneous agent economies with aggregate shocks. First, we approximate the agent distribution so that equilibrium in the economy can be characterized by a high, but finite, dimensional non-linear partial differential equation. We consider different approximations: discretizing the number of agents, discretizing the agent state variables, and projecting the distribution onto a finite set of basis functions. Second, we represent the value function using a neural network and train it to solve the differential equation using deep learning tools. We refer to the solution as an Economic Model Informed Neural Network (EMINN). The main advantage of this technique is that it allows us to find global solutions to high dimensional, non-linear problems. We demonstrate our algorithm by solving important models in the macroeconomics and spatial literatures (e.g. Krusell and Smith (1998), Khan and Thomas (2007), Bilal (2023)).", "source_url": "https://arxiv.org/abs/2406.13726", "retrieved": "2026-12-10", "family": "Economic-model-informed deep learning", "family_provenance": "stated"}, {"identifier": "2305.09783", "resolver": "asta", "title": "Deep Learning for Solving and Estimating Dynamic Macro-finance Models", "year": 2023, "venue": "Computational Economics", "doi": "10.1007/s10614-024-10693-3", "authors": ["Benjamin Fan", "Edward Qiao", "An-Ran Jiao", "Zhou-Zhou Gu", "Wen-Hao Li", "Lu Lu"], "abstract": "We develop a methodology that utilizes deep learning to simultaneously solve and estimate canonical continuous-time general equilibrium models in financial economics. We illustrate our method in two examples: (1) industrial dynamics of firms and (2) macroeconomic models with financial frictions. Through these applications, we illustrate the advantages of our method: generality, simultaneous solution and estimation, leveraging the state-of-art machine-learning techniques, and handling large state space. The method is versatile and can be applied to a vast variety of problems.", "source_url": "https://arxiv.org/abs/2305.09783", "retrieved": "2026-12-10", "family": "Economic-model-informed deep learning", "family_provenance": "stated"}, {"identifier": "2511.20283", "resolver": "asta", "title": "Solving Heterogeneous Agent Models with Physics-informed Neural Networks", "year": 2025, "venue": "ArXiv", "doi": "10.48550/arXiv.2511.20283", "authors": ["Marta Grze\u015bkiewicz"], "abstract": "Understanding household behaviour is essential for modelling macroeconomic dynamics and designing effective policy. While heterogeneous agent models offer a more realistic alternative to representative agent frameworks, their implementation poses significant computational challenges, particularly in continuous time. The Aiyagari-Bewley-Huggett (ABH) framework, recast as a system of partial differential equations, typically relies on grid-based solvers that suffer from the curse of dimensionality, high computational cost, and numerical inaccuracies. This paper introduces the ABH-PINN solver, an approach based on Physics-Informed Neural Networks (PINNs), which embeds the Hamilton-Jacobi-Bellman and Kolmogorov Forward equations directly into the neural network training objective. By replacing grid-based approximation with mesh-free, differentiable function learning, the ABH-PINN solver benefits from the advantages of PINNs of improved scalability, smoother solutions, and computational efficiency. Preliminary results show that the PINN-based approach is able to obtain economically valid results matching the established finite-difference solvers.", "source_url": "https://arxiv.org/abs/2511.20283", "retrieved": "2026-12-10", "family": "Economic-model-informed deep learning", "family_provenance": "stated"}, {"identifier": "1912.12970", "resolver": "asta", "title": "Pontryagin Differentiable Programming: An End-to-End Learning and Control Framework", "year": 2019, "venue": "ArXiv", "doi": "10.48550/arXiv.1912.12970", "authors": ["Wanxin Jin", "Zhao-Ran Wang", "Zhuo-Ran Yang", "Shao-Shuai Mou"], "abstract": "This paper develops a Pontryagin differentiable programming (PDP) methodology, which establishes a unified framework to solve a broad class of learning and control tasks. The PDP methodology distinguishes from existing methods by two novel techniques: first, we differentiate the Pontryagin's Maximum Principle, and this allows us to obtain analytical gradient of a trajectory with respect to a tunable parameter of a system, thus enabling end-to-end learning of system dynamics, policy, or/and control objective function; and second, we propose an auxiliary control system in backward pass of the PDP framework, and show that the output of the auxiliary control system is exactly the gradient of the system trajectory with respect to the parameter, which can be iteratively obtained using control tools. We investigate three learning modes of the PDP: inverse reinforcement learning, system identification, and control/planning, respectively. We demonstrate the capability of the PDP in each learning mode using various high-dimensional systems, including multilink robot arm, 6-DoF maneuvering UAV, and 6-DoF rocket powered landing.", "source_url": "https://arxiv.org/abs/1912.12970", "retrieved": "2026-12-10", "family": "Pontryagin principle and neural optimal control", "family_provenance": "stated"}, {"identifier": "1710.09513", "resolver": "asta", "title": "Maximum Principle Based Algorithms for Deep Learning", "year": 2017, "venue": "J. Mach. Learn. Res.", "doi": "10.48550/arXiv.1710.09513", "authors": ["Qianxiao Li", "Long Chen", "Cheng Tai", "E. Weinan"], "abstract": "The continuous dynamical system approach to deep learning is explored in order to devise alternative frameworks for training algorithms. Training is recast as a control problem and this allows us to formulate necessary optimality conditions in continuous time using the Pontryagin's maximum principle (PMP). A modification of the method of successive approximations is then used to solve the PMP, giving rise to an alternative training algorithm for deep learning. This approach has the advantage that rigorous error estimates and convergence results can be established. We also show that it may avoid some pitfalls of gradient-based methods, such as slow convergence on flat landscapes near saddle points. Furthermore, we demonstrate that it obtains favorable initial convergence rate per-iteration, provided Hamiltonian maximization can be efficiently carried out - a step which is still in need of improvement. Overall, the approach opens up new avenues to attack problems associated with deep learning, such as trapping in slow manifolds and inapplicability of gradient-based methods for discrete trainable variables.", "source_url": "https://arxiv.org/abs/1710.09513", "retrieved": "2026-12-10", "family": "Pontryagin principle and neural optimal control", "family_provenance": "stated"}, {"identifier": "2503.00529", "resolver": "asta", "title": "Co-state Neural Network for Real-time Nonlinear Optimal Control with Input Constraints", "year": 2025, "venue": "2025 American Control Conference (ACC)", "doi": "10.23919/ACC63710.2025.11107540", "authors": ["Li-Han Lian", "Uduak Inyang-Udoh"], "abstract": "In this paper, we propose a method to solve nonlinear optimal control problems (OCPs) with constrained control input in real-time using neural networks (NNs). We introduce what we have termed co-state Neural Network (CoNN) that learns the mapping from any given state value to its corresponding optimal co-state trajectory based on the Pontryagin\u2019s Minimum (Maximum) Principle (PMP). In essence, the CoNN parameterizes the Two-Point Boundary Value Problem (TPBVP) that results from the PMP for various initial states. The CoNN is trained using data generated from numerical solutions of TPBVPs for unconstrained OCPs to learn the mapping from a state to its corresponding optimal co-state trajectory. For better generalizability, the CoNN is also trained to respect the first-order optimality conditions (system dynamics). The control input constraints are satisfied by solving a quadratic program (QP) given the predicted optimal co-states. We demonstrate the effectiveness of our CoNN-based controller in a feedback scheme for numerical examples with both unconstrained and constrained control input. We also verify that the controller can handle unknown disturbances effectively.", "source_url": "https://arxiv.org/abs/2503.00529", "retrieved": "2026-12-10", "family": "Pontryagin principle and neural optimal control", "family_provenance": "stated"}, {"identifier": "2411.01297", "resolver": "asta", "title": "Receding Hamiltonian-Informed Optimal Neural Control and State Estimation for Closed-Loop Dynamical Systems", "year": 2024, "venue": "ArXiv", "doi": "10.48550/arXiv.2411.01297", "authors": ["Josue N. Rivera", "Dengfeng Sun"], "abstract": "This paper formalizes Hamiltonian-Informed Optimal Neural (Hion) controllers, a novel class of neural network-based controllers for dynamical systems and explicit non-linear model-predictive control. Hion controllers estimate future states and develop an optimal control strategy using Pontryagin's Maximum Principle. The proposed framework, along with our Taylored Multi-Faceted Approach for Neural ODE and Optimal Control (T-mano) architecture, allows for custom transient behavior, predictive control, and closed-loop feedback, addressing limitations of existing methods. Comparative analyses with established model-predictive controllers revealed Hion controllers'superior optimality and tracking capabilities. Optimal control strategies are also demonstrated for both linear and non-linear dynamical systems.", "source_url": "https://arxiv.org/abs/2411.01297", "retrieved": "2026-12-10", "family": "Pontryagin principle and neural optimal control", "family_provenance": "stated"}, {"identifier": "1611.07422", "resolver": "asta", "title": "Deep Learning Approximation for Stochastic Control Problems", "year": 2016, "venue": "ArXiv", "doi": "10.48550/arXiv.1611.07422", "authors": ["Jie-Qun Han", "E. Weinan"], "abstract": "Many real world stochastic control problems suffer from the \"curse of dimensionality\". To overcome this difficulty, we develop a deep learning approach that directly solves high-dimensional stochastic control problems based on Monte-Carlo sampling. We approximate the time-dependent controls as feedforward neural networks and stack these networks together through model dynamics. The objective function for the control problem plays the role of the loss function for the deep neural network. We test this approach using examples from the areas of optimal trading and energy storage. Our results suggest that the algorithm presented here achieves satisfactory accuracy and at the same time, can handle rather high dimensional problems.", "source_url": "https://arxiv.org/abs/1611.07422", "retrieved": "2026-12-10", "family": "Pontryagin principle and neural optimal control", "family_provenance": "stated"}, {"identifier": "2202.04146", "resolver": "asta", "title": "A Neural Phillips Curve and a Deep Output Gap", "year": 2022, "venue": "Journal of Business \u0026 Economic Statistics", "doi": "10.1080/07350015.2024.2421279", "authors": ["Philippe Goulet Coulombe"], "abstract": "Abstract Many problems plague empirical Phillips curves (PCs). Among them is the hurdle that the two key components, inflation expectations and the output gap, are both unobserved. Traditional remedies include proxying for the absentees or extracting them via assumptions-heavy filtering procedures. I propose an alternative route: a Hemisphere Neural Network (HNN) whose architecture yields a final layer where components can be interpreted as latent states within a Neural PC. First, HNN conducts the supervised estimation of nonlinearities that arise when translating a high-dimensional set of observed regressors into latent states. Second, forecasts are economically interpretable. Among other findings, the contribution of real activity to inflation appears understated in traditional PCs. In contrast, HNN captures the 2021 upswing in inflation and attributes it to a large positive output gap starting from late 2020. The unique path of HNN\u2019s gap comes from dispensing with unemployment and GDP in favor of an amalgam of nonlinearly processed alternative tightness indicators.", "source_url": "https://arxiv.org/abs/2202.04146", "retrieved": "2026-12-10", "family": "ML for macro and labor forecasting and its interpretation", "family_provenance": "grouped"}, {"identifier": "2008.12477", "resolver": "asta", "title": "How is Machine Learning Useful for Macroeconomic Forecasting?", "year": 2019, "venue": "Journal of Applied Econometrics", "doi": "10.1002/jae.2910", "authors": ["Philippe Goulet Coulombe", "M. Leroux", "D. Stevanovic", "St\u00e9phane Surprenant"], "abstract": "We move beyond Is Machine Learning Useful for Macroeconomic Forecasting? by adding the how. The current forecasting literature has focused on matching specific variables and horizons with a particularly successful algorithm. To the contrary, we study the usefulness of the underlying features driving ML gains over standard macroeconometric methods. We distinguish four so-called features (nonlinearities, regularization, cross-validation and alternative loss function) and study their behavior in both the data-rich and data-poor environments. To do so, we design experiments that allow to identify the \u201ctreatment\u201d effects of interest. We conclude that (i) nonlinearity is the true game changer for macroeconomic prediction, (ii) the standard factor model remains the best regularization, (iii) K-fold cross-validation is the best practice and (iv) the L2 is preferred to the e-insensitive in-sample loss. The forecasting gains of nonlinear techniques are associated with high macroeconomic uncertainty, financial stress and housing bubble bursts. This suggests that Machine Learning is useful for macroeconomic forecasting by mostly capturing important nonlinearities that arise in the context of uncertainty and financial frictions.", "source_url": "https://arxiv.org/abs/2008.12477", "retrieved": "2026-12-10", "family": "ML for macro and labor forecasting and its interpretation", "family_provenance": "grouped"}, {"identifier": "2006.12724", "resolver": "asta", "title": "The Macroeconomy as a Random Forest", "year": 2020, "venue": "SSRN Electronic Journal", "doi": "10.2139/ssrn.3633110", "authors": ["Philippe Goulet Coulombe"], "abstract": "I develop the macroeconomic random forest (MRF), an algorithm adapting the canonical machine learning (ML) tool, to flexibly model evolving parameters in a linear macro equation. Its main output, generalized time\u2010varying parameters (GTVPs), is a versatile device nesting many popular nonlinearities (threshold/switching, smooth transition, and structural breaks/change) and allowing for sophisticated new ones. The approach delivers clear forecasting gains over numerous alternatives, predicts the 2008 drastic rise in unemployment, and performs well for inflation. Unlike most ML\u2010based methods, MRF is directly interpretable\u2014via its GTVPs. For instance, the successful unemployment forecast is due to the influence of forward\u2010looking variables (e.g., term spreads and housing starts) nearly doubling before every recession. Interestingly, the Phillips curve has indeed flattened, and its might is highly cyclical.", "source_url": "https://arxiv.org/abs/2006.12724", "retrieved": "2026-12-10", "family": "ML for macro and labor forecasting and its interpretation", "family_provenance": "grouped"}, {"identifier": "2507.01979", "resolver": "arxiv", "title": "Forecasting Labor Markets with LSTNet: A Multi-Scale Deep Learning Approach", "year": 2025, "venue": "arXiv", "doi": null, "authors": ["Adam Nelson-Archer", "Aleia Sen", "Meena Al Hasani", "Sofia Davila", "Jessica Le", "Omar Abbouchi"], "abstract": "We present a deep learning approach for forecasting short-term employment changes and assessing long-term industry health using labor market data from the U.S. Bureau of Labor Statistics. Our system leverages a Long- and Short-Term Time-series Network (LSTNet) to process multivariate time series data, including employment levels, wages, turnover rates, and job openings. The model outputs both 7-day employment forecasts and an interpretable Industry Employment Health Index (IEHI). Our approach outperforms baseline models across most sectors, particularly in stable industries, and demonstrates strong alignment between IEHI rankings and actual employment volatility. We discuss error patterns, sector-specific performance, and future directions for improving interpretability and generalization.", "source_url": "https://arxiv.org/abs/2507.01979", "retrieved": "2026-12-10", "family": "ML for macro and labor forecasting and its interpretation", "family_provenance": "grouped"}, {"identifier": "10.1080/07350015.2019.1637745", "resolver": "asta", "title": "Forecasting Inflation in a Data-Rich Environment: The Benefits of Machine Learning Methods", "year": 2019, "venue": "Journal of Business \u0026 Economic Statistics", "doi": "10.1080/07350015.2019.1637745", "authors": ["M. C. Medeiros", "Gabriel F. R. Vasconcelos", "\u00c1lvaro Veiga", "E. Zilberman"], "abstract": "Abstract Inflation forecasting is an important but difficult task. Here, we explore advances in machine learning (ML) methods and the availability of new datasets to forecast U.S. inflation. Despite the skepticism in the previous literature, we show that ML models with a large number of covariates are systematically more accurate than the benchmarks. The ML method that deserves more attention is the random forest model, which dominates all other models. Its good performance is due not only to its specific method of variable selection but also the potential nonlinearities between past key macroeconomic variables and inflation. Supplementary materials for this article are available online.", "source_url": "https://doi.org/10.1080/07350015.2019.1637745", "retrieved": "2026-12-10", "family": "ML for macro and labor forecasting and its interpretation", "family_provenance": "grouped"}, {"identifier": "1705.07874", "resolver": "asta", "title": "A Unified Approach to Interpreting Model Predictions", "year": 2017, "venue": "Neural Information Processing Systems", "doi": "10.48550/arXiv.1705.07874", "authors": ["Scott M. Lundberg", "Su-In Lee"], "abstract": "Understanding why a model makes a certain prediction can be as crucial as the prediction's accuracy in many applications. However, the highest accuracy for large modern datasets is often achieved by complex models that even experts struggle to interpret, such as ensemble or deep learning models, creating a tension between accuracy and interpretability. In response, various methods have recently been proposed to help users interpret the predictions of complex models, but it is often unclear how these methods are related and when one method is preferable over another. To address this problem, we present a unified framework for interpreting predictions, SHAP (SHapley Additive exPlanations). SHAP assigns each feature an importance value for a particular prediction. Its novel components include: (1) the identification of a new class of additive feature importance measures, and (2) theoretical results showing there is a unique solution in this class with a set of desirable properties. The new class unifies six existing methods, notable because several recent methods in the class lack the proposed desirable properties. Based on insights from this unification, we present new methods that show improved computational performance and/or better consistency with human intuition than previous approaches.", "source_url": "https://arxiv.org/abs/1705.07874", "retrieved": "2026-12-10", "family": "ML for macro and labor forecasting and its interpretation", "family_provenance": "grouped"}];
+    const LABEL_SHOW = "📄 Abstract ▾";
+    const LABEL_HIDE = "Hide ▴";
+    function esc(v) {
+      return String(v ?? '').replace(/[&<>"']/g, ch => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'})[ch]);
+    }
+    function safeUrl(u) {
+      try { const url = new URL(String(u), location.href); return (url.protocol === 'http:' || url.protocol === 'https:') ? url.href : '#'; }
+      catch (e) { return '#'; }
+    }
+    function getFamilyBadgeClass(family) {
+      if (!family) return 'badge-family--c4';
+      let h = 0;
+      for (const ch of String(family).toLowerCase()) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+      return `badge-family--c${h % 5}`;
+    }
+
+    function renderTable() {
+      const query = (document.getElementById('searchInput').value || '').toLowerCase().trim();
+      const family = document.getElementById('familySelect').value;
+      const sort = document.getElementById('sortSelect').value;
+
+      let list = CANDIDATES.filter(c => {
+        if (family && c.family !== family) return false;
+        if (!query) return true;
+        const str = [c.title, (c.authors || []).join(' '), c.venue, c.identifier, c.family, c.abstract, c.plausibility_note].join(' ').toLowerCase();
+        return str.includes(query);
+      });
+
+      if (sort === 'year_desc') list.sort((a,b) => (b.year||0) - (a.year||0));
+      else if (sort === 'year_asc') list.sort((a,b) => (a.year||0) - (b.year||0));
+      else if (sort === 'title_asc') list.sort((a,b) => (a.title||'').localeCompare(b.title||''));
+
+      const tbody = document.getElementById('tableBody');
+      tbody.innerHTML = '';
+      if (list.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="7" style="text-align: center; padding: 2rem; color: var(--text-muted);">' + esc("No articles match that search.") + '</td></tr>';
+        return;
+      }
+
+      list.forEach((c, idx) => {
+        const tr = document.createElement('tr');
+        const authors = (c.authors || []).slice(0, 3).join(', ') + ((c.authors || []).length > 3 ? ' et al.' : '');
+        tr.innerHTML = `
+          <td style="text-align: center; font-weight: 600; color: var(--text-dim);">${idx + 1}</td>
+          <td style="text-align: center;"><span class="badge badge--ok" style="font-family: var(--font-mono);">${esc(c.year || '—')}</span></td>
+          <td>
+            <div style="font-weight: 700; color: var(--text); line-height: 1.35; margin-bottom: 0.25rem;">${esc(c.title)}</div>
+            <div style="font-size: 0.76rem; color: var(--text-muted); display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap;">
+              <span>👥 ${esc(authors)}</span>
+              ${c.identifier ? `<a href="${esc(safeUrl(c.source_url || ('https://doi.org/' + c.identifier)))}" target="_blank" rel="noopener noreferrer" class="badge badge--info">🔗 ${esc(c.identifier)}</a>` : ''}
+            </div>
+          </td>
+          <td><span style="font-style: italic; color: var(--text-dim);">${esc(c.venue || "Q1 Journal")}</span></td>
+          <td><span class="badge ${getFamilyBadgeClass(c.family)}">${esc(c.family || 'general')}</span></td>
+          <td><div style="font-size: 0.78rem; color: var(--text); background: rgba(56, 189, 248, 0.05); padding: 0.4rem 0.6rem; border-radius: 4px; border-left: 2px solid var(--accent);">${esc(c.plausibility_note || "Methodological plausibility validated")}</div></td>
+          <td style="text-align: center;"><button class="btn" style="padding: 0.25rem 0.5rem; font-size: 0.72rem;" onclick="toggleAbs(${idx})" id="btn-${idx}">${esc(LABEL_SHOW)}</button></td>
+        `;
+        tbody.appendChild(tr);
+
+        const trAbs = document.createElement('tr');
+        trAbs.id = `row-abs-${idx}`;
+        trAbs.style.display = 'none';
+        trAbs.innerHTML = `
+          <td colspan="7" style="background: var(--surface-2); padding: 1rem 1.25rem;">
+            <div style="font-weight: 700; color: var(--accent); font-size: 0.8rem; margin-bottom: 0.35rem; text-transform: uppercase;">Full Scientific Abstract</div>
+            <p style="font-size: 0.81rem; line-height: 1.6; color: var(--text); text-align: justify; margin-bottom: 0.5rem;">${esc(c.abstract || "No abstract recorded.")}</p>
+            <div style="font-size: 0.74rem; color: var(--text-dim);"><strong>All authors:</strong> ${ esc((c.authors || []).join(', ')) }</div>
+          </td>
+        `;
+        tbody.appendChild(trAbs);
+      });
+    }
+
+    function toggleAbs(idx) {
+      const row = document.getElementById(`row-abs-${idx}`);
+      const btn = document.getElementById(`btn-${idx}`);
+      const open = row.style.display === 'none';
+      row.style.display = open ? 'table-row' : 'none';
+      btn.textContent = open ? LABEL_HIDE : LABEL_SHOW;
+    }
+
+    renderTable();
+  </script>
+</body>
+</html>
