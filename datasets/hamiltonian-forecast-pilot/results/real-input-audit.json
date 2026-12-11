@@ -1,0 +1,11 @@
+{
+  "rows": 2358,
+  "vacancy_pairs": 2349,
+  "separation_pairs": 2349,
+  "max_vacancy_difference": "0.0050",
+  "max_separation_difference": "0",
+  "vacancies_redundant": true,
+  "separations_redundant": true,
+  "real_h2_cleared": false,
+  "reason": "Numeric checks alone cannot verify independent source or release dates."
+}
