@@ -1,0 +1,60 @@
+{
+  "calibration_seed": 382063,
+  "test_seed": 382099,
+  "n_calibration": 96,
+  "n_test": 192,
+  "offsets": {
+    "COL_search": {
+      "reach": -10.064063910177978,
+      "accounting": -25.665075028801105,
+      "survival": 6.277713069794551
+    },
+    "COL_min": {
+      "reach": -2.9632559349606353,
+      "accounting": -13.935779480415654,
+      "survival": 6.120566002241816
+    },
+    "MEX_groups": {
+      "reach": -10.984576537873835,
+      "accounting": -25.477732429326416,
+      "survival": 5.914822361258793
+    },
+    "CHL_month": {
+      "reach": -13.974432675163271,
+      "accounting": -23.758300099367755,
+      "survival": 8.693540737696644
+    },
+    "PER_uninterrupted": {
+      "reach": -20.996872645318426,
+      "accounting": -20.996872645318426,
+      "survival": 8.318477282918685
+    },
+    "SRB": {
+      "reach": -2.9504762114495477,
+      "accounting": -14.134689364275967,
+      "survival": 6.118784029470756
+    },
+    "MKD": {
+      "reach": -2.9504762114495477,
+      "accounting": -14.134689364275967,
+      "survival": 6.171521188873722
+    },
+    "BIH": {
+      "reach": -3.737271313948167,
+      "accounting": -14.653509223523216,
+      "survival": 5.824890045289532
+    },
+    "MNE": {
+      "reach": -3.4253255249420462,
+      "accounting": -14.21698729606597,
+      "survival": 7.289220786401199
+    }
+  },
+  "sha256": {
+    "reach.py": "3f75af807ad3e413a8354e26c5ccdaa306f6d078ec468aeba60f84726df8bccb",
+    "DESIGN.md": "d2b060924794eb94c174876782849022d9ae58d0bb31b30ff1d90f48970e77a5",
+    "observations.csv": "7370400962ffabde7f1ffd8473d4658c714b4578d3d767347c4e41d3901e95e9",
+    "mexico.csv": "fc3a351706be1c58ea30481119af191c6a938f0e1099de7673ea092d0c6a61a1",
+    "chile.csv": "386136975bafdb8ffe7752b04059d9710c1d59eb10f53527c1e255fc7774183c"
+  }
+}

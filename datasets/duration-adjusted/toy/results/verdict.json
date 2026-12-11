@@ -1,0 +1,21 @@
+{
+  "lp_error": 4.883723647708393e-09,
+  "clock_delta": {
+    "carry": 10.002512565848946,
+    "no_carry": 0.0,
+    "shift": 25.712992760841566
+  },
+  "grouping_only_ambiguity_per100": {
+    "weeks13": 23.69900173611111,
+    "weeks26": 0.0
+  },
+  "HD4": true,
+  "HD1": true,
+  "HD2": false,
+  "HD2_failing_views": [
+    "PER_uninterrupted",
+    "BIH",
+    "MNE"
+  ],
+  "HD3": true
+}

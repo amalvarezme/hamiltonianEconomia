@@ -1,0 +1,30 @@
+# What the adjusted data and the synthetic screen support
+**Verdict:** measurement-aware bounds on prolonged job search are feasible to compute. The structural checks passed. The hypothesis of narrower, similarly reliable calibrated ranges in *every* observation system failed. This is not evidence of a superior algorithm, actual Colombian persistence, or national unemployment forecast improvement.
+
+## Data delivered before testing
+The combined observed table has 4,210 rows: 2,562 numeric cells and 1,648 explicitly missing cells, across nine countries. These are table cells (some are totals, percentages, alternative clocks or overlapping annual/quarterly products), not independent samples or 2,562 individuals. See [coverage](observed/coverage.csv) for period counts by clock. No macro-panel row was overwritten.
+
+| Country | Observed product in this release | Scientific use |
+|---|---|---|
+| Colombia | OECD 2012–2021, ten annual distributions, five original bins. Separate local GEIH two-clock adapter; GEIH extract not available without human access. | Historical composition only. The key person-matched weekly/quarterly comparison remains **unverified in Colombia**. |
+| Mexico | 33 first-release monthly distributions, 2024-02 to 2026-10; unknowns retained. | Report >12 months and unknown separately; monthly publications available for future nonoverlapping calendar blocks. |
+| Chile | Eight disjoint quarters in 2024–25, two clock/missing-month rules, exactly 12 vs strictly >12 months. | Check threshold and imputation rather than assuming all sources mean the same thing by long duration. |
+| Peru | Four national quarters in 2024, uninterrupted weeks, 1–4 / 5–9 / recorded 10+ / unknown and total. | Short-duration auxiliary; observed maxima 20/10/10/10 weeks. No national one-year validation or inference that long search is zero. |
+| North Macedonia, Serbia, Montenegro, Bosnia and Herzegovina | Respectively 80/56/60/20 quarters of the long-duration share; duration bins with native suppression/reliability flags, plus annual data. | Unemployment-duration clock, not simply search duration. Actual bin/flag patterns used as synthetic templates. |
+| Albania | INSTAT annual benchmark for 2024, 75.8% of unemployed. | Annual comparison only; no fabricated quarterly toy validation. |
+
+## Hypotheses and evidence
+Design and code fixed in 4b29e9c; observed data in cc3c985. Ninety-six synthetic calibration families and 192 independent test families, each seen through the same origin profiles and three regimes. Nine views are not nine independent national validations: Colombia contributes two clocks; Albania has no quarterly view. Synthetic expected masses per 100 initially unemployed are not percentages of future unemployment. Mexico/Chile missingness frequencies and Eurostat flag masks come from the real aggregates; the underlying transition/entry envelopes, timing model and independent observation error are illustrative.
+
+| Frozen test | Result |
+|---|---|
+| H-D1: correct support under stated dynamics, narrower than unrestricted retention and consistent with primal LP | Passed. Every in-envelope target inside the raw set; narrower average width for all nine views. Max absolute LP discrepancy on 45 prespecified family/view cases: 4.9e-9 per 100. This checks the math, not predictive superiority. |
+| H-D2: calibrated reachability beats both alternatives in every view at comparable coverage | **Not supported**. Criteria missed in Peru, Bosnia and Herzegovina and Montenegro. Passed descriptively in the other six views, including both Colombian synthetic clocks. No test-set retuning. |
+| H-D3: pre-employment search changes the long-duration stock | Passed as a synthetic sensitivity. On the same previously employed people, the search clock gave 10.00 more long-search people per 100 initially unemployed than the minimum clock, on average. Gap 0.00 when carry-in was disabled. The choice of generating assumptions creates the size of this contrast. |
+| H-D4: grouping alone loses different information at different horizons | Passed as a measurement check. Relative to exact weeks on identical people, Mexico-style grouping alone left an additional 23.70 per 100 with ambiguous threshold eligibility at 13 weeks, none at 26 (threshold aligns with a bin boundary). This is uncertainty in eligibility, not an error in observed Mexican counts. |
+
+**Scale of H-D2.** In the Colombia search-clock simulation, reachability gave calibrated width 10.87 per 100 and coverage 89.6%, against 12.56 / 88.0% for midpoint survival and 11.90 / 91.1% for accounting. Under Peru's coarsening it gave width 25.32 / 83.3%, vs survival 16.64 / 89.1%. In Bosnia and Montenegro the survival comparator was also narrower. Calibration targets nominal 90% in the designed distribution, not equal realized coverage. Absolute coverage alone is misleading: when retention and long-search entry exceeded the assumed limits, raw Colombian bounds covered **0/192** in each clock, whereas the very wide Peruvian stress view still covered all families. These are conditional bounds, not unconditional guarantees.
+
+**Defensible claim.** The Hamiltonian propagates uncertainty through admissible transitions and entry; in this linear case it gives the same answer as a flow LP. The proposed contribution is testing when measurement choices change how informative those bounds are, not renaming an LP or estimating the intentions of firms. To evaluate empirical novelty, use authorized GEIH records on matched support; specify rate and carry-in limits from independent evidence before comparing held-out quarters with calibrated baselines, accounting for household weights/variance, redesigns and release information. No real fit or real-market hypothesis verdict is claimed here.
+
+[Design](toy/DESIGN.md) · [Frozen calibration](toy/results/lock.json) · [Synthetic origin histograms](toy/results/toyset.csv) · [Prediction lock](toy/results/prediction-lock.json) · [Per-view scores](toy/results/scores.csv) · [Verdicts](toy/results/verdict.json).
