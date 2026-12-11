@@ -1,0 +1,20 @@
+{
+  "lfsq_ugad": {
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsq_ugad?lang=en&age=Y15-74&sex=T&geo=ME&geo=MK&geo=BA&geo=RS&sinceTimePeriod=2005-Q1&untilTimePeriod=2025-Q4&unit=THS_PER",
+    "updated": "2026-12-10T23:00:00+0100",
+    "sha256": "3c55d61308101c7b9b5c61534fb5357aeb92721c57aee683cf43f70ebe1cf4af",
+    "observed": 1860
+  },
+  "lfsq_upgal": {
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsq_upgal?lang=en&age=Y15-74&sex=T&geo=ME&geo=MK&geo=BA&geo=RS&sinceTimePeriod=2005-Q1&untilTimePeriod=2025-Q4&unit=PC",
+    "updated": "2026-12-10T23:00:00+0100",
+    "sha256": "8336aee598a208dc6b45c3f7c300677279dd44d096175edef34364581817c1f7",
+    "observed": 216
+  },
+  "lfsa_upgan": {
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_upgan?lang=en&age=Y15-74&sex=T&geo=ME&geo=MK&geo=BA&geo=RS&sinceTimePeriod=2005&untilTimePeriod=2025&unit=PC&citizen=TOTAL",
+    "updated": "2026-12-10T23:00:00+0100",
+    "sha256": "515e335ff3f835f5f79c295919b01ebe8ce23bdbd880ca859c7569b55a2d2075",
+    "observed": 56
+  }
+}

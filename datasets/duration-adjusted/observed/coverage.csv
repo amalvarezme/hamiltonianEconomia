@@ -1,0 +1,15 @@
+country,frequency,clock,source_table,periods_nonmissing,first,last,observed,missing
+ALB,A,national_long_term_unemployment,europe/observed/observations.csv,1,2024,2024,1,0
+BIH,A,eu_unemployment_duration,europe/observed/observations.csv,5,2021,2025,5,16
+BIH,Q,eu_unemployment_duration,europe/observed/observations.csv,20,2021-Q1,2025-Q4,200,724
+CHL,Q,search_months_june_if_prior_year,pacific/chile/observed.csv,8,2024-Q1,2025-Q4,64,0
+CHL,Q,search_months_known_dates,pacific/chile/observed.csv,8,2024-Q1,2025-Q4,64,0
+COL,A,oecd_reported_unemployment_duration,colombia/observations.csv,10,2012,2021,50,0
+MEX,M,ENOE_reported_unemployment_duration,pacific/mexico/observed.csv,33,2024-02,2026-10,231,0
+MKD,A,eu_unemployment_duration,europe/observed/observations.csv,20,2006,2025,20,1
+MKD,Q,eu_unemployment_duration,europe/observed/observations.csv,80,2006-Q1,2025-Q4,799,125
+MNE,A,eu_unemployment_duration,europe/observed/observations.csv,15,2011,2025,15,6
+MNE,Q,eu_unemployment_duration,europe/observed/observations.csv,60,2011-Q1,2025-Q4,517,407
+PER,Q,uninterrupted_search_weeks,pacific/peru/observed.csv,4,2024-Q1,2024-Q4,20,0
+SRB,A,eu_unemployment_duration,europe/observed/observations.csv,16,2010,2025,16,5
+SRB,Q,eu_unemployment_duration,europe/observed/observations.csv,56,2010-Q2,2025-Q4,560,364

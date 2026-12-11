@@ -1,0 +1,233 @@
+[
+  {
+    "period": "2024-02",
+    "release": "2024-03-27",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2024/IOE/IOE2024_03.pdf",
+    "expected_sha256": "cbb5151ccf37adc0e10afa5c4b03315e59ee226563c54487bc4200adf62e502f",
+    "status": "verified"
+  },
+  {
+    "period": "2024-03",
+    "release": "2024-04-26",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2024/IOE/IOE2024_04.pdf",
+    "expected_sha256": "a6b8f554b67ff12cf84faab77ac2de97223a8b33b28cc2afe285fc8fe48c1ab3",
+    "status": "verified"
+  },
+  {
+    "period": "2024-04",
+    "release": "2024-05-30",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2024/IOE/IOE2024_05.pdf",
+    "expected_sha256": "f0fac08a9b0deba6014d0898e8a1d7b0cfc5df34599385ca6da1231afc52742b",
+    "status": "verified"
+  },
+  {
+    "period": "2024-05",
+    "release": "2024-06-27",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2024/IOE/IOE2024_06.pdf",
+    "expected_sha256": "64dca7b4db28fcfbcbc48b130dbab4b7069646d573fe9c70fc84b955f52a85ef",
+    "status": "verified"
+  },
+  {
+    "period": "2024-06",
+    "release": "2024-08-02",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2024/IOE/IOE2024_08.pdf",
+    "expected_sha256": "2763a1340d2016b4823b4d9893383b3d4fca4d906f68cf23b6209ba9a8ac9b9d",
+    "status": "verified"
+  },
+  {
+    "period": "2024-07",
+    "release": "2024-09-03",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2024/IOE/IOE2024_09.pdf",
+    "expected_sha256": "33580ae935882e153ab5539b71dd371decd4482482af18d126f3571abcfb4c23",
+    "status": "verified"
+  },
+  {
+    "period": "2024-08",
+    "release": "2024-10-04",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2024/IOE/IOE2024_10.pdf",
+    "expected_sha256": "458829c8eeb862542e272ba8927e3ecdfc1b62ec9df1985f60bd54103a37c261",
+    "status": "verified"
+  },
+  {
+    "period": "2024-09",
+    "release": "2024-11-01",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2024/IOE/IOE2024_11.pdf",
+    "expected_sha256": "823df9688793b1118aaadf090fcbb4c3286591f7b3762d281c7ba3c851bee096",
+    "status": "verified"
+  },
+  {
+    "period": "2024-10",
+    "release": "2024-12-03",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2024/IOE/IOE2024_12.pdf",
+    "expected_sha256": "9298b86a9f9432ea04394d410e96a30d16f9716fe95283550c6c665371dd39fb",
+    "status": "verified"
+  },
+  {
+    "period": "2024-11",
+    "release": "2025-01-03",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/iooe/IOE2025_01.pdf",
+    "expected_sha256": "b8605a567fdef2cb7185581481ab27a7afed9d9fcbbb0462ccbf1ba79292c973",
+    "status": "verified"
+  },
+  {
+    "period": "2024-12",
+    "release": "2025-01-29",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/iooe/ioe2025_01_29.pdf",
+    "expected_sha256": "ffc6a561ccd837d44356862c9072be6b3b4c1941f330d67a3c69043dc48ce570",
+    "status": "verified"
+  },
+  {
+    "period": "2025-01",
+    "release": "2025-02-27",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/iooe/IOE2025_02.pdf",
+    "expected_sha256": "acf922b29fb3a5f4877565a7b4d7b4600198cadee1547f5b2e1613085b5b2dc7",
+    "status": "verified"
+  },
+  {
+    "period": "2025-02",
+    "release": "2025-03-28",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/iooe/IOE2025_03.pdf",
+    "expected_sha256": "62986163a8b1b0ab7510ede306b243754f987d04e2f23bba3aa5fefd233309a1",
+    "status": "verified"
+  },
+  {
+    "period": "2025-03",
+    "release": "2025-04-28",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/iooe/IOE2025_04.pdf",
+    "expected_sha256": "4deb6403f5c409d3f4d068cbe62db6ebbc21224f88451b2fd8451111abe51da8",
+    "status": "verified"
+  },
+  {
+    "period": "2025-04",
+    "release": "2025-05-30",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/iooe/IOE2025_05.pdf",
+    "expected_sha256": "af8cd4040a789e3ee1067c544a84092da3f141da46984daf55041ba40667fc8f",
+    "status": "verified"
+  },
+  {
+    "period": "2025-05",
+    "release": "2025-06-27",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/iooe/IOE2025_06.pdf",
+    "expected_sha256": "d8c1eb63a75bbcaf9ad5c01c5c6adf6ccee33bfc5747f0963fe30bf6bcf0f7d9",
+    "status": "verified"
+  },
+  {
+    "period": "2025-06",
+    "release": "2025-07-28",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/iooe/IOE2025_07.pdf",
+    "expected_sha256": "5590c68fef34f6f694ee734d8b1c5a181536d2dcc5ad431aefa26d3cd3c24c50",
+    "status": "verified"
+  },
+  {
+    "period": "2025-07",
+    "release": "2025-08-28",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/iooe/IOE2025_08.pdf",
+    "expected_sha256": "3bc437c92aec33b2ef2c948b5a4cebf0fb31b1ece353c1641bfcd10508ddc5d4",
+    "status": "verified"
+  },
+  {
+    "period": "2025-08",
+    "release": "2025-09-29",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/iooe/IOE2025_09.pdf",
+    "expected_sha256": "71b8eaba25fbd3f2355d258f5260e6f613a6b016b173027fc656eeb0a27e49fa",
+    "status": "verified"
+  },
+  {
+    "period": "2025-09",
+    "release": "2025-10-28",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/iooe/IOE2025_10.pdf",
+    "expected_sha256": "ef11b25c57501188b9407478a11f30325ae171c29180b2cf0d5f73c555f0364e",
+    "status": "verified"
+  },
+  {
+    "period": "2025-10",
+    "release": "2025-11-28",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/iooe/IOE2025_11.pdf",
+    "expected_sha256": "ac50827850de67eff2d4f02820f7c5c80e48b6ca68848350818b65e864843596",
+    "status": "verified"
+  },
+  {
+    "period": "2025-11",
+    "release": "2025-12-24",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/iooe/IOE2025_12.pdf",
+    "expected_sha256": "94f40cf62bf1cfe9cf989e7bcac5ae9ad6fb86db58a86e5a5448ec5e5a70cb5e",
+    "status": "verified"
+  },
+  {
+    "period": "2025-12",
+    "release": "2026-01-26",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/iooe/IOE2026_01.pdf",
+    "expected_sha256": "9e962fb9561c3f88941714f79141f322f24919d0b40d6a4022f4ada79c90b0df",
+    "status": "verified"
+  },
+  {
+    "period": "2026-01",
+    "release": "2026-02-26",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/iooe/IOE2026_02.pdf",
+    "expected_sha256": "e0c0f25b0cebe93357ea62d030fff9c4ad7ac860c4fe01ec6a39d656d7c907d9",
+    "status": "verified"
+  },
+  {
+    "period": "2026-02",
+    "release": "2026-03-27",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/iooe/IOE2026_03.pdf",
+    "expected_sha256": "cbbadbf7e03ca16aa26e7b9b86471c0ad3089d3b267246d5abb147ee8357e6da",
+    "status": "verified"
+  },
+  {
+    "period": "2026-03",
+    "release": "2026-04-24",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/iooe/IOE2026_04.pdf",
+    "expected_sha256": "48af490eec1a3cf3c5feca3f520c2bbcbe3669b30822dd0e19a9e5554fdb6a3f",
+    "status": "verified"
+  },
+  {
+    "period": "2026-04",
+    "release": "2026-05-28",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/iooe/IOE2026_05.pdf",
+    "expected_sha256": "6fb725ab3bd4d6e606cb5b90efcd8fc12aee001c6d30b3d470eea6e3083a528b",
+    "status": "verified"
+  },
+  {
+    "period": "2026-05",
+    "release": "2026-06-25",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/iooe/IOE2026_06.pdf",
+    "expected_sha256": "1f69ade2ad80780eeb140c1c8b935aea7da93bc7f452744dcecfb2e866552c97",
+    "status": "verified"
+  },
+  {
+    "period": "2026-06",
+    "release": "2026-07-24",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/iooe/IOE2026_07.pdf",
+    "expected_sha256": "f519231a063353f9d57e8e512b6d083daa977327ed082dcfe28a9eade7950a1d",
+    "status": "verified"
+  },
+  {
+    "period": "2026-07",
+    "release": "2026-08-27",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/iooe/IOE2026_08.pdf",
+    "expected_sha256": "f8d7eeaff3301d9e322f29695cdd0219a643739268322634bc7992559b3caf98",
+    "status": "verified"
+  },
+  {
+    "period": "2026-08",
+    "release": "2026-09-25",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/iooe/IOE2026_09.pdf",
+    "expected_sha256": "b399d66ddb90a0defea77bfb54f161fe7c8483e10609c4ee89efce9f3d5c1e8b",
+    "status": "verified"
+  },
+  {
+    "period": "2026-09",
+    "release": "2026-10-22",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/iooe/IOE2026_10.pdf",
+    "expected_sha256": "44727848a17ce04c95395b00f3634889a9129805d854dc5aee240aa7f9605b21",
+    "status": "verified"
+  },
+  {
+    "period": "2026-10",
+    "release": "2026-11-26",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/iooe/IOE2026_11.pdf",
+    "expected_sha256": "998a8835622fda6f22d7fdc75d6ffb3ca138f9776200a87f1b676b285c6db688",
+    "status": "verified"
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "period": "2024-Q1",
+    "source": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/907-Modulo76.zip",
+    "official_landing": "https://www.datosabiertos.gob.pe/dataset/encuesta-permanente-de-empleo-nacional-epen-ciudades-2024-instituto-nacional-de-estad%C3%ADstica",
+    "zip_sha256": "cf6c86f8003d228a22189f2c1d093c15763a460a2fc94548ea4011b716890a9a",
+    "csv_member": "Nacional EPEN Trim. Ene-Feb-Mar 2024.csv",
+    "open_unemployed_resident_records": 3986,
+    "missing_quarter_weight": 170,
+    "valid_duration_max": 20,
+    "valid_duration_min": 1
+  },
+  {
+    "period": "2024-Q2",
+    "source": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/917-Modulo76.zip",
+    "official_landing": "https://www.datosabiertos.gob.pe/dataset/encuesta-permanente-de-empleo-nacional-epen-ciudades-2024-instituto-nacional-de-estad%C3%ADstica",
+    "zip_sha256": "cf0d50359cbf82eb8fd6809416f90585afbb1e146d60580205693621d477407f",
+    "csv_member": "Nacional EPEN Trim. Abr-May-Jun 2024.csv",
+    "open_unemployed_resident_records": 3617,
+    "missing_quarter_weight": 168,
+    "valid_duration_max": 10,
+    "valid_duration_min": 1
+  },
+  {
+    "period": "2024-Q3",
+    "source": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/923-Modulo76.zip",
+    "official_landing": "https://www.datosabiertos.gob.pe/dataset/encuesta-permanente-de-empleo-nacional-epen-ciudades-2024-instituto-nacional-de-estad%C3%ADstica",
+    "zip_sha256": "4d71b9106545db7bf4c37247d1f833eb3538b3ca1ce7148ce8b5d8b8678e8f1c",
+    "csv_member": "Nacional EPEN Trim. Jul-Ago-Set 2024.csv",
+    "open_unemployed_resident_records": 3279,
+    "missing_quarter_weight": 164,
+    "valid_duration_max": 10,
+    "valid_duration_min": 1
+  },
+  {
+    "period": "2024-Q4",
+    "source": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/931-Modulo76.zip",
+    "official_landing": "https://www.datosabiertos.gob.pe/dataset/encuesta-permanente-de-empleo-nacional-epen-ciudades-2024-instituto-nacional-de-estad%C3%ADstica",
+    "zip_sha256": "6e5d2c32ac480510ed7c3af05e6b08ca8ab9b1a78ee11a72add5ccd13dcb30d4",
+    "csv_member": "Nacional EPEN Trim. Oct-Nov-Dic 2024.csv",
+    "open_unemployed_resident_records": 2774,
+    "missing_quarter_weight": 213,
+    "valid_duration_max": 10,
+    "valid_duration_min": 1
+  }
+]

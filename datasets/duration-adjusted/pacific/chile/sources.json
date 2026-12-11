@@ -1,0 +1,50 @@
+[
+  {
+    "period": "2024-Q1",
+    "url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/bbdd/2024/csv/ene-2024-02-efm.csv",
+    "sha256": "f7cde7e09aae3750faa58a1f46177b476464132e7454a74ce76bde001ad7770f",
+    "june_imputation_weighted_persons": 36135.679872
+  },
+  {
+    "period": "2024-Q2",
+    "url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/bbdd/2024/csv/ene-2024-05-amj.csv",
+    "sha256": "c63f86e1241b0afbb7106df1b4dc6d91bcefff8456ccfaf4437258ed5c4a3de8",
+    "june_imputation_weighted_persons": 29625.866852
+  },
+  {
+    "period": "2024-Q3",
+    "url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/bbdd/2024/csv/ene-2024-08-jas.csv",
+    "sha256": "0e7b84b1e4dbdfdcad830156e38b937dda86bb5e04ca5789f2d73562bb613270",
+    "june_imputation_weighted_persons": 26286.329676
+  },
+  {
+    "period": "2024-Q4",
+    "url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/bbdd/2024/csv/ene-2024-11-ond.csv",
+    "sha256": "89230654d1186825eef23d4c504fa16c31d32ad60309bb80ee7041f0cac8b94a",
+    "june_imputation_weighted_persons": 30875.442541
+  },
+  {
+    "period": "2025-Q1",
+    "url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/bbdd/2025/csv/ene-2025-02-efm.csv",
+    "sha256": "13351e38e87d58ebd7eda4b89c0f5ad12687758c0e2d737abdb31e0fd1ff1978",
+    "june_imputation_weighted_persons": 27994.073096
+  },
+  {
+    "period": "2025-Q2",
+    "url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/bbdd/2025/csv/ene-2025-05-amj.csv",
+    "sha256": "c41bfe83373cbf318470164e95edba48895714ee9b638cd74a598688e7cb625a",
+    "june_imputation_weighted_persons": 43795.831898
+  },
+  {
+    "period": "2025-Q3",
+    "url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/bbdd/2025/csv/ene-2025-08-jas.csv",
+    "sha256": "d4f8e8bfca5bb633c87c0fb6a67e975e753808550d5246ebb5631800b4cf4506",
+    "june_imputation_weighted_persons": 24779.677545
+  },
+  {
+    "period": "2025-Q4",
+    "url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/bbdd/2025/csv/ene-2025-11-ond.csv",
+    "sha256": "9f1e765f3c8da7296dac5413382cf331471ecf639ee3714c0b97a142d59089af",
+    "june_imputation_weighted_persons": 21392.303687
+  }
+]
