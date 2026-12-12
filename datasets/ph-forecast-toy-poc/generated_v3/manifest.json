@@ -1,0 +1,2721 @@
+{
+ "scenarios": {
+  "base": {
+   "extrap_shift": null,
+   "family": "ph",
+   "fr_mult": 4.0,
+   "horizon": 12,
+   "lengths": [
+    243,
+    220,
+    200,
+    180,
+    160,
+    140,
+    120,
+    100,
+    78
+   ],
+   "obs2": false,
+   "score_band": [
+    6,
+    12
+   ],
+   "sigma_first_release": 1.2,
+   "sigma_native": 0.3
+  },
+  "extrap": {
+   "extrap_shift": [
+    2.5,
+    -2.0,
+    1.5,
+    2.0
+   ],
+   "family": "ph",
+   "fr_mult": 4.0,
+   "horizon": 12,
+   "lengths": [
+    243,
+    220,
+    200,
+    180,
+    160,
+    140,
+    120,
+    100,
+    78
+   ],
+   "obs2": false,
+   "score_band": [
+    6,
+    12
+   ],
+   "sigma_first_release": 1.2,
+   "sigma_native": 0.3
+  },
+  "highnoise": {
+   "extrap_shift": null,
+   "family": "ph",
+   "fr_mult": 4.0,
+   "horizon": 12,
+   "lengths": [
+    243,
+    220,
+    200,
+    180,
+    160,
+    140,
+    120,
+    100,
+    78
+   ],
+   "obs2": false,
+   "score_band": [
+    6,
+    12
+   ],
+   "sigma_first_release": 2.4,
+   "sigma_native": 0.6
+  },
+  "longh": {
+   "extrap_shift": null,
+   "family": "ph",
+   "fr_mult": 4.0,
+   "horizon": 24,
+   "lengths": [
+    255,
+    232,
+    212,
+    192,
+    172,
+    152,
+    132,
+    112,
+    90
+   ],
+   "obs2": false,
+   "score_band": [
+    13,
+    24
+   ],
+   "sigma_first_release": 1.2,
+   "sigma_native": 0.3
+  },
+  "lownoise": {
+   "extrap_shift": null,
+   "family": "ph",
+   "fr_mult": 4.0,
+   "horizon": 12,
+   "lengths": [
+    243,
+    220,
+    200,
+    180,
+    160,
+    140,
+    120,
+    100,
+    78
+   ],
+   "obs2": false,
+   "score_band": [
+    6,
+    12
+   ],
+   "sigma_first_release": 0.4,
+   "sigma_native": 0.1
+  },
+  "misspec": {
+   "extrap_shift": null,
+   "family": "misspec",
+   "fr_mult": 4.0,
+   "horizon": 12,
+   "lengths": [
+    243,
+    220,
+    200,
+    180,
+    160,
+    140,
+    120,
+    100,
+    78
+   ],
+   "obs2": false,
+   "score_band": [
+    6,
+    12
+   ],
+   "sigma_first_release": 1.2,
+   "sigma_native": 0.3
+  },
+  "neg": {
+   "extrap_shift": null,
+   "family": "neg",
+   "fr_mult": 4.0,
+   "horizon": 12,
+   "lengths": [
+    243,
+    220,
+    200,
+    180,
+    160,
+    140,
+    120,
+    100,
+    78
+   ],
+   "obs2": false,
+   "score_band": [
+    6,
+    12
+   ],
+   "sigma_first_release": 1.2,
+   "sigma_native": 0.3
+  },
+  "obs2": {
+   "extrap_shift": null,
+   "family": "ph",
+   "fr_mult": 4.0,
+   "horizon": 12,
+   "lengths": [
+    243,
+    220,
+    200,
+    180,
+    160,
+    140,
+    120,
+    100,
+    78
+   ],
+   "obs2": true,
+   "score_band": [
+    6,
+    12
+   ],
+   "sigma_first_release": 1.2,
+   "sigma_native": 0.3
+  },
+  "short": {
+   "extrap_shift": null,
+   "family": "ph",
+   "fr_mult": 4.0,
+   "horizon": 12,
+   "lengths": [
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "obs2": false,
+   "score_band": [
+    6,
+    12
+   ],
+   "sigma_first_release": 1.2,
+   "sigma_native": 0.3
+  }
+ },
+ "seed": 0,
+ "truth": {
+  "base": {
+   "T1": {
+    "energy_closure_max": 0.004557287350293926,
+    "frac_test_drivers_outside_train_range": [
+     0.13953488372093023,
+     0.23255813953488372,
+     0.19767441860465115,
+     0.12790697674418605
+    ],
+    "length": 243,
+    "mean_abs_port_power": [
+     0.6231071638259434,
+     0.17808737765902352,
+     0.09691379176079205,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     1.245622373321459,
+     0.3442210509044339,
+     0.18191632934249072,
+     0.0
+    ],
+    "mean_break_month": 140,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -36,
+     -20,
+     16,
+     137,
+     177,
+     184,
+     194
+    ],
+    "u0": 8.677480257330082,
+    "vol_break_month": 174,
+    "y_true_sd": 0.9948221405256913
+   },
+   "T2": {
+    "energy_closure_max": 0.0015648411267055184,
+    "frac_test_drivers_outside_train_range": [
+     0.1038961038961039,
+     0.4155844155844156,
+     0.15584415584415584,
+     0.12987012987012986
+    ],
+    "length": 220,
+    "mean_abs_port_power": [
+     0.6144353081176027,
+     0.21328737934073452,
+     0.22103065060894483,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     0.9425939256696245,
+     0.31207307040208065,
+     0.4007521914296008,
+     0.0
+    ],
+    "mean_break_month": 127,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -31,
+     -30,
+     14,
+     49,
+     171
+    ],
+    "u0": 11.85959337916337,
+    "vol_break_month": 158,
+    "y_true_sd": 0.943525252878535
+   },
+   "T3": {
+    "energy_closure_max": 0.003645867349110432,
+    "frac_test_drivers_outside_train_range": [
+     0.4714285714285714,
+     0.35714285714285715,
+     0.2571428571428571,
+     0.21428571428571427
+    ],
+    "length": 200,
+    "mean_abs_port_power": [
+     0.6559779623305286,
+     0.12742009851596867,
+     0.08069311061635064,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     1.0471014736583586,
+     0.2199489277486341,
+     0.13674015092528766,
+     0.0
+    ],
+    "mean_break_month": 115,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -32,
+     31,
+     58,
+     137
+    ],
+    "u0": 8.88650574861548,
+    "vol_break_month": 144,
+    "y_true_sd": 1.2325090261997915
+   },
+   "T4": {
+    "energy_closure_max": 0.006148685184222458,
+    "frac_test_drivers_outside_train_range": [
+     0.0,
+     0.15873015873015872,
+     0.07936507936507936,
+     0.07936507936507936
+    ],
+    "length": 180,
+    "mean_abs_port_power": [
+     0.6790633695455992,
+     0.19164849156145217,
+     0.0966825935702156,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     0.6959334508845971,
+     0.29306625344106085,
+     0.14708741287874455,
+     0.0
+    ],
+    "mean_break_month": 104,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -51,
+     68,
+     73,
+     98,
+     149,
+     160
+    ],
+    "u0": 11.319678654161919,
+    "vol_break_month": 129,
+    "y_true_sd": 0.6772870111265554
+   },
+   "T5": {
+    "energy_closure_max": 0.0020161273104142285,
+    "frac_test_drivers_outside_train_range": [
+     0.8214285714285714,
+     0.125,
+     0.16071428571428573,
+     0.0
+    ],
+    "length": 160,
+    "mean_abs_port_power": [
+     0.8448208737611489,
+     0.15765015604787302,
+     0.09898174961503237,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     1.6084950711348938,
+     0.3142758126334004,
+     0.159992439004156,
+     0.0
+    ],
+    "mean_break_month": 92,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -43,
+     102,
+     115,
+     118
+    ],
+    "u0": 5.48803540039351,
+    "vol_break_month": 115,
+    "y_true_sd": 0.8234290117943739
+   },
+   "T6": {
+    "energy_closure_max": 0.007014835774158179,
+    "frac_test_drivers_outside_train_range": [
+     0.02040816326530612,
+     0.4489795918367347,
+     0.7755102040816326,
+     0.16326530612244897
+    ],
+    "length": 140,
+    "mean_abs_port_power": [
+     3.6287019495482493,
+     0.7571401937685706,
+     0.587655291406847,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     7.898039711687469,
+     1.658410293347801,
+     1.3666087382260785,
+     0.0
+    ],
+    "mean_break_month": 81,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     14,
+     43,
+     58,
+     60,
+     120
+    ],
+    "u0": 9.736499856300425,
+    "vol_break_month": 100,
+    "y_true_sd": 1.4640560024643254
+   },
+   "T7": {
+    "energy_closure_max": 0.005395787130144214,
+    "frac_test_drivers_outside_train_range": [
+     0.8333333333333334,
+     0.047619047619047616,
+     0.16666666666666666,
+     0.19047619047619047
+    ],
+    "length": 120,
+    "mean_abs_port_power": [
+     2.463040709138945,
+     0.13266576994986184,
+     0.09477274160747172,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     6.756702208512624,
+     0.3103654923661288,
+     0.24515167465222398,
+     0.0
+    ],
+    "mean_break_month": 69,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -49,
+     83
+    ],
+    "u0": 8.288417099696405,
+    "vol_break_month": 86,
+    "y_true_sd": 2.566362874657251
+   },
+   "T8": {
+    "energy_closure_max": 0.0019201601256386702,
+    "frac_test_drivers_outside_train_range": [
+     0.4,
+     0.45714285714285713,
+     0.6571428571428571,
+     0.4
+    ],
+    "length": 100,
+    "mean_abs_port_power": [
+     0.404457405833456,
+     0.17487688370636295,
+     0.14483228000383763,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     0.7689701597608121,
+     0.2621721827180867,
+     0.3735742629925366,
+     0.0
+    ],
+    "mean_break_month": 57,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     58,
+     86
+    ],
+    "u0": 9.787566203674034,
+    "vol_break_month": 72,
+    "y_true_sd": 0.9009695696243853
+   },
+   "T9": {
+    "energy_closure_max": 0.007340344352470218,
+    "frac_test_drivers_outside_train_range": [
+     0.42857142857142855,
+     0.17857142857142858,
+     0.6428571428571429,
+     0.21428571428571427
+    ],
+    "length": 78,
+    "mean_abs_port_power": [
+     0.5088086125226753,
+     0.25926997541973235,
+     0.0334470850224715,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     1.0458540219040173,
+     0.603705094960638,
+     0.0604290116242761,
+     0.0
+    ],
+    "mean_break_month": 45,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -13,
+     48,
+     69
+    ],
+    "u0": 8.75571133558026,
+    "vol_break_month": 56,
+    "y_true_sd": 1.3394041131345087
+   }
+  },
+  "extrap": {
+   "T1": {
+    "energy_closure_max": 0.0025855935174092792,
+    "extrap_start_month": 150,
+    "frac_test_drivers_outside_train_range": [
+     0.5813953488372093,
+     0.29069767441860467,
+     0.1511627906976744,
+     0.686046511627907
+    ],
+    "length": 243,
+    "mean_abs_port_power": [
+     0.8575914033948344,
+     0.1788506786148674,
+     0.13236005380958865,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     1.8875479667852906,
+     0.340540566156284,
+     0.2761284638852341,
+     0.0
+    ],
+    "mean_break_month": 140,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -36,
+     -20,
+     16,
+     137,
+     177,
+     184,
+     194
+    ],
+    "u0": 8.677480257330082,
+    "vol_break_month": 174,
+    "y_true_sd": 0.989730256701007
+   },
+   "T2": {
+    "energy_closure_max": 0.0015648411267055184,
+    "extrap_start_month": 136,
+    "frac_test_drivers_outside_train_range": [
+     0.2727272727272727,
+     0.8051948051948052,
+     0.4025974025974026,
+     0.4675324675324675
+    ],
+    "length": 220,
+    "mean_abs_port_power": [
+     0.8133441221619216,
+     0.21839775570685813,
+     0.26982317545391327,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     1.4951686217406368,
+     0.30950343974608074,
+     0.5376737957230401,
+     0.0
+    ],
+    "mean_break_month": 127,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -31,
+     -30,
+     14,
+     49,
+     171
+    ],
+    "u0": 11.85959337916337,
+    "vol_break_month": 158,
+    "y_true_sd": 0.9636437295883911
+   },
+   "T3": {
+    "energy_closure_max": 0.021763825925764202,
+    "extrap_start_month": 124,
+    "frac_test_drivers_outside_train_range": [
+     0.9714285714285714,
+     0.7142857142857143,
+     0.21428571428571427,
+     0.38571428571428573
+    ],
+    "length": 200,
+    "mean_abs_port_power": [
+     0.9465204012974988,
+     0.11908239847516891,
+     0.11176519687795153,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     1.8436884919622507,
+     0.17657288626731202,
+     0.22330206771569192,
+     0.0
+    ],
+    "mean_break_month": 115,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -32,
+     31,
+     58,
+     137
+    ],
+    "u0": 8.88650574861548,
+    "vol_break_month": 144,
+    "y_true_sd": 1.0808111900892103
+   },
+   "T4": {
+    "energy_closure_max": 0.006148685184222458,
+    "extrap_start_month": 111,
+    "frac_test_drivers_outside_train_range": [
+     0.30158730158730157,
+     0.6031746031746031,
+     0.15873015873015872,
+     0.6031746031746031
+    ],
+    "length": 180,
+    "mean_abs_port_power": [
+     0.9908634258234997,
+     0.20692443744333447,
+     0.15566391877364982,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     1.5226061838852945,
+     0.3320174079367943,
+     0.30255688949984755,
+     0.0
+    ],
+    "mean_break_month": 104,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -51,
+     68,
+     73,
+     98,
+     149,
+     160
+    ],
+    "u0": 11.319678654161919,
+    "vol_break_month": 129,
+    "y_true_sd": 0.4860613977768089
+   },
+   "T5": {
+    "energy_closure_max": 0.0012087746604028116,
+    "extrap_start_month": 99,
+    "frac_test_drivers_outside_train_range": [
+     1.0,
+     0.5178571428571429,
+     0.6071428571428571,
+     0.017857142857142856
+    ],
+    "length": 160,
+    "mean_abs_port_power": [
+     1.2220431604273496,
+     0.1536225601301941,
+     0.16429587305103657,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     2.685261199725493,
+     0.29517551653903773,
+     0.34581808580462087,
+     0.0
+    ],
+    "mean_break_month": 92,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -43,
+     102,
+     115,
+     118
+    ],
+    "u0": 5.48803540039351,
+    "vol_break_month": 115,
+    "y_true_sd": 0.8514951772140156
+   },
+   "T6": {
+    "energy_closure_max": 0.007014835774158179,
+    "extrap_start_month": 86,
+    "frac_test_drivers_outside_train_range": [
+     0.20408163265306123,
+     0.8571428571428571,
+     1.0,
+     0.2653061224489796
+    ],
+    "length": 140,
+    "mean_abs_port_power": [
+     5.433299033016519,
+     1.3778085740367143,
+     0.9018684597492487,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     13.063064379116405,
+     3.433867383785627,
+     2.2619820964635506,
+     0.0
+    ],
+    "mean_break_month": 81,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     14,
+     43,
+     58,
+     60,
+     120
+    ],
+    "u0": 9.736499856300425,
+    "vol_break_month": 100,
+    "y_true_sd": 1.5245232589844968
+   },
+   "T7": {
+    "energy_closure_max": 0.004049095961788041,
+    "extrap_start_month": 74,
+    "frac_test_drivers_outside_train_range": [
+     0.9047619047619048,
+     0.8095238095238095,
+     0.4523809523809524,
+     0.40476190476190477
+    ],
+    "length": 120,
+    "mean_abs_port_power": [
+     1.340986914446855,
+     0.26438366714370887,
+     0.1056522589307671,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     3.44904338009075,
+     0.6753217415291397,
+     0.26776771273998917,
+     0.0
+    ],
+    "mean_break_month": 69,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -49,
+     83
+    ],
+    "u0": 8.288417099696405,
+    "vol_break_month": 86,
+    "y_true_sd": 1.0628590582434128
+   },
+   "T8": {
+    "energy_closure_max": 0.00229368465201496,
+    "extrap_start_month": 62,
+    "frac_test_drivers_outside_train_range": [
+     0.9142857142857143,
+     0.9714285714285714,
+     0.8857142857142857,
+     0.8285714285714286
+    ],
+    "length": 100,
+    "mean_abs_port_power": [
+     0.7479448039229695,
+     0.23262805383450022,
+     0.20416333893681438,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     1.6623084004034916,
+     0.42465918599235686,
+     0.5420348215367277,
+     0.0
+    ],
+    "mean_break_month": 57,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     58,
+     86
+    ],
+    "u0": 9.787566203674034,
+    "vol_break_month": 72,
+    "y_true_sd": 0.9004821655100005
+   },
+   "T9": {
+    "energy_closure_max": 0.005827136623329565,
+    "extrap_start_month": 48,
+    "frac_test_drivers_outside_train_range": [
+     0.9285714285714286,
+     0.7857142857142857,
+     0.9642857142857143,
+     0.7142857142857143
+    ],
+    "length": 78,
+    "mean_abs_port_power": [
+     0.4907180308477943,
+     0.16722171967198277,
+     0.12939280424993743,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     0.9887430631534431,
+     0.33372390704207905,
+     0.32107739894992837,
+     0.0
+    ],
+    "mean_break_month": 45,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -13,
+     48,
+     69
+    ],
+    "u0": 8.75571133558026,
+    "vol_break_month": 56,
+    "y_true_sd": 1.0896503135488476
+   }
+  },
+  "highnoise": {
+   "T1": {
+    "energy_closure_max": 0.004557287350293926,
+    "frac_test_drivers_outside_train_range": [
+     0.13953488372093023,
+     0.23255813953488372,
+     0.19767441860465115,
+     0.12790697674418605
+    ],
+    "length": 243,
+    "mean_abs_port_power": [
+     0.6231071638259434,
+     0.17808737765902352,
+     0.09691379176079205,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     1.245622373321459,
+     0.3442210509044339,
+     0.18191632934249072,
+     0.0
+    ],
+    "mean_break_month": 140,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -36,
+     -20,
+     16,
+     137,
+     177,
+     184,
+     194
+    ],
+    "u0": 8.677480257330082,
+    "vol_break_month": 174,
+    "y_true_sd": 0.9948221405256913
+   },
+   "T2": {
+    "energy_closure_max": 0.0015648411267055184,
+    "frac_test_drivers_outside_train_range": [
+     0.1038961038961039,
+     0.4155844155844156,
+     0.15584415584415584,
+     0.12987012987012986
+    ],
+    "length": 220,
+    "mean_abs_port_power": [
+     0.6144353081176027,
+     0.21328737934073452,
+     0.22103065060894483,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     0.9425939256696245,
+     0.31207307040208065,
+     0.4007521914296008,
+     0.0
+    ],
+    "mean_break_month": 127,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -31,
+     -30,
+     14,
+     49,
+     171
+    ],
+    "u0": 11.85959337916337,
+    "vol_break_month": 158,
+    "y_true_sd": 0.943525252878535
+   },
+   "T3": {
+    "energy_closure_max": 0.003645867349110432,
+    "frac_test_drivers_outside_train_range": [
+     0.4714285714285714,
+     0.35714285714285715,
+     0.2571428571428571,
+     0.21428571428571427
+    ],
+    "length": 200,
+    "mean_abs_port_power": [
+     0.6559779623305286,
+     0.12742009851596867,
+     0.08069311061635064,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     1.0471014736583586,
+     0.2199489277486341,
+     0.13674015092528766,
+     0.0
+    ],
+    "mean_break_month": 115,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -32,
+     31,
+     58,
+     137
+    ],
+    "u0": 8.88650574861548,
+    "vol_break_month": 144,
+    "y_true_sd": 1.2325090261997915
+   },
+   "T4": {
+    "energy_closure_max": 0.006148685184222458,
+    "frac_test_drivers_outside_train_range": [
+     0.0,
+     0.15873015873015872,
+     0.07936507936507936,
+     0.07936507936507936
+    ],
+    "length": 180,
+    "mean_abs_port_power": [
+     0.6790633695455992,
+     0.19164849156145217,
+     0.0966825935702156,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     0.6959334508845971,
+     0.29306625344106085,
+     0.14708741287874455,
+     0.0
+    ],
+    "mean_break_month": 104,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -51,
+     68,
+     73,
+     98,
+     149,
+     160
+    ],
+    "u0": 11.319678654161919,
+    "vol_break_month": 129,
+    "y_true_sd": 0.6772870111265554
+   },
+   "T5": {
+    "energy_closure_max": 0.0020161273104142285,
+    "frac_test_drivers_outside_train_range": [
+     0.8214285714285714,
+     0.125,
+     0.16071428571428573,
+     0.0
+    ],
+    "length": 160,
+    "mean_abs_port_power": [
+     0.8448208737611489,
+     0.15765015604787302,
+     0.09898174961503237,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     1.6084950711348938,
+     0.3142758126334004,
+     0.159992439004156,
+     0.0
+    ],
+    "mean_break_month": 92,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -43,
+     102,
+     115,
+     118
+    ],
+    "u0": 5.48803540039351,
+    "vol_break_month": 115,
+    "y_true_sd": 0.8234290117943739
+   },
+   "T6": {
+    "energy_closure_max": 0.007014835774158179,
+    "frac_test_drivers_outside_train_range": [
+     0.02040816326530612,
+     0.4489795918367347,
+     0.7755102040816326,
+     0.16326530612244897
+    ],
+    "length": 140,
+    "mean_abs_port_power": [
+     3.6287019495482493,
+     0.7571401937685706,
+     0.587655291406847,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     7.898039711687469,
+     1.658410293347801,
+     1.3666087382260785,
+     0.0
+    ],
+    "mean_break_month": 81,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     14,
+     43,
+     58,
+     60,
+     120
+    ],
+    "u0": 9.736499856300425,
+    "vol_break_month": 100,
+    "y_true_sd": 1.4640560024643254
+   },
+   "T7": {
+    "energy_closure_max": 0.005395787130144214,
+    "frac_test_drivers_outside_train_range": [
+     0.8333333333333334,
+     0.047619047619047616,
+     0.16666666666666666,
+     0.19047619047619047
+    ],
+    "length": 120,
+    "mean_abs_port_power": [
+     2.463040709138945,
+     0.13266576994986184,
+     0.09477274160747172,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     6.756702208512624,
+     0.3103654923661288,
+     0.24515167465222398,
+     0.0
+    ],
+    "mean_break_month": 69,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -49,
+     83
+    ],
+    "u0": 8.288417099696405,
+    "vol_break_month": 86,
+    "y_true_sd": 2.566362874657251
+   },
+   "T8": {
+    "energy_closure_max": 0.0019201601256386702,
+    "frac_test_drivers_outside_train_range": [
+     0.4,
+     0.45714285714285713,
+     0.6571428571428571,
+     0.4
+    ],
+    "length": 100,
+    "mean_abs_port_power": [
+     0.404457405833456,
+     0.17487688370636295,
+     0.14483228000383763,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     0.7689701597608121,
+     0.2621721827180867,
+     0.3735742629925366,
+     0.0
+    ],
+    "mean_break_month": 57,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     58,
+     86
+    ],
+    "u0": 9.787566203674034,
+    "vol_break_month": 72,
+    "y_true_sd": 0.9009695696243853
+   },
+   "T9": {
+    "energy_closure_max": 0.007340344352470218,
+    "frac_test_drivers_outside_train_range": [
+     0.42857142857142855,
+     0.17857142857142858,
+     0.6428571428571429,
+     0.21428571428571427
+    ],
+    "length": 78,
+    "mean_abs_port_power": [
+     0.5088086125226753,
+     0.25926997541973235,
+     0.0334470850224715,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     1.0458540219040173,
+     0.603705094960638,
+     0.0604290116242761,
+     0.0
+    ],
+    "mean_break_month": 45,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -13,
+     48,
+     69
+    ],
+    "u0": 8.75571133558026,
+    "vol_break_month": 56,
+    "y_true_sd": 1.3394041131345087
+   }
+  },
+  "longh": {
+   "T1": {
+    "energy_closure_max": 0.0020998293248930544,
+    "frac_test_drivers_outside_train_range": [
+     0.35555555555555557,
+     0.022222222222222223,
+     0.15555555555555556,
+     0.2111111111111111
+    ],
+    "length": 255,
+    "mean_abs_port_power": [
+     0.6504100900004225,
+     0.12906278383163639,
+     0.10103472563398641,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     1.3223424588448178,
+     0.20476867827105968,
+     0.19448782254826213,
+     0.0
+    ],
+    "mean_break_month": 147,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -36,
+     -20,
+     16,
+     137,
+     185,
+     225
+    ],
+    "u0": 8.677480257330082,
+    "vol_break_month": 183,
+    "y_true_sd": 0.9730022542390553
+   },
+   "T2": {
+    "energy_closure_max": 0.0020003331416087455,
+    "frac_test_drivers_outside_train_range": [
+     0.0,
+     0.25609756097560976,
+     0.06097560975609756,
+     0.06097560975609756
+    ],
+    "length": 232,
+    "mean_abs_port_power": [
+     0.5771290268230109,
+     0.21316888408092036,
+     0.16704849241593353,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     0.788784714047616,
+     0.29034855136360377,
+     0.254341823890544,
+     0.0
+    ],
+    "mean_break_month": 134,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -31,
+     -30,
+     14,
+     49,
+     180
+    ],
+    "u0": 11.85959337916337,
+    "vol_break_month": 167,
+    "y_true_sd": 0.9330858981917707
+   },
+   "T3": {
+    "energy_closure_max": 0.018749267498067823,
+    "frac_test_drivers_outside_train_range": [
+     0.56,
+     0.37333333333333335,
+     0.2,
+     0.22666666666666666
+    ],
+    "length": 212,
+    "mean_abs_port_power": [
+     0.777352135800613,
+     0.21436286289160003,
+     0.0886906232921058,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     1.4307512056539518,
+     0.46182304778631894,
+     0.16469263497358816,
+     0.0
+    ],
+    "mean_break_month": 122,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -32,
+     31,
+     58,
+     145
+    ],
+    "u0": 8.88650574861548,
+    "vol_break_month": 152,
+    "y_true_sd": 1.2905161486435603
+   },
+   "T4": {
+    "energy_closure_max": 0.006075041665577152,
+    "frac_test_drivers_outside_train_range": [
+     0.014705882352941176,
+     0.19117647058823528,
+     0.08823529411764706,
+     0.10294117647058823
+    ],
+    "length": 192,
+    "mean_abs_port_power": [
+     0.5355434256552486,
+     0.17216433885674187,
+     0.0836010031887458,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     0.3822583219454241,
+     0.2552406997518088,
+     0.10335751971471306,
+     0.0
+    ],
+    "mean_break_month": 111,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -51,
+     68,
+     73,
+     98,
+     159,
+     160
+    ],
+    "u0": 11.319678654161919,
+    "vol_break_month": 138,
+    "y_true_sd": 0.8187033618270786
+   },
+   "T5": {
+    "energy_closure_max": 0.0018297747774309592,
+    "frac_test_drivers_outside_train_range": [
+     0.639344262295082,
+     0.2459016393442623,
+     0.19672131147540983,
+     0.0
+    ],
+    "length": 172,
+    "mean_abs_port_power": [
+     0.6246732211155605,
+     0.18149574579121222,
+     0.10381226478718214,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     0.9899002784335963,
+     0.3493800633060101,
+     0.16318289504377193,
+     0.0
+    ],
+    "mean_break_month": 99,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -43,
+     102,
+     115,
+     127
+    ],
+    "u0": 5.48803540039351,
+    "vol_break_month": 123,
+    "y_true_sd": 0.9550841153855898
+   },
+   "T6": {
+    "energy_closure_max": 0.006998793280836857,
+    "frac_test_drivers_outside_train_range": [
+     0.0,
+     0.48148148148148145,
+     0.6111111111111112,
+     0.12962962962962962
+    ],
+    "length": 152,
+    "mean_abs_port_power": [
+     3.073320643445538,
+     0.7029924483126784,
+     0.43503164605316175,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     6.310350591700317,
+     1.513783093779997,
+     0.935763603911539,
+     0.0
+    ],
+    "mean_break_month": 88,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     14,
+     43,
+     58,
+     60,
+     130
+    ],
+    "u0": 9.736499856300425,
+    "vol_break_month": 109,
+    "y_true_sd": 1.431978825586639
+   },
+   "T7": {
+    "energy_closure_max": 0.0035715165798428927,
+    "frac_test_drivers_outside_train_range": [
+     0.7446808510638298,
+     0.0,
+     0.10638297872340426,
+     0.1276595744680851
+    ],
+    "length": 132,
+    "mean_abs_port_power": [
+     1.881553247626046,
+     0.18552766252681055,
+     0.08622030485330177,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     4.946171226404363,
+     0.4315415351467098,
+     0.20191574960495026,
+     0.0
+    ],
+    "mean_break_month": 76,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -49,
+     91
+    ],
+    "u0": 8.288417099696405,
+    "vol_break_month": 95,
+    "y_true_sd": 2.287852269664703
+   },
+   "T8": {
+    "energy_closure_max": 0.0012229666430134678,
+    "frac_test_drivers_outside_train_range": [
+     0.125,
+     0.25,
+     0.85,
+     0.1
+    ],
+    "length": 112,
+    "mean_abs_port_power": [
+     0.3237257179273236,
+     0.15692217810894799,
+     0.09994657308315132,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     0.5325717773177703,
+     0.22178395253084798,
+     0.2326419143460455,
+     0.0
+    ],
+    "mean_break_month": 64,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     58,
+     96
+    ],
+    "u0": 9.787566203674034,
+    "vol_break_month": 80,
+    "y_true_sd": 0.9448611360046615
+   },
+   "T9": {
+    "energy_closure_max": 0.003206410376224822,
+    "frac_test_drivers_outside_train_range": [
+     0.53125,
+     0.21875,
+     0.6875,
+     0.25
+    ],
+    "length": 90,
+    "mean_abs_port_power": [
+     0.38798551077746724,
+     0.136498587050807,
+     0.0780555839007695,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     0.709146893284442,
+     0.23389196293584483,
+     0.16725912946581017,
+     0.0
+    ],
+    "mean_break_month": 52,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -13,
+     48,
+     79
+    ],
+    "u0": 8.75571133558026,
+    "vol_break_month": 64,
+    "y_true_sd": 1.2058716127582658
+   }
+  },
+  "lownoise": {
+   "T1": {
+    "energy_closure_max": 0.004557287350293926,
+    "frac_test_drivers_outside_train_range": [
+     0.13953488372093023,
+     0.23255813953488372,
+     0.19767441860465115,
+     0.12790697674418605
+    ],
+    "length": 243,
+    "mean_abs_port_power": [
+     0.6231071638259434,
+     0.17808737765902352,
+     0.09691379176079205,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     1.245622373321459,
+     0.3442210509044339,
+     0.18191632934249072,
+     0.0
+    ],
+    "mean_break_month": 140,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -36,
+     -20,
+     16,
+     137,
+     177,
+     184,
+     194
+    ],
+    "u0": 8.677480257330082,
+    "vol_break_month": 174,
+    "y_true_sd": 0.9948221405256913
+   },
+   "T2": {
+    "energy_closure_max": 0.0015648411267055184,
+    "frac_test_drivers_outside_train_range": [
+     0.1038961038961039,
+     0.4155844155844156,
+     0.15584415584415584,
+     0.12987012987012986
+    ],
+    "length": 220,
+    "mean_abs_port_power": [
+     0.6144353081176027,
+     0.21328737934073452,
+     0.22103065060894483,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     0.9425939256696245,
+     0.31207307040208065,
+     0.4007521914296008,
+     0.0
+    ],
+    "mean_break_month": 127,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -31,
+     -30,
+     14,
+     49,
+     171
+    ],
+    "u0": 11.85959337916337,
+    "vol_break_month": 158,
+    "y_true_sd": 0.943525252878535
+   },
+   "T3": {
+    "energy_closure_max": 0.003645867349110432,
+    "frac_test_drivers_outside_train_range": [
+     0.4714285714285714,
+     0.35714285714285715,
+     0.2571428571428571,
+     0.21428571428571427
+    ],
+    "length": 200,
+    "mean_abs_port_power": [
+     0.6559779623305286,
+     0.12742009851596867,
+     0.08069311061635064,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     1.0471014736583586,
+     0.2199489277486341,
+     0.13674015092528766,
+     0.0
+    ],
+    "mean_break_month": 115,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -32,
+     31,
+     58,
+     137
+    ],
+    "u0": 8.88650574861548,
+    "vol_break_month": 144,
+    "y_true_sd": 1.2325090261997915
+   },
+   "T4": {
+    "energy_closure_max": 0.006148685184222458,
+    "frac_test_drivers_outside_train_range": [
+     0.0,
+     0.15873015873015872,
+     0.07936507936507936,
+     0.07936507936507936
+    ],
+    "length": 180,
+    "mean_abs_port_power": [
+     0.6790633695455992,
+     0.19164849156145217,
+     0.0966825935702156,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     0.6959334508845971,
+     0.29306625344106085,
+     0.14708741287874455,
+     0.0
+    ],
+    "mean_break_month": 104,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -51,
+     68,
+     73,
+     98,
+     149,
+     160
+    ],
+    "u0": 11.319678654161919,
+    "vol_break_month": 129,
+    "y_true_sd": 0.6772870111265554
+   },
+   "T5": {
+    "energy_closure_max": 0.0020161273104142285,
+    "frac_test_drivers_outside_train_range": [
+     0.8214285714285714,
+     0.125,
+     0.16071428571428573,
+     0.0
+    ],
+    "length": 160,
+    "mean_abs_port_power": [
+     0.8448208737611489,
+     0.15765015604787302,
+     0.09898174961503237,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     1.6084950711348938,
+     0.3142758126334004,
+     0.159992439004156,
+     0.0
+    ],
+    "mean_break_month": 92,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -43,
+     102,
+     115,
+     118
+    ],
+    "u0": 5.48803540039351,
+    "vol_break_month": 115,
+    "y_true_sd": 0.8234290117943739
+   },
+   "T6": {
+    "energy_closure_max": 0.007014835774158179,
+    "frac_test_drivers_outside_train_range": [
+     0.02040816326530612,
+     0.4489795918367347,
+     0.7755102040816326,
+     0.16326530612244897
+    ],
+    "length": 140,
+    "mean_abs_port_power": [
+     3.6287019495482493,
+     0.7571401937685706,
+     0.587655291406847,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     7.898039711687469,
+     1.658410293347801,
+     1.3666087382260785,
+     0.0
+    ],
+    "mean_break_month": 81,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     14,
+     43,
+     58,
+     60,
+     120
+    ],
+    "u0": 9.736499856300425,
+    "vol_break_month": 100,
+    "y_true_sd": 1.4640560024643254
+   },
+   "T7": {
+    "energy_closure_max": 0.005395787130144214,
+    "frac_test_drivers_outside_train_range": [
+     0.8333333333333334,
+     0.047619047619047616,
+     0.16666666666666666,
+     0.19047619047619047
+    ],
+    "length": 120,
+    "mean_abs_port_power": [
+     2.463040709138945,
+     0.13266576994986184,
+     0.09477274160747172,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     6.756702208512624,
+     0.3103654923661288,
+     0.24515167465222398,
+     0.0
+    ],
+    "mean_break_month": 69,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -49,
+     83
+    ],
+    "u0": 8.288417099696405,
+    "vol_break_month": 86,
+    "y_true_sd": 2.566362874657251
+   },
+   "T8": {
+    "energy_closure_max": 0.0019201601256386702,
+    "frac_test_drivers_outside_train_range": [
+     0.4,
+     0.45714285714285713,
+     0.6571428571428571,
+     0.4
+    ],
+    "length": 100,
+    "mean_abs_port_power": [
+     0.404457405833456,
+     0.17487688370636295,
+     0.14483228000383763,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     0.7689701597608121,
+     0.2621721827180867,
+     0.3735742629925366,
+     0.0
+    ],
+    "mean_break_month": 57,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     58,
+     86
+    ],
+    "u0": 9.787566203674034,
+    "vol_break_month": 72,
+    "y_true_sd": 0.9009695696243853
+   },
+   "T9": {
+    "energy_closure_max": 0.007340344352470218,
+    "frac_test_drivers_outside_train_range": [
+     0.42857142857142855,
+     0.17857142857142858,
+     0.6428571428571429,
+     0.21428571428571427
+    ],
+    "length": 78,
+    "mean_abs_port_power": [
+     0.5088086125226753,
+     0.25926997541973235,
+     0.0334470850224715,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     1.0458540219040173,
+     0.603705094960638,
+     0.0604290116242761,
+     0.0
+    ],
+    "mean_break_month": 45,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -13,
+     48,
+     69
+    ],
+    "u0": 8.75571133558026,
+    "vol_break_month": 56,
+    "y_true_sd": 1.3394041131345087
+   }
+  },
+  "misspec": {
+   "T1": {
+    "frac_test_drivers_outside_train_range": [
+     0.023255813953488372,
+     0.11627906976744186,
+     0.16279069767441862,
+     0.2441860465116279
+    ],
+    "frac_time_regime2": 0.6131687242798354,
+    "length": 243,
+    "max_abs_state": 4.494611879837173,
+    "mean_break_month": 140,
+    "recession_months": [
+     10,
+     38,
+     53,
+     60,
+     107,
+     119,
+     179
+    ],
+    "spectral_radius": [
+     0.9518294708648514,
+     0.9804387895101849
+    ],
+    "u0": 8.677480257330082,
+    "vol_break_month": 174,
+    "y_true_sd": 2.989900506371481
+   },
+   "T2": {
+    "frac_test_drivers_outside_train_range": [
+     0.3116883116883117,
+     0.012987012987012988,
+     0.16883116883116883,
+     0.4155844155844156
+    ],
+    "frac_time_regime2": 0.75,
+    "length": 220,
+    "max_abs_state": 4.090974032887132,
+    "mean_break_month": 127,
+    "recession_months": [
+     -8,
+     54,
+     154
+    ],
+    "spectral_radius": [
+     0.949750899314366,
+     0.9795790263688423
+    ],
+    "u0": 11.85959337916337,
+    "vol_break_month": 158,
+    "y_true_sd": 3.237242155049284
+   },
+   "T3": {
+    "frac_test_drivers_outside_train_range": [
+     0.15714285714285714,
+     0.2571428571428571,
+     0.11428571428571428,
+     0.2
+    ],
+    "frac_time_regime2": 0.465,
+    "length": 200,
+    "max_abs_state": 4.306599801812011,
+    "mean_break_month": 115,
+    "recession_months": [
+     148
+    ],
+    "spectral_radius": [
+     0.95602461520609,
+     0.9821665148139023
+    ],
+    "u0": 8.88650574861548,
+    "vol_break_month": 144,
+    "y_true_sd": 2.795473183104735
+   },
+   "T4": {
+    "frac_test_drivers_outside_train_range": [
+     0.2857142857142857,
+     0.12698412698412698,
+     0.2222222222222222,
+     0.2222222222222222
+    ],
+    "frac_time_regime2": 0.6944444444444444,
+    "length": 180,
+    "max_abs_state": 4.051056538949273,
+    "mean_break_month": 104,
+    "recession_months": [
+     -52,
+     51,
+     52,
+     142,
+     143
+    ],
+    "spectral_radius": [
+     0.9490709347259918,
+     0.9792967296755504
+    ],
+    "u0": 11.319678654161919,
+    "vol_break_month": 129,
+    "y_true_sd": 2.379186503129962
+   },
+   "T5": {
+    "frac_test_drivers_outside_train_range": [
+     0.9107142857142857,
+     0.375,
+     0.19642857142857142,
+     0.03571428571428571
+    ],
+    "frac_time_regime2": 0.64375,
+    "length": 160,
+    "max_abs_state": 4.855771967400751,
+    "mean_break_month": 92,
+    "recession_months": [
+     17,
+     117,
+     118,
+     154
+    ],
+    "spectral_radius": [
+     0.9447276099728672,
+     0.9774971705275999
+    ],
+    "u0": 5.48803540039351,
+    "vol_break_month": 115,
+    "y_true_sd": 3.1484989943208985
+   },
+   "T6": {
+    "frac_test_drivers_outside_train_range": [
+     0.4489795918367347,
+     0.20408163265306123,
+     0.32653061224489793,
+     0.3469387755102041
+    ],
+    "frac_time_regime2": 0.7285714285714285,
+    "length": 140,
+    "max_abs_state": 4.209878323090645,
+    "mean_break_month": 81,
+    "recession_months": [
+     125
+    ],
+    "spectral_radius": [
+     0.9516082942831564,
+     0.980347435149677
+    ],
+    "u0": 9.736499856300425,
+    "vol_break_month": 100,
+    "y_true_sd": 2.8394665032226984
+   },
+   "T7": {
+    "frac_test_drivers_outside_train_range": [
+     0.0,
+     0.6666666666666666,
+     0.023809523809523808,
+     0.11904761904761904
+    ],
+    "frac_time_regime2": 0.6333333333333333,
+    "length": 120,
+    "max_abs_state": 4.317024216804127,
+    "mean_break_month": 69,
+    "recession_months": [
+     91
+    ],
+    "spectral_radius": [
+     0.9507147760859249,
+     0.9799764324016688
+    ],
+    "u0": 8.288417099696405,
+    "vol_break_month": 86,
+    "y_true_sd": 2.420046883784748
+   },
+   "T8": {
+    "frac_test_drivers_outside_train_range": [
+     0.02857142857142857,
+     0.4,
+     0.3142857142857143,
+     0.2
+    ],
+    "frac_time_regime2": 0.81,
+    "length": 100,
+    "max_abs_state": 4.285452309701779,
+    "mean_break_month": 57,
+    "recession_months": [
+     1,
+     26,
+     53,
+     76
+    ],
+    "spectral_radius": [
+     0.942250967556817,
+     0.9764757405967185
+    ],
+    "u0": 9.787566203674034,
+    "vol_break_month": 72,
+    "y_true_sd": 2.6855179007105137
+   },
+   "T9": {
+    "frac_test_drivers_outside_train_range": [
+     0.42857142857142855,
+     0.32142857142857145,
+     0.10714285714285714,
+     0.39285714285714285
+    ],
+    "frac_time_regime2": 0.6538461538461539,
+    "length": 78,
+    "max_abs_state": 4.326412472016146,
+    "mean_break_month": 45,
+    "recession_months": [
+     59
+    ],
+    "spectral_radius": [
+     0.9468255214312281,
+     0.9783672030115934
+    ],
+    "u0": 8.75571133558026,
+    "vol_break_month": 56,
+    "y_true_sd": 2.6585802268562375
+   }
+  },
+  "neg": {
+   "T1": {
+    "frac_test_drivers_outside_train_range": [
+     0.5,
+     0.13953488372093023,
+     0.20930232558139536,
+     0.22093023255813954
+    ],
+    "length": 243,
+    "mean_break_month": 140,
+    "recession_months": [
+     38,
+     40,
+     75,
+     151,
+     185,
+     200
+    ],
+    "regime_switch_month": 151,
+    "u0": 8.677480257330082,
+    "vol_break_month": 174,
+    "y_true_sd": 1.4438923793773306
+   },
+   "T2": {
+    "frac_test_drivers_outside_train_range": [
+     0.15584415584415584,
+     0.37662337662337664,
+     0.07792207792207792,
+     0.3116883116883117
+    ],
+    "length": 220,
+    "mean_break_month": 127,
+    "recession_months": [
+     -23,
+     -16,
+     21,
+     74,
+     179,
+     189
+    ],
+    "regime_switch_month": 126,
+    "u0": 11.85959337916337,
+    "vol_break_month": 158,
+    "y_true_sd": 1.4907774642782845
+   },
+   "T3": {
+    "frac_test_drivers_outside_train_range": [
+     0.3142857142857143,
+     0.24285714285714285,
+     0.15714285714285714,
+     0.3
+    ],
+    "length": 200,
+    "mean_break_month": 115,
+    "recession_months": [
+     46,
+     125,
+     175
+    ],
+    "regime_switch_month": 81,
+    "u0": 8.88650574861548,
+    "vol_break_month": 144,
+    "y_true_sd": 1.5377760351145888
+   },
+   "T4": {
+    "frac_test_drivers_outside_train_range": [
+     0.47619047619047616,
+     0.1111111111111111,
+     0.31746031746031744,
+     0.07936507936507936
+    ],
+    "length": 180,
+    "mean_break_month": 104,
+    "recession_months": [
+     -18,
+     89,
+     114,
+     129
+    ],
+    "regime_switch_month": 101,
+    "u0": 11.319678654161919,
+    "vol_break_month": 129,
+    "y_true_sd": 1.4129119544285722
+   },
+   "T5": {
+    "frac_test_drivers_outside_train_range": [
+     0.44642857142857145,
+     0.35714285714285715,
+     0.17857142857142858,
+     0.21428571428571427
+    ],
+    "length": 160,
+    "mean_break_month": 92,
+    "recession_months": [
+     137
+    ],
+    "regime_switch_month": 68,
+    "u0": 5.48803540039351,
+    "vol_break_month": 115,
+    "y_true_sd": 1.3979272930561282
+   },
+   "T6": {
+    "frac_test_drivers_outside_train_range": [
+     0.8979591836734694,
+     0.1836734693877551,
+     0.40816326530612246,
+     0.3469387755102041
+    ],
+    "length": 140,
+    "mean_break_month": 81,
+    "recession_months": [
+     109,
+     133
+    ],
+    "regime_switch_month": 68,
+    "u0": 9.736499856300425,
+    "vol_break_month": 100,
+    "y_true_sd": 1.4504000512383939
+   },
+   "T7": {
+    "frac_test_drivers_outside_train_range": [
+     0.3333333333333333,
+     0.21428571428571427,
+     0.6666666666666666,
+     0.16666666666666666
+    ],
+    "length": 120,
+    "mean_break_month": 69,
+    "recession_months": [
+     -36,
+     53,
+     97
+    ],
+    "regime_switch_month": 77,
+    "u0": 8.288417099696405,
+    "vol_break_month": 86,
+    "y_true_sd": 1.4541911867002142
+   },
+   "T8": {
+    "frac_test_drivers_outside_train_range": [
+     0.5714285714285714,
+     0.5142857142857142,
+     0.17142857142857143,
+     0.22857142857142856
+    ],
+    "length": 100,
+    "mean_break_month": 57,
+    "recession_months": [
+     47,
+     84
+    ],
+    "regime_switch_month": 46,
+    "u0": 9.787566203674034,
+    "vol_break_month": 72,
+    "y_true_sd": 1.34689147550067
+   },
+   "T9": {
+    "frac_test_drivers_outside_train_range": [
+     0.35714285714285715,
+     0.21428571428571427,
+     0.6785714285714286,
+     0.0
+    ],
+    "length": 78,
+    "mean_break_month": 45,
+    "recession_months": [
+     69
+    ],
+    "regime_switch_month": 43,
+    "u0": 8.75571133558026,
+    "vol_break_month": 56,
+    "y_true_sd": 1.1880347829911995
+   }
+  },
+  "obs2": {
+   "T1": {
+    "energy_closure_max": 0.004557287350293926,
+    "frac_test_drivers_outside_train_range": [
+     0.13953488372093023,
+     0.23255813953488372,
+     0.19767441860465115,
+     0.12790697674418605
+    ],
+    "length": 243,
+    "mean_abs_port_power": [
+     0.6231071638259434,
+     0.17808737765902352,
+     0.09691379176079205,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     1.245622373321459,
+     0.3442210509044339,
+     0.18191632934249072,
+     0.0
+    ],
+    "mean_break_month": 140,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -36,
+     -20,
+     16,
+     137,
+     177,
+     184,
+     194
+    ],
+    "u0": 8.677480257330082,
+    "vol_break_month": 174,
+    "y_true_sd": 0.9948221405256913
+   },
+   "T2": {
+    "energy_closure_max": 0.0015648411267055184,
+    "frac_test_drivers_outside_train_range": [
+     0.1038961038961039,
+     0.4155844155844156,
+     0.15584415584415584,
+     0.12987012987012986
+    ],
+    "length": 220,
+    "mean_abs_port_power": [
+     0.6144353081176027,
+     0.21328737934073452,
+     0.22103065060894483,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     0.9425939256696245,
+     0.31207307040208065,
+     0.4007521914296008,
+     0.0
+    ],
+    "mean_break_month": 127,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -31,
+     -30,
+     14,
+     49,
+     171
+    ],
+    "u0": 11.85959337916337,
+    "vol_break_month": 158,
+    "y_true_sd": 0.943525252878535
+   },
+   "T3": {
+    "energy_closure_max": 0.003645867349110432,
+    "frac_test_drivers_outside_train_range": [
+     0.4714285714285714,
+     0.35714285714285715,
+     0.2571428571428571,
+     0.21428571428571427
+    ],
+    "length": 200,
+    "mean_abs_port_power": [
+     0.6559779623305286,
+     0.12742009851596867,
+     0.08069311061635064,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     1.0471014736583586,
+     0.2199489277486341,
+     0.13674015092528766,
+     0.0
+    ],
+    "mean_break_month": 115,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -32,
+     31,
+     58,
+     137
+    ],
+    "u0": 8.88650574861548,
+    "vol_break_month": 144,
+    "y_true_sd": 1.2325090261997915
+   },
+   "T4": {
+    "energy_closure_max": 0.006148685184222458,
+    "frac_test_drivers_outside_train_range": [
+     0.0,
+     0.15873015873015872,
+     0.07936507936507936,
+     0.07936507936507936
+    ],
+    "length": 180,
+    "mean_abs_port_power": [
+     0.6790633695455992,
+     0.19164849156145217,
+     0.0966825935702156,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     0.6959334508845971,
+     0.29306625344106085,
+     0.14708741287874455,
+     0.0
+    ],
+    "mean_break_month": 104,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -51,
+     68,
+     73,
+     98,
+     149,
+     160
+    ],
+    "u0": 11.319678654161919,
+    "vol_break_month": 129,
+    "y_true_sd": 0.6772870111265554
+   },
+   "T5": {
+    "energy_closure_max": 0.0020161273104142285,
+    "frac_test_drivers_outside_train_range": [
+     0.8214285714285714,
+     0.125,
+     0.16071428571428573,
+     0.0
+    ],
+    "length": 160,
+    "mean_abs_port_power": [
+     0.8448208737611489,
+     0.15765015604787302,
+     0.09898174961503237,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     1.6084950711348938,
+     0.3142758126334004,
+     0.159992439004156,
+     0.0
+    ],
+    "mean_break_month": 92,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -43,
+     102,
+     115,
+     118
+    ],
+    "u0": 5.48803540039351,
+    "vol_break_month": 115,
+    "y_true_sd": 0.8234290117943739
+   },
+   "T6": {
+    "energy_closure_max": 0.007014835774158179,
+    "frac_test_drivers_outside_train_range": [
+     0.02040816326530612,
+     0.4489795918367347,
+     0.7755102040816326,
+     0.16326530612244897
+    ],
+    "length": 140,
+    "mean_abs_port_power": [
+     3.6287019495482493,
+     0.7571401937685706,
+     0.587655291406847,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     7.898039711687469,
+     1.658410293347801,
+     1.3666087382260785,
+     0.0
+    ],
+    "mean_break_month": 81,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     14,
+     43,
+     58,
+     60,
+     120
+    ],
+    "u0": 9.736499856300425,
+    "vol_break_month": 100,
+    "y_true_sd": 1.4640560024643254
+   },
+   "T7": {
+    "energy_closure_max": 0.005395787130144214,
+    "frac_test_drivers_outside_train_range": [
+     0.8333333333333334,
+     0.047619047619047616,
+     0.16666666666666666,
+     0.19047619047619047
+    ],
+    "length": 120,
+    "mean_abs_port_power": [
+     2.463040709138945,
+     0.13266576994986184,
+     0.09477274160747172,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     6.756702208512624,
+     0.3103654923661288,
+     0.24515167465222398,
+     0.0
+    ],
+    "mean_break_month": 69,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -49,
+     83
+    ],
+    "u0": 8.288417099696405,
+    "vol_break_month": 86,
+    "y_true_sd": 2.566362874657251
+   },
+   "T8": {
+    "energy_closure_max": 0.0019201601256386702,
+    "frac_test_drivers_outside_train_range": [
+     0.4,
+     0.45714285714285713,
+     0.6571428571428571,
+     0.4
+    ],
+    "length": 100,
+    "mean_abs_port_power": [
+     0.404457405833456,
+     0.17487688370636295,
+     0.14483228000383763,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     0.7689701597608121,
+     0.2621721827180867,
+     0.3735742629925366,
+     0.0
+    ],
+    "mean_break_month": 57,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     58,
+     86
+    ],
+    "u0": 9.787566203674034,
+    "vol_break_month": 72,
+    "y_true_sd": 0.9009695696243853
+   },
+   "T9": {
+    "energy_closure_max": 0.007340344352470218,
+    "frac_test_drivers_outside_train_range": [
+     0.42857142857142855,
+     0.17857142857142858,
+     0.6428571428571429,
+     0.21428571428571427
+    ],
+    "length": 78,
+    "mean_abs_port_power": [
+     0.5088086125226753,
+     0.25926997541973235,
+     0.0334470850224715,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     1.0458540219040173,
+     0.603705094960638,
+     0.0604290116242761,
+     0.0
+    ],
+    "mean_break_month": 45,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -13,
+     48,
+     69
+    ],
+    "u0": 8.75571133558026,
+    "vol_break_month": 56,
+    "y_true_sd": 1.3394041131345087
+   }
+  },
+  "short": {
+   "T1": {
+    "energy_closure_max": 0.0023823912782532375,
+    "frac_test_drivers_outside_train_range": [
+     0.19047619047619047,
+     0.38095238095238093,
+     0.14285714285714285,
+     0.19047619047619047
+    ],
+    "length": 60,
+    "mean_abs_port_power": [
+     0.4468037686699521,
+     0.16111398994953038,
+     0.08425874717674803,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     0.7464441373595927,
+     0.29198258666191695,
+     0.08116830596441721,
+     0.0
+    ],
+    "mean_break_month": 34,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -36,
+     -20,
+     16,
+     43
+    ],
+    "u0": 8.677480257330082,
+    "vol_break_month": 43,
+    "y_true_sd": 0.8542599962147268
+   },
+   "T2": {
+    "energy_closure_max": 0.0016240093924488885,
+    "frac_test_drivers_outside_train_range": [
+     0.9047619047619048,
+     0.38095238095238093,
+     0.6666666666666666,
+     0.5238095238095238
+    ],
+    "length": 60,
+    "mean_abs_port_power": [
+     0.9077709158445516,
+     0.07084528657354211,
+     0.2442802811730856,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     1.603360780544526,
+     0.08107372260776623,
+     0.4459122335582104,
+     0.0
+    ],
+    "mean_break_month": 34,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -31,
+     -30,
+     14,
+     46
+    ],
+    "u0": 11.85959337916337,
+    "vol_break_month": 43,
+    "y_true_sd": 0.45456823741630137
+   },
+   "T3": {
+    "energy_closure_max": 0.00963760533847946,
+    "frac_test_drivers_outside_train_range": [
+     1.0,
+     0.19047619047619047,
+     0.8095238095238095,
+     0.5238095238095238
+    ],
+    "length": 60,
+    "mean_abs_port_power": [
+     1.170144405359044,
+     0.15506964568576825,
+     0.08239860120549232,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     2.3377103254446223,
+     0.16021790112207562,
+     0.1505616932244488,
+     0.0
+    ],
+    "mean_break_month": 34,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -32,
+     31,
+     41
+    ],
+    "u0": 8.88650574861548,
+    "vol_break_month": 43,
+    "y_true_sd": 1.5513075626657442
+   },
+   "T4": {
+    "energy_closure_max": 0.006306063306419585,
+    "frac_test_drivers_outside_train_range": [
+     0.42857142857142855,
+     0.8095238095238095,
+     0.09523809523809523,
+     0.38095238095238093
+    ],
+    "length": 60,
+    "mean_abs_port_power": [
+     0.22327974463840752,
+     0.2113930536136572,
+     0.029734363959436183,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     0.4346741154082866,
+     0.5439614559683195,
+     0.04859280949937806,
+     0.0
+    ],
+    "mean_break_month": 34,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -51,
+     49
+    ],
+    "u0": 11.319678654161919,
+    "vol_break_month": 43,
+    "y_true_sd": 0.939314519141766
+   },
+   "T5": {
+    "energy_closure_max": 0.0009430650598290513,
+    "frac_test_drivers_outside_train_range": [
+     0.8571428571428571,
+     0.5714285714285714,
+     0.5714285714285714,
+     0.42857142857142855
+    ],
+    "length": 60,
+    "mean_abs_port_power": [
+     0.3747400248585198,
+     0.06585331735872178,
+     0.0611086213973452,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     0.15951132001878732,
+     0.05941621133403535,
+     0.02891650952121356,
+     0.0
+    ],
+    "mean_break_month": 34,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -43,
+     44
+    ],
+    "u0": 5.48803540039351,
+    "vol_break_month": 43,
+    "y_true_sd": 0.81503790463087
+   },
+   "T6": {
+    "energy_closure_max": 0.007289438116634628,
+    "frac_test_drivers_outside_train_range": [
+     0.0,
+     0.2857142857142857,
+     0.47619047619047616,
+     0.42857142857142855
+    ],
+    "length": 60,
+    "mean_abs_port_power": [
+     2.0446723129723865,
+     0.27657024800240504,
+     0.2363061122625197,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     0.9949285333216619,
+     0.2154432958222694,
+     0.05177274094924039,
+     0.0
+    ],
+    "mean_break_month": 34,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     14,
+     43,
+     51
+    ],
+    "u0": 9.736499856300425,
+    "vol_break_month": 43,
+    "y_true_sd": 1.4900026272902656
+   },
+   "T7": {
+    "energy_closure_max": 0.00038180163551365665,
+    "frac_test_drivers_outside_train_range": [
+     0.6190476190476191,
+     0.7619047619047619,
+     0.6666666666666666,
+     0.2857142857142857
+    ],
+    "length": 60,
+    "mean_abs_port_power": [
+     0.07645448311595739,
+     0.06141832633641823,
+     0.05535861359915653,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     0.16730675527687663,
+     0.12404643550370126,
+     0.13518396078096248,
+     0.0
+    ],
+    "mean_break_month": 34,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -49,
+     41
+    ],
+    "u0": 8.288417099696405,
+    "vol_break_month": 43,
+    "y_true_sd": 0.5345141973147347
+   },
+   "T8": {
+    "energy_closure_max": 0.013078981530098233,
+    "frac_test_drivers_outside_train_range": [
+     0.6190476190476191,
+     0.38095238095238093,
+     0.42857142857142855,
+     0.0
+    ],
+    "length": 60,
+    "mean_abs_port_power": [
+     0.19867398041695827,
+     0.3975990090087354,
+     0.03271561091383577,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     0.44552359472870795,
+     1.0766959939421916,
+     0.07688980905112884,
+     0.0
+    ],
+    "mean_break_month": 34,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     51
+    ],
+    "u0": 9.787566203674034,
+    "vol_break_month": 43,
+    "y_true_sd": 1.7211436523234531
+   },
+   "T9": {
+    "energy_closure_max": 0.0003713537303400294,
+    "frac_test_drivers_outside_train_range": [
+     0.14285714285714285,
+     0.42857142857142855,
+     0.23809523809523808,
+     0.19047619047619047
+    ],
+    "length": 60,
+    "mean_abs_port_power": [
+     0.11323744080727348,
+     0.09541056826062631,
+     0.024225810187829138,
+     0.0
+    ],
+    "mean_abs_port_power_test": [
+     0.16053106231628858,
+     0.14796754069280374,
+     0.041426106198437306,
+     0.0
+    ],
+    "mean_break_month": 34,
+    "min_dissipation_slack": 0.0,
+    "recession_months": [
+     -13,
+     48,
+     53
+    ],
+    "u0": 8.75571133558026,
+    "vol_break_month": 43,
+    "y_true_sd": 1.0269256396336612
+   }
+  }
+ }
+}

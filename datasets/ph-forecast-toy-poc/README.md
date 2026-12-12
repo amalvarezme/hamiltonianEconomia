@@ -32,3 +32,24 @@ Files: `generate.py` (panel + negative control), `models.py` (pH model, controls
 .venv/bin/python evaluate_v2.py --all --epochs 250                # 5 scenarios in parallel, ~11.5 min on 24 cores
 ```
 Findings: `REPORT_v2.md`; results: `results_v2/results_v2.json`; tests: `test_generate_v2.py`.
+
+## v3 (regime map, Colab-ready units)
+
+Frozen design and predictions: `PREREG_v3.md` (written before any v3 result; append dated amendments only).
+`generate_v3.py` (base = v2 `strong_on` true pH, one factor per scenario, placebo driver, misspecified and negative
+controls; `generated_v3/TOY_v3.md` documents parameters and the realized port ranking for seed 0), `evaluate_v3.py`
+(one unit = scenario x panel seed -> one JSON; CPU or `--device cuda`; adaptive substeps; placebo driver in every
+model), `aggregate_v3.py` (pre-registered contrasts, Holm, dose table, H3 table), tests `test_generate_v3.py`,
+`test_models_v3.py`. Model fixes in `models.py` keep v1/v2 defaults (device/dtype-agnostic tensors, `adaptive=True`
+substeps 2/4/8/16, `n_drivers=K+1`, `n_extra_obs`).
+
+```bash
+.venv/bin/python generate_v3.py --seed 0                                            # generated_v3/ (~17 s)
+.venv/bin/python evaluate_v3.py --scenario short --seed 3 --epochs 250 --members 3 \
+    --workers 9 --out results_v3                                                    # one unit
+for s in base short lownoise highnoise longh extrap obs2 misspec neg; do            # local smoke (~20 s, NOT evidence)
+  .venv/bin/python evaluate_v3.py --scenario $s --seed 0 --epochs 3 --members 1 --out results_v3_smoke & done; wait
+.venv/bin/python aggregate_v3.py results_v3_smoke
+```
+`results_v3_smoke/` holds a pipeline smoke only (3 epochs, 1 member, one seed): its numbers are not evidence.
+The powered run (seeds 0..9 x 9 scenarios = 90 units) runs on Colab only after the operator authorizes the launch.

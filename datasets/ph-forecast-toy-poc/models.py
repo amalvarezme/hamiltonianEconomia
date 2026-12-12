@@ -10,6 +10,7 @@ import torch.nn as nn
 torch.set_default_dtype(torch.float64)
 
 D, K, HIST = 3, 4, 6
+ADAPTIVE_LADDER = (2, 4, 8, 16)
 NATIVE, FIRST_RELEASE, INTERP = 0, 1, 2
 
 
@@ -33,6 +34,20 @@ class ImplicitCore(nn.Module):
     tol = 1e-10
     max_iter = 60
     n_grad = 2
+    month_ratio_max = float("nan")      # worst contraction ratio / least converged fraction since reset_month()
+    month_conv_min = 1.0
+
+    def reset_month(self):
+        self.month_ratio_max, self.month_conv_min = float("nan"), 1.0
+
+    def month_bad(self):
+        """Contraction gate of the adaptive substeps: ratio > 0.5 or the iteration did not converge."""
+        return self.month_conv_min < 1.0 or (self.month_ratio_max == self.month_ratio_max and self.month_ratio_max > 0.5)
+
+    def _note(self, ratio, conv):
+        self.month_conv_min = min(self.month_conv_min, conv)
+        if ratio == ratio and not (self.month_ratio_max == self.month_ratio_max and self.month_ratio_max >= ratio):
+            self.month_ratio_max = ratio
 
     def rate(self, x, xp, w, collect=False):
         raise NotImplementedError
@@ -57,6 +72,7 @@ class ImplicitCore(nn.Module):
                 if err.max() < self.tol:
                     break
             conv = (err < self.tol).double().mean()
+            self._note(ratio, float(conv.item()))
         for _ in range(self.n_grad):
             xp = self.phi(x, xp, w, h)[0]
         if not collect:
@@ -80,27 +96,28 @@ class PHCore(ImplicitCore):
     """Ec. 1 and Ec. 3. H = 1/2 x'Mx + psi(x), M = BB' + m0 I, psi = nu*softplus(MLP) >= 0.
     J = A - A', R = LL' + eps I, G; all three evaluated at the midpoint (A2)."""
 
-    def __init__(self, hid=16, eps=1e-2, rho=1e-6, psi_hid=8, nu=0.05, m0=0.1):
+    def __init__(self, hid=16, eps=1e-2, rho=1e-6, psi_hid=8, nu=0.05, m0=0.1, n_drivers=K):
         super().__init__()
         self.eps, self.rho, self.nu, self.m0 = eps, rho, nu, m0
+        self.nd = n_drivers
         self.B = nn.Parameter(0.4 * torch.eye(D) + 0.05 * torch.randn(D, D))
         self.psi_W1 = nn.Parameter(0.5 * torch.randn(psi_hid, D))
         self.psi_b1 = nn.Parameter(torch.zeros(psi_hid))
         self.psi_w2 = nn.Parameter(0.3 * torch.randn(psi_hid))
         self.psi_b2 = nn.Parameter(torch.zeros(()))
         self.l1 = nn.Linear(D, hid)
-        self.l2 = nn.Linear(hid, D * D + D * D + D * K)
+        self.l2 = nn.Linear(hid, D * D + D * D + D * n_drivers)
         with torch.no_grad():
             self.l2.weight.mul_(0.02)
-            b = torch.zeros(D * D + D * D + D * K)
+            b = torch.zeros(D * D + D * D + D * n_drivers)
             b[: D * D] = 0.2 * torch.randn(D * D)                         # A
             b[D * D: D * D + D * D] = (0.25 * torch.eye(D)).reshape(-1)    # L (lower part used)
-            b[2 * D * D:] = 0.1 * torch.randn(D * K)                       # G
+            b[2 * D * D:] = 0.1 * torch.randn(D * n_drivers)               # G
             self.l2.bias.copy_(b)
 
     # --- Hamiltonian
     def M(self):
-        return self.B @ self.B.T + self.m0 * torch.eye(D)
+        return self.B @ self.B.T + self.m0 * torch.eye(D, device=self.B.device, dtype=self.B.dtype)
 
     def _psi_s(self, x):
         return torch.tanh(x @ self.psi_W1.T + self.psi_b1), None
@@ -125,9 +142,9 @@ class PHCore(ImplicitCore):
         n = xb.shape[0]
         A = o[:, : D * D].reshape(n, D, D)
         Lm = torch.tril(o[:, D * D: 2 * D * D].reshape(n, D, D))
-        G = o[:, 2 * D * D:].reshape(n, D, K)
+        G = o[:, 2 * D * D:].reshape(n, D, self.nd)
         J = A - A.transpose(-1, -2)
-        R = Lm @ Lm.transpose(-1, -2) + self.eps * torch.eye(D)
+        R = Lm @ Lm.transpose(-1, -2) + self.eps * torch.eye(D, device=Lm.device, dtype=Lm.dtype)
         return J, R, G
 
     def dgrad(self, x, xp):
@@ -159,13 +176,13 @@ class PHCore(ImplicitCore):
             M = self.M()
             lam_min = torch.linalg.eigvalsh(M).min().item()
             lam_max = torch.linalg.eigvalsh(M).max().item()
-            x = torch.randn(4000, D) * 3.0
+            x = torch.randn(4000, D, device=self.B.device, dtype=self.B.dtype) * 3.0
             _, _, G = self.mats(x)
             gmax = G.norm(dim=-2).max().item()
             # |grad psi| <= nu * sigma_max(W1) * ||w2||  (sigmoid <= 1, 1 - tanh^2 <= 1)
             Lpsi = self.nu * torch.linalg.matrix_norm(self.psi_W1, 2).item() * self.psi_w2.norm().item()
-            radius = (math.sqrt(K) * gmax * W / self.eps + Lpsi) / lam_min
-            psi0 = self.psi(torch.zeros(1, D)).item()
+            radius = (math.sqrt(self.nd) * gmax * W / self.eps + Lpsi) / lam_min
+            psi0 = self.psi(torch.zeros(1, D, device=self.B.device, dtype=self.B.dtype)).item()
             H_ball = 0.5 * lam_max * radius ** 2 + psi0 + Lpsi * radius
         return dict(radius=radius, gmax=gmax, Lpsi=Lpsi, H_ball=H_ball, lam_min=lam_min)
 
@@ -185,10 +202,11 @@ class BCore(ImplicitCore):
     """Control (b): xdot = -kappa x + f(x) + G(x) w, f spectrally normalized (Lip <= 1), kappa > 1
     (fixed 1.5 by default, or 1 + softplus(theta) if learned); same implicit midpoint solver."""
 
-    def __init__(self, hf=16, hg=16, kappa=1.5, learn_kappa=False):
+    def __init__(self, hf=16, hg=16, kappa=1.5, learn_kappa=False, n_drivers=K):
         super().__init__()
+        self.nd = n_drivers
         self.f_layers = nn.ModuleList([SNLinear(D, hf), SNLinear(hf, D)])
-        self.g = mlp([D, hg, D * K])
+        self.g = mlp([D, hg, D * n_drivers])
         with torch.no_grad():
             self.g[-1].weight.mul_(0.1)
         self.learn = learn_kappa
@@ -204,25 +222,25 @@ class BCore(ImplicitCore):
         return self.f_layers[1](torch.tanh(self.f_layers[0](x)))
 
     def H(self, x):
-        return torch.zeros(x.shape[0])
+        return x.new_zeros(x.shape[0])
 
     def rate(self, x, xp, w, collect=False):
         xb = 0.5 * (x + xp)
-        G = self.g(xb).reshape(-1, D, K)
+        G = self.g(xb).reshape(-1, D, self.nd)
         return -self.kappa() * xb + self.f(xb) + torch.einsum("bij,bj->bi", G, w), None
 
 
 class ACore(nn.Module):
     """Control (a): unstructured recurrent network x' = x + h * N([x, w])."""
 
-    def __init__(self, hid=16):
+    def __init__(self, hid=16, n_drivers=K):
         super().__init__()
-        self.net = mlp([D + K, hid, hid, D])
+        self.net = mlp([D + n_drivers, hid, hid, D])
         with torch.no_grad():
             self.net[-1].weight.mul_(0.1)
 
     def H(self, x):
-        return torch.zeros(x.shape[0])
+        return x.new_zeros(x.shape[0])
 
     def substep(self, x, w, h, collect=False):
         return x + h * self.net(torch.cat([x, w], -1)), None
@@ -235,13 +253,18 @@ class Forecaster(nn.Module):
     kind: "ph" | "a" | "b". width: int (ph hidden, a hidden) or (hf, hg) for b."""
 
     def __init__(self, kind, width=16, S=2, single_var=False, sigma_fr_std=0.5, kappa=1.5,
-                 learn_kappa=False, eps=1e-2, rho=1e-6, nu=0.05):
+                 learn_kappa=False, eps=1e-2, rho=1e-6, nu=0.05, n_drivers=K, n_extra_obs=0, adaptive=False):
+        """n_drivers: K, or K+1 when a placebo driver is appended; n_extra_obs: extra observed channels
+        (history only) appended after the drivers in `hw`; adaptive: raise S per month (2/4/8/16, never
+        below `S`) while the fixed-point contraction ratio exceeds 0.5 or the iteration did not converge."""
         super().__init__()
-        self.kind, self.S, self.single_var = kind, S, single_var
-        self.core = {"ph": lambda: PHCore(width, eps=eps, rho=rho, nu=nu),
-                     "a": lambda: ACore(width),
-                     "b": lambda: BCore(width[0], width[1], kappa, learn_kappa)}[kind]()
-        self.enc = mlp([HIST * (1 + K), 16, D])
+        self.kind, self.S, self.single_var, self.adaptive = kind, S, single_var, adaptive
+        self.nd, self.n_extra_obs = n_drivers, n_extra_obs
+        self.s_used = []
+        self.core = {"ph": lambda: PHCore(width, eps=eps, rho=rho, nu=nu, n_drivers=n_drivers),
+                     "a": lambda: ACore(width, n_drivers=n_drivers),
+                     "b": lambda: BCore(width[0], width[1], kappa, learn_kappa, n_drivers=n_drivers)}[kind]()
+        self.enc = mlp([HIST * (1 + n_drivers + n_extra_obs), 16, D])
         self.head = mlp([D, 8, 1])
         n_sig = 1 if single_var else 2
         self.log_sig = nn.Parameter(torch.full((n_sig,), math.log(0.2)))
@@ -263,26 +286,41 @@ class Forecaster(nn.Module):
     def observe(self, x):
         return self.head(x).squeeze(-1)
 
-    def month(self, x, w, collect=False):
-        h = 1.0 / self.S
+    def _substeps(self, x, w, S, collect):
+        h = 1.0 / S
         auxs = []
-        for _ in range(self.S):
+        for _ in range(S):
             x, aux = self.core.substep(x, w, h, collect)
             auxs.append(aux)
         return x, auxs
+
+    def month(self, x, w, collect=False):
+        if not (self.adaptive and isinstance(self.core, ImplicitCore)):
+            self.s_used.append(self.S)
+            return self._substeps(x, w, self.S, collect)
+        ladder = [s for s in ADAPTIVE_LADDER if s >= self.S] or [ADAPTIVE_LADDER[-1]]
+        for i, S in enumerate(ladder):
+            self.core.reset_month()
+            xn, auxs = self._substeps(x, w, S, collect)
+            if i == len(ladder) - 1 or not self.core.month_bad():
+                break
+        self.s_used.append(S)
+        return xn, auxs
 
     def rollout(self, x0, w_seq, collect=False):
         """x0: B x D state at the last observed month; w_seq: B x T x K driver used for each step.
         Returns states B x T x D (state after each month) and, if collect, per-driver accumulated
         |power| Pi (B x T x K, Ec. 6 summed over substeps with dt/S) plus solver diagnostics."""
         x = x0
+        self.s_used = []
         outs, pis, diag = [], [], []
         for t in range(w_seq.shape[1]):
             x, auxs = self.month(x, w_seq[:, t], collect)
             outs.append(x)
             if collect and auxs[0] is not None:
-                pis.append(sum((a["power"].abs() / self.S) for a in auxs))
+                pis.append(sum((a["power"].abs() / len(auxs)) for a in auxs))
                 diag.append(dict(
+                    S=len(auxs),
                     res=max(a["res_norm"].max().item() for a in auxs),
                     fb=sum(a["fallback"].double().sum().item() for a in auxs),
                     n=sum(a["fallback"].numel() for a in auxs),
