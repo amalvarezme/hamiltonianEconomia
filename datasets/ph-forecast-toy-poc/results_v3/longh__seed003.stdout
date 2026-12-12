@@ -1,0 +1,6 @@
+[    6.9s] [longh seed 3] H=24 band h13-24, 288 origins (173 test), 513 train windows, params {'ph': 1361, 'a': 1349, 'b_learned': 1355}, device cpu, 9 members, epochs 250
+[ 8770.9s] [longh seed 3] training 8764s wall
+[ 8782.9s] [longh seed 3] ph: MASE h13-24 = 2.107 (members [2.713, 2.301, 2.378])
+[ 8783.1s] [longh seed 3] a: MASE h13-24 = 2.221 (members [2.202, 2.82, 2.838])
+[ 8795.1s] [longh seed 3] b_learned: MASE h13-24 = 2.244 (members [2.593, 2.469, 2.429])
+[ 9092.0s] done in 9092.0s

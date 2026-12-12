@@ -1,0 +1,182 @@
+2026-12-12T09:11:46 start units=90 pending=90 parallel=20
+2026-12-12T09:11:46 launch base seed=0
+2026-12-12T09:11:46 launch short seed=0
+2026-12-12T09:11:46 launch lownoise seed=0
+2026-12-12T09:11:46 launch highnoise seed=0
+2026-12-12T09:11:46 launch longh seed=0
+2026-12-12T09:11:46 launch extrap seed=0
+2026-12-12T09:11:46 launch obs2 seed=0
+2026-12-12T09:11:46 launch misspec seed=0
+2026-12-12T09:11:46 launch neg seed=0
+2026-12-12T09:11:46 launch base seed=1
+2026-12-12T09:11:46 launch short seed=1
+2026-12-12T09:11:46 launch lownoise seed=1
+2026-12-12T09:11:46 launch highnoise seed=1
+2026-12-12T09:11:46 launch longh seed=1
+2026-12-12T09:11:46 launch extrap seed=1
+2026-12-12T09:11:46 launch obs2 seed=1
+2026-12-12T09:11:46 launch misspec seed=1
+2026-12-12T09:11:46 launch neg seed=1
+2026-12-12T09:11:46 launch base seed=2
+2026-12-12T09:11:46 launch short seed=2
+2026-12-12T09:23:06 done short seed=2 rc=0 sec=680
+2026-12-12T09:23:06 launch lownoise seed=2
+2026-12-12T09:27:01 done short seed=1 rc=0 sec=915
+2026-12-12T09:27:01 launch highnoise seed=2
+2026-12-12T09:28:46 done short seed=0 rc=0 sec=1020
+2026-12-12T09:28:46 launch longh seed=2
+2026-12-12T10:17:16 done misspec seed=1 rc=0 sec=3930
+2026-12-12T10:17:16 launch extrap seed=2
+2026-12-12T10:21:11 done misspec seed=0 rc=0 sec=4165
+2026-12-12T10:21:11 launch obs2 seed=2
+2026-12-12T10:25:16 done neg seed=0 rc=0 sec=4410
+2026-12-12T10:25:16 launch misspec seed=2
+2026-12-12T10:28:41 done neg seed=1 rc=0 sec=4615
+2026-12-12T10:28:41 launch neg seed=2
+2026-12-12T10:44:11 done base seed=1 rc=0 sec=5545
+2026-12-12T10:44:11 launch base seed=3
+2026-12-12T10:45:51 done lownoise seed=1 rc=0 sec=5645
+2026-12-12T10:45:51 launch short seed=3
+2026-12-12T10:50:11 done highnoise seed=1 rc=0 sec=5905
+2026-12-12T10:50:11 launch lownoise seed=3
+2026-12-12T10:51:51 done obs2 seed=0 rc=0 sec=6005
+2026-12-12T10:51:51 launch highnoise seed=3
+2026-12-12T10:52:06 done lownoise seed=0 rc=0 sec=6020
+2026-12-12T10:52:06 launch longh seed=3
+2026-12-12T10:59:26 done short seed=3 rc=0 sec=815
+2026-12-12T10:59:26 launch extrap seed=3
+2026-12-12T11:02:26 done extrap seed=1 rc=0 sec=6640
+2026-12-12T11:02:26 launch obs2 seed=3
+2026-12-12T11:03:41 done base seed=0 rc=0 sec=6715
+2026-12-12T11:03:41 launch misspec seed=3
+2026-12-12T11:06:11 done lownoise seed=2 rc=0 sec=6185
+2026-12-12T11:06:11 launch neg seed=3
+2026-12-12T11:12:36 done obs2 seed=1 rc=0 sec=7250
+2026-12-12T11:12:36 launch base seed=4
+2026-12-12T11:16:51 done base seed=2 rc=0 sec=7506
+2026-12-12T11:16:51 launch short seed=4
+2026-12-12T11:20:36 done misspec seed=2 rc=0 sec=3320
+2026-12-12T11:20:36 launch lownoise seed=4
+2026-12-12T11:28:21 done extrap seed=0 rc=0 sec=8196
+2026-12-12T11:28:21 launch highnoise seed=4
+2026-12-12T11:33:16 done highnoise seed=0 rc=0 sec=8491
+2026-12-12T11:33:17 launch longh seed=4
+2026-12-12T11:37:12 done short seed=4 rc=0 sec=1220
+2026-12-12T11:37:12 launch extrap seed=4
+2026-12-12T11:48:02 done neg seed=2 rc=0 sec=4760
+2026-12-12T11:48:02 launch obs2 seed=4
+2026-12-12T11:49:07 done highnoise seed=2 rc=0 sec=8526
+2026-12-12T11:49:07 launch misspec seed=4
+2026-12-12T12:01:27 done longh seed=0 rc=0 sec=10181
+2026-12-12T12:01:27 launch neg seed=4
+2026-12-12T12:04:42 done longh seed=1 rc=0 sec=10376
+2026-12-12T12:04:42 launch base seed=5
+2026-12-12T12:07:27 done lownoise seed=3 rc=0 sec=4635
+2026-12-12T12:07:27 launch short seed=5
+2026-12-12T12:10:17 done base seed=3 rc=0 sec=5165
+2026-12-12T12:10:17 launch lownoise seed=5
+2026-12-12T12:16:02 done misspec seed=3 rc=0 sec=4340
+2026-12-12T12:16:02 launch highnoise seed=5
+2026-12-12T12:21:12 done short seed=5 rc=0 sec=825
+2026-12-12T12:21:12 launch longh seed=5
+2026-12-12T12:21:27 done obs2 seed=2 rc=0 sec=7216
+2026-12-12T12:21:27 launch extrap seed=5
+2026-12-12T12:23:27 done neg seed=3 rc=0 sec=4635
+2026-12-12T12:23:27 launch obs2 seed=5
+2026-12-12T12:28:47 done highnoise seed=3 rc=0 sec=5816
+2026-12-12T12:28:47 launch misspec seed=5
+2026-12-12T12:32:42 done extrap seed=3 rc=0 sec=5596
+2026-12-12T12:32:42 launch neg seed=5
+2026-12-12T12:32:47 done obs2 seed=3 rc=0 sec=5421
+2026-12-12T12:32:47 launch base seed=6
+2026-12-12T12:37:37 done extrap seed=2 rc=0 sec=8421
+2026-12-12T12:37:37 launch short seed=6
+2026-12-12T12:50:42 done short seed=6 rc=0 sec=785
+2026-12-12T12:50:42 launch lownoise seed=6
+2026-12-12T12:51:22 done longh seed=2 rc=0 sec=12156
+2026-12-12T12:51:22 launch highnoise seed=6
+2026-12-12T12:52:12 done misspec seed=4 rc=0 sec=3785
+2026-12-12T12:52:12 launch longh seed=6
+2026-12-12T13:00:57 done extrap seed=4 rc=0 sec=5026
+2026-12-12T13:00:57 launch extrap seed=6
+2026-12-12T13:05:02 done highnoise seed=4 rc=0 sec=5801
+2026-12-12T13:05:02 launch obs2 seed=6
+2026-12-12T13:15:47 done neg seed=4 rc=0 sec=4460
+2026-12-12T13:15:47 launch misspec seed=6
+2026-12-12T13:19:42 done lownoise seed=4 rc=0 sec=7146
+2026-12-12T13:19:42 launch neg seed=6
+2026-12-12T13:20:32 done base seed=4 rc=0 sec=7676
+2026-12-12T13:20:32 launch base seed=7
+2026-12-12T13:23:42 done longh seed=3 rc=0 sec=9096
+2026-12-12T13:23:42 launch short seed=7
+2026-12-12T13:24:17 done obs2 seed=4 rc=0 sec=5776
+2026-12-12T13:24:17 launch lownoise seed=7
+2026-12-12T13:33:52 done base seed=5 rc=0 sec=5351
+2026-12-12T13:33:52 launch highnoise seed=7
+2026-12-12T13:36:52 done obs2 seed=5 rc=0 sec=4406
+2026-12-12T13:36:52 launch longh seed=7
+2026-12-12T13:38:07 done lownoise seed=5 rc=0 sec=5271
+2026-12-12T13:38:07 launch extrap seed=7
+2026-12-12T13:43:57 done short seed=7 rc=0 sec=1215
+2026-12-12T13:43:57 launch obs2 seed=7
+2026-12-12T13:45:53 done extrap seed=5 rc=0 sec=5066
+2026-12-12T13:45:53 launch misspec seed=7
+2026-12-12T13:46:18 done neg seed=5 rc=0 sec=4416
+2026-12-12T13:46:18 launch neg seed=7
+2026-12-12T13:46:23 done highnoise seed=5 rc=0 sec=5421
+2026-12-12T13:46:23 launch base seed=8
+2026-12-12T13:56:18 done misspec seed=5 rc=0 sec=5251
+2026-12-12T13:56:18 launch short seed=8
+2026-12-12T14:08:38 done misspec seed=6 rc=0 sec=3170
+2026-12-12T14:08:38 launch lownoise seed=8
+2026-12-12T14:13:23 done short seed=8 rc=0 sec=1025
+2026-12-12T14:13:23 launch highnoise seed=8
+2026-12-12T14:19:18 done longh seed=4 rc=0 sec=9961
+2026-12-12T14:19:18 launch longh seed=8
+2026-12-12T14:22:38 done base seed=6 rc=0 sec=6591
+2026-12-12T14:22:38 launch extrap seed=8
+2026-12-12T14:23:23 done highnoise seed=6 rc=0 sec=5521
+2026-12-12T14:23:23 launch obs2 seed=8
+2026-12-12T14:25:08 done lownoise seed=6 rc=0 sec=5666
+2026-12-12T14:25:08 launch misspec seed=8
+2026-12-12T14:29:08 done extrap seed=6 rc=0 sec=5291
+2026-12-12T14:29:08 launch neg seed=8
+2026-12-12T14:30:23 done obs2 seed=6 rc=0 sec=5121
+2026-12-12T14:30:23 launch base seed=9
+2026-12-12T14:35:23 done misspec seed=7 rc=0 sec=2970
+2026-12-12T14:35:23 launch short seed=9
+2026-12-12T14:49:28 done short seed=9 rc=0 sec=845
+2026-12-12T14:49:28 launch lownoise seed=9
+2026-12-12T14:51:53 done neg seed=6 rc=0 sec=5531
+2026-12-12T14:51:53 launch highnoise seed=9
+2026-12-12T14:54:53 done longh seed=5 rc=0 sec=9221
+2026-12-12T14:54:53 launch longh seed=9
+2026-12-12T15:00:53 done neg seed=7 rc=0 sec=4475
+2026-12-12T15:00:53 launch extrap seed=9
+2026-12-12T15:03:43 done lownoise seed=7 rc=0 sec=5966
+2026-12-12T15:03:43 launch obs2 seed=9
+2026-12-12T15:04:43 done base seed=7 rc=0 sec=6251
+2026-12-12T15:04:43 launch misspec seed=9
+2026-12-12T15:09:08 done base seed=8 rc=0 sec=4965
+2026-12-12T15:09:08 launch neg seed=9
+2026-12-12T15:11:18 done obs2 seed=7 rc=0 sec=5240
+2026-12-12T15:21:13 done misspec seed=8 rc=0 sec=3365
+2026-12-12T15:24:58 done extrap seed=7 rc=0 sec=6411
+2026-12-12T15:25:18 done highnoise seed=7 rc=0 sec=6686
+2026-12-12T15:28:38 done base seed=9 rc=0 sec=3495
+2026-12-12T15:35:53 done neg seed=8 rc=0 sec=4005
+2026-12-12T15:40:48 done extrap seed=8 rc=0 sec=4690
+2026-12-12T15:41:48 done obs2 seed=8 rc=0 sec=4705
+2026-12-12T15:41:58 done misspec seed=9 rc=0 sec=2235
+2026-12-12T15:43:13 done lownoise seed=8 rc=0 sec=5675
+2026-12-12T15:48:58 done highnoise seed=8 rc=0 sec=5735
+2026-12-12T15:55:23 done neg seed=9 rc=0 sec=2775
+2026-12-12T15:56:28 done longh seed=6 rc=0 sec=11056
+2026-12-12T16:00:13 done highnoise seed=9 rc=0 sec=4100
+2026-12-12T16:02:03 done obs2 seed=9 rc=0 sec=3500
+2026-12-12T16:02:53 done lownoise seed=9 rc=0 sec=4405
+2026-12-12T16:02:53 done extrap seed=9 rc=0 sec=3720
+2026-12-12T16:10:08 done longh seed=7 rc=0 sec=9196
+2026-12-12T16:16:48 done longh seed=8 rc=0 sec=7051
+2026-12-12T16:31:53 done longh seed=9 rc=0 sec=5820
+2026-12-12T16:31:53 finish done=90/90 failed=0

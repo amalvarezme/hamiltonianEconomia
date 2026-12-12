@@ -1,0 +1,6 @@
+[    0.2s] [misspec seed 0] H=12 band h6-12, 315 origins (205 test), 567 train windows, params {'ph': 1361, 'a': 1349, 'b_learned': 1355}, device cpu, 9 members, epochs 250
+[ 4088.1s] [misspec seed 0] training 4088s wall
+[ 4091.4s] [misspec seed 0] ph: MASE h6-12 = 5.249 (members [5.53, 5.241, 5.739])
+[ 4091.5s] [misspec seed 0] a: MASE h6-12 = 6.477 (members [6.353, 6.533, 7.116])
+[ 4094.3s] [misspec seed 0] b_learned: MASE h6-12 = 5.456 (members [5.384, 5.729, 6.464])
+[ 4161.7s] done in 4161.7s

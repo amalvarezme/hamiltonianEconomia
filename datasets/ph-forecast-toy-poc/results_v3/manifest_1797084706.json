@@ -1,0 +1,32 @@
+{
+  "settings": {
+    "out": "results_v3",
+    "seeds": "0-9",
+    "scenarios": "base,short,lownoise,highnoise,longh,extrap,obs2,misspec,neg",
+    "parallel": 20,
+    "epochs": 250,
+    "members": 3,
+    "adaptive_arms": "ph b_learned"
+  },
+  "units": 90,
+  "started": "2026-12-12T09:11:45",
+  "host": {
+    "node": "andresmarino",
+    "python": "3.14.10",
+    "cpus": 24,
+    "numpy": "2.5.5",
+    "torch": "2.15.0+cpu"
+  },
+  "code_sha256": {
+    "generate.py": "0ecca7e3c0afb2eab6f4b711318a8f1a0c7513a89bc25249dd67554a5b438d8b",
+    "generate_v2.py": "91cefe5dff93999213f2750784c0f1f57e1145f64393f384b89e4b9d59dfc125",
+    "generate_v3.py": "7c2e99b7a7027e9df8b10e93d172befa0f2231fe34141868356782e312324e74",
+    "models.py": "a3ed9c6dfc01dd53f8e9da3550ed7d7b86909af5ed9c6e4d5336d8d4ef38f3d2",
+    "evaluate.py": "4154e85648bde6a621865dd17c7c28ed0f32823837968e0e058c566556d8a9fb",
+    "evaluate_v2.py": "e3821d1af5eac016bc94c17ef3deb180e0d748550cc7f20151ac26e0213beda1",
+    "evaluate_v3.py": "10e11ee8a57ff681a75a43e021eab31d81d3c147e50df56ddc3e641a4c679147",
+    "aggregate_v3.py": "23cdcc6303d2804dc693fe7e43f43f924e1b1036ae0663363f7cd16a3031dc7e",
+    "run_queue_v3.py": "d8e9d961d9d1d42b3dc53116414821da42a08d4e646be12c71c16b52889f2e1b",
+    "PREREG_v3.md": "de6843889fe7dbb64542121d6f930069d9d44cd14ba64111b0b86ecaedc26655"
+  }
+}
