@@ -1,0 +1,7 @@
+[    0.1s] [neg_on] 315 origins (205 test), 567 windows, params {'ph_class': 1214, 'a_class': 1233, 'b_learned': 1204, 'b_fixed': 1203}; training 8 members, S=4, epochs=250
+[  653.6s] [neg_on] training done in 654s wall
+[  654.0s] [neg_on] ph_class: MASE6-12=4.203 (members [4.485, 4.317]) CRPS=1.105
+[  654.1s] [neg_on] a_class: MASE6-12=4.246 (members [4.395, 4.408]) CRPS=1.072
+[  654.6s] [neg_on] b_learned: MASE6-12=4.178 (members [4.445, 4.504]) CRPS=1.029
+[  655.0s] [neg_on] b_fixed: MASE6-12=4.245 (members [4.584, 4.799]) CRPS=1.042
+[  668.8s] done in 668.8s

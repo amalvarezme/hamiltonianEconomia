@@ -1,0 +1,36 @@
+[    0.1s] [mild_off] 315 origins (205 test), 567 windows, params {'ph_class': 1214, 'a_class': 1233, 'b_learned': 1204, 'b_fixed': 1203}; training 8 members, S=4, epochs=250
+[  621.3s] [mild_off] training done in 621s wall
+[  621.8s] [mild_off] ph_class: MASE6-12=2.232 (members [2.311, 2.404]) CRPS=0.654
+[  621.8s] [mild_off] a_class: MASE6-12=2.216 (members [2.184, 2.417]) CRPS=0.654
+[  622.3s] [mild_off] b_learned: MASE6-12=2.590 (members [2.65, 2.95]) CRPS=0.758
+[  622.8s] [mild_off] b_fixed: MASE6-12=2.593 (members [2.784, 2.705]) CRPS=0.758
+[  636.0s] done in 636.0s
+[    0.6s] [mild_on] 315 origins (205 test), 567 windows, params {'ph_class': 1214, 'a_class': 1233, 'b_learned': 1204, 'b_fixed': 1203}; training 8 members, S=4, epochs=250
+[  600.0s] [mild_on] training done in 599s wall
+[  601.2s] [mild_on] ph_class: MASE6-12=3.372 (members [3.422, 3.555]) CRPS=0.998
+[  601.3s] [mild_on] a_class: MASE6-12=3.481 (members [3.621, 3.45]) CRPS=1.007
+[  602.7s] [mild_on] b_learned: MASE6-12=3.442 (members [3.448, 3.604]) CRPS=0.979
+[  604.2s] [mild_on] b_fixed: MASE6-12=3.521 (members [3.577, 3.714]) CRPS=1.030
+[  626.4s] done in 626.4s
+[    0.5s] [strong_off] 315 origins (205 test), 567 windows, params {'ph_class': 1214, 'a_class': 1233, 'b_learned': 1204, 'b_fixed': 1203}; training 8 members, S=4, epochs=250
+[  590.8s] [strong_off] training done in 590s wall
+[  591.8s] [strong_off] ph_class: MASE6-12=2.468 (members [2.763, 2.574]) CRPS=0.708
+[  591.8s] [strong_off] a_class: MASE6-12=2.376 (members [2.342, 2.669]) CRPS=0.698
+[  592.6s] [strong_off] b_learned: MASE6-12=2.491 (members [2.609, 2.539]) CRPS=0.737
+[  593.3s] [strong_off] b_fixed: MASE6-12=2.690 (members [2.86, 2.875]) CRPS=0.817
+[  616.3s] done in 616.3s
+[    0.1s] [strong_on] 315 origins (205 test), 567 windows, params {'ph_class': 1214, 'a_class': 1233, 'b_learned': 1204, 'b_fixed': 1203}; training 8 members, S=4, epochs=250
+[  658.9s] [strong_on] training done in 659s wall
+[  659.5s] [strong_on] ph_class: MASE6-12=2.295 (members [2.464, 2.549]) CRPS=0.670
+[  659.5s] [strong_on] a_class: MASE6-12=2.544 (members [2.926, 2.767]) CRPS=0.731
+[  660.1s] [strong_on] b_learned: MASE6-12=2.382 (members [2.733, 2.413]) CRPS=0.679
+[  660.7s] [strong_on] b_fixed: MASE6-12=2.585 (members [2.823, 2.727]) CRPS=0.695
+[  678.7s] done in 678.7s
+[    0.1s] [neg_on] 315 origins (205 test), 567 windows, params {'ph_class': 1214, 'a_class': 1233, 'b_learned': 1204, 'b_fixed': 1203}; training 8 members, S=4, epochs=250
+[  653.6s] [neg_on] training done in 654s wall
+[  654.0s] [neg_on] ph_class: MASE6-12=4.203 (members [4.485, 4.317]) CRPS=1.105
+[  654.1s] [neg_on] a_class: MASE6-12=4.246 (members [4.395, 4.408]) CRPS=1.072
+[  654.6s] [neg_on] b_learned: MASE6-12=4.178 (members [4.445, 4.504]) CRPS=1.029
+[  655.0s] [neg_on] b_fixed: MASE6-12=4.245 (members [4.584, 4.799]) CRPS=1.042
+[  668.8s] done in 668.8s
+total wall 687.4s; exit codes [0, 0, 0, 0, 0]

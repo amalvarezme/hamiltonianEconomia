@@ -1,0 +1,13 @@
+[    1.3s] torch 2.15.0+cpu, numpy 2.5.5; seed 20261211, epochs 300, members 3, S 2
+[    1.4s] [ph] 315 origins (205 test), 567 train windows, sigma_fr=0.586 pp, ysd=1.163; training 12 members
+[    1.4s] [neg] 315 origins (205 test), 567 train windows, sigma_fr=0.322 pp, ysd=1.469; training 12 members
+[  452.3s] training done in 450.9s wall (4788s cpu-sum)
+[  452.6s] [ph] ph_class: MASE6-12=2.223 CRPS=0.660 cov95(incl inf)=0.960
+[  453.0s] [ph] ph_single: MASE6-12=2.260 CRPS=0.632 cov95(incl inf)=0.960
+[  453.0s] [ph] a_class: MASE6-12=2.269 CRPS=0.657 cov95(incl inf)=0.964
+[  453.4s] [ph] b_class: MASE6-12=2.522 CRPS=0.729 cov95(incl inf)=0.955
+[  461.8s] [neg] ph_class: MASE6-12=4.824 CRPS=1.144 cov95(incl inf)=0.956
+[  462.4s] [neg] ph_single: MASE6-12=4.994 CRPS=1.157 cov95(incl inf)=0.940
+[  462.4s] [neg] a_class: MASE6-12=5.083 CRPS=1.174 cov95(incl inf)=0.944
+[  462.8s] [neg] b_class: MASE6-12=5.064 CRPS=1.132 cov95(incl inf)=0.941
+[  473.5s] total wall 473.5s; wrote /home/andresmarino/Documents/hamiltonianEconomia/datasets/ph-forecast-toy-poc/results/results.json
