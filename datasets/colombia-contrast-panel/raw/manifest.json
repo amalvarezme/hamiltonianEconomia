@@ -1,0 +1,204 @@
+{
+ "retrieved": "2026-12-14",
+ "sources": [
+  {
+   "file": "ilostat/UNE_DEAP_SEX_AGE_RT_M.csv.gz",
+   "url": "https://rplumber.ilo.org/data/indicator/?id=UNE_DEAP_SEX_AGE_RT_M&ref_area=COL+CHL+URY+DOM&sex=SEX_T+SEX_F+SEX_M&format=.csv&type=code&classif1=AGE_YTHADULT_YGE15+AGE_YTHADULT_Y15-24+AGE_YTHADULT_YGE25",
+   "retrieved": "2026-12-14",
+   "bytes": 760313,
+   "sha256": "8ff7bb73c033006345e62f252e45afff96b0be7817914aa2c0782a38cecf49a2",
+   "provider": "ilostat",
+   "dataset": "UNE_DEAP_SEX_AGE_RT_M",
+   "variable": "une_rate",
+   "unit": "pct"
+  },
+  {
+   "file": "ilostat/UNE_DEAP_SEX_AGE_RT_Q.csv.gz",
+   "url": "https://rplumber.ilo.org/data/indicator/?id=UNE_DEAP_SEX_AGE_RT_Q&ref_area=COL+CHL+URY+DOM+SRB+MNE+MKD&sex=SEX_T+SEX_F+SEX_M&format=.csv&type=code&classif1=AGE_YTHADULT_YGE15+AGE_YTHADULT_Y15-24+AGE_YTHADULT_YGE25",
+   "retrieved": "2026-12-14",
+   "bytes": 453244,
+   "sha256": "23c020b3942541cf1cad27c24d60cddd5de20388d2cc40e6407e26eaafcd4dcf",
+   "provider": "ilostat",
+   "dataset": "UNE_DEAP_SEX_AGE_RT_Q",
+   "variable": "une_rate",
+   "unit": "pct"
+  },
+  {
+   "file": "ilostat/EAP_TEAP_SEX_AGE_NB_M.csv.gz",
+   "url": "https://rplumber.ilo.org/data/indicator/?id=EAP_TEAP_SEX_AGE_NB_M&ref_area=COL+CHL+URY+DOM&sex=SEX_T+SEX_F+SEX_M&format=.csv&type=code&classif1=AGE_YTHADULT_YGE15+AGE_YTHADULT_Y15-24+AGE_YTHADULT_YGE25",
+   "retrieved": "2026-12-14",
+   "bytes": 776490,
+   "sha256": "0f3a49cc87f5cdf1e71e470ee9c2007724d31400b4be9c7549c6684fd3583652",
+   "provider": "ilostat",
+   "dataset": "EAP_TEAP_SEX_AGE_NB_M",
+   "variable": "lf_count",
+   "unit": "thousands"
+  },
+  {
+   "file": "ilostat/EAP_TEAP_SEX_AGE_NB_Q.csv.gz",
+   "url": "https://rplumber.ilo.org/data/indicator/?id=EAP_TEAP_SEX_AGE_NB_Q&ref_area=COL+CHL+URY+DOM+SRB+MNE+MKD&sex=SEX_T+SEX_F+SEX_M&format=.csv&type=code&classif1=AGE_YTHADULT_YGE15+AGE_YTHADULT_Y15-24+AGE_YTHADULT_YGE25",
+   "retrieved": "2026-12-14",
+   "bytes": 460060,
+   "sha256": "7fc89985f88effee9fa3037a1dee32f38810c62d5d3f0aa851d957bbd48c15fd",
+   "provider": "ilostat",
+   "dataset": "EAP_TEAP_SEX_AGE_NB_Q",
+   "variable": "lf_count",
+   "unit": "thousands"
+  },
+  {
+   "file": "ilostat/UNE_TUNE_SEX_AGE_DUR_NB_M.csv.gz",
+   "url": "https://rplumber.ilo.org/data/indicator/?id=UNE_TUNE_SEX_AGE_DUR_NB_M&ref_area=COL+CHL+URY+DOM&sex=SEX_T+SEX_F+SEX_M&format=.csv&type=code&classif1=AGE_YTHADULT_YGE15+AGE_YTHADULT_Y15-24+AGE_YTHADULT_YGE25",
+   "retrieved": "2026-12-14",
+   "bytes": 10152043,
+   "sha256": "f6d34e613d92b6289cdc95f406f973bd3b5aa3ed9380d8470a3216a8a2e5d2f4",
+   "provider": "ilostat",
+   "dataset": "UNE_TUNE_SEX_AGE_DUR_NB_M",
+   "variable": "une_count",
+   "unit": "thousands"
+  },
+  {
+   "file": "ilostat/UNE_TUNE_SEX_AGE_DUR_NB_Q.csv.gz",
+   "url": "https://rplumber.ilo.org/data/indicator/?id=UNE_TUNE_SEX_AGE_DUR_NB_Q&ref_area=COL+CHL+URY+DOM+SRB+MNE+MKD&sex=SEX_T+SEX_F+SEX_M&format=.csv&type=code&classif1=AGE_YTHADULT_YGE15+AGE_YTHADULT_Y15-24+AGE_YTHADULT_YGE25",
+   "retrieved": "2026-12-14",
+   "bytes": 5257230,
+   "sha256": "ada34d83f4fb05c161a245714ec52472138ea9cdd0a71883f71c524c5da2de9b",
+   "provider": "ilostat",
+   "dataset": "UNE_TUNE_SEX_AGE_DUR_NB_Q",
+   "variable": "une_count",
+   "unit": "thousands"
+  },
+  {
+   "file": "ilostat/UNE_DEAP_SEX_AGE_EDU_RT_M.csv.gz",
+   "url": "https://rplumber.ilo.org/data/indicator/?id=UNE_DEAP_SEX_AGE_EDU_RT_M&ref_area=COL+CHL+URY+DOM&sex=SEX_T+SEX_F+SEX_M&format=.csv&type=code&classif1=AGE_YTHADULT_YGE15+AGE_YTHADULT_YGE25&classif2=EDU_AGGREGATE_TOTAL+EDU_AGGREGATE_LTB+EDU_AGGREGATE_BAS+EDU_AGGREGATE_INT+EDU_AGGREGATE_ADV+EDU_AGGREGATE_X",
+   "retrieved": "2026-12-14",
+   "bytes": 3397093,
+   "sha256": "42df03212d76ceeeaf6be2d19664ed7be024dc7e231315a1bc88aea4cabc79fe",
+   "provider": "ilostat",
+   "dataset": "UNE_DEAP_SEX_AGE_EDU_RT_M",
+   "variable": "une_rate",
+   "unit": "pct"
+  },
+  {
+   "file": "ilostat/UNE_DEAP_SEX_AGE_EDU_RT_Q.csv.gz",
+   "url": "https://rplumber.ilo.org/data/indicator/?id=UNE_DEAP_SEX_AGE_EDU_RT_Q&ref_area=COL+CHL+URY+DOM+SRB+MNE+MKD&sex=SEX_T+SEX_F+SEX_M&format=.csv&type=code&classif1=AGE_YTHADULT_YGE15+AGE_YTHADULT_YGE25&classif2=EDU_AGGREGATE_TOTAL+EDU_AGGREGATE_LTB+EDU_AGGREGATE_BAS+EDU_AGGREGATE_INT+EDU_AGGREGATE_ADV+EDU_AGGREGATE_X",
+   "retrieved": "2026-12-14",
+   "bytes": 1953626,
+   "sha256": "f3bf426b519d80d7d180c30088b2af4861cd9c1cdda0e7e52f5849d5142bd7a3",
+   "provider": "ilostat",
+   "dataset": "UNE_DEAP_SEX_AGE_EDU_RT_Q",
+   "variable": "une_rate",
+   "unit": "pct"
+  },
+  {
+   "file": "ilostat/EAP_TEAP_SEX_AGE_EDU_NB_M.csv.gz",
+   "url": "https://rplumber.ilo.org/data/indicator/?id=EAP_TEAP_SEX_AGE_EDU_NB_M&ref_area=COL+CHL+URY+DOM&sex=SEX_T+SEX_F+SEX_M&format=.csv&type=code&classif1=AGE_YTHADULT_YGE15+AGE_YTHADULT_YGE25&classif2=EDU_AGGREGATE_TOTAL+EDU_AGGREGATE_LTB+EDU_AGGREGATE_BAS+EDU_AGGREGATE_INT+EDU_AGGREGATE_ADV+EDU_AGGREGATE_X",
+   "retrieved": "2026-12-14",
+   "bytes": 3612940,
+   "sha256": "50e1f3d679a366970d11e5aefc1928c30d5247e5493f590397117548e943b8fe",
+   "provider": "ilostat",
+   "dataset": "EAP_TEAP_SEX_AGE_EDU_NB_M",
+   "variable": "lf_count",
+   "unit": "thousands"
+  },
+  {
+   "file": "ilostat/EAP_TEAP_SEX_AGE_EDU_NB_Q.csv.gz",
+   "url": "https://rplumber.ilo.org/data/indicator/?id=EAP_TEAP_SEX_AGE_EDU_NB_Q&ref_area=COL+CHL+URY+DOM+SRB+MNE+MKD&sex=SEX_T+SEX_F+SEX_M&format=.csv&type=code&classif1=AGE_YTHADULT_YGE15+AGE_YTHADULT_YGE25&classif2=EDU_AGGREGATE_TOTAL+EDU_AGGREGATE_LTB+EDU_AGGREGATE_BAS+EDU_AGGREGATE_INT+EDU_AGGREGATE_ADV+EDU_AGGREGATE_X",
+   "retrieved": "2026-12-14",
+   "bytes": 2029656,
+   "sha256": "b8cb6e3ff783eefc40a96c06c2b4c749bfd08a5af1dc3e949e2e04f34b402cb6",
+   "provider": "ilostat",
+   "dataset": "EAP_TEAP_SEX_AGE_EDU_NB_Q",
+   "variable": "lf_count",
+   "unit": "thousands"
+  },
+  {
+   "file": "ilostat/EMP_NIFL_SEX_RT_M.csv.gz",
+   "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_NIFL_SEX_RT_M&ref_area=COL+CHL+URY+DOM&sex=SEX_T+SEX_F+SEX_M&format=.csv&type=code",
+   "retrieved": "2026-12-14",
+   "bytes": 142928,
+   "sha256": "314a298d7a1b30a1f53150bb6a239bd54dfae3f56c4b336d4bc682be65fe8b20",
+   "provider": "ilostat",
+   "dataset": "EMP_NIFL_SEX_RT_M",
+   "variable": "informal_rate",
+   "unit": "pct"
+  },
+  {
+   "file": "ilostat/EMP_NIFL_SEX_RT_Q.csv.gz",
+   "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_NIFL_SEX_RT_Q&ref_area=COL+CHL+URY+DOM+SRB+MNE+MKD&sex=SEX_T+SEX_F+SEX_M&format=.csv&type=code",
+   "retrieved": "2026-12-14",
+   "bytes": 77611,
+   "sha256": "6ac6ccb881745a0cf906750fa798825148318aa48ffe932da8dc6146142f2008",
+   "provider": "ilostat",
+   "dataset": "EMP_NIFL_SEX_RT_Q",
+   "variable": "informal_rate",
+   "unit": "pct"
+  },
+  {
+   "file": "ilostat/LUU_XLU3_SEX_RT_Q.csv.gz",
+   "url": "https://rplumber.ilo.org/data/indicator/?id=LUU_XLU3_SEX_RT_Q&ref_area=COL+CHL+URY+DOM+SRB+MNE+MKD&sex=SEX_T+SEX_F+SEX_M&format=.csv&type=code",
+   "retrieved": "2026-12-14",
+   "bytes": 101443,
+   "sha256": "295866dd92db11108cf2c59540852ba0d3e897eae55b5a775e5d765e36242104",
+   "provider": "ilostat",
+   "dataset": "LUU_XLU3_SEX_RT_Q",
+   "variable": "lu3_rate",
+   "unit": "pct"
+  },
+  {
+   "file": "ilostat/UNE_TUNE_SEX_CAT_NB_Q.csv.gz",
+   "url": "https://rplumber.ilo.org/data/indicator/?id=UNE_TUNE_SEX_CAT_NB_Q&ref_area=COL+CHL+URY+DOM+SRB+MNE+MKD&sex=SEX_T+SEX_F+SEX_M&format=.csv&type=code",
+   "retrieved": "2026-12-14",
+   "bytes": 412620,
+   "sha256": "84ae931aa5fddf2415cbfdb9194c40df52cf43ad15847b0e19b93723f5d2e777",
+   "provider": "ilostat",
+   "dataset": "UNE_TUNE_SEX_CAT_NB_Q",
+   "variable": "une_count",
+   "unit": "thousands"
+  },
+  {
+   "file": "eurostat/lfsq_ugad.json.gz",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsq_ugad?format=JSON&lang=en&geo=RS&geo=ME&geo=MK&sex=T&sex=F&sex=M&age=Y15-74&age=Y15-24&age=Y25-74&unit=THS_PER",
+   "retrieved": "2026-12-14",
+   "bytes": 257683,
+   "sha256": "9f5798dd699f57449dfe8b602286c7e31d2a32cdb6588bb8f82d1cb7b88523c7",
+   "provider": "eurostat",
+   "dataset": "lfsq_ugad"
+  },
+  {
+   "file": "eurostat/lfsq_urgaed.json.gz",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsq_urgaed?format=JSON&lang=en&geo=RS&geo=ME&geo=MK&sex=T&sex=F&sex=M&age=Y15-74&age=Y25-74&unit=PC&isced11=TOTAL&isced11=ED0-2&isced11=ED3_4&isced11=ED5-8&isced11=NRP",
+   "retrieved": "2026-12-14",
+   "bytes": 67259,
+   "sha256": "49ae09c8e76387226d6440ad02124300c936083af6b49f092d1dd09d4eea3c5b",
+   "provider": "eurostat",
+   "dataset": "lfsq_urgaed"
+  },
+  {
+   "file": "eurostat/lfsq_agaed.json.gz",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsq_agaed?format=JSON&lang=en&geo=RS&geo=ME&geo=MK&sex=T&sex=F&sex=M&age=Y15-74&age=Y25-74&unit=THS_PER&isced11=TOTAL&isced11=ED0-2&isced11=ED3_4&isced11=ED5-8&isced11=NRP",
+   "retrieved": "2026-12-14",
+   "bytes": 71164,
+   "sha256": "004284b5fa910079d7ea477aa853b527db0fe1854475b4238ac1e31db4a3e99a",
+   "provider": "eurostat",
+   "dataset": "lfsq_agaed"
+  },
+  {
+   "file": "eurostat/une_ltu_q.json.gz",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_ltu_q?format=JSON&lang=en&geo=RS&geo=ME&geo=MK&sex=T&sex=F&sex=M&age=Y15-74&unit=PC_ACT&unit=PC_UNE&s_adj=NSA&indic_em=LTU&indic_em=VLTU",
+   "retrieved": "2026-12-14",
+   "bytes": 25122,
+   "sha256": "49e7f75f8139629c53c1bfe8a167305fdbe80d3f7836740f5d84d4fe50423510",
+   "provider": "eurostat",
+   "dataset": "une_ltu_q"
+  },
+  {
+   "file": "eurostat/jvs_q_nace2.json.gz",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/jvs_q_nace2?format=JSON&lang=en&geo=RS&geo=ME&geo=MK&nace_r2=B-S&sizeclas=TOTAL&s_adj=NSA&indic_em=JOBVAC&indic_em=JVR",
+   "retrieved": "2026-12-14",
+   "bytes": 7675,
+   "sha256": "e5c88784c392c69fdd88fcb7f91830eeaad8231353ea69a78795d176df05c28f",
+   "provider": "eurostat",
+   "dataset": "jvs_q_nace2"
+  }
+ ]
+}
