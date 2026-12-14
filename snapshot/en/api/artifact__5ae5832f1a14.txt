@@ -1,0 +1,182 @@
+<!-- proposal-workspace:artifact:v1 -->
+# Deep Port-Hamiltonian Networks for Unemployment Forecasting with Hierarchical and Risk-Calibrated Shapley Explanations
+
+**Proposal constellation:** [View this proposal in the SOTA atlas](research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r08.graph.html).
+
+**Scope:** prospective study design. Building on [r07](research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r07.md), this revision makes explanatory resolution conditional on the admissible representations and reporting policy. Risk calibration is an empirical procedure tested on simulations, not a guarantee for a labor market. No multinational model has been fitted for this revision.
+
+## Research question and provisional contribution
+
+Can a deep port-Hamiltonian network forecast monthly unemployment in Pacific Alliance and Balkan economies at medium horizons, and how much of its response to each input can be explained reliably when the internal representation changes?
+
+The Hamiltonian enters the architecture, not the loss. Local synthetic pilots found that a Pontryagin-residual penalty and post-forecast cost corrections selected zero strength on development data ([flow gate](../datasets/hamiltonian-forecast-pilot/FLOW_GATE_REPORT.md), [cost uncertainty](../datasets/hamiltonian-forecast-pilot/COST_UNCERTAINTY_REPORT.md)); this revision does not revisit that penalty.
+
+[Stable port-Hamiltonian networks](https://arxiv.org/abs/2502.02480), [SHAP for neural ODEs](https://proceedings.mlr.press/v233/dinh24a.html) and [attribution through internal structures](https://proceedings.mlr.press/v130/wang21b.html) are precedents. We test how much mechanistic detail can be reported when the forecast is stable but its internal decomposition is not. SHAP is part of the method, not a rival to beat.
+
+## Problem tree
+
+- **Central problem.** Similar unemployment forecasts can support conflicting accounts of internal dynamics, and aggregate reporting risk can hide unreliable explanations for individual inputs.
+  - **DC1 — Measurement mismatch.** Different observation frequencies and release lags confound forecast comparisons.
+  - **DC2 — Representation ambiguity.** Equivalent latent representations can reverse a signed interaction contribution.
+  - **DC3 — Hidden subgroup risk.** A single threshold can conceal failures for specific drivers and horizons.
+- **EF1 (DC1).** A monthly grid can overstate the amount of independent forecasting evidence.
+- **EF2 (DC2, DC3).** A precise-looking explanation can exceed the resolution justified by the available evidence.
+
+## Pillars and hypotheses
+
+| Pillar | Testable hypothesis | Falsifier or limiting result |
+| --- | --- | --- |
+| **C1 — Structure-preserving deep learning.** Learn dissipative latent dynamics with a neural encoder and decoder, using only measurements available at the forecast origin. | **H1.** At 6, 9 and 12 months, the port-Hamiltonian network lowers average country-level MASE relative to both matched neural controls on verified monthly targets. | Beating one control is partial evidence. Classical comparisons are reported separately. Unverified frequency or inadequate common support makes the affected claim inconclusive. |
+| **C2 — Hierarchical Shapley decomposition.** Resolve output Shapley values into signed internal and external contributions and withhold unsupported finer signs. | **H2.** On independent simulated systems, reporting the internal sum recovers supported signs when interaction alone is withheld and reduces unsupported reports versus magnitude selection at equal reporting counts. | Numerical closure is not recovery. A fallback sign does not identify the separate interaction or dissipation term. |
+| **C3 — Selective mechanism reporting.** Calibrate reporting on independent simulations and disclose coverage, unsupported signs and silence by driver and horizon. | **H3.** On independent synthetic tests, input-specific calibration improves useful recovery over unanimity while meeting the risk and minimum coverage criteria in each prespecified input and horizon group. | A silent group cannot pass. An aggregate win with subgroup failures cannot establish reliable reporting for every input. |
+
+## Model
+
+A deep encoder maps released unemployment and driver histories to the initial state. A neural decoder maps the propagated state to the forecast mean. The neural dynamics in (Ec. 1) are learned jointly with the observation model in (Ec. 4); (Ec. 5) calibrates the resulting intervals. Let $x_t\in\mathbb R^{d}$ be the latent state, $y_t$ the observed unemployment rate and $w_t\in\mathbb R^{K}$ the prespecified scenario inputs selected from inflation, policy rate, industrial production and exchange rate, centred as $\tilde w_t=w_t-\bar w$ with $\bar w$ the training mean. The continuous-time structure is
+
+$$
+\dot x=\bigl(J_\theta(x)-R_\theta(x)\bigr)\nabla H_\theta(x)+G_\theta(x)\,\tilde w,\qquad
+J_\theta=A_\theta-A_\theta^{\top},\quad R_\theta=L_\theta L_\theta^{\top}+\epsilon I,\quad
+H_\theta(x)=\tfrac12 x^{\top}Mx+\psi_\theta(x).
+\tag{1}
+$$
+
+**Assumption A1.** $M$ is symmetric with $M\succ 0$, $\epsilon>0$, $\psi_\theta\geq 0$ is continuously differentiable with $\|\nabla\psi_\theta\|\leq L_\psi$, and every column $g_k$ of $G_\theta$ satisfies $\|g_k\|\leq g_{\max}$. Because $J_\theta$ is skew-symmetric, $\nabla H^{\top}J_\theta\nabla H=0$ and the energy balance holds exactly:
+
+$$
+\dot H=-\nabla H^{\top}R_\theta\nabla H+\sum_{k=1}^{K}\nabla H^{\top}g_k\,\tilde w_k
+=-D(t)+\sum_{k=1}^{K}P_k(t),
+\tag{2}
+$$
+
+where $D\geq\epsilon\|\nabla H\|^{2}$ is dissipation and $P_k$ is the power supplied by driver $k$. Hence $\dot H\leq-\epsilon\|\nabla H\|^{2}+\sqrt{K}\,g_{\max}\|\nabla H\|\,\|\tilde w\|$, which is negative whenever $\|\nabla H\|>\sqrt{K}\,g_{\max}\|\tilde w\|/\epsilon$. Since $\|\nabla H\|\geq\lambda_{\min}(M)\|x\|-L_\psi$, the energy decreases outside a ball for any bounded input, so latent trajectories are ultimately bounded: with $W=\sup_t\|\tilde w_t\|$ they enter and remain in a sublevel set of $H_\theta$ containing the ball $\|x\|\leq\bigl(\sqrt{K}\,g_{\max}W/\epsilon+L_\psi\bigr)/\lambda_{\min}(M)$. H1 tests whether this mechanism improves forecasts; it is not assumed to hold for real labor markets.
+
+Monthly data require a discrete step. With the midpoint discrete gradient, $\bar x=\tfrac12(x+x')$ and $\Delta x=x'-x$,
+
+$$
+\overline{\nabla}H(x,x')=\nabla H(\bar x)+\frac{H(x')-H(x)-\nabla H(\bar x)^{\top}\Delta x}{\|\Delta x\|^{2}}\,\Delta x,\qquad
+x_{t+1}-x_t=\Delta t\Bigl[\bigl(J_\theta-R_\theta\bigr)\overline{\nabla}H(x_t,x_{t+1})+G_\theta\,\tilde w_t\Bigr],
+\tag{3}
+$$
+
+so $H(x')-H(x)=\overline{\nabla}H(x,x')^{\top}\Delta x$ and, at the exact solution of the implicit step, the discrete analogue of (Ec. 2) holds without integration residual: $H(x_{t+1})-H(x_t)=\Delta t\bigl[-\overline{\nabla}H^{\top}R_\theta\overline{\nabla}H+\sum_{k}\overline{\nabla}H^{\top}g_k\tilde w_{k,t}\bigr]$. When $\|\Delta x\|$ falls below a declared threshold $\varrho$, the correction term is numerically unstable and the discrete gradient is replaced by $\nabla H(\bar x)$; the resulting balance error is included in the reported solver residual.
+
+**Assumption A2.** $J_\theta$, $R_\theta$ and $G_\theta$ are evaluated at $\bar x$. The monthly step is split into $S$ substeps of length $\Delta t/S$, with $S$ chosen so that the fixed-point map of each implicit substep is a contraction given the Lipschitz constants of $\overline{\nabla}H$, $R_\theta$ and $G_\theta$; the discrete balance holds per substep and sums over the month. The iteration stops at a declared tolerance and the balance error $\overline{\nabla}H^{\top}r_t$ of the step residual $r_t$ is reported.
+
+**Assumption A3.** Over the forecast horizon every arm using external drivers receives the same driver path: each driver's last released value carried forward. No arm sees information released after the forecast origin.
+
+**Matched controls.** Control (a) is an unstructured network with the same inputs, observation model and loss. Control (b) is a generic stable neural ODE, $\dot x=-\kappa x+f_\theta(x)+G_\theta\tilde w$ with $f_\theta$ spectrally normalized so that its Lipschitz constant is at most 1 and $\kappa>1$, which makes the unforced dynamics contractive, integrated by the same implicit midpoint scheme and trained with the same loss. Parameter counts match within 5% and all arms share the tuning budget.
+
+Measurement uncertainty is part of C1, not a separate superiority claim. The observation model separates measurement classes, so first-release and interpolated months are noisy observations rather than truth:
+
+$$
+y_t=c_\phi(x_t)+\eta_t,\qquad \eta_t\sim\mathcal N\bigl(0,\sigma^2_{m(t)}\bigr),\qquad
+\mathcal L=\sum_{t\in\mathcal T_{\mathrm{obs}}}\left[\frac{\bigl(y_t-c_\phi(x_t)\bigr)^2}{2\sigma^2_{m(t)}}+\log\sigma_{m(t)}\right],
+\tag{4}
+$$
+
+with $m(t)\in\{\text{native},\text{first-release},\text{interpolated}\}$ and $\mathcal T_{\mathrm{obs}}$ the months with a released value. The single-variance ablation ties the three $\sigma_{m}$. Each arm is an ensemble of $E$ members, and its predictive spread at origin $t$ and horizon $h$ is $\hat\sigma^{2}_{t,h}=\mathrm{Var}_{e}\bigl(\hat y^{(e)}_{t,h}\bigr)+\sigma^{2}_{m(t+h)}$, the ensemble spread plus the noise of the target month's measurement class, so the classes reach the intervals both through how strongly each member fits noisy months and through the target's own class.
+
+Use the target class in the spread only when it is known at the origin. Otherwise use the single-variance fallback, recording its frequency. Estimate revision errors only from pairs already released at that origin.
+
+Predictive intervals use adaptive conformal inference per horizon on normalized scores, updated once the outcome $h$ months ahead is observed:
+
+$$
+s_{t,h}=\frac{|y_{t+h}-\hat y_{t,h}|}{\hat\sigma_{t,h}},\qquad
+\mathcal I_{t,h}=\Bigl[\hat y_{t,h}-\hat q_{1-\alpha_{t,h}}\hat\sigma_{t,h},\;\hat y_{t,h}+\hat q_{1-\alpha_{t,h}}\hat\sigma_{t,h}\Bigr],\qquad
+\alpha_{t+1,h}=\alpha_{t,h}+\gamma\bigl(\alpha^{\star}-\mathrm{err}_{t-h+1,h}\bigr),
+\tag{5}
+$$
+
+where $\hat q_{1-\alpha_{t,h}}$ is the empirical quantile of past scores at horizon $h$, $\mathrm{err}_{t-h+1,h}$ indicates whether the latest resolved interval missed, and $\alpha^{\star}$ is the nominal miscoverage. Following adaptive conformal inference, $\alpha_{t,h}$ is not clipped: $\alpha_{t,h}\leq 0$ yields the whole real line and $\alpha_{t,h}\geq 1$ an empty interval, which preserves its long-run coverage guarantee. All arms use the same step $\gamma>0$ and calibration window.
+
+For a forecast origin $o$ and horizon $h$, the accumulated absolute power of driver $k$ and the effects of deleting it over the horizon ($\tilde w_{k,t}\leftarrow 0$ for $t\geq o$, history unchanged) are
+
+$$
+\Pi_k(o,h)=\sum_{t=o}^{o+h-1}\Delta t\,\bigl|\overline{\nabla}H^{\top}g_k\,\tilde w_{k,t}\bigr|,\qquad
+\delta_k^{\mathrm{faith}}=\frac1h\sum_{j=1}^{h}\bigl|\hat y^{(-k)}_{o,j}-\hat y_{o,j}\bigr|,\qquad
+\delta_k^{\mathrm{MASE}}=\mathrm{MASE}^{(-k)}-\mathrm{MASE},
+\tag{6}
+$$
+
+where $\hat y^{(-k)}$ and $\mathrm{MASE}^{(-k)}$ are the forecast and error with driver $k$ deleted. Setting the centred driver to zero is replacing it by its training mean. Different $(J_\theta,R_\theta,H_\theta)$ can generate the same vector field. Treat $\Pi_k$ and the deletion tests in (Ec. 6) as diagnostics only. Accumulate absolute power over all actual substeps using their durations; neither this magnitude nor deletion error is the reference for mechanism recovery.
+
+**Output decomposition.** Fix the released history, encoded initial state, trained weights and reference at origin $o$. Each player is one driver's entire future input path, not its history. For coalition $U$ retain the paths in $U$ under A3 and set all other centred inputs to zero. Use the same reference for every component. Write $Y_h(U)=c_\phi(x_{o+h}(U))$ in percentage points of unemployment, undoing any standardization. The differentiable decoder has no direct time or input dependence.
+
+For substep $s$ of length $\tau_s$, take $q_s$ to be the discrete gradient from (Ec. 3) applied to the decoder instead of the Hamiltonian. At zero increment use its ordinary gradient. Let $b_s$ be the Hamiltonian gradient actually used by the integrator, including any fallback. With matrices evaluated as in A2, define
+
+$$
+\begin{aligned}
+v_{J,s}&=J_s b_s,\quad v_{-R,s}=-R_s b_s,\quad v_{G,s}=G_s\tilde w_s,\qquad
+r_s=\Delta x_s-\tau_s\sum_{a\in\{J,-R,G\}}v_{a,s},\\
+C_{a,h}(U)&=\sum_{s< hS}\tau_s q_s^\top v_{a,s},\qquad
+E_h(U)=\sum_{s< hS}\left(q_s^\top r_s+\Delta c_{\phi,s}-q_s^\top\Delta x_s\right),\\
+Y_h(U)-c_\phi(x_o)&=C_{J,h}(U)+C_{-R,h}(U)+C_{G,h}(U)+E_h(U).
+\end{aligned}
+\tag{7}
+$$
+
+Here $\Delta c_{\phi,s}$ is the decoder increment across that substep. Index substeps from zero; for adaptive subdivision sum over all accepted substeps through horizon $h$ instead. The residual distinguishes imperfect state solves from decoder chain-rule error. Report both terms and energy-balance errors before accepting an explanation. Dissipation removes latent energy but need not lower predicted unemployment.
+
+**Shapley accounting.** Let $N$ contain all $K$ drivers. For any coalition value $V$, use exact baseline Shapley values with the reference above, not a conditional distribution over missing inputs:
+
+$$
+\begin{aligned}
+\Phi_k(V)&=\sum_{U\subseteq N\setminus\{k\}}\frac{|U|!\,(K-|U|-1)!}{K!}
+\left[V(U\cup\{k\})-V(U)\right],\\
+\Phi_k(Y_h)&=\Phi_k(C_{J,h})+\Phi_k(C_{-R,h})+\Phi_k(C_{G,h})+\Phi_k(E_h),\\
+\sum_{k\in N}\Phi_k(Y_h)&=Y_h(N)-Y_h(\varnothing).
+\end{aligned}
+\tag{8}
+$$
+
+Summing substep increments gives (Ec. 7). Linearity cancels the fixed initial output in (Ec. 8). Evaluate all $2^K$ coalitions (16 for four drivers), retaining each horizon and member before aggregation. Check closure against the independently computed output difference. This accounts for future input scenarios conditional on history, not the entire forecast level or a causal intervention.
+
+**Counterexample and reporting rule.** Non-unique [port-Hamiltonian representations](https://www.sciencedirect.com/science/article/pii/S0005109818305454) motivate the following test. In two dimensions take $A=\left(\begin{smallmatrix}-1&1\\0&-1\end{smallmatrix}\right)$, $M_m=\mathrm{diag}(1,m)$, $H_m=x^\top M_m x/2$, $J_m=\mathrm{skew}(AM_m^{-1})$ and $R_m=-\mathrm{sym}(AM_m^{-1})$ for $m\in\{1,2\}$. Both resistance matrices are positive definite (first minor one and determinant $1/m-1/(4m^2)>0$), and $(J_m-R_m)M_m=A$. Use zero initial state, decoder $x_1+x_2$, constant port columns $(1,1)^\top,(1,0)^\top,(0,-1)^\top,(-1,2)^\top$ and unit inputs versus zero. One unit midpoint step for the first driver alone gives $(8/9,2/3)^\top$. By linearity in inputs, its output attribution is $14/9$ in both systems, but its interaction attribution changes from $-1/18$ to $1/18$. The signed dissipation term changes from $-7/18$ to $-1/2$; the port term stays at $2$.
+
+For equal coalition trajectories, readout gradients, substep grids, port increments and state residuals, (Ec. 7) fixes the combined internal contribution even if its two terms differ. Equal forecast accuracy alone does not imply these conditions. Report output SHAP first. Where the split disagrees across admissible representations, withhold it; show the combined internal and external terms only if separately supported. Label agreement across a finite ensemble as empirical stability, not proof of uniqueness. [Consensus over near-optimal models](https://www.jmlr.org/beta/papers/v24/23-0149.html) motivates this distinction.
+
+**Hierarchical reporting.** For each fixed driver, origin and horizon, keep the output attribution from (Ec. 8). Let $\mathcal A$ denote the declared alternatives, including fitted members. For a channel $a$, write $b_a(r)=\Phi_k(C_{a,h}^{(r)})$ for representation $r$. Define the fine interaction interval and the coarser internal interval by
+
+$$
+\begin{aligned}
+I_J &= [\inf_{r\in\mathcal A} b_J(r),\ \sup_{r\in\mathcal A} b_J(r)],\\
+B(r)&=b_J(r)+b_{-R}(r),\qquad I_B=[\inf_{r\in\mathcal A} B(r),\ \sup_{r\in\mathcal A} B(r)].
+\end{aligned}
+\tag{9}
+$$
+
+Sum within each representation before taking extrema. Adding separate interval endpoints can combine incompatible states. These ranges are not confidence intervals. A fine sign requires the whole interval to lie above the materiality threshold or below its negative. Test the signed resistance separately if reported. If the interaction sign is withheld, report a coarser sign only under the prespecified policy. A reported internal sum is not a recovered interaction sign. Withhold internal detail when neither rule qualifies. Never suppress output SHAP or the forecast for this reason.
+
+**Risk calibration.** In a synthetic evaluation group $g$ of eligible fine abstentions, let $n_g$ be its size and $m_g$ the number of internal signs released. Count $u_g$ unsupported releases: wrong signs and claims on immaterial reference values, reported separately. Reference signs must be stable over the declared alternatives; any release on an unresolved reference is unsupported. Define
+
+$$
+\mathrm{Coverage}_g=\frac{m_g}{n_g},\qquad
+\mathrm{Recovery}_g=\frac{m_g-u_g}{n_g},\qquad
+\mathrm{Risk}_g=\frac{u_g}{m_g}.
+\tag{10}
+$$
+
+Zero denominators yield undefined metrics. A silent nonempty group has zero recovery and unknown risk. Fit models, rank them on source validation, select a vote quorum and materiality margin on independent calibration systems, then freeze before evaluation. Separate strict interval agreement from empirical voting: a majority sign is not a representation-invariant sign. Report fine, fallback and combined outcomes separately. On real series, report stability under references and fits, never synthetic risk as observed economic truth.
+
+**Exploratory, outside H1–H3.** In Colombia only, the first two latent coordinates may be read as short- and long-duration unemployment, with a hinge penalty keeping the long-duration coordinate inside the GEIH two-clock bounds archived with r03. North Macedonia's measured quarterly transitions may be compared with the dissipation term out of sample. Neither enters a primary verdict, because each covers one country.
+
+## Data and evaluation
+
+- **Candidate panel.** Nine countries (Colombia, Chile, Mexico, Peru, Albania, Bosnia and Herzegovina, Serbia, North Macedonia, Montenegro), on a monthly grid covering 2005–2026, from [the integrated labor panel](../datasets/labor-panel-pa-balkans/panel_mensual_2005_2026.csv). The 78–243 nonempty entries per country do not establish native frequency. The source transformation can repeat quarterly observations in three monthly rows. Reconstruct provenance before testing.
+- **Excluded as validation evidence.** The panel's vacancy, separation and Shimer-flow columns are derived proxies, not independent measurements.
+- **Release awareness.** Mexico's first-release vintages ([release audit](../datasets/labor-panel-pa-balkans/mexico-inegi-release-audit-2025.json)) provide the first-release measurement class and a release-ordered check.
+- **Availability.** Rebuild inputs at each origin. No interpolated lag may depend on an unreleased endpoint. Use only published revisions and score native targets. Label reconstructed histories without release vintages retrospective, not real-time.
+- **H1.** Use expanding windows, matched native targets and equal tuning budgets. Separate the monthly test from a quarterly comparison at two, three and four quarters. Count a quarterly observation once. A country without a verified series is an audited exclusion, not a zero loss. Only claim nine-country evidence for a track with all nine eligible. Report country-level and macro MASE, MAE in percentage points, a 90% model confidence set when supported, and interval calibration as a secondary diagnostic.
+- **Input support.** Test a common inflation and exchange-rate specification only after verifying definitions and availability. Add policy rate and industrial production on eligible matched subsets; do not substitute lending rates or fill unavailable production with zeros. The design is conditional on the [panel eligibility audit](../datasets/labor-panel-pa-balkans/V4C_DESIGN.md).
+- **H2.** Compare the internal-sum fallback to magnitude-based selection on identical fine abstentions at equal counts. Test known nonlinear systems with an independent oracle and held-out perturbations. Include nulls, independent training samples, and sensitivity to changing port and readout maps.
+- **H3.** Compare unanimity, pooled calibration and input-specific calibration. Freeze eligibility, minimum reporting support and risk limits before scoring. Evaluate transfer on new systems and report failures by input and horizon even if the aggregate passes. There is no signed mechanism ground truth in the observed panel.
+- **Sequence.** Keep earlier pilots as development evidence only. Preregister the independent confirmatory design, country roles, release assumptions, horizons, seeds, regime definitions, inference and reporting thresholds before any new fit.
+
+## Evidence and boundaries
+
+- [Thesis regularization audit](../datasets/hamiltonian-forecast-pilot/THESIS-REGULARIZATION-BRIDGE.md) and the archived synthetic pilots motivate moving the Hamiltonian from the loss to the architecture; they do not establish H1–H3.
+- The [v3 synthetic comparison](../datasets/ph-forecast-toy-poc/results_v3/aggregate.md) is diagnostic only. A gain over AR(6) in extrapolation did not beat persistence. Interpolation using later endpoints and an unchanging dominant reference driver preclude using those results to confirm this design.
+- The [transfer audit](../datasets/ph-forecast-toy-poc/REPORT_v4b3.md) and [partial identification study](../datasets/ph-forecast-toy-poc/REPORT_v4b4.md) motivate declaring the representation family. The [fallback pilot](../datasets/ph-forecast-toy-poc/REPORT_v4b5.md) and [nonlinear controls](../datasets/ph-forecast-toy-poc/REPORT_v4b6.md) motivate a coarser resolution. The [calibration pilot](../datasets/ph-forecast-toy-poc/REPORT_v4b7.md) failed its second-port reliability criterion. These are not panel results or independent confirmation of this revision.
+- A favorable result shows a useful inductive bias for forecasting; it does not identify a labor-market Hamiltonian, policy effects or causal driver effects.
+

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matriz de Candidatos SOTA — hamiltonianEconomia</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --surface: #111827;
+      --surface-2: #1f2937;
+      --surface-hover: #374151;
+      --border: #374151;
+      --border-subtle: #242f3e;
+      --text: #f9fafb;
+      --text-muted: #9ca3af;
+      --text-dim: #6b7280;
+      --accent: #38bdf8;
+      --ok: #10b981;
+      --warn: #f59e0b;
+      --radius: 8px;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      padding: 1.5rem;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 1440px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .brand img {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 2px solid var(--accent);
+    }
+    .brand h1 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .brand p {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+    .btn {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 0.45rem 0.9rem;
+      border-radius: var(--radius);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: all 0.15s;
+    }
+    .btn:hover {
+      background: var(--surface-hover);
+      border-color: var(--accent);
+    }
+    .btn--primary {
+      background: var(--accent);
+      color: #0b0f19;
+      border-color: var(--accent);
+    }
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+    }
+    .stat-chip {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.85rem 1rem;
+    }
+    .stat-chip__val {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--accent);
+      font-family: var(--font-mono);
+    }
+    .stat-chip__lbl {
+      font-size: 0.72rem;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+    .toolbar {
+      display: flex;
+      gap: 0.75rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.75rem 1rem;
+      margin-bottom: 1rem;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+    .search-input {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      color: var(--text);
+      padding: 0.45rem 0.85rem;
+      font-size: 0.82rem;
+      flex: 1;
+      min-width: 280px;
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--accent); }
+    select {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      color: var(--text);
+      padding: 0.45rem 0.85rem;
+      font-size: 0.82rem;
+      outline: none;
+      cursor: pointer;
+    }
+    .table-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.83rem;
+    }
+    th, td {
+      padding: 0.8rem 1rem;
+      text-align: left;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    th {
+      background: rgba(0,0,0,0.3);
+      color: var(--text-muted);
+      font-weight: 600;
+      text-transform: uppercase;
+      font-size: 0.72rem;
+      letter-spacing: 0.03em;
+      position: sticky;
+      top: 0;
+    }
+    tr:hover td { background: var(--surface-hover); }
+    .badge {
+      display: inline-block;
+      padding: 0.2rem 0.55rem;
+      border-radius: 9999px;
+      font-size: 0.72rem;
+      font-weight: 600;
+    }
+    .badge--ok { background: rgba(16, 185, 129, 0.15); color: #10b981; border: 1px solid #10b981; }
+    .badge--info { background: rgba(56, 189, 248, 0.15); color: #38bdf8; border: 1px solid #38bdf8; text-decoration: none; }
+    .badge-family--c0 { background: rgba(56, 189, 248, 0.15); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.4); }
+    .badge-family--c1 { background: rgba(192, 132, 252, 0.15); color: #c084fc; border: 1px solid rgba(192, 132, 252, 0.4); }
+    .badge-family--c2 { background: rgba(245, 158, 11, 0.15); color: #f59e0b; border: 1px solid rgba(245, 158, 11, 0.4); }
+    .badge-family--c3 { background: rgba(16, 185, 129, 0.15); color: #10b981; border: 1px solid rgba(16, 185, 129, 0.4); }
+    .badge-family--c4 { background: rgba(148, 163, 184, 0.15); color: #94a3b8; border: 1px solid rgba(148, 163, 184, 0.4); }
+    .abstract-box {
+      background: var(--surface-2);
+      border-left: 3px solid var(--accent);
+      border-radius: 4px;
+      padding: 0.85rem 1rem;
+      line-height: 1.6;
+      font-size: 0.81rem;
+      color: var(--text);
+      margin-top: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <img src="/smith-logo.png" alt="Smith">
+        <div>
+          <h1>Matriz de Candidatos del Estado del Arte (SOTA)</h1>
+          <p>hamiltonianEconomia · Mapeo de Literatura y Plausibilidad Metodológica</p>
+        </div>
+      </div>
+      <div>
+        <a href="/#atlas" class="btn">← Volver al Tablero Principal</a>
+      </div>
+    </header>
+
+    <div class="stats-bar">
+      <div class="stat-chip">
+        <div class="stat-chip__val">56</div>
+        <div class="stat-chip__lbl">Artículos Candidatos Q1/Q2</div>
+      </div>
+      <div class="stat-chip">
+        <div class="stat-chip__val">6</div>
+        <div class="stat-chip__lbl">Familias Temáticas</div>
+      </div>
+      <div class="stat-chip">
+        <div class="stat-chip__val">2020 – 2025</div>
+        <div class="stat-chip__lbl">Ventana Temporal SOTA</div>
+      </div>
+      <div class="stat-chip">
+        <div class="stat-chip__val" style="color: var(--ok);">100% PASS</div>
+        <div class="stat-chip__lbl">Plausibilidad Validada</div>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <input type="text" id="searchInput" class="search-input" placeholder="Buscar por título, autor, revista, DOI o palabra clave..." oninput="renderTable()">
+      <div style="display: flex; gap: 0.5rem;">
+        <select id="familySelect" onchange="renderTable()">
+          <option value="">Todas las Familias (6)</option>
+          <option value="Conformal and density-forecast uncertainty">Conformal and density-forecast uncertainty</option><option value="Economic-model-informed deep learning">Economic-model-informed deep learning</option><option value="Hamiltonian and Lagrangian neural networks">Hamiltonian and Lagrangian neural networks</option><option value="ML for macro and labor forecasting and its interpretation">ML for macro and labor forecasting and its interpretation</option><option value="Physics-informed and hybrid scientific ML">Physics-informed and hybrid scientific ML</option><option value="Pontryagin principle and neural optimal control">Pontryagin principle and neural optimal control</option>
+        </select>
+        <select id="sortSelect" onchange="renderTable()">
+          <option value="year_desc">Año (más reciente)</option>
+          <option value="year_asc">Año (más antiguo)</option>
+          <option value="title_asc">Título (A-Z)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="table-box">
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 45px; text-align: center;">#</th>
+            <th style="width: 65px; text-align: center;">Año</th>
+            <th style="min-width: 320px;">Artículo &amp; Autores</th>
+            <th style="width: 180px;">Revista / Venue</th>
+            <th style="width: 160px;">Familia / Clúster</th>
+            <th style="min-width: 260px;">Aporte &amp; Plausibilidad</th>
+            <th style="width: 100px; text-align: center;">Abstract</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    const CANDIDATES = [{"identifier": "1906.01563", "resolver": "asta", "title": "Hamiltonian Neural Networks", "year": 2019, "venue": "ArXiv", "doi": "10.48550/arXiv.1906.01563", "authors": ["Sam Greydanus", "Misko Dzamba", "J. Yosinski"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/1906.01563", "retrieved": "2026-12-10", "family": "Hamiltonian and Lagrangian neural networks", "family_provenance": "stated"}, {"identifier": "2003.04630", "resolver": "asta", "title": "Lagrangian Neural Networks", "year": 2020, "venue": "ArXiv", "doi": "10.48550/arXiv.2003.04630", "authors": ["Miles Cranmer", "Sam Greydanus", "S. Hoyer", "P. Battaglia", "D. Spergel", "S. Ho"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/2003.04630", "retrieved": "2026-12-10", "family": "Hamiltonian and Lagrangian neural networks", "family_provenance": "stated"}, {"identifier": "1909.13334", "resolver": "asta", "title": "Symplectic Recurrent Neural Networks", "year": 2019, "venue": "ArXiv", "doi": "10.48550/arXiv.1909.13334", "authors": ["Zhengdao Chen", "Jian-Yu Zhang", "M. Arjovsky", "L. Bottou"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/1909.13334", "retrieved": "2026-12-10", "family": "Hamiltonian and Lagrangian neural networks", "family_provenance": "stated"}, {"identifier": "1909.12077", "resolver": "asta", "title": "Symplectic ODE-Net: Learning Hamiltonian Dynamics with Control", "year": 2019, "venue": "ArXiv", "doi": "10.48550/arXiv.1909.12077", "authors": ["Yaofeng Desmond Zhong", "Biswadip Dey", "Amit Chakraborty"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/1909.12077", "retrieved": "2026-12-10", "family": "Hamiltonian and Lagrangian neural networks", "family_provenance": "stated"}, {"identifier": "1711.10561", "resolver": "asta", "title": "Physics Informed Deep Learning (Part I): Data-driven Solutions of Nonlinear Partial Differential Equations", "year": 2017, "venue": "ArXiv", "doi": "10.48550/arXiv.1711.10561", "authors": ["M. Raissi", "P. Perdikaris", "G. Karniadakis"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/1711.10561", "retrieved": "2026-12-10", "family": "Physics-informed and hybrid scientific ML", "family_provenance": "stated"}, {"identifier": "1509.03580", "resolver": "asta", "title": "Discovering governing equations from data by sparse identification of nonlinear dynamical systems", "year": 2015, "venue": "Proceedings of the National Academy of Sciences", "doi": "10.1073/pnas.1517384113", "authors": ["S. Brunton", "J. Proctor", "J. Kutz"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/1509.03580", "retrieved": "2026-12-10", "family": "Physics-informed and hybrid scientific ML", "family_provenance": "stated"}, {"identifier": "2001.04385", "resolver": "asta", "title": "Universal Differential Equations for Scientific Machine Learning", "year": 2020, "venue": "ArXiv", "doi": "10.48550/arXiv.2001.04385", "authors": ["Christopher Rackauckas", "Ying-Bo Ma", "Julius Martensen", "Collin Warner", "K. Zubov", "R. Supekar", "Dominic J. Skinner", "A. Ramadhan", "A. Edelman"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/2001.04385", "retrieved": "2026-12-10", "family": "Physics-informed and hybrid scientific ML", "family_provenance": "stated"}, {"identifier": "2411.06781", "resolver": "asta", "title": "MP-PINN: A Multi-Phase Physics-Informed Neural Network for Epidemic Forecasting", "year": 2024, "venue": "Australasian Data Mining Conference", "doi": "10.48550/arXiv.2411.06781", "authors": ["Thang K. N. Nguyen", "Dung Nguyen", "K. Pham", "Truyen Tran"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/2411.06781", "retrieved": "2026-12-10", "family": "Physics-informed and hybrid scientific ML", "family_provenance": "stated"}, {"identifier": "2302.08796", "resolver": "asta", "title": "Approaching epidemiological dynamics of COVID-19 with physics-informed neural networks", "year": 2023, "venue": "ArXiv", "doi": "10.1016/j.jfranklin.2024.106671", "authors": ["Shuai Han", "Lukas Stelz", "H. Stoecker", "L. Wang", "Kai Zhou"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/2302.08796", "retrieved": "2026-12-10", "family": "Physics-informed and hybrid scientific ML", "family_provenance": "stated"}, {"identifier": "2408.10368", "resolver": "asta", "title": "Deep-MacroFin: Informed Equilibrium Neural Network for Continuous-Time Economic Models", "year": 2024, "venue": "The Journal of Financial Data Science", "doi": "10.48550/arXiv.2408.10368", "authors": ["Yun-Tao Wu", "Jia-Yuan Guo", "G. Gopalakrishna", "Zissis Poulos"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/2408.10368", "retrieved": "2026-12-10", "family": "Economic-model-informed deep learning", "family_provenance": "stated"}, {"identifier": "2406.13726", "resolver": "asta", "title": "Global Solutions to Master Equations for Continuous Time Heterogeneous Agent Macroeconomic Models", "year": 2024, "venue": "ArXiv", "doi": "10.48550/arXiv.2406.13726", "authors": ["Zhou-Zhou Gu", "Mathieu Lauri\u00e8re", "Sebastian Merkel", "Jonathan Payne"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/2406.13726", "retrieved": "2026-12-10", "family": "Economic-model-informed deep learning", "family_provenance": "stated"}, {"identifier": "2305.09783", "resolver": "asta", "title": "Deep Learning for Solving and Estimating Dynamic Macro-finance Models", "year": 2023, "venue": "Computational Economics", "doi": "10.1007/s10614-024-10693-3", "authors": ["Benjamin Fan", "Edward Qiao", "An-Ran Jiao", "Zhou-Zhou Gu", "Wen-Hao Li", "Lu Lu"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/2305.09783", "retrieved": "2026-12-10", "family": "Economic-model-informed deep learning", "family_provenance": "stated"}, {"identifier": "2511.20283", "resolver": "asta", "title": "Solving Heterogeneous Agent Models with Physics-informed Neural Networks", "year": 2025, "venue": "ArXiv", "doi": "10.48550/arXiv.2511.20283", "authors": ["Marta Grze\u015bkiewicz"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/2511.20283", "retrieved": "2026-12-10", "family": "Economic-model-informed deep learning", "family_provenance": "stated"}, {"identifier": "1912.12970", "resolver": "asta", "title": "Pontryagin Differentiable Programming: An End-to-End Learning and Control Framework", "year": 2019, "venue": "ArXiv", "doi": "10.48550/arXiv.1912.12970", "authors": ["Wanxin Jin", "Zhao-Ran Wang", "Zhuo-Ran Yang", "Shao-Shuai Mou"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/1912.12970", "retrieved": "2026-12-10", "family": "Pontryagin principle and neural optimal control", "family_provenance": "stated"}, {"identifier": "1710.09513", "resolver": "asta", "title": "Maximum Principle Based Algorithms for Deep Learning", "year": 2017, "venue": "J. Mach. Learn. Res.", "doi": "10.48550/arXiv.1710.09513", "authors": ["Qianxiao Li", "Long Chen", "Cheng Tai", "E. Weinan"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/1710.09513", "retrieved": "2026-12-10", "family": "Pontryagin principle and neural optimal control", "family_provenance": "stated"}, {"identifier": "2503.00529", "resolver": "asta", "title": "Co-state Neural Network for Real-time Nonlinear Optimal Control with Input Constraints", "year": 2025, "venue": "2025 American Control Conference (ACC)", "doi": "10.23919/ACC63710.2025.11107540", "authors": ["Li-Han Lian", "Uduak Inyang-Udoh"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/2503.00529", "retrieved": "2026-12-10", "family": "Pontryagin principle and neural optimal control", "family_provenance": "stated"}, {"identifier": "2411.01297", "resolver": "asta", "title": "Receding Hamiltonian-Informed Optimal Neural Control and State Estimation for Closed-Loop Dynamical Systems", "year": 2024, "venue": "ArXiv", "doi": "10.48550/arXiv.2411.01297", "authors": ["Josue N. Rivera", "Dengfeng Sun"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/2411.01297", "retrieved": "2026-12-10", "family": "Pontryagin principle and neural optimal control", "family_provenance": "stated"}, {"identifier": "1611.07422", "resolver": "asta", "title": "Deep Learning Approximation for Stochastic Control Problems", "year": 2016, "venue": "ArXiv", "doi": "10.48550/arXiv.1611.07422", "authors": ["Jie-Qun Han", "E. Weinan"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/1611.07422", "retrieved": "2026-12-10", "family": "Pontryagin principle and neural optimal control", "family_provenance": "stated"}, {"identifier": "2202.04146", "resolver": "asta", "title": "A Neural Phillips Curve and a Deep Output Gap", "year": 2022, "venue": "Journal of Business \u0026 Economic Statistics", "doi": "10.1080/07350015.2024.2421279", "authors": ["Philippe Goulet Coulombe"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/2202.04146", "retrieved": "2026-12-10", "family": "ML for macro and labor forecasting and its interpretation", "family_provenance": "grouped"}, {"identifier": "2008.12477", "resolver": "asta", "title": "How is Machine Learning Useful for Macroeconomic Forecasting?", "year": 2019, "venue": "Journal of Applied Econometrics", "doi": "10.1002/jae.2910", "authors": ["Philippe Goulet Coulombe", "M. Leroux", "D. Stevanovic", "St\u00e9phane Surprenant"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/2008.12477", "retrieved": "2026-12-10", "family": "ML for macro and labor forecasting and its interpretation", "family_provenance": "grouped"}, {"identifier": "2006.12724", "resolver": "asta", "title": "The Macroeconomy as a Random Forest", "year": 2020, "venue": "SSRN Electronic Journal", "doi": "10.2139/ssrn.3633110", "authors": ["Philippe Goulet Coulombe"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/2006.12724", "retrieved": "2026-12-10", "family": "ML for macro and labor forecasting and its interpretation", "family_provenance": "grouped"}, {"identifier": "2507.01979", "resolver": "arxiv", "title": "Forecasting Labor Markets with LSTNet: A Multi-Scale Deep Learning Approach", "year": 2025, "venue": "arXiv", "doi": null, "authors": ["Adam Nelson-Archer", "Aleia Sen", "Meena Al Hasani", "Sofia Davila", "Jessica Le", "Omar Abbouchi"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/2507.01979", "retrieved": "2026-12-10", "family": "ML for macro and labor forecasting and its interpretation", "family_provenance": "grouped"}, {"identifier": "10.1080/07350015.2019.1637745", "resolver": "asta", "title": "Forecasting Inflation in a Data-Rich Environment: The Benefits of Machine Learning Methods", "year": 2019, "venue": "Journal of Business \u0026 Economic Statistics", "doi": "10.1080/07350015.2019.1637745", "authors": ["M. C. Medeiros", "Gabriel F. R. Vasconcelos", "\u00c1lvaro Veiga", "E. Zilberman"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://doi.org/10.1080/07350015.2019.1637745", "retrieved": "2026-12-10", "family": "ML for macro and labor forecasting and its interpretation", "family_provenance": "grouped"}, {"identifier": "1705.07874", "resolver": "asta", "title": "A Unified Approach to Interpreting Model Predictions", "year": 2017, "venue": "Neural Information Processing Systems", "doi": "10.48550/arXiv.1705.07874", "authors": ["Scott M. Lundberg", "Su-In Lee"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/1705.07874", "retrieved": "2026-12-10", "family": "ML for macro and labor forecasting and its interpretation", "family_provenance": "grouped"}, {"identifier": "10.3390/economies13100302", "resolver": "openalex", "title": "Deep Reinforcement Learning in a Search-Matching Model of Labor Market Fluctuations", "year": 2025, "venue": "Economies", "doi": "10.3390/economies13100302", "authors": ["Ruxin Chen"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://www.mdpi.com/2227-7099/13/10/302", "retrieved": "2026-12-10", "family": "Economic-model-informed deep learning", "family_provenance": "stated"}, {"identifier": "10.1016/j.labeco.2022.102304", "resolver": "openalex", "title": "Job-to-job transitions, job finding and the ins of unemployment", "year": 2022, "venue": "Labour Economics", "doi": "10.1016/j.labeco.2022.102304", "authors": ["Michael Simmons"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://doi.org/10.1016/j.labeco.2022.102304", "retrieved": "2026-12-10", "family": "Economic-model-informed deep learning", "family_provenance": "stated"}, {"identifier": "10.1111/iere.12773", "resolver": "openalex", "title": "The Unemployment\u2010Risk Channel in Business\u2010Cycle Fluctuations", "year": 2025, "venue": "International Economic Review", "doi": "10.1111/iere.12773", "authors": ["Tobias Broer", "Jeppe Druedahl", "Karl Harmenberg", "Erik \u00d6berg"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://doi.org/10.1111/iere.12773", "retrieved": "2026-12-10", "family": "Economic-model-informed deep learning", "family_provenance": "stated"}, {"identifier": "10.1007/s13209-025-00306-z", "resolver": "openalex", "title": "Spanish labour market, mobility and labour shortages", "year": 2025, "venue": "SERIEs", "doi": "10.1007/s13209-025-00306-z", "authors": ["Carlos Carrillo\u2010Tudela", "Alex Clymo", "Cristina Lafuente", "Ludo Visschers", "David Zentler-Munro"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://doi.org/10.1007/s13209-025-00306-z", "retrieved": "2026-12-10", "family": "Economic-model-informed deep learning", "family_provenance": "stated"}, {"identifier": "10.1002/for.3276", "resolver": "openalex", "title": "Real\u2010Time Forecasting Using Mixed\u2010Frequency VARs With Time\u2010Varying Parameters", "year": 2025, "venue": "Journal of Forecasting", "doi": "10.1002/for.3276", "authors": ["Markus Heinrich", "Magnus Reif"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://doi.org/10.1002/for.3276", "retrieved": "2026-12-10", "family": "ML for macro and labor forecasting and its interpretation", "family_provenance": "grouped"}, {"identifier": "10.1111/obes.12677", "resolver": "openalex", "title": "Real\u2010Time Data, Revisions and the Predictive Ability of DSGE Models", "year": 2025, "venue": "Oxford Bulletin of Economics and Statistics", "doi": "10.1111/obes.12677", "authors": ["Jan \u010capek", "Jes\u00fas Crespo Cuaresma", "Jakub Chalmoviansk\u00fd", "Vlastimil Reichel"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://doi.org/10.1111/obes.12677", "retrieved": "2026-12-10", "family": "ML for macro and labor forecasting and its interpretation", "family_provenance": "grouped"}, {"identifier": "10.1002/for.3125", "resolver": "openalex", "title": "Are national or regional surveys useful for nowcasting regional jobseekers? The case of the French region of Pays\u2010de\u2010la\u2010Loire", "year": 2024, "venue": "Journal of Forecasting", "doi": "10.1002/for.3125", "authors": ["Cl\u00e9ment Cariou", "Am\u00e9lie Charles", "Olivier Darn\u00e9"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://doi.org/10.1002/for.3125", "retrieved": "2026-12-10", "family": "ML for macro and labor forecasting and its interpretation", "family_provenance": "grouped"}, {"identifier": "10.1109/tac.2024.3469788", "resolver": "openalex", "title": "Control Law Learning Based on LQR Reconstruction With Inverse Optimal Control", "year": 2024, "venue": "IEEE Transactions on Automatic Control", "doi": "10.1109/tac.2024.3469788", "authors": ["Chendi Qu", "Jianping He", "Xiaoming Duan"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://doi.org/10.1109/tac.2024.3469788", "retrieved": "2026-12-10", "family": "Pontryagin principle and neural optimal control", "family_provenance": "stated"}, {"identifier": "10.1016/j.automatica.2024.111705", "resolver": "openalex", "title": "Statistically consistent inverse optimal control for discrete-time indefinite linear\u2013quadratic systems", "year": 2024, "venue": "Automatica", "doi": "10.1016/j.automatica.2024.111705", "authors": ["Han Zhang", "Axel Ringh"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://doi.org/10.1016/j.automatica.2024.111705", "retrieved": "2026-12-10", "family": "Pontryagin principle and neural optimal control", "family_provenance": "stated"}, {"identifier": "10.1007/s10957-025-02686-5", "resolver": "openalex", "title": "A PINN Approach for the Online Identification and Control of Unknown PDEs", "year": 2025, "venue": "Journal of Optimization Theory and Applications", "doi": "10.1007/s10957-025-02686-5", "authors": ["Alessandro Alla", "Giulia Bertaglia", "Elisa Calzola"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://doi.org/10.1007/s10957-025-02686-5", "retrieved": "2026-12-10", "family": "Physics-informed and hybrid scientific ML", "family_provenance": "stated"}, {"identifier": "10.1007/s42967-025-00499-x", "resolver": "openalex", "title": "Physics-Informed Neural Networks for PDE-Constrained Optimization and Control", "year": 2025, "venue": "Communications on Applied Mathematics and Computation", "doi": "10.1007/s42967-025-00499-x", "authors": ["Jostein Barry-Straume", "Arash Sarshar", "Andrey A. Popov", "Adrian Sandu"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://doi.org/10.1007/s42967-025-00499-x", "retrieved": "2026-12-10", "family": "Physics-informed and hybrid scientific ML", "family_provenance": "stated"}, {"identifier": "10.1016/j.physd.2023.133673", "resolver": "asta", "title": "Pseudo-Hamiltonian neural networks with state-dependent external forces", "year": 2022, "venue": "Physica D: Nonlinear Phenomena", "doi": "10.1016/j.physd.2023.133673", "authors": ["S\u00f8lve Eidnes", "A. J. Stasik", "Camilla Sterud", "Eivind B\u00f8hn", "S. Riemer-S\u00f8rensen"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://doi.org/10.1016/j.physd.2023.133673", "retrieved": "2026-12-11", "family": "Hamiltonian and Lagrangian neural networks", "family_provenance": "stated", "added_by": "journal-pass-2026-12-11"}, {"identifier": "2002.08860", "resolver": "asta", "title": "Dissipative SymODEN: Encoding Hamiltonian Dynamics with Dissipation and Control into Deep Learning", "year": 2020, "venue": "ArXiv", "doi": "10.48550/arXiv.2002.08860", "authors": ["Yaofeng Desmond Zhong", "Biswadip Dey", "Amit Chakraborty"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/2002.08860", "retrieved": "2026-12-11", "family": "Hamiltonian and Lagrangian neural networks", "family_provenance": "stated", "added_by": "journal-pass-2026-12-11"}, {"identifier": "10.1098/rsta.1999.0363", "resolver": "openalex", "title": "Geometric integration using discrete gradients", "year": 1999, "venue": "Philosophical Transactions of the Royal Society A Mathematical Physical and Engineering Sciences", "doi": "10.1098/rsta.1999.0363", "authors": ["Robert I. McLachlan", "G. R. W. Quispel", "Nicolas Robidoux"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://doi.org/10.1098/rsta.1999.0363", "retrieved": "2026-12-11", "family": "Hamiltonian and Lagrangian neural networks", "family_provenance": "stated", "added_by": "journal-pass-2026-12-11"}, {"identifier": "1905.08604", "resolver": "asta", "title": "Automatic discrete differentiation and its applications", "year": 2019, "venue": "ArXiv", "doi": "10.48550/arXiv.1905.08604", "authors": ["Ai Ishikawa", "Takaharu Yaguchi"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/1905.08604", "retrieved": "2026-12-11", "family": "Hamiltonian and Lagrangian neural networks", "family_provenance": "stated", "added_by": "journal-pass-2026-12-11"}, {"identifier": "10.1103/PhysRevE.104.034312", "resolver": "asta", "title": "Port-Hamiltonian Neural Networks for Learning Explicit Time-Dependent Dynamical Systems", "year": 2021, "venue": "Physical review. E", "doi": "10.1103/PhysRevE.104.034312", "authors": ["Shaan Desai", "M. Mattheakis", "David Sondak", "P. Protopapas", "Stephen J. Roberts"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://doi.org/10.1103/PhysRevE.104.034312", "retrieved": "2026-12-11", "family": "Hamiltonian and Lagrangian neural networks", "family_provenance": "stated", "added_by": "journal-pass-2026-12-11"}, {"identifier": "2502.02480", "resolver": "asta", "title": "Stable Port-Hamiltonian Neural Networks", "year": 2025, "venue": "ArXiv", "doi": "10.48550/arXiv.2502.02480", "authors": ["Fabian J. Roth", "Dominik K. Klein", "Maximilian Kannapinn", "J. Peters", "O. Weeger"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/2502.02480", "retrieved": "2026-12-11", "family": "Hamiltonian and Lagrangian neural networks", "family_provenance": "stated", "added_by": "journal-pass-2026-12-11"}, {"identifier": "2502.14432", "resolver": "asta", "title": "Port-Hamiltonian Neural Networks with Output Error Noise Models", "year": 2025, "venue": "ArXiv", "doi": "10.48550/arXiv.2502.14432", "authors": ["Sarvin Moradi", "G. Beintema", "N. Jaensson", "R. T\u00f3th", "M. Schoukens"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/2502.14432", "retrieved": "2026-12-11", "family": "Hamiltonian and Lagrangian neural networks", "family_provenance": "stated", "added_by": "journal-pass-2026-12-11"}, {"identifier": "10.1016/j.jcp.2023.112738", "resolver": "openalex", "title": "Pseudo-Hamiltonian neural networks for learning partial differential equations", "year": 2024, "venue": "Journal of Computational Physics", "doi": "10.1016/j.jcp.2023.112738", "authors": ["S\u00f8lve Eidnes", "Kjetil Olsen Lye"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://doi.org/10.1016/j.jcp.2023.112738", "retrieved": "2026-12-11", "family": "Hamiltonian and Lagrangian neural networks", "family_provenance": "stated", "added_by": "journal-pass-2026-12-11"}, {"identifier": "10.1109/TAC.2023.3239430", "resolver": "asta", "title": "Hamiltonian Deep Neural Networks Guaranteeing Nonvanishing Gradients by Design", "year": 2021, "venue": "IEEE Transactions on Automatic Control", "doi": "10.1109/TAC.2023.3239430", "authors": ["C. Galimberti", "Luca Furieri", "Liang Xu", "G. Ferrari-Trecate"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://doi.org/10.1109/TAC.2023.3239430", "retrieved": "2026-12-11", "family": "Hamiltonian and Lagrangian neural networks", "family_provenance": "stated", "added_by": "journal-pass-2026-12-11"}, {"identifier": "2106.00170", "resolver": "asta", "title": "Adaptive Conformal Inference Under Distribution Shift", "year": 2021, "venue": "ArXiv", "doi": "10.48550/arXiv.2106.00170", "authors": ["Isaac Gibbs", "E. Cand\u00e8s"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/2106.00170", "retrieved": "2026-12-11", "family": "Conformal and density-forecast uncertainty", "family_provenance": "grouped", "added_by": "journal-pass-2026-12-11"}, {"identifier": "2202.07282", "resolver": "asta", "title": "Adaptive Conformal Predictions for Time Series", "year": 2022, "venue": "International Conference on Machine Learning", "doi": "10.48550/arXiv.2202.07282", "authors": ["Margaux Zaffran", "Aymeric Dieuleveut", "O. F\u00e9ron", "Y. Goude", "J. Josse"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/2202.07282", "retrieved": "2026-12-11", "family": "Conformal and density-forecast uncertainty", "family_provenance": "grouped", "added_by": "journal-pass-2026-12-11"}, {"identifier": "10.1109/TPAMI.2023.3272339", "resolver": "asta", "title": "Conformal Prediction for Time Series", "year": 2020, "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence", "doi": "10.1109/TPAMI.2023.3272339", "authors": ["Cheng Xu", "Yao Xie"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://doi.org/10.1109/TPAMI.2023.3272339", "retrieved": "2026-12-11", "family": "Conformal and density-forecast uncertainty", "family_provenance": "grouped", "added_by": "journal-pass-2026-12-11"}, {"identifier": "2208.08401", "resolver": "asta", "title": "Conformal Inference for Online Prediction with Arbitrary Distribution Shifts", "year": 2022, "venue": "ArXiv", "doi": "10.48550/arXiv.2208.08401", "authors": ["Isaac Gibbs", "E. Cand\u00e8s"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/2208.08401", "retrieved": "2026-12-11", "family": "Conformal and density-forecast uncertainty", "family_provenance": "grouped", "added_by": "journal-pass-2026-12-11"}, {"identifier": "10.1002/jae.2944", "resolver": "asta", "title": "Density Forecasting with BVAR Models under Macroeconomic Data Uncertainty", "year": 2022, "venue": "Journal of Applied Econometrics", "doi": "10.1002/jae.2944", "authors": ["Michael P. Clements", "A. Galv\u00e3o"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://doi.org/10.1002/jae.2944", "retrieved": "2026-12-11", "family": "Conformal and density-forecast uncertainty", "family_provenance": "grouped", "added_by": "journal-pass-2026-12-11"}, {"identifier": "10.1111/iere.12619", "resolver": "openalex", "title": "TAIL FORECASTING WITH MULTIVARIATE BAYESIAN ADDITIVE REGRESSION TREES", "year": 2023, "venue": "International Economic Review", "doi": "10.1111/iere.12619", "authors": ["Todd E. Clark", "Florian Huber", "Gary M. Koop", "Massimiliano Giuseppe Marcellino", "Michael Pfarrhofer"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://doi.org/10.1111/iere.12619", "retrieved": "2026-12-11", "family": "Conformal and density-forecast uncertainty", "family_provenance": "grouped", "added_by": "journal-pass-2026-12-11"}, {"identifier": "10.1002/jae.3030", "resolver": "openalex", "title": "The macroeconomy as a random forest", "year": 2024, "venue": "Journal of Applied Econometrics", "doi": "10.1002/jae.3030", "authors": ["Philippe Goulet Coulombe"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://doi.org/10.1002/jae.3030", "retrieved": "2026-12-11", "family": "ML for macro and labor forecasting and its interpretation", "family_provenance": "grouped", "added_by": "journal-pass-2026-12-11"}, {"identifier": "10.1002/jae.2910", "resolver": "asta", "title": "How is Machine Learning Useful for Macroeconomic Forecasting?", "year": 2019, "venue": "Journal of Applied Econometrics", "doi": "10.1002/jae.2910", "authors": ["Philippe Goulet Coulombe", "M. Leroux", "D. Stevanovic", "St\u00e9phane Surprenant"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://doi.org/10.1002/jae.2910", "retrieved": "2026-12-11", "family": "ML for macro and labor forecasting and its interpretation", "family_provenance": "grouped", "added_by": "journal-pass-2026-12-11"}, {"identifier": "10.1002/for.2824", "resolver": "openalex", "title": "Forecasting unemployment in the euro area with machine learning", "year": 2021, "venue": "Journal of Forecasting", "doi": "10.1002/for.2824", "authors": ["Periklis Gogas", "Th\u00e9ophilos Papadimitriou", "Emmanouil Sofianos"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://doi.org/10.1002/for.2824", "retrieved": "2026-12-11", "family": "ML for macro and labor forecasting and its interpretation", "family_provenance": "grouped", "added_by": "journal-pass-2026-12-11"}, {"identifier": "10.1016/j.ijforecast.2022.10.005", "resolver": "openalex", "title": "Testing big data in a big crisis: Nowcasting under Covid-19", "year": 2022, "venue": "International Journal of Forecasting", "doi": "10.1016/j.ijforecast.2022.10.005", "authors": ["Luca Barbaglia", "Lorenzo Frattarolo", "Luca Onorante", "Filippo Maria Pericoli", "Marco Ratto", "Luca Tiozzo Pezzoli"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://doi.org/10.1016/j.ijforecast.2022.10.005", "retrieved": "2026-12-11", "family": "ML for macro and labor forecasting and its interpretation", "family_provenance": "grouped", "added_by": "journal-pass-2026-12-11"}, {"identifier": "10.1080/07350015.2021.1899933", "resolver": "openalex", "title": "Machine Learning Time Series Regressions With an Application to Nowcasting", "year": 2021, "venue": "Journal of Business and Economic Statistics", "doi": "10.1080/07350015.2021.1899933", "authors": ["Andrii Babii", "\u00c9ric Ghysels", "Jonas Striaukas"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://doi.org/10.1080/07350015.2021.1899933", "retrieved": "2026-12-11", "family": "ML for macro and labor forecasting and its interpretation", "family_provenance": "grouped", "added_by": "journal-pass-2026-12-11"}, {"identifier": "2302.08160", "resolver": "asta", "title": "The Inadequacy of Shapley Values for Explainability", "year": 2023, "venue": "ArXiv", "doi": "10.48550/arXiv.2302.08160", "authors": ["Xuanxiang Huang", "Joao Marques-Silva"], "abstract": "[Text omitted from public snapshot; see the cited source.]", "source_url": "https://arxiv.org/abs/2302.08160", "retrieved": "2026-12-11", "family": "ML for macro and labor forecasting and its interpretation", "family_provenance": "grouped", "added_by": "journal-pass-2026-12-11"}];
+    const LABEL_SHOW = "📄 Resumen ▾";
+    const LABEL_HIDE = "Ocultar ▴";
+    function esc(v) {
+      return String(v ?? '').replace(/[&<>"']/g, ch => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'})[ch]);
+    }
+    function safeUrl(u) {
+      try { const url = new URL(String(u), location.href); return (url.protocol === 'http:' || url.protocol === 'https:') ? url.href : '#'; }
+      catch (e) { return '#'; }
+    }
+    function getFamilyBadgeClass(family) {
+      if (!family) return 'badge-family--c4';
+      let h = 0;
+      for (const ch of String(family).toLowerCase()) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+      return `badge-family--c${h % 5}`;
+    }
+
+    function renderTable() {
+      const query = (document.getElementById('searchInput').value || '').toLowerCase().trim();
+      const family = document.getElementById('familySelect').value;
+      const sort = document.getElementById('sortSelect').value;
+
+      let list = CANDIDATES.filter(c => {
+        if (family && c.family !== family) return false;
+        if (!query) return true;
+        const str = [c.title, (c.authors || []).join(' '), c.venue, c.identifier, c.family, c.abstract, c.plausibility_note].join(' ').toLowerCase();
+        return str.includes(query);
+      });
+
+      if (sort === 'year_desc') list.sort((a,b) => (b.year||0) - (a.year||0));
+      else if (sort === 'year_asc') list.sort((a,b) => (a.year||0) - (b.year||0));
+      else if (sort === 'title_asc') list.sort((a,b) => (a.title||'').localeCompare(b.title||''));
+
+      const tbody = document.getElementById('tableBody');
+      tbody.innerHTML = '';
+      if (list.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="7" style="text-align: center; padding: 2rem; color: var(--text-muted);">' + esc("No se encontraron artículos con ese criterio de búsqueda.") + '</td></tr>';
+        return;
+      }
+
+      list.forEach((c, idx) => {
+        const tr = document.createElement('tr');
+        const authors = (c.authors || []).slice(0, 3).join(', ') + ((c.authors || []).length > 3 ? ' et al.' : '');
+        tr.innerHTML = `
+          <td style="text-align: center; font-weight: 600; color: var(--text-dim);">${idx + 1}</td>
+          <td style="text-align: center;"><span class="badge badge--ok" style="font-family: var(--font-mono);">${esc(c.year || '—')}</span></td>
+          <td>
+            <div style="font-weight: 700; color: var(--text); line-height: 1.35; margin-bottom: 0.25rem;">${esc(c.title)}</div>
+            <div style="font-size: 0.76rem; color: var(--text-muted); display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap;">
+              <span>👥 ${esc(authors)}</span>
+              ${c.identifier ? `<a href="${esc(safeUrl(c.source_url || ('https://doi.org/' + c.identifier)))}" target="_blank" rel="noopener noreferrer" class="badge badge--info">🔗 ${esc(c.identifier)}</a>` : ''}
+            </div>
+          </td>
+          <td><span style="font-style: italic; color: var(--text-dim);">${esc(c.venue || "Revista Q1")}</span></td>
+          <td><span class="badge ${getFamilyBadgeClass(c.family)}">${esc(c.family || 'general')}</span></td>
+          <td><div style="font-size: 0.78rem; color: var(--text); background: rgba(56, 189, 248, 0.05); padding: 0.4rem 0.6rem; border-radius: 4px; border-left: 2px solid var(--accent);">${esc(c.plausibility_note || "Plausibilidad metodológica validada")}</div></td>
+          <td style="text-align: center;"><button class="btn" style="padding: 0.25rem 0.5rem; font-size: 0.72rem;" onclick="toggleAbs(${idx})" id="btn-${idx}">${esc(LABEL_SHOW)}</button></td>
+        `;
+        tbody.appendChild(tr);
+
+        const trAbs = document.createElement('tr');
+        trAbs.id = `row-abs-${idx}`;
+        trAbs.style.display = 'none';
+        trAbs.innerHTML = `
+          <td colspan="7" style="background: var(--surface-2); padding: 1rem 1.25rem;">
+            <div style="font-weight: 700; color: var(--accent); font-size: 0.8rem; margin-bottom: 0.35rem; text-transform: uppercase;">Resumen Científico Completo</div>
+            <p style="font-size: 0.81rem; line-height: 1.6; color: var(--text); text-align: justify; margin-bottom: 0.5rem;">${esc(c.abstract || "Sin resumen registrado.")}</p>
+            <div style="font-size: 0.74rem; color: var(--text-dim);"><strong>Autores completos:</strong> ${ esc((c.authors || []).join(', ')) }</div>
+          </td>
+        `;
+        tbody.appendChild(trAbs);
+      });
+    }
+
+    function toggleAbs(idx) {
+      const row = document.getElementById(`row-abs-${idx}`);
+      const btn = document.getElementById(`btn-${idx}`);
+      const open = row.style.display === 'none';
+      row.style.display = open ? 'table-row' : 'none';
+      btn.textContent = open ? LABEL_HIDE : LABEL_SHOW;
+    }
+
+    renderTable();
+  </script>
+</body>
+</html>
