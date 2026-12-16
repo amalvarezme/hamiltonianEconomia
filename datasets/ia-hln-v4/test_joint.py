@@ -58,3 +58,20 @@ class Joint(unittest.TestCase):
         zero = t.zeros(1)
         t.testing.assert_close(score(zero,1.),score(zero,2.))
         self.assertFalse(t.allclose(score(k,1.),score(k,2.)))
+
+    def test_tight_release_separates_equal_fit_worst_losses(self):
+        shown = np.full((1,3,3),100.)
+        shown[0][j.RING==1] = np.nan
+        a,b,ok = bottleneck.interval(shown,np.full((1,3),295.),np.full((1,3),305.),
+                                      np.array([[885.,915.]]))
+        self.assertTrue(ok[0])
+        np.testing.assert_allclose([a[0],b[0]],[-500/885,500/915])
+        args = (t.tensor([[1.,0.]]),t.zeros(1,2),t.tensor([[0.,1.]]),
+                t.zeros(1,2),t.zeros(1))
+        worst = []
+        for gain in (1.,2.):
+            params = (*args,t.tensor([gain]))
+            self.assertEqual(float(j.cayley.response(t.zeros(1),*params)),0.)
+            ends = j.cayley.envelope(t.tensor(a),t.tensor(b),*params)
+            worst.append(max(float(x.square()) for x in ends))
+        self.assertGreater(worst[1],worst[0])

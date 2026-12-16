@@ -1,0 +1,13 @@
+split,encoder,seed,n,quota,old_issued,old_flip,old_erased,new_issued,new_flip,new_erased
+test,gru,801,6720,623,3480,0,0,623,0,10
+test,gru,802,6720,628,3618,0,0,628,0,10
+test,gru,803,6720,630,3731,0,0,630,0,10
+test,attention,801,6720,626,3595,15,0,626,0,10
+test,attention,802,6720,616,3620,27,0,616,0,10
+test,attention,803,6720,631,3677,103,0,631,0,10
+later,gru,801,1652,286,885,3,0,286,0,0
+later,gru,802,1652,294,917,0,0,294,0,0
+later,gru,803,1652,288,850,0,0,288,0,0
+later,attention,801,1652,294,896,29,0,294,0,0
+later,attention,802,1652,291,884,8,0,291,0,0
+later,attention,803,1652,294,914,94,0,294,0,0
