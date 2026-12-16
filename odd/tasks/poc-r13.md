@@ -11,7 +11,7 @@ S4. The proof of concept is complete only when Results/discussion.json is comple
 ## Tasks
 - T1 S2/S3 delegated explorer (mapping trigger: r13 equations, research code and target conventions exceed the inline budget): map objects to modules. Status: done.
 - T2 S3 inline: draft the object-to-module map and ask the operator to approve it. Status: done; target commit d75aa32 on feat/r13-poc.
-- T3 S2/S4 route decided after T2 (build stretch is delegated by Smith to implementation-build): port modules, invariant tests, fidelity clean, suite green. Route: delegated to implementation-build (Smith delegates the build stretch). Status: running.
+- T3 S2/S4 route decided after T2 (build stretch is delegated by Smith to implementation-build): port modules, invariant tests, fidelity clean, suite green. Route: delegated to implementation-build (Smith delegates the build stretch). Status: built at target 690296d; independent verification running (Risk: items 5 and 6).
 - T4 S4 toy-set and local pilot of E5–E9, discussion scaffold, then operator G-EXP-POC. Status: pending.
 
 ## Log
@@ -21,3 +21,5 @@ L3. Operator: “Rehacer el actual (Recomendado)”.
 L4. Explorer map: 12 r13 modules; gaps with no prior code: E5 rational LP oracle, E6 direct midpoint solve, block bootstrap with Holm, SARIMA-error baseline; iahln and pilot_ia live in datasets/ia-hln-pilot.
 L5. Operator: “Aprobar mapa” (12 modules with invariants, retire r08 modules, benchmark per E5–E9, statsmodels as new dependency).
 L6. Target branch feat/r13-poc; __implementation__ rebound to r13 and v04 with premises (one-quarter linked U share and Colombian monthly U in pp; target-date block; MAE pp; lower); map recorded as unticked AGREED.md items; commit d75aa32. Build delegated.
+L7. Build returned: 12 modules with provenance and mutation-checked invariant tests; r08 modules retired; benchmark E5–E9 steps e5..e9 local with one notebook each; target commits d29df10..690296d. Parent spot check: suite 51 passed; verify structure, fidelity, audit ok; validation incomplete (notebooks unexecuted), agreements open (fixtures item), report drift (inertConclusions, undeclaredRecords from old Results/e1).
+L8. Builder deviations to relay: SARIMA comparator is a numpy conditional-grid regression with statsmodels as cross-check only; bootstrap reps default 10000 (v04) vs 5000 in r13 eq 8; datasets/ph-forecast-toy-poc is not a linked-release fixture, seeded synthetic fixtures used instead; target .git/info/exclude now ignores Unemployment-Forecast/diagrams/; statsmodels 0.15.0 pulled scipy and pandas into the target venv.
