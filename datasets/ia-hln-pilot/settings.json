@@ -1,0 +1,12 @@
+{
+  "seeds": [801, 802, 803],
+  "epochs": 24,
+  "lr": 0.005,
+  "robust_weight": 0.25,
+  "encoders": ["gru", "attention"],
+  "common": ["ph", "free", "damped", "unclosed"],
+  "national": ["masks"],
+  "linked": ["no_port", "erm"],
+  "margin_pp": 0.020,
+  "tolerance_pp": 0.002
+}

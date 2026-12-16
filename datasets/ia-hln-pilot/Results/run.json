@@ -1,0 +1,52 @@
+{
+  "settings": {
+    "seeds": [
+      801,
+      802,
+      803
+    ],
+    "epochs": 24,
+    "lr": 0.005,
+    "robust_weight": 0.25,
+    "encoders": [
+      "gru",
+      "attention"
+    ],
+    "common": [
+      "ph",
+      "free",
+      "damped",
+      "unclosed"
+    ],
+    "national": [
+      "masks"
+    ],
+    "linked": [
+      "no_port",
+      "erm"
+    ],
+    "margin_pp": 0.02,
+    "tolerance_pp": 0.002
+  },
+  "python": "3.14.10",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.5.5",
+  "sizes": {
+    "national": [
+      1075,
+      118,
+      152
+    ],
+    "linked": [
+      393,
+      65,
+      240
+    ]
+  },
+  "comparison": {
+    "resamples": 5000,
+    "block_quarters": 4,
+    "bootstrap_seed": 1731,
+    "relative_margin": 0.05
+  }
+}
