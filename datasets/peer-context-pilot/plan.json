@@ -1,0 +1,11 @@
+{
+  "primary_arm": "C3",
+  "primary_horizon": 1,
+  "economic_candidates": ["cpi_yoy","fx_yoy","industry_yoy","advanced_pct","vacancy_pct"],
+  "minimum_economies": 10,
+  "minimum_token_coverage": 0.50,
+  "lag_quarters": 1,
+  "factorial": ["base","Q","I","E","QI","QE","IE","QIE"],
+  "economic_controls": "QI with masks alone, then QI with all masks and one economic value at a time",
+  "scope": "retrospective; equal weight per country; no re-selection from test scores"
+}
