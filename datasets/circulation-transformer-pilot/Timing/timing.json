@@ -1,0 +1,119 @@
+{
+  "device": "cpu",
+  "threads": 1,
+  "measurements": [
+    {
+      "freq": "Q",
+      "kind": "markov",
+      "alpha": 0.0,
+      "seconds": 0.010821627998666372
+    },
+    {
+      "freq": "Q",
+      "kind": "markov",
+      "alpha": 0.5,
+      "seconds": 0.01031210600194754
+    },
+    {
+      "freq": "Q",
+      "kind": "markov",
+      "alpha": 1.0,
+      "seconds": 0.009584671999618877
+    },
+    {
+      "freq": "Q",
+      "kind": "ctmc",
+      "alpha": 0.0,
+      "seconds": 0.013602485996671021
+    },
+    {
+      "freq": "Q",
+      "kind": "ctmc",
+      "alpha": 0.5,
+      "seconds": 0.012646119001146872
+    },
+    {
+      "freq": "Q",
+      "kind": "ctmc",
+      "alpha": 1.0,
+      "seconds": 0.012327731004916131
+    },
+    {
+      "freq": "Q",
+      "kind": "ph",
+      "alpha": 0.0,
+      "seconds": 0.012509056003182195
+    },
+    {
+      "freq": "Q",
+      "kind": "ph",
+      "alpha": 0.5,
+      "seconds": 0.012209692002215888
+    },
+    {
+      "freq": "Q",
+      "kind": "ph",
+      "alpha": 1.0,
+      "seconds": 0.01239720900048269
+    },
+    {
+      "freq": "M",
+      "kind": "markov",
+      "alpha": 0.0,
+      "seconds": 0.02030095500231255
+    },
+    {
+      "freq": "M",
+      "kind": "markov",
+      "alpha": 0.5,
+      "seconds": 0.020440633001271635
+    },
+    {
+      "freq": "M",
+      "kind": "markov",
+      "alpha": 1.0,
+      "seconds": 0.020054890999745112
+    },
+    {
+      "freq": "M",
+      "kind": "ctmc",
+      "alpha": 0.0,
+      "seconds": 0.02286928099783836
+    },
+    {
+      "freq": "M",
+      "kind": "ctmc",
+      "alpha": 0.5,
+      "seconds": 0.022399804001906887
+    },
+    {
+      "freq": "M",
+      "kind": "ctmc",
+      "alpha": 1.0,
+      "seconds": 0.02488562700455077
+    },
+    {
+      "freq": "M",
+      "kind": "ph",
+      "alpha": 0.0,
+      "seconds": 0.02439053199486807
+    },
+    {
+      "freq": "M",
+      "kind": "ph",
+      "alpha": 0.5,
+      "seconds": 0.021897013997659087
+    },
+    {
+      "freq": "M",
+      "kind": "ph",
+      "alpha": 1.0,
+      "seconds": 0.02244574799988186
+    }
+  ],
+  "serial_seconds": 61.21903680177638,
+  "serial_range_seconds": [
+    48.97522944142111,
+    73.46284416213166
+  ]
+}

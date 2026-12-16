@@ -1,0 +1,23 @@
+{
+  "frequency": "Q",
+  "device": "cpu",
+  "threads": 1,
+  "torch": "2.15.0+cpu",
+  "python": "3.14.10",
+  "numpy": "2.5.5",
+  "seconds_controls": 0.008887543001037557,
+  "seconds_fits": 17.683425154042197,
+  "split_sizes": {
+    "train": 896,
+    "val": 184,
+    "test": 280
+  },
+  "hashes": {
+    "config.json": "961cf4069a6cd4760b2b78a7c289cd9eb9e50cb873a90a45d0d2e8d5e9239626",
+    "runner.py": "26cf838d279946ed213b85cf5212c257d42332565c6d518d19b3709b0660cdd5",
+    "transformer.py": "2ca30516e3c4d176ec906bc75c136c67a9b6ef1279c8a0bfdf150bdfec80e8ad",
+    "dynamics.py": "122a334f8a50a56d7bd48fd9d86fcb88ba7953bd44ea0f3b1bef07f7637f1ad6",
+    "windows.py": "30c2fb8c87c90c329072a5b92fdb0922e7f9d098e18b8279fe8b5cb67476052b",
+    "../international-labour-flows/matrices.csv": "4ec25ccb9db2024eaa7d3242d1b44d980fd2699ed186f3e5d06cba99a6b46040"
+  }
+}
