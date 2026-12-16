@@ -1,0 +1,25 @@
+{
+  "country_series": 39,
+  "countries_eligible": 38,
+  "counts": {
+    "cells.csv.gz": 37899,
+    "audit_grid.csv.gz": 4211,
+    "matrices.csv": 2760,
+    "coverage.csv": 39,
+    "colombia_historical.csv": 9
+  },
+  "eligible_by_provider": {
+    "ABS_GM1": 422,
+    "BCCR_ECE": 1,
+    "BLS_CPS": 439,
+    "Eurostat": 1842,
+    "URY_INE_ECH": 56
+  },
+  "sha256": {
+    "cells.csv.gz": "a49644d965676367db2d6cbc6491b05ef5ffbdc88455599a32acde58da4a4356",
+    "audit_grid.csv.gz": "8986551a18c5a5012261c5853865964dd99a1c8e2fca4cd2ff88ea49da99620d",
+    "matrices.csv": "4ec25ccb9db2024eaa7d3242d1b44d980fd2699ed186f3e5d06cba99a6b46040",
+    "coverage.csv": "acd6ac985f3c87f1e4d967e94b4151c12f407aa79d312a40424fab841e117cb6",
+    "colombia_historical.csv": "784f46e494deb6c5a729f5b7317ebf808e98aa48d5b515c477feb955ebbeb663"
+  }
+}

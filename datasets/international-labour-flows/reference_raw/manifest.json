@@ -1,0 +1,20 @@
+[
+  {
+    "file": "colombia.csv",
+    "provider": "Banco de la República, Borradores de Economía 1120, Francisco Lasso-Valderrama (2020)",
+    "url": "https://repositorio.banrep.gov.co/bitstream/handle/20.500.12134/9879/be_1120.pdf#page=16",
+    "locator": "Table 2, left panel. 16 exclusive A/N/D/I cells, nine population breakdowns. AA and NN totals only.",
+    "pdf_sha256": "0bdf914a174f93618f39a45d5320758a83d28a4fc7075bbec8fd17f18299a954",
+    "retrieved": "2026-12-16",
+    "extract_sha256": "cd43bc92f7740143d8b9ad3e0b15da88cc33e4c33df084f39c0ad94fa82cd8f9"
+  },
+  {
+    "file": "costa_rica.csv",
+    "provider": "Banco Central de Costa Rica, Programa Macroeconómico 2016–2017, based on INEC ECE",
+    "url": "https://infofiscal.conare.ac.cr/index.php/repositorio/category/4-bibliografia.html?download=151%3Abccr-2016-programa-macroeconomico-2016-2017#page=20",
+    "locator": "Box 2, Table 2.1, 2015Q2 to Q3, printed percentages",
+    "pdf_sha256": "7733b195e9d4b34fbee90588deb6037b6fddcefe1e7f78294afde5703d6a91e6",
+    "retrieved": "2026-12-16",
+    "extract_sha256": "1e74c0c31f679608171e38f5c2bfb818e2d247c81ba9050ed999da16888e65c8"
+  }
+]
