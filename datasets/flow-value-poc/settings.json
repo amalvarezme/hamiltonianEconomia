@@ -1,0 +1,6 @@
+{
+  "absolute_margin_pp": 0.02, "radius_pp": 0.015, "storage_strength": 1.0,
+  "features": ["cpi_yoy", "fx_yoy", "industry_yoy", "advanced_pct", "vacancy_pct"],
+  "variants": ["free", "soft", "exact", "isotropic", "energy", "permuted", "masks", "vacancy", "vacancy_mask"],
+  "lr": 0.005, "decay": 0.01, "hidden": 8
+}
