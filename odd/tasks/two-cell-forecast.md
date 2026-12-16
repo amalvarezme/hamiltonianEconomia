@@ -1,0 +1,20 @@
+# Two-cell forecast design · a falsifiable IA-HLN extension
+Branch feat/two-cell-forecast from 3c030d2. Local ask-on-risk, ~740 authored lines. No remote or managed publication.
+Runner: implementations/peer-coherence-pilot/.venv/bin/python -B -m unittest discover -s datasets/two-cell-forecast
+
+## Specs
+S1. “continua y depura hasta mostrar novedad” and “pero solo te vas a limitar modelos ya existentes? la idea es construir un neuvo modelo tambien”. Test an original bounded measurement model against close literature and explicit counterexamples, not a guarantee of precedence.
+S2. “explora alternativas y verifica al menos en pruebas conceptuales con los paises mas relevantes, incluyebdo colombia la novedad, buscando mantener buena prediccion, explicabilidad y inclueñyebdo las variables que has depurado.” “explora como el hamiltoniano puede ser util al menos en interpretabilidad y regularizacion.” “Entregar código, configuración y semillas del piloto.” Keep separate targets and compare equal information budgets; disclose limits and failures.
+
+## Tasks
+- T1 S1 inline complete 22a73df: prove and verify exact two-query minimax mechanism including posterior endpoints.
+- T2 S1/S2 inline complete ce38483: integrate in a forecast head, compare policies and references on linked panels and Colombian historical scenarios.
+- T3 S1/S2 complete b351d7b (delegated context backstop), 0942a58 (inline synthesis):: evidence and novelty audit with replay, negative controls, implications.
+
+## Log
+L1. continua y depura hasta mostrar novedad
+L2. Initial assumption: fixed margins, contemporaneous raw-cell queries at the origin, no real cost or legal disclosure claim. Context available before acquisition. One read-only external mapping handoff due to breadth; sequential work depends on T1 then T2. RDD disabled. Scope for rollback: datasets/two-cell-forecast and this log only. Existing national variables remain in the IA-HLN control; no materialized flows from separate Colombian stock data.
+L3. RED missing design, GREEN three tests including exhaustive 100 × 36 minimax and all posterior ranges over six-unit tables. T1 226 lines, Risk: none. RDD off. No shared command edits. T2 will hold the full score fixed per selector comparison.
+L4. T2 RED missing forecast.py, renamed new design module to avoid conflict with earlier design.py. GREEN 5 tests, 36 fits on 20 economies × 12 targets, all selector scenarios. Byte-identical independent replay, collision refusal exit 2. Risk: none; RDD off. OLS .33409, GRU certified .33627, free .32982. Reduced ambiguity is not a forecast win. Gate for T3: inspect all 2026 quarterly outcomes available for the same 20, no refitting on 2023+, preserve architecture, objectives and same-budget baselines; compare diameter and skill separately. These later data have appeared in exploratory analyses of other methods. Delegate this distinct replication at long-session backstop; novelty audit remains with parent.
+L5. T3 RED missing later/witness; GREEN 9 tests and 6 IA-HLN predecessor tests. All 36 refits + accounting reproduce 8,880 past outputs within 1e-10; 2,183 later records, byte-identical independent run. Rechecked containment and midpoints across both archives. Independent box-face audit agrees for 8,640 queries; Austria equal-margin witness archived. Native working-tree assessment included unrelated changes; dedicated committed slice ce38483..0942a58 medium under_budget, RDD off. Risk: none. Authored changes 1,137 excluding generated data, local only. No pre-existing CLIs modified.
+L6. Criterion met for a narrow methods contribution: exact pre-query diameter, differentiable radius and a repeated score-fidelity versus future-loss tradeoff. GRU/attention reduce mean diameter by 17.2/47.9% (2023–25), 14.3/42.9% (2026) against hindsight fixed. Fixed to_U has lower target MAE. Neither pH priority nor universal predictive superiority claimed. See README, THEORY, LATER and PRIORITY. Next: real release constraints and prospective external replication, not a managed revision.
