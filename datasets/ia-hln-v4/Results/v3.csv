@@ -1,0 +1,13 @@
+split,encoder,seed,n,issued,frozen_wrong,flip,inside_flip
+test,gru,801,6720,3480,0,158,158
+test,gru,802,6720,3618,0,265,265
+test,gru,803,6720,3731,3,184,184
+test,attention,801,6720,3595,0,299,299
+test,attention,802,6720,3620,0,285,282
+test,attention,803,6720,3677,1,929,926
+later,gru,801,1652,885,0,36,36
+later,gru,802,1652,917,0,24,24
+later,gru,803,1652,850,0,29,29
+later,attention,801,1652,896,0,97,97
+later,attention,802,1652,884,0,99,99
+later,attention,803,1652,914,0,265,265
