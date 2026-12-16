@@ -1,0 +1,16 @@
+[
+  {
+    "file": "current.csv",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/mar-2026/GM1.xlsx",
+    "retrieved": "2026-12-16",
+    "workbook_sha256": "26a0c2f0d9c16d1ff6884538e3eaa060a5f700c54f78afa1733e7d7c25bbf249",
+    "extract_sha256": "511b6d88389b371e347a3d69cbc6ceff61451df283b30a788c2d5aae498179c3"
+  },
+  {
+    "file": "historical.csv",
+    "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/mar-2026/GM1_Historical.xlsx",
+    "retrieved": "2026-12-16",
+    "workbook_sha256": "2deb215e7d7a9265836d8c8a12ddb11eedc48f808e62a00247fcb4cda44d3d39",
+    "extract_sha256": "01067b380365f08c1ebaa77863a939ad0e6debb08fd5b013ddb8ebf7776e6fe8"
+  }
+]
