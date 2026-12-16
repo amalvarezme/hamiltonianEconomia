@@ -1,0 +1,7 @@
+{
+  "seeds": [801, 802, 803, 804, 805],
+  "epochs": 40, "penalty": 1.0,
+  "kinds": ["GRU", "Transformer"], "horizons": [1, 4],
+  "incoherence_pp": 0.002, "relative_margin": 0.05,
+  "resamples": 5000, "block_quarters": 4, "bootstrap_seed": 1731
+}

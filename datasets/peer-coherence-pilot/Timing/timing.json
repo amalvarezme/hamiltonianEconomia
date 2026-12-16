@@ -1,0 +1,36 @@
+{
+  "device": "cpu",
+  "threads": 1,
+  "measurements": [
+    {
+      "arm": "GRU_C0",
+      "seconds_per_epoch": 0.004524339999989024
+    },
+    {
+      "arm": "GRU_C2",
+      "seconds_per_epoch": 0.004289415999664925
+    },
+    {
+      "arm": "GRU_C3",
+      "seconds_per_epoch": 0.004317618000641232
+    },
+    {
+      "arm": "Transformer_C0",
+      "seconds_per_epoch": 0.010611576999508543
+    },
+    {
+      "arm": "Transformer_C2",
+      "seconds_per_epoch": 0.009809495000808965
+    },
+    {
+      "arm": "Transformer_C3",
+      "seconds_per_epoch": 0.009335949998785509
+    }
+  ],
+  "total_updates": 2400,
+  "estimated_seconds": 17.15535839975928,
+  "range_seconds": [
+    13.724286719807424,
+    20.586430079711135
+  ]
+}
