@@ -1,0 +1,9 @@
+{
+  "families": ["gru", "attention"],
+  "arms": ["certified", "plain", "free", "damped", "no_flow", "ridge"],
+  "seeds": [801, 802, 803],
+  "epochs": 24,
+  "lr": 0.005,
+  "fit_diameter_weight": 0.25,
+  "margin_pp": 0.020
+}

@@ -5,7 +5,7 @@ import unittest
 import numpy as np
 import torch
 
-from design import PAIRS, bounds, capacity, widths
+from cell_design import PAIRS, bounds, capacity, widths
 
 
 class ExactDesign(unittest.TestCase):
