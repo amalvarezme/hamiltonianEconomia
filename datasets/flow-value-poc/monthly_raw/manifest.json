@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://rplumber.ilo.org/data/indicator/?id=EAP_DWAP_SEX_AGE_RT_M&ref_area=COL&sex=SEX_T&format=.csv&type=code&classif1=AGE_YTHADULT_YGE15",
+    "file": "EAP_DWAP_SEX_AGE_RT_M.csv.gz",
+    "retrieved_utc": "2026-12-16T14:43:35.954001+00:00",
+    "sha256": "e2cbd2451ec1f45dc88910c069dd2bf2989e36fc92b163437eb64ec9b65d799e"
+  },
+  {
+    "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_DWAP_SEX_AGE_RT_M&ref_area=COL&sex=SEX_T&format=.csv&type=code&classif1=AGE_YTHADULT_YGE15",
+    "file": "EMP_DWAP_SEX_AGE_RT_M.csv.gz",
+    "retrieved_utc": "2026-12-16T14:43:36.605909+00:00",
+    "sha256": "99ab6e9f8b971c921aa0bb3dead75648188b5c584b7f9b357f7353263aa3a9a0"
+  },
+  {
+    "url": "https://rplumber.ilo.org/data/indicator/?id=UNE_DEAP_SEX_AGE_RT_M&ref_area=COL&sex=SEX_T&format=.csv&type=code&classif1=AGE_YTHADULT_YGE15",
+    "file": "UNE_DEAP_SEX_AGE_RT_M.csv.gz",
+    "retrieved_utc": "2026-12-16T14:43:37.316065+00:00",
+    "sha256": "bcd747ac340474d53152f2e76197e98910c867dfc79756b7c31973ac6348f6f2"
+  }
+]
