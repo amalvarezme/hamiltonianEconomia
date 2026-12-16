@@ -1,0 +1,12 @@
+{
+  "seeds": [801,802,803],
+  "epochs": 24,
+  "learning_rate": 0.005,
+  "row_slack_thousands": 2.0,
+  "total_slack_fraction": 0.02,
+  "damping": 1.0,
+  "worst_weight": 0.25,
+  "encoders": ["gru","attention"],
+  "arms": ["v3","static","damped","free","plain","no_flow"],
+  "mae_margin_pp": 0.02
+}
