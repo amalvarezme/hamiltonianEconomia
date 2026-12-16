@@ -1,0 +1,13 @@
+split,encoder,seed,eligible,issued,v3_wrong,largest_wrong,narrowest_wrong
+test,gru,801,6680,3480,0,121,74
+test,gru,802,6680,3618,0,251,84
+test,gru,803,6680,3731,3,329,89
+test,attention,801,6680,3595,0,93,67
+test,attention,802,6680,3620,0,154,58
+test,attention,803,6680,3677,1,170,77
+later,gru,801,1652,885,0,40,25
+later,gru,802,1652,917,0,57,11
+later,gru,803,1652,850,0,91,20
+later,attention,801,1652,896,0,70,19
+later,attention,802,1652,884,0,59,10
+later,attention,803,1652,914,0,68,15
