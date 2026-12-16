@@ -1,0 +1,355 @@
+{
+  "path": "latin_raw/ury_ine_ech.csv",
+  "retrieved": "2026-12-16",
+  "snapshot_sha256": "a75c8dc7091d1dc93bb2f01ccd7cc5861d3b9ac46b8722065d848e23e2788e7e",
+  "sources": [
+    {
+      "period": "2022-01",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/Bolet%C3%ADn%20T%C3%A9cnico%20-%20enero%202022.html",
+      "response_sha256": "7b02ee6ad9ad4b7c6fb1ba0e7b5bfaf2fe35833092e590d640b1404bf8206808"
+    },
+    {
+      "period": "2022-02",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/Bolet%C3%ADn%20T%C3%A9cnico%20-%20feb%202022.html",
+      "response_sha256": "2ae8921c65895a3656a28aabb42af027d9d3953b0276b55a608bd6a07fb9869a"
+    },
+    {
+      "period": "2022-03",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/Bolet%C3%ADn%20T%C3%A9cnico%20-%20mar%202022.html",
+      "response_sha256": "9742a3ca7b5c608c889b44cb227b729c7b9bebbd88ed9ff831e718fdd0969e28"
+    },
+    {
+      "period": "2022-05",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/Bolet%C3%ADn%20T%C3%A9cnico%20-%20may%202022.html",
+      "response_sha256": "a2b01cc19160188b8f86ce0289ea38187ed9e4d31422908357484987a6421040"
+    },
+    {
+      "period": "2022-06",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/Bolet%C3%ADn%20T%C3%A9cnico%20-%20jun%202022.html",
+      "response_sha256": "2df0a6466d7df631d6325e417ec5f498c0e007ffbaf2eafd8691c6430f303da4"
+    },
+    {
+      "period": "2022-07",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/Bolet%C3%ADn%20T%C3%A9cnico%20-%20jul%202022.html",
+      "response_sha256": "38844a07793c3e611c97aad7646700c07a12d2b5fddf2a03ccaa9f45b20d7628"
+    },
+    {
+      "period": "2022-09",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/Bolet%C3%ADn%20T%C3%A9cnico%20-%20set%202022.html",
+      "response_sha256": "a99b046096724b05b2334ca4d5f1846101de63ba816a91626b22929f0a3f768f"
+    },
+    {
+      "period": "2022-10",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/Bolet%C3%ADn%20T%C3%A9cnico%20-%20oct%202022.html",
+      "response_sha256": "1d390e0a4fd37be490ca27147bbb3fbfc00e52d9aaf804072a6be611ef426aaa"
+    },
+    {
+      "period": "2022-11",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/Bolet%C3%ADn%20T%C3%A9cnico%20nov%202022.html",
+      "response_sha256": "0fd6d300df812d67ff87a9401714f54902ef6c8ec314b7dcaa371dfbca7c840d"
+    },
+    {
+      "period": "2022-12",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/Bolet%C3%ADn%20T%C3%A9cnico%20-%20dic%202022.html",
+      "response_sha256": "b8d0bff8a9b6f09c40f0eb0cfd8deea3692f834a2eee819ef32a9dcf275c84f4"
+    },
+    {
+      "period": "2023-01",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2023/Bolet%C3%ADn%20T%C3%A9cnico%20-%20enero%202023.html",
+      "response_sha256": "45ab982fed46fb77c130da1b3448a9b87b0b700af79fae318a6861e085cf9201"
+    },
+    {
+      "period": "2023-02",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2023/Bolet%C3%ADn%20T%C3%A9cnico%20MT%20-%20febrero%202023.html",
+      "response_sha256": "c26433604c75e0a536e295f83afbdaf55165c59d7ad3eafa5b8c1630ce953ae5"
+    },
+    {
+      "period": "2023-03",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2023/Bolet%C3%ADn%20T%C3%A9cnico%20MT%20-%20marzo%202023.html",
+      "response_sha256": "72d935a3e510b56a382b5df541960c1650dda70a342a64d368cc701997550289"
+    },
+    {
+      "period": "2023-04",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2023/Bolet%C3%ADn%20T%C3%A9cnico%20MT%20-%20abril%202023.html",
+      "response_sha256": "07aea6a1baaf40f4b566b0102d8ca1a4dcaf7a22266fa52b6c7549face8e9d6a"
+    },
+    {
+      "period": "2023-05",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2023/Bolet%C3%ADn%20T%C3%A9cnico%20MT%20-%20mayo%202023.html",
+      "response_sha256": "9a12d2549b93d78217d69afc2b9e539bee2c2dc8a14586cf299196278c2f09ce"
+    },
+    {
+      "period": "2023-06",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2023/Bolet%C3%ADn%20T%C3%A9cnico%20MT%20-%20junio%202023.html",
+      "response_sha256": "1fd4ce4b79b6006efeb55c78df0d94ddbf29cb2056572fedfe95339a054d076e"
+    },
+    {
+      "period": "2023-07",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2023/Bolet%C3%ADn%20T%C3%A9cnico%20MT%20-%20julio%202023.HTML",
+      "response_sha256": "dec5e500b140b8f75ef6328b938573ee18d880cce693bd7570dcd5b161342ad1"
+    },
+    {
+      "period": "2023-08",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2023/Bolet%C3%ADn%20T%C3%A9cnico%20MT%20-%20agosto%202023.html",
+      "response_sha256": "8588bbbfa0cd9273a6c879d1dab84c763e6bcdfcdc1b4821e31fdd611cce7c62"
+    },
+    {
+      "period": "2023-09",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2023/Bolet%C3%ADn%20T%C3%A9cnico%20MT%20-%20Setiembre%202023.html",
+      "response_sha256": "a8101f8ce330241164d69a8c1ba7f5971f82ef6db43d0fc0478b3c9527ab109f"
+    },
+    {
+      "period": "2023-10",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2023/Bolet%C3%ADn%20T%C3%A9cnico%20-%20octubre%202023.html",
+      "response_sha256": "0cb026a4292cd3a77a0a98e3e723634749f31bc6f352ec37fc5f61be63f9e2ee"
+    },
+    {
+      "period": "2023-11",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2023/Bolet%C3%ADn%20T%C3%A9cnico%20MT%20-%20Noviembre%202023.html",
+      "response_sha256": "33f660e47b6b0c4db4fdf5b7cad96814c022b3a0ab4555e9489da18e27463c3e"
+    },
+    {
+      "period": "2023-12",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2023/Bolet%C3%ADn%20T%C3%A9cnico%20MT%20-%20Diciembre%202023.html",
+      "response_sha256": "30079c2c91ae5c5888661d7c501394a83d5fcbb408c2f79677bd5a3b835b28b2"
+    },
+    {
+      "period": "2024-01",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2024/Bolet%C3%ADn%20T%C3%A9cnico%20MT%20-%20Enero%202024.html",
+      "response_sha256": "db1f6da00ebbfc2ea6409c6729e5fd02b50c12b81217025f7faafed187124641"
+    },
+    {
+      "period": "2024-02",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2024/Bolet%C3%ADn%20T%C3%A9cnico%20MT%20-%20Febrero%202024.html",
+      "response_sha256": "a92f3c6ae0363536fec5af516f1c8c9796b3c2dcda23ff248c24ea2d79425920"
+    },
+    {
+      "period": "2024-03",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2024/Bolet%C3%ADn%20T%C3%A9cnico%20MT-%20Marzo%202024.HTML",
+      "response_sha256": "6c1904a64ea7eff0130a7d1eb424b333b8ba0b5dae7ac151aab722c396141342"
+    },
+    {
+      "period": "2024-04",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2024/Bolet%C3%ADn%20T%C3%A9cnico%20MT-%20Abril%202024.html",
+      "response_sha256": "f6ff111e06ffc89a2c0899c20ba98377075a3b414cdd01e10e0fbac58a239e41"
+    },
+    {
+      "period": "2024-05",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2024/Bolet%C3%ADn%20T%C3%A9cnico%20MT-%20Mayo%202024.html",
+      "response_sha256": "7be6a2116871b72b0c98636ccd9835f88c510a7a883a25831208671e38461a7d"
+    },
+    {
+      "period": "2024-06",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2024/Bolet%C3%ADn%20T%C3%A9cnico%20MT%20-%20Junio%202024.html",
+      "response_sha256": "389635ac12055c301d9520d275c67b7060a4ef17679b97e9768da5bfb8323462"
+    },
+    {
+      "period": "2024-07",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2024/Bolet%C3%ADn%20T%C3%A9cnico%20MT%20-%20Julio%202024.html",
+      "response_sha256": "1109813252963d6a18c8633ea40bfdd176e0efcd2b8986043fd4eaee5a164aa1"
+    },
+    {
+      "period": "2024-08",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2024/Bolet%C3%ADn%20T%C3%A9cnico%20MT%20-%20Agosto%202024.html",
+      "response_sha256": "857f069b75a53c076886c69356fdfa66432478779b729b2b42a4175302c691ad"
+    },
+    {
+      "period": "2024-09",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2024/Bolet%C3%ADn%20T%C3%A9cnico%20MT-%20Setiembre%202024.html",
+      "response_sha256": "ab2976f038e1d31b406fb92cf66da53657bae855d40daecbf3976701de592f8d"
+    },
+    {
+      "period": "2024-10",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2024/Bolet%C3%ADn%20T%C3%A9cnico%20MT%20-%20Octubre%202024.html",
+      "response_sha256": "65198a98985082118c6bcf07240087b0168b85d685af21b9036407b34e384f63"
+    },
+    {
+      "period": "2024-11",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2024/Bolet%C3%ADn%20T%C3%A9cnico%20MT-%20Noviembre%202024.html",
+      "response_sha256": "880d3a8d59b30542db83293ada09ce5a4a4b5e7fdf592e3eaa4a1a701a21560d"
+    },
+    {
+      "period": "2024-12",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2024/Bolet%C3%ADn%20T%C3%A9cnico%20MT-%20Diciembre%202024.html",
+      "response_sha256": "4accc7a7a7c0dd4ddfd137a527526d3d452665925618b376831911f141d78b8c"
+    },
+    {
+      "period": "2025-01",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2025/Bolet%C3%ADn%20T%C3%A9cnico%20MT%20Enero%202025.html",
+      "response_sha256": "844d280e03d4404ef064ed9ab0b5705a8b062f223e38a1ef7e6f75830b998503"
+    },
+    {
+      "period": "2025-02",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2025/Bolet%C3%ADn%20T%C3%A9cnico%20MT%20Febrero%202025.html",
+      "response_sha256": "ac967b4e0460061339914b6b63862399e595e965de95a4993b23a2dfdde40d48"
+    },
+    {
+      "period": "2025-03",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2025/Bolet%C3%ADn%20T%C3%A9cnico%20MT%20Marzo%202025.html",
+      "response_sha256": "55196a7e3d4a80cf1220dd65d7c0483f02242d1ad361b17ad9be5900afc52c1f"
+    },
+    {
+      "period": "2025-04",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2025/Bolet%C3%ADn%20%20T%C3%A9cnico%20MT%20Abril%202025.html",
+      "response_sha256": "e5603932922f07bf17f2e73da398612b3f8f75e9780b1262db67d831ac740c1c"
+    },
+    {
+      "period": "2025-05",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2025/Bolet%C3%ADn_T%C3%A9cnico%20MT%20Mayo%202025.html",
+      "response_sha256": "6ba908ef9ab561f5ad4cf95d993298b626f8df218a53ec92c30ac1cb7cca8e70"
+    },
+    {
+      "period": "2025-06",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2025/Bolet%C3%ADn_T%C3%A9cnico%20MT%20Junio%202025.html",
+      "response_sha256": "0d3a87446421ac659e209044264e8ac620f3399590ed75a2b10d1e06d68abf59"
+    },
+    {
+      "period": "2025-07",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2025/Bolet%C3%ADn%20T%C3%A9cnico%20MT%20Julio%202025.html",
+      "response_sha256": "e7e4ec5f767e20c82d2da77e37f6583ab3f36edee73ca4dcae6b93fa477054f5"
+    },
+    {
+      "period": "2025-08",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2025/Bolet%C3%ADn_T%C3%A9cnico%20MT%20Agosto%202025.html",
+      "response_sha256": "cb0a056f157d07298e9cb122befc3fb5013318ee0f6765ad80421ac2fed78386"
+    },
+    {
+      "period": "2025-09",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2025/Bolet%C3%ADn_T%C3%A9cnico%20MT%20Setiembre%202025.html",
+      "response_sha256": "445b3f9eb366c11f5b5ce48b4b05db43a28692813cd0b88db7aabb032eb023d8"
+    },
+    {
+      "period": "2025-10",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2025/Bolet%C3%ADn_T%C3%A9cnico_MT%20Octubre%202025.html",
+      "response_sha256": "0ab3e663f8c7f5c8bce10988c91213fb3d647e45140c6b8c0312d6dc2dd1d211"
+    },
+    {
+      "period": "2025-11",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2025/Bolet%C3%ADn_T%C3%A9cnico_MT%20Noviembre%202025.html",
+      "response_sha256": "b9631603fcd0b5dc746de0c5d57b269283b47227144b821c4a81a8e076b35667"
+    },
+    {
+      "period": "2025-12",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2025/Bolet%C3%ADn_T%C3%A9cnico_MT%20Diciembre%202025.html",
+      "response_sha256": "4fe7d80b8f57c0e22ad6b21224e2d0934f1720d7c813293d7ddfc3b7eb797e5e"
+    },
+    {
+      "period": "2026-01",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2026/Bolet%C3%ADn_T%C3%A9cnico_MT_Enero%202026.html",
+      "response_sha256": "22cb27b3dcf68cc727d1006cebf5701918a2df71f3c124096571b8002d580a35"
+    },
+    {
+      "period": "2026-02",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2026/Bolet%C3%ADn_T%C3%A9cnico_MT_Febrero%202026.html",
+      "response_sha256": "1a098f811482e37dad5983c29a8a68b4efb4a5d289c0a6d9e1382e6068114dd8"
+    },
+    {
+      "period": "2026-03",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2026/Bolet%C3%ADn_T%C3%A9cnico_MT_Marzo%202026.html",
+      "response_sha256": "db0506d88aa45b4f0f4e77ffddafec2387f5d9d0f1076c546c6e87c49f71c475"
+    },
+    {
+      "period": "2026-04",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2026/Bolet%C3%ADn_T%C3%A9cnico_MT_Abril_2026.html",
+      "response_sha256": "c63de5c76ff12338f0b66d331853d9f6b0058ab18febebce53f63683c9c64da1"
+    },
+    {
+      "period": "2026-05",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2026/Bolet%C3%ADn_T%C3%A9cnico_MT_Mayo%202026.html",
+      "response_sha256": "b370328fdc2de7c11f33303d97390c7ec3de2cf2589065efc0054492ad24977b"
+    },
+    {
+      "period": "2026-06",
+      "table": 4,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2026/Bolet%C3%ADn_T%C3%A9cnico_MT_junio%202026.html",
+      "response_sha256": "51b9a0808a59e80ea64eb50960f9337dd6d687817b682e973c842c856995759e"
+    },
+    {
+      "period": "2026-07",
+      "table": 6,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2026/Mercado_laboral_IN_SOC_MEL_2026_M_07_v1_0_02.html",
+      "response_sha256": "6a2401f5b40bd7715d1a6d0d19e39eefd1a95154ff084595c83642fced7fd954"
+    },
+    {
+      "period": "2026-08",
+      "table": 6,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2026/Mercado_laboral_IN_SOC_MEL_2026_M_08_v1_0.html",
+      "response_sha256": "2dc8eb9ca62154c2fa3254c0ed36092fddf726da774d38c4d9181a9fb191e687"
+    },
+    {
+      "period": "2026-09",
+      "table": 6,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2026/Mercado_laboral_IN_SOC_MEL_2026_M_09_v1_0.html",
+      "response_sha256": "33e848e3f71c0ee7383d9ebe7090fb9437e01c9fae7458483101b3160c172917"
+    },
+    {
+      "period": "2026-10",
+      "table": 6,
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/2026/Mercado_laboral_IN_SOC_MEL_2026_M_10_v1_0.html",
+      "response_sha256": "0fca8d90c66bcea6ad3194dfaf1882ed5b8de9a7413b65522344498cb6aeebcf"
+    }
+  ],
+  "missing_periods": [
+    {
+      "period": "2022-04",
+      "reason": "No transition matrix in the national bulletin.",
+      "url": "https://www5.ine.gub.uy/documents/Demograf%C3%ADayEESS/HTML/ECH/Empleo/Bolet%C3%ADn%20T%C3%A9cnico%20-%20abr%202022.html"
+    },
+    {
+      "period": "2022-08",
+      "reason": "No transition matrix verified. The official release links to a differential report, without the matrix.",
+      "url": "https://www.gub.uy/instituto-nacional-estadistica/comunicacion/publicaciones/actividad-empleo-desempleo-ech-agosto-2022"
+    }
+  ]
+}
