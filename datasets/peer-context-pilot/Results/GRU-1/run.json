@@ -1,0 +1,53 @@
+{
+  "kind": "GRU",
+  "h": 1,
+  "epochs": 40,
+  "seeds": [
+    801,
+    802,
+    803,
+    804,
+    805
+  ],
+  "variants": [
+    "base",
+    "Q",
+    "I",
+    "E",
+    "QI",
+    "QE",
+    "IE",
+    "QIE",
+    "QI_masks",
+    "QI_cpi_yoy",
+    "QI_fx_yoy",
+    "QI_industry_yoy",
+    "QI_advanced_pct",
+    "QIE_no_AUS_industry"
+  ],
+  "columns": [
+    "cpi_yoy",
+    "fx_yoy",
+    "industry_yoy",
+    "advanced_pct"
+  ],
+  "hashes": {
+    "context_model.py": "a1497a21a435b0008aefdf5d640eaa3023d78d0fd78d625fd07755e5e0b240a2",
+    "run.py": "6a2e2c71fe151a4db5f401814e38bb34e4f774af94801952568fcf64aeab8b8f",
+    "plan.json": "4a50761518812729d4f8526a5b14a19f8f324f1b41249d9102bcae959e0659aa",
+    "design.py": "cf8afdd6c505cc829063ff29794396aae6ed5e0865379470d6bf2187f680872d",
+    "macro.csv": "1a9b60f95c48830ea7403b241950c579180a2d75db0436285c5af25a2a68a420",
+    "labour.csv": "e936821fa906e8b727fecabdac2aacfce9d1747954b0e06aad845ab548393780",
+    "../peer-coherence-pilot/networks.py": "98af862f68e06ec8c46581509ff0f451a5950218ce11189f72aafc0d19bab160",
+    "../peer-coherence-pilot/pilot.py": "e0fb091f40dabd7d3225b38e887bd6184bcda0ee614bb5476b7c940008fc9f67",
+    "../peer-coherence-pilot/panel.py": "a2df0277e6d6c248c4134a39c4eb30ad0104754a8ee77bad3545171a5d51b3e9",
+    "../peer-coherence-pilot/config.json": "bb07f4391a2e47e957f2a1ec50afa8525c273a14e94b86cf3f90b86dc3d317dd",
+    "../peer-coherence-pilot/countries.csv": "263ce722838bfd76e649c4b19ad72f2a1ca9e770ac0a5d7b4e153a8f12430dc3",
+    "../peer-coherence-pilot/Results/forecasts.csv": "5f2fc1eed6e528a996dcb5e1c1a91d034f36fd947f56742f47b3521e29ee4515",
+    "../peer-coherence-pilot/raw/manifest.json": "7ef2bc8e26c29e3191b6b7398a4677ec36f1551153727c591ae21b7dacf359c7"
+  },
+  "torch": "2.15.0+cpu",
+  "numpy": "2.5.5",
+  "seconds": 47.25719672900959,
+  "threads": 1
+}
