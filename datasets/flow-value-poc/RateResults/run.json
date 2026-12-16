@@ -1,0 +1,34 @@
+{
+  "python": "3.14.10",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.5.5",
+  "device": "cpu",
+  "threads": 1,
+  "epochs": 40,
+  "seeds": [
+    801,
+    802,
+    803,
+    804,
+    805
+  ],
+  "fits": 90,
+  "hashes": {
+    "rates.py": "fc19191790e8ccd433cc89682fb3a169102b239a0b088722750b826c21559363",
+    "settings.json": "06e9d2df0ec56394b48adad3065550b4d0672ec69476c2f346b61626885e39a5",
+    "study.py": "4de1600c53da47fec81f59224160be63f9a2128aff79f6f692851f86300727f3",
+    "../peer-coherence-pilot/panel.py": "a2df0277e6d6c248c4134a39c4eb30ad0104754a8ee77bad3545171a5d51b3e9",
+    "../peer-coherence-pilot/controls.py": "25426c63ebad0cf5e5170af9bd82d6a31cd5676220dd02bb402a2aed80526cd1",
+    "../peer-coherence-pilot/networks.py": "98af862f68e06ec8c46581509ff0f451a5950218ce11189f72aafc0d19bab160",
+    "../peer-coherence-pilot/pilot.py": "e0fb091f40dabd7d3225b38e887bd6184bcda0ee614bb5476b7c940008fc9f67",
+    "../peer-coherence-pilot/config.json": "bb07f4391a2e47e957f2a1ec50afa8525c273a14e94b86cf3f90b86dc3d317dd",
+    "../peer-coherence-pilot/raw/manifest.json": "7ef2bc8e26c29e3191b6b7398a4677ec36f1551153727c591ae21b7dacf359c7",
+    "../peer-coherence-pilot/Results/forecasts.csv": "5f2fc1eed6e528a996dcb5e1c1a91d034f36fd947f56742f47b3521e29ee4515",
+    "../peer-context-pilot/labour.csv": "e936821fa906e8b727fecabdac2aacfce9d1747954b0e06aad845ab548393780",
+    "../peer-context-pilot/macro.csv": "1a9b60f95c48830ea7403b241950c579180a2d75db0436285c5af25a2a68a420",
+    "../peer-context-pilot/context_model.py": "a1497a21a435b0008aefdf5d640eaa3023d78d0fd78d625fd07755e5e0b240a2",
+    "../peer-context-pilot/design.py": "cf8afdd6c505cc829063ff29794396aae6ed5e0865379470d6bf2187f680872d",
+    "../peer-context-pilot/plan.json": "4a50761518812729d4f8526a5b14a19f8f324f1b41249d9102bcae959e0659aa"
+  },
+  "seconds": 9.631693441006064
+}
