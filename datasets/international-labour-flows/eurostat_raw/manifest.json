@@ -1,0 +1,7 @@
+{
+  "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_long_q?format=JSON&lang=en&sex=T&unit=THS_PER&s_adj=NSA",
+  "doi": "https://doi.org/10.2908/lfsi_long_q",
+  "retrieved_utc": "2026-12-16T12:06:24.050304+00:00",
+  "updated": "2026-12-10T23:00:00+0100",
+  "sha256": "12f425c6817e9828a520d7280810e5718e475f1fa22df6823f20da63d700b9ac"
+}
