@@ -1,0 +1,20 @@
+[
+  {
+    "file": "EAP_TEAP_SEX_AGE_EDU_NB_Q.csv.gz",
+    "url": "https://rplumber.ilo.org/data/indicator/?id=EAP_TEAP_SEX_AGE_EDU_NB_Q&ref_area=CHL+COL+DOM+URY+MKD+MNE+SRB+CAN+AUS+KOR+FRA+GBR+MEX+CRI+BRA+PHL+MNG+THA+LKA&sex=SEX_T&format=.csv&type=code&classif1=AGE_YTHADULT_YGE25&classif2=EDU_AGGREGATE_ADV",
+    "retrieved_utc": "2026-12-16T04:25:10.035333+00:00",
+    "sha256": "d0059c8726f99c801f451458be95a3bf754ec5f3e618f4dfa37cd5f200283b2f"
+  },
+  {
+    "file": "EAP_TEAP_SEX_AGE_NB_Q.csv.gz",
+    "url": "https://rplumber.ilo.org/data/indicator/?id=EAP_TEAP_SEX_AGE_NB_Q&ref_area=CHL+COL+DOM+URY+MKD+MNE+SRB+CAN+AUS+KOR+FRA+GBR+MEX+CRI+BRA+PHL+MNG+THA+LKA&sex=SEX_T&format=.csv&type=code&classif1=AGE_YTHADULT_YGE25",
+    "retrieved_utc": "2026-12-16T04:25:06.610824+00:00",
+    "sha256": "e1751cedbdbd8ad73a4eb4ec2fe0c218a5c97dec0ce547034baf7b3cb5f79b0b"
+  },
+  {
+    "file": "jvs_q_nace2.json.gz",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/jvs_q_nace2?format=JSON&lang=en&geo=FR&geo=UK&geo=MK&geo=ME&geo=RS&nace_r2=B-S&sizeclas=TOTAL&s_adj=NSA&indic_em=JVR",
+    "retrieved_utc": "2026-12-16T04:25:05.528846+00:00",
+    "sha256": "c0c381e98e3f74e23d4df0593c5b8ac1552455b262ff637c101d2b539eb55185"
+  }
+]
