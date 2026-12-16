@@ -98,8 +98,11 @@ enough for a formal panel claim. No confirmatory tests or significance claims.
 
 The second pilot's [macro](../peer-context-pilot/MACRO.md) and [education inputs](../peer-context-pilot/LABOUR.md)
 are lagged by one quarter per token using its exact encoder. Missing values are masked;
-no policy-rate proxy. The main energy vs masks-only comparison at h=1 is 0.3311 vs
-0.3648 before guarding, but 0.3237 vs 0.3236 after. Only North Macedonia has the verified
+no policy-rate proxy. The original masks-only arm lacks the storage penalty. Compare it to exact
+training (0.3648 vs 0.3608 pp). The separate [same-H comparison](MatchedResults/scores.csv)
+keeps the penalty fixed. At h=1 H with values vs masks alone scores 0.3311 vs 0.3276
+before guarding and 0.3237 vs 0.3232 after. At h=4 the corresponding uncapped
+scores are 0.5264 vs 0.5233. These are ablations, not feature-selection rules. Only North Macedonia has the verified
 vacancy measure at recent origins. At h=1 its country MAE is 0.3389 with the vacancy branch
 vs 0.3341 with its availability flag alone. Other countries are not independent validation
 of the vacancy series. No Colombian vacancy value is substituted.

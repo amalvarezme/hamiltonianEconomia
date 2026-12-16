@@ -62,7 +62,9 @@ essentially the same: this is **not** evidence of a distinctive H advantage.
 The no-value masks control scores 0.3249 before clipping vs 0.3094 for H with values
 but the masks arm, like exact training, has no storage penalty. Compare masks with
 **exact** (0.3372), not H, to isolate economic values; the values do not improve this
-monthly result. The annual block resampling (5,000 paired circular draws, block 12)
+monthly result. In the [supplemental matched design](MatchedResults/scores.csv),
+holding H fixed, values vs masks give 0.3094 vs 0.3026 before capping and
+0.28978 vs 0.28978 after. The annual block resampling (5,000 paired circular draws, block 12)
 has only two effective blocks; no formal non-inferiority or significance is claimed.
 
 [Scores](MonthlyResults/scores.csv) · [paired upper bounds](MonthlyResults/paired.csv) ·
