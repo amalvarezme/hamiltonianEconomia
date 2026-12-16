@@ -1,0 +1,38 @@
+{
+  "path": "cps_raw/fred_cps_nsa_2026-12-16.csv.gz",
+  "provider": "U.S. Bureau of Labor Statistics",
+  "distributor": "FRED, Federal Reserve Bank of St. Louis",
+  "retrieved_utc": "2026-12-16",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=LNU07000000,LNU07400000,LNU07800000,LNU07100000,LNU07500000,LNU07900000,LNU07200000,LNU07600000,LNU08000000",
+  "response_sha256": "e9ac964c4344443bf960935e4ee776128b953be44efb6e83d6eeb60ab62ce7a3",
+  "archive_sha256": "3d65370fc6de4b2f9bea2a1f1b024f78c7838dfa67e19ee91718fbf89593e204",
+  "response_bytes": 26128,
+  "series": {
+    "EE": "LNU07000000",
+    "EU": "LNU07400000",
+    "EI": "LNU07800000",
+    "UE": "LNU07100000",
+    "UU": "LNU07500000",
+    "UI": "LNU07900000",
+    "IE": "LNU07200000",
+    "IU": "LNU07600000",
+    "II": "LNU08000000"
+  },
+  "extraction_checks": {
+    "first_destination_month": "1990-02",
+    "last_destination_month": "2026-11",
+    "month_slots": 442,
+    "complete_numeric_matrices": 440,
+    "records": 3978,
+    "numeric_cells": 3960,
+    "missing_cells": 18,
+    "missing_months": [
+      "2025-10",
+      "2025-11"
+    ],
+    "modeled_month": "1994-01",
+    "modeled_cells": 9,
+    "latest_matrix_verified_against": "https://www.bls.gov/web/empsit/cps_flows_current.htm",
+    "latest_matrix_verification_month": "2026-11"
+  }
+}
