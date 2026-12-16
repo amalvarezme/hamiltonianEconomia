@@ -1,0 +1,58 @@
+[
+  {
+    "file": "EAP_DWAP_SEX_AGE_RT_Q.csv.gz",
+    "url": "https://rplumber.ilo.org/data/indicator/?id=EAP_DWAP_SEX_AGE_RT_Q&ref_area=CHL+COL+DOM+URY+MKD+MNE+SRB+CAN+AUS+KOR+FRA+GBR+MEX+CRI+BRA+PHL+MNG+THA+LKA&sex=SEX_T&format=.csv&type=code&classif1=AGE_YTHADULT_YGE15",
+    "rows": 1864,
+    "retrieved_utc": "2026-12-16T04:02:14.979270+00:00",
+    "sha256": "38e8ed5d77c46f7c799be1b853e47f963d5a2c2894e74d630a96e02e8e8c64cd"
+  },
+  {
+    "file": "EMP_DWAP_SEX_AGE_RT_Q.csv.gz",
+    "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_DWAP_SEX_AGE_RT_Q&ref_area=CHL+COL+DOM+URY+MKD+MNE+SRB+CAN+AUS+KOR+FRA+GBR+MEX+CRI+BRA+PHL+MNG+THA+LKA&sex=SEX_T&format=.csv&type=code&classif1=AGE_YTHADULT_YGE15",
+    "rows": 1864,
+    "retrieved_utc": "2026-12-16T04:02:17.144537+00:00",
+    "sha256": "e83a2b14ec9623692fba9c722071e85465725ea8fd31f05b76eea0f7c8125d1a"
+  },
+  {
+    "file": "UNE_DEAP_SEX_AGE_RT_Q.csv.gz",
+    "url": "https://rplumber.ilo.org/data/indicator/?id=UNE_DEAP_SEX_AGE_RT_Q&ref_area=CHL+COL+DOM+URY+MKD+MNE+SRB+CAN+AUS+KOR+FRA+GBR+MEX+CRI+BRA+PHL+MNG+THA+LKA&sex=SEX_T&format=.csv&type=code&classif1=AGE_YTHADULT_YGE15",
+    "rows": 2043,
+    "retrieved_utc": "2026-12-16T04:02:18.978858+00:00",
+    "sha256": "0348d271266f2c3212c0bec3315752bf259e2b47478f68498d0f968440f948d3"
+  },
+  {
+    "file": "EAP_TEAP_SEX_AGE_NB_Q.csv.gz",
+    "url": "https://rplumber.ilo.org/data/indicator/?id=EAP_TEAP_SEX_AGE_NB_Q&ref_area=CHL+COL+DOM+URY+MKD+MNE+SRB+CAN+AUS+KOR+FRA+GBR+MEX+CRI+BRA+PHL+MNG+THA+LKA&sex=SEX_T&format=.csv&type=code&classif1=AGE_YTHADULT_YGE15",
+    "rows": 2042,
+    "retrieved_utc": "2026-12-16T04:02:21.205597+00:00",
+    "sha256": "4c86d361bad05c2e780685c7ac6620917ca29af770e377cfada5adcc27fb8343"
+  },
+  {
+    "file": "EMP_TEMP_SEX_AGE_NB_Q.csv.gz",
+    "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_SEX_AGE_NB_Q&ref_area=CHL+COL+DOM+URY+MKD+MNE+SRB+CAN+AUS+KOR+FRA+GBR+MEX+CRI+BRA+PHL+MNG+THA+LKA&sex=SEX_T&format=.csv&type=code&classif1=AGE_YTHADULT_YGE15",
+    "rows": 2083,
+    "retrieved_utc": "2026-12-16T04:02:23.358490+00:00",
+    "sha256": "07e5786382449e04e69616446dd48be033d6b0c97bd289d421dce1559be66b67"
+  },
+  {
+    "file": "UNE_TUNE_SEX_AGE_NB_Q.csv.gz",
+    "url": "https://rplumber.ilo.org/data/indicator/?id=UNE_TUNE_SEX_AGE_NB_Q&ref_area=CHL+COL+DOM+URY+MKD+MNE+SRB+CAN+AUS+KOR+FRA+GBR+MEX+CRI+BRA+PHL+MNG+THA+LKA&sex=SEX_T&format=.csv&type=code&classif1=AGE_YTHADULT_YGE15",
+    "rows": 2062,
+    "retrieved_utc": "2026-12-16T04:02:25.496601+00:00",
+    "sha256": "9dbbb47529820a1aad12b62ef50913447687d2ca0d0017cf68831dd5c019345b"
+  },
+  {
+    "file": "POP_XWAP_SEX_AGE_NB_Q.csv.gz",
+    "url": "https://rplumber.ilo.org/data/indicator/?id=POP_XWAP_SEX_AGE_NB_Q&ref_area=CHL+COL+DOM+URY+MKD+MNE+SRB+CAN+AUS+KOR+FRA+GBR+MEX+CRI+BRA+PHL+MNG+THA+LKA&sex=SEX_T&format=.csv&type=code&classif1=AGE_YTHADULT_YGE15",
+    "rows": 1863,
+    "retrieved_utc": "2026-12-16T04:02:27.557346+00:00",
+    "sha256": "a185af4d8cf74b845282102c5846952aa4ffb817a29e35527a24d36834a6f23c"
+  },
+  {
+    "file": "EIP_TEIP_SEX_AGE_NB_Q.csv.gz",
+    "url": "https://rplumber.ilo.org/data/indicator/?id=EIP_TEIP_SEX_AGE_NB_Q&ref_area=CHL+COL+DOM+URY+MKD+MNE+SRB+CAN+AUS+KOR+FRA+GBR+MEX+CRI+BRA+PHL+MNG+THA+LKA&sex=SEX_T&format=.csv&type=code&classif1=AGE_YTHADULT_YGE15",
+    "rows": 1863,
+    "retrieved_utc": "2026-12-16T04:02:29.359238+00:00",
+    "sha256": "c0159aa385dec3460154863b7cfcb8e1390b8672588b4f42f38bec502c8c54d0"
+  }
+]
