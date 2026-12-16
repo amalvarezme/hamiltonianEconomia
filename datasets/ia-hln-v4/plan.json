@@ -1,0 +1,7 @@
+{
+  "seeds":[801,802,803], "epochs":24,"lr":0.005,
+  "families":["gru","attention"],
+  "arms":["joint","pooled","static","rational","linear","erm"],
+  "robust":0.25,"calibration_q":0.99,"calibration_before":2015,
+  "delta":0.02,"tolerance":1e-9
+}
