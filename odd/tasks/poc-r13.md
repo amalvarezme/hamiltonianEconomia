@@ -12,7 +12,7 @@ S4. The proof of concept is complete only when Results/discussion.json is comple
 - T1 S2/S3 delegated explorer (mapping trigger: r13 equations, research code and target conventions exceed the inline budget): map objects to modules. Status: done.
 - T2 S3 inline: draft the object-to-module map and ask the operator to approve it. Status: done; target commit d75aa32 on feat/r13-poc.
 - T3 S2/S4 route decided after T2 (build stretch is delegated by Smith to implementation-build): port modules, invariant tests, fidelity clean, suite green. Route: delegated to implementation-build (Smith delegates the build stretch). Status: done; verified independently (no blockers), fixes 89b8d89.
-- T4 S4 toy-set and local pilot of E5–E9, discussion scaffold, then operator G-EXP-POC. Route: local pilot delegated to implementation-walk (Smith walk stretch); discussion inline. Status: pilot complete, discussion complete (c2cfa2a); contribution type Concept & Feasibility recorded (81a960d); operator chose to approve G-EXP-POC; the operator records it with smith novelty approve --gate poc.
+- T4 S4 toy-set and local pilot of E5–E9, discussion scaffold, then operator G-EXP-POC. Route: local pilot delegated to implementation-walk (Smith walk stretch); discussion inline. Status: pilot complete, discussion complete (c2cfa2a); contribution type Concept & Feasibility recorded (81a960d); done: operator recorded G-EXP-POC at 2026-12-16T23:02:31Z.
 
 ## Log
 L1. continua
@@ -34,3 +34,4 @@ L16. Pilot numbers: E5 607 cases, max discrepancy 7.1e-15 pp, all_certified true
 L17. Pilot-decisions per step (full-run placement) deferred: full experiments are locked until G-EXP-POC. Open AGREED item names datasets/ph-forecast-toy-poc fixtures, which were not used; operator decision.
 L18. paper-reviewer contribution type: Concept & Feasibility (72; Theory 58, Use-Inspired 45, Negative Results 25, General 20). Jury checks relabelled J1/J2 in the discussion. smith novelty status shows "Proof-of-concept verification: [APPROVED]" from 2026-12-13 (r08 pilot, actor operator), which predates the r13 pilot; the r13 decision is the operator's.
 L19. Operator: “Aprobar PoC r13”. Fixtures agreement settled in db8699c (seeded linked-release fixtures replace datasets/ph-forecast-toy-poc); agreements settled. The gate command is the operator's to run; the stored poc approval still carries the 2026-12-13 r08 timestamp until they do.
+L20. Operator ran: smith novelty approve --gate poc --notes "r13 PoC verified" → "Proof of concept VERIFIED: the full experiments are unlocked (G-EXP-POC). Recorded at: 2026-12-16T23:02:31+00:00". Feature closed; next Smith steps outside this feature: /experiment-diagrams poc, per-step full-run placement, full experiments.
