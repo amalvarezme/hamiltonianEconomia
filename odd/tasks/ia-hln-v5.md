@@ -14,8 +14,8 @@ Runner: implementations/unemployment-forecast/.venv/bin/python -B -m unittest di
 - T2 [S2,S4] inline — done e622d7d; RED missing policy and off-diagonal control, GREEN 8 tests including T1.
 - T3 [S3,S4] inline — done 0283faa; RED, GREEN 11 cumulative tests.
 - T4 [S1–S4] inline — done d7c6121; RED then 14 tests passed; fresh full replay byte-identical.
-- T5 [S5] inline — preregister panel/PANEL.md, panel.py and tests; commit before scoring.
-- T6 [S5] inline — run the frozen panel once, record results and README findings.
+- T5 [S5] inline — done 2107df4; RED 8 errors (missing functions), GREEN 8 tests; pilot 14 tests unchanged.
+- T6 [S5] inline — done (this commit); one run, second run byte-identical, pilot replay byte-identical.
 
 ## Log
 - L1 "si" to "¿Apruebas que avancemos con la formulación matemática y una prueba de concepto de IA-HLN v5?" after the three objectives above.
@@ -25,4 +25,5 @@ Runner: implementations/unemployment-forecast/.venv/bin/python -B -m unittest di
 - L5 T3 0283faa implements a restricted lossless subfamily, not a claim that scalar function classes identify physics. Equal initial weights and parameter counts. Risk: none; RDD disabled.
 - L6 T4 d7c6121: 18 paired exploratory fits, 432 epochs, 8,372 mask rows. Correct resolution: primary 6376/6660 vs training rule 6267; later 1540/1652 vs 1523. No Cayley advantage over tanh. Second final run 5.76 s; all six files identical and all output hashes verified. Risk: none; RDD off. ~723 authored lines excluding generated evidence and log. Local only; no managed changes, new target labels, publication or approval.
 - L7 2026-12-17 "si" to the independent-panel proposal, then "continua con el panel independiente". Panel lives in datasets/ia-hln-v5/panel/ because pilot.py hashes every *.py beside it; existing modules stay byte-identical. Eligibility counts per non-peer country inspected before design (no outcomes): ~278 windows in 12 economies.
+- L8 T5 2107df4 committed design, code and tests before scoring. T6 single run 13 s: 12 economies, 278 windows, 7,154 eligible rows. Primary selected−historical +1.90 pp, cluster 95% [+1.14, +2.58], replicates (10 countries gain, ESP/GBR 0, MKD −2). Secondary vs uniform +11.26 pp. Wrong 18 vs 14. Costs: selector best to λ=0.5; at λ=1 no request is best. Restriction blocks 505/2,906 requests and leaves 6,303 correct. ESP 581/672 infeasible under the peer box. Risk: none (standalone files; no shared code changed). RDD off. Local only; no managed revision.
 

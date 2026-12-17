@@ -1,0 +1,78 @@
+{
+  "bootstrap": {
+    "reps": 10000,
+    "seed": 20261217
+  },
+  "calibrated_band": [
+    2.0,
+    2.0,
+    0.008278344331133725
+  ],
+  "costs": [
+    0.0,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "local_code": {
+    "panel.py": "6035d3a591b4b10d33e473e3e2a3212e0fa2074ea60daf52884660957088928f",
+    "test_panel.py": "006f62ddd6cc872e32b75abdc1434aa3c8d0aad1aa16031e4bd2ca4acb73dbb2"
+  },
+  "numpy": "2.5.5",
+  "outputs": {
+    "costs.csv": "b2ffd598914ad438468206413a14e6e616fe203e56e9b4cbbaa095f25f37790a",
+    "groups.csv": "44aa9663397f31a7e03efd04d08d747cd942ce34c5a20bfead1f79c7dcb97714",
+    "summary.json": "d7a52d144a4c97548ce1e3656723bb3a25d5eafba42e88f00883666884e85ac8"
+  },
+  "pilot_code": {
+    "diagnostic.py": "1e2ac3007a1a45763ef5b84bb4356422507251a5d02bc8331c1d187b587d3093",
+    "disclosure.py": "649c377548c370cf79e5bbbafc8d16481e277a6862ace3f167abb612d10cd0d4",
+    "pilot.py": "d79ae63870c174c43a0f73e6af50dc6344708ea026da43686f68391f47426e84",
+    "response.py": "99487119e1669f9f5c3a22b3b5576e9d1795baf6c8ec3d05a190f1e492fd3e5a",
+    "states.py": "555f616207bc730bc4d0b6e6d4b9679e718562d67d5bd8730ae18c943f0c536e",
+    "test_disclosure.py": "d4028976343d66c45bdc04b0e045f86f943d4a0165599fb3cfe2b555e20f3e49",
+    "test_pilot.py": "56151ffba5a271a578ee64854c8f5678834f9205c2a633ff04e1002222d56317",
+    "test_response.py": "e4013c473848202500968bbc1a5da33993737f4efafc25fa5a4a05c7cb6f26ac",
+    "test_states.py": "bdde082a686f3aaa11a2eacb0b692537172240893ae50559939be1e9563a6483"
+  },
+  "points": 17,
+  "shared_code": {
+    "Unemployment_Forecast/__init__.py": "68e94c6492aa17a118c33b6e61d1632c52fd786b0666c12489141d958b0441d9",
+    "Unemployment_Forecast/accounting.py": "cabc83c787ec488bcaaccfbafb7be797aadf80c4f6f5c26fa2b1d05775780ade",
+    "Unemployment_Forecast/baselines.py": "4df1a880d026dca7f8f181a7bd29868b01d9a60ed4f59ab372e15b9983daf211",
+    "Unemployment_Forecast/bottleneck.py": "abee0623c50964217a100a05256cad6646c051ba8057a81ac5e00be1dbe41365",
+    "Unemployment_Forecast/cayley.py": "55c471e2561ce1b59e5653f7f1f182a17d7c6745dd613ffd258a569a21e9dee5",
+    "Unemployment_Forecast/encoders.py": "7954227df253a5db4067e48aaad9cd8bd193becfa8f4bdbaeab3b960070a3e17",
+    "Unemployment_Forecast/evaluation.py": "533812e4a678533e3babc1321af6e4125a7014178d37e887d4e41fb93ed6d5aa",
+    "Unemployment_Forecast/joint.py": "01a32cd0b590e0153116d2f89877255e2ff11be23f89f335916fc6b217955ddb",
+    "Unemployment_Forecast/monthly.py": "470217904a7dc17ae83b1987ecab7258179383d6f76cc141a60d3c76181ab6ae",
+    "Unemployment_Forecast/oracle.py": "e5e25b8280c1f6bb5129e2baedf238e08d68d0a2f1f37b4f714ea7afd12a73ab",
+    "Unemployment_Forecast/refinement.py": "2d68368369ccfb8c8bfef8fd1751ce5426bb92b39ebe5f85cc1f316c8604ce97",
+    "Unemployment_Forecast/releases.py": "547482b528462acb6b4e6d7496e96fe364754bea59eec6c0a89a5d309ffecf9d",
+    "Unemployment_Forecast/remote_stamp.py": "6c8430d01ee11f240a281dfb44975f00183e76445912687a212ead12e3d5e62e",
+    "Unemployment_Forecast/report_digest.py": "c3f00820fae0fc64153ded1ba2ee978a873142f8cf760621d106a8866565c413",
+    "Unemployment_Forecast/retraction.py": "e6cbdf88993ee9dcce393acb45d67c1170267dd1b7ec2d6f588a8b64d066a0d2",
+    "Unemployment_Forecast_Full/__init__.py": "f139e480ec31d5fbfd14bc470fdd44fa0730f87f2d6d495adc802740686f2bd5",
+    "Unemployment_Forecast_Full/e5.py": "03941e4041e195a6d1a8f14aeb6a3079f3441799982ee0552c8bbbb3ee8f15b7",
+    "Unemployment_Forecast_Full/e6.py": "818590686c9ad850a12c137ca877d3739d87e6691134d1445ef22cd3219bfb1a",
+    "Unemployment_Forecast_Full/e7.py": "8b319439ac2dca3914d35ff2f0b06c9a1db0d16024ac3db22759cbda2859d92e",
+    "Unemployment_Forecast_Full/e8.py": "0760868afa5c656627c472b2268eea8ded61b699ce7a9594e121666bd97db5b4",
+    "Unemployment_Forecast_Full/e9.py": "35cd257b6b45c3969bf45d67d74b70a1eb042bdcd75bdf330b0740f0a64cea83",
+    "Unemployment_Forecast_Full/figures.py": "76f3facf4d4fd106848d247ee409ffb2eab2455133cd9ffcacd7aaebf500fde6",
+    "Unemployment_Forecast_Full/linked.py": "c9c18ebfa17602d5af8d9d43e95f5d917852ac7aa8d799747c03c9278234cb1a",
+    "Unemployment_Forecast_Full/manifest.py": "8737b9ca4142c15ed2ab38cd7c2a030bccc7da3450dbdc1518560285dd618189",
+    "Unemployment_Forecast_Full/power.py": "4dcb2219c27dda8ba8054930745f4c3ec0f107dacf230acc2167a23fc0108e79",
+    "Unemployment_Forecast_Full/remote_stamp.py": "1d40d3a989e3901649daad9fb8139b4d75afa17edefe656dec56413648fc6429",
+    "Unemployment_Forecast_Full/report_digest.py": "334e4d271fb6bc4d53569e654c7d00917de2f72a417977108585ced27d4e9c71",
+    "Unemployment_Forecast_Full/significance.py": "67694fd4bda3ec8a0c97a9046d36b95dd2af1d366e22960c76e11fa09ccc4610",
+    "Unemployment_Forecast_Full/steps.py": "0de088a024e30c2749adb73aec22a8194cf90cad21d012948958d14da2478ce5",
+    "Unemployment_Forecast_Full/strata.py": "ee3341040a06d20a198fa38311f19a5052e6ba1f990f2b939af27e9d35925abe",
+    "Unemployment_Forecast_Full/timing.py": "5f2d0dedc1b20e5a6ba8374308536a127ac51d2edf3d7ba6220f93c37205225d"
+  },
+  "sizes": [
+    9,
+    33
+  ],
+  "source_sha256": "a49644d965676367db2d6cbc6491b05ef5ffbdc88455599a32acde58da4a4356",
+  "status": "complete"
+}

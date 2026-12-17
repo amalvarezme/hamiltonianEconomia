@@ -117,3 +117,10 @@ observing new releases, compare against the historical rule at equal cost,
 price incompatible requests and wrong certificates, and evaluate access
 restrictions, privacy and actual delay. Plot signed coverage separately from
 zero identification. Do not treat 95.98% resolution as forecast accuracy.
+
+## Independent panel
+
+A preregistered replay of the frozen selector on twelve economies outside
+the cohort, with explicit request costs and an agency suppression
+restriction, is in [panel/](panel/README.md). Its primary gain over the
+historical rule is +1.90 pp (country-cluster 95% interval +1.14 to +2.58).

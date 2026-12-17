@@ -1,0 +1,177 @@
+{
+  "blocked_requests": 505,
+  "countries": [
+    "BGR",
+    "DNK",
+    "ESP",
+    "EST",
+    "FRA",
+    "GBR",
+    "HRV",
+    "IRL",
+    "LUX",
+    "LVA",
+    "MKD",
+    "SVK"
+  ],
+  "estimands": {
+    "selected_vs_historical": {
+      "ci95": [
+        0.011397970919247515,
+        0.025757107635649094
+      ],
+      "estimate": 0.019010343863572827,
+      "role": "primary",
+      "verdict": "replicates"
+    },
+    "selected_vs_uniform": {
+      "ci95": [
+        0.10531541054670678,
+        0.11989312554457654
+      ],
+      "estimate": 0.11257105581958816,
+      "role": "secondary",
+      "verdict": "replicates"
+    }
+  },
+  "restricted_countries": [
+    "BGR",
+    "EST",
+    "HRV",
+    "LUX",
+    "LVA",
+    "MKD",
+    "SVK"
+  ],
+  "states": {
+    "country:BGR": {
+      "direction": 11,
+      "infeasible": 0,
+      "rows": 756,
+      "unresolved": 234,
+      "windows": 27,
+      "zero": 511
+    },
+    "country:DNK": {
+      "direction": 242,
+      "infeasible": 0,
+      "rows": 1036,
+      "unresolved": 443,
+      "windows": 37,
+      "zero": 351
+    },
+    "country:ESP": {
+      "direction": 35,
+      "infeasible": 581,
+      "rows": 672,
+      "unresolved": 37,
+      "windows": 24,
+      "zero": 19
+    },
+    "country:EST": {
+      "direction": 97,
+      "infeasible": 28,
+      "rows": 980,
+      "unresolved": 345,
+      "windows": 35,
+      "zero": 510
+    },
+    "country:FRA": {
+      "direction": 159,
+      "infeasible": 0,
+      "rows": 644,
+      "unresolved": 294,
+      "windows": 23,
+      "zero": 191
+    },
+    "country:GBR": {
+      "direction": 130,
+      "infeasible": 0,
+      "rows": 644,
+      "unresolved": 277,
+      "windows": 23,
+      "zero": 237
+    },
+    "country:HRV": {
+      "direction": 16,
+      "infeasible": 0,
+      "rows": 364,
+      "unresolved": 125,
+      "windows": 13,
+      "zero": 223
+    },
+    "country:IRL": {
+      "direction": 71,
+      "infeasible": 0,
+      "rows": 896,
+      "unresolved": 301,
+      "windows": 32,
+      "zero": 524
+    },
+    "country:LUX": {
+      "direction": 3,
+      "infeasible": 21,
+      "rows": 140,
+      "unresolved": 54,
+      "windows": 5,
+      "zero": 62
+    },
+    "country:LVA": {
+      "direction": 110,
+      "infeasible": 0,
+      "rows": 812,
+      "unresolved": 393,
+      "windows": 29,
+      "zero": 309
+    },
+    "country:MKD": {
+      "direction": 69,
+      "infeasible": 0,
+      "rows": 308,
+      "unresolved": 140,
+      "windows": 11,
+      "zero": 99
+    },
+    "country:SVK": {
+      "direction": 43,
+      "infeasible": 0,
+      "rows": 532,
+      "unresolved": 263,
+      "windows": 19,
+      "zero": 226
+    },
+    "period:2015-20": {
+      "direction": 738,
+      "infeasible": 590,
+      "rows": 5908,
+      "unresolved": 2125,
+      "windows": 211,
+      "zero": 2455
+    },
+    "period:2021-22": {
+      "direction": 52,
+      "infeasible": 0,
+      "rows": 364,
+      "unresolved": 164,
+      "windows": 13,
+      "zero": 148
+    },
+    "period:2023-26": {
+      "direction": 196,
+      "infeasible": 40,
+      "rows": 1512,
+      "unresolved": 617,
+      "windows": 54,
+      "zero": 659
+    },
+    "total:all": {
+      "direction": 986,
+      "infeasible": 630,
+      "rows": 7784,
+      "unresolved": 2906,
+      "windows": 278,
+      "zero": 3262
+    }
+  },
+  "templates": 28
+}
