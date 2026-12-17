@@ -100,3 +100,11 @@ correction to zero and is counted, not silently removed. No new model for
 the query stage. The full table is used for scoring only, never for selection.
 Report paired descriptive errors versus the common anchor, no significance
 or prospective claims.
+
+### Additional diagnostics
+
+After the first replay, add two cheap, information-matched controls:
+first hidden entry in row-major order and uniform choice among hidden
+off-diagonals (fall back to all if needed). Also isolate requests with
+multiple options. These checks are post hoc. The scored denominator is
+all initially feasible rows, not just those later found compatible.
