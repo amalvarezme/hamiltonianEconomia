@@ -13,6 +13,7 @@ Objective: carry protocol v04 from the verified r13 proof of concept to complete
 - S7. Illustrative artefacts v04 declares (envelopes, disclosure sequences, projection displacement, forecast windows) under `Results/<e>/illustrative/` with figures drawn by the kit's `ps_figures.py`.
 - S8. Then: experiments-reviewer report, local full walk, full `Results/discussion.json` complete with significance-backed verdicts and judge-reviewer contribution type, `/experiment-diagrams experiments` for operator validation. Nothing remote.
 - S9. E7, reviewer #2: user "si" to "OLS fija como referencia principal, conforme al protocolo, y OLS móvil como análisis de robustez." Score H6-MAE on all eligible targets including abstentions using the shared training-only anchor. Report origin-refitted OLS separately without changing the H family.
+- S10. E9, reviewer #12: user "si" to "enero de 2024, primer mes elegible después de la ruptura de 2022 y comienzo del periodo de evaluación" and "un único ejemplo con ambas etiquetas." Select from eligible evaluation months using the observed breaks; no training example.
 
 ## Tasks
 
@@ -23,7 +24,7 @@ Objective: carry protocol v04 from the verified r13 proof of concept to complete
 - T5 [S5] design-power check — delegated (experiments-build) — done 10ec7aa
 - T6 [S6] E5..E9 completion — delegated (experiments-build) — done 2b199c9, 9ec6044, 763acc3, 25269a8, 8c46366
 - T7 [S7] illustrative artefacts — delegated (experiments-build) — done 602a1aa (timing probe 7391380); figures need matplotlib (not installed)
-- T8 [S8, S3–S7, S9] review (experiments-reviewer), corrections (experiments-build), walk (experiments-walk), discussion inline, diagram — partial, #2 implemented fd0bff1; #12 awaiting operator; report 9599abb, fixes 10c7e67, 44ce59a, 64824cf, e9740e3, a1127b8
+- T8 [S8, S3–S7, S9–S10] review (experiments-reviewer), corrections (experiments-build), walk (experiments-walk), discussion inline, diagram — partial; #2 implemented fd0bff1, #12 implemented 3f9c5bb; report 9599abb, fixes 10c7e67, 44ce59a, 64824cf, e9740e3, a1127b8; re-review pending
 
 Route evidence: Smith experimental-implementation delegates the Build stretch to `experiments-build` (SKILL.md "What this skill delegates"); one builder, sequential units, commits of ~400 lines.
 
@@ -43,4 +44,6 @@ Route evidence: Smith experimental-implementation delegates the Build stretch to
 - L12 Pending operator #2 (E7 fixed training-only anchor vs rolling OLS; align calibrated incompatible fallback), then #12 (which eligible E9 post-break example). #16–17,23 discussion limits, #24 optional lint out of scope. Retain L8 decisions. Re-review before rehearsal.
 - L13 User "si" approves "OLS fija como referencia principal, conforme al protocolo, y OLS móvil como análisis de robustez." Implement S9 for the full product only; v04 lines 86, 90 and 160 define the primary anchor and denominator. Do not change managed documents, pilot outputs or launch status.
 - L14 S9 fd0bff1 (+165/-49, Risk: item 3 shared linked.v4; RDD disabled/unmanaged). Four RED tests; 15 focused passed twice including parent spot check, 140 suite passed. Independent verifier reproduced legacy fallback mismatch, checked anchor alignment and hidden-cell/target perturbations. Data-only: fixed covers 240/240 primary origins (12 dates, 6720 masked rows), rolling 221/240; rolling never determines H or power. Structure and both fidelities ok, agree ok. Report drift, audit and validation incomplete pending further work. No launch. For #12 the first evaluation month and first eligible month after the January 2022 break coincide (2024-01); 2009-01 belongs to training.
+- L15 User "si" approved the January 2024 E9 illustration with both labels. Implement S10 only, preserving pilot files, forecast computation, protocol and launch status.
+- L16 S10 3f9c5bb (+61/-16, Risk: none, RDD disabled/unmanaged, assessment medium). The old union with development dates selected 2009-01. Restrict both examples to eligible evaluation months and use the latest applicable break. Frozen calendar: 2022-01 break, 2024-01 first eligible test month. Both keys retained, one figure with two labels for a shared month. RED 4, GREEN 17 focused twice including parent check, 143 suite. Structure and both fidelities ok; report drift and incomplete audit/validation remain. No pilot diff, launch or change to forecast calculations. Recheck outstanding review findings before rehearsal.
 
