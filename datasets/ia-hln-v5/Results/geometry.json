@@ -1,0 +1,932 @@
+{
+  "later": {
+    "17": {
+      "choice": {
+        "before": {
+          "resolved": 0.0,
+          "signed": 0.0
+        },
+        "first": {
+          "resolved": 126.0,
+          "signed": 50.0
+        },
+        "invalid_after": 0,
+        "n": 523,
+        "off_diagonal": {
+          "resolved": 248.16666666666663,
+          "signed": 102.5
+        },
+        "oracle": {
+          "resolved": 428.0,
+          "signed": 176.0
+        },
+        "positive_after": 8,
+        "queries": 523,
+        "selected": {
+          "resolved": 411.0,
+          "signed": 176.0
+        },
+        "uniform": {
+          "resolved": 248.16666666666663,
+          "signed": 102.5
+        },
+        "wrong_after": 0,
+        "wrong_before": 0,
+        "zero_after": 235
+      },
+      "compatible": {
+        "before": {
+          "resolved": 1014.0,
+          "signed": 294.0
+        },
+        "first": {
+          "resolved": 1255.0,
+          "signed": 423.0
+        },
+        "invalid_after": 0,
+        "n": 1652,
+        "off_diagonal": {
+          "resolved": 1377.1666666666665,
+          "signed": 475.5
+        },
+        "oracle": {
+          "resolved": 1557.0,
+          "signed": 549.0
+        },
+        "positive_after": 24,
+        "queries": 638,
+        "selected": {
+          "resolved": 1540.0,
+          "signed": 549.0
+        },
+        "uniform": {
+          "resolved": 1377.1666666666665,
+          "signed": 475.5
+        },
+        "wrong_after": 0,
+        "wrong_before": 0,
+        "zero_after": 991
+      },
+      "diagnostic": {
+        "oracle": {
+          "correct": 1557,
+          "correct_signed": 549,
+          "incompatible": 0,
+          "resolved": 1557,
+          "signed": 549
+        },
+        "policy": {
+          "correct": 1540,
+          "correct_signed": 549,
+          "incompatible": 0,
+          "resolved": 1540,
+          "signed": 549
+        },
+        "training": {
+          "correct": 1523,
+          "correct_signed": 535,
+          "incompatible": 0,
+          "resolved": 1523,
+          "signed": 535
+        },
+        "uniform": {
+          "correct": 1377.1666666666667,
+          "correct_signed": 475.5,
+          "incompatible": 0.0,
+          "resolved": 1377.1666666666667,
+          "signed": 475.5
+        }
+      },
+      "distinct": {
+        "before": {
+          "resolved": 401.0,
+          "signed": 115.0
+        },
+        "first": {
+          "resolved": 585.0,
+          "signed": 205.0
+        },
+        "invalid_after": 0,
+        "n": 708,
+        "off_diagonal": {
+          "resolved": 608.1666666666667,
+          "signed": 217.0
+        },
+        "oracle": {
+          "resolved": 678.0,
+          "signed": 246.0
+        },
+        "positive_after": 11,
+        "queries": 307,
+        "selected": {
+          "resolved": 673.0,
+          "signed": 246.0
+        },
+        "uniform": {
+          "resolved": 608.1666666666667,
+          "signed": 217.0
+        },
+        "wrong_after": 0,
+        "wrong_before": 0,
+        "zero_after": 427
+      },
+      "eligible": {
+        "before": {
+          "resolved": 1014.0,
+          "signed": 294.0
+        },
+        "first": {
+          "resolved": 1255.0,
+          "signed": 423.0
+        },
+        "invalid_after": 0,
+        "n": 1652,
+        "off_diagonal": {
+          "resolved": 1377.1666666666665,
+          "signed": 475.5
+        },
+        "oracle": {
+          "resolved": 1557.0,
+          "signed": 549.0
+        },
+        "positive_after": 24,
+        "queries": 638,
+        "selected": {
+          "resolved": 1540.0,
+          "signed": 549.0
+        },
+        "uniform": {
+          "resolved": 1377.1666666666665,
+          "signed": 475.5
+        },
+        "wrong_after": 0,
+        "wrong_before": 0,
+        "zero_after": 991
+      },
+      "invalid_before": 0,
+      "total": 1652
+    },
+    "33": {
+      "choice": {
+        "before": {
+          "resolved": 0.0,
+          "signed": 0.0
+        },
+        "first": {
+          "resolved": 126.0,
+          "signed": 50.0
+        },
+        "invalid_after": 0,
+        "n": 523,
+        "off_diagonal": {
+          "resolved": 248.16666666666663,
+          "signed": 102.5
+        },
+        "oracle": {
+          "resolved": 428.0,
+          "signed": 176.0
+        },
+        "positive_after": 8,
+        "queries": 523,
+        "selected": {
+          "resolved": 412.0,
+          "signed": 176.0
+        },
+        "uniform": {
+          "resolved": 248.16666666666663,
+          "signed": 102.5
+        },
+        "wrong_after": 0,
+        "wrong_before": 0,
+        "zero_after": 236
+      },
+      "compatible": {
+        "before": {
+          "resolved": 1014.0,
+          "signed": 294.0
+        },
+        "first": {
+          "resolved": 1255.0,
+          "signed": 423.0
+        },
+        "invalid_after": 0,
+        "n": 1652,
+        "off_diagonal": {
+          "resolved": 1377.1666666666665,
+          "signed": 475.5
+        },
+        "oracle": {
+          "resolved": 1557.0,
+          "signed": 549.0
+        },
+        "positive_after": 24,
+        "queries": 638,
+        "selected": {
+          "resolved": 1541.0,
+          "signed": 549.0
+        },
+        "uniform": {
+          "resolved": 1377.1666666666665,
+          "signed": 475.5
+        },
+        "wrong_after": 0,
+        "wrong_before": 0,
+        "zero_after": 992
+      },
+      "different_queries": 20,
+      "distinct": {
+        "before": {
+          "resolved": 401.0,
+          "signed": 115.0
+        },
+        "first": {
+          "resolved": 585.0,
+          "signed": 205.0
+        },
+        "invalid_after": 0,
+        "n": 708,
+        "off_diagonal": {
+          "resolved": 608.1666666666667,
+          "signed": 217.0
+        },
+        "oracle": {
+          "resolved": 678.0,
+          "signed": 246.0
+        },
+        "positive_after": 11,
+        "queries": 307,
+        "selected": {
+          "resolved": 674.0,
+          "signed": 246.0
+        },
+        "uniform": {
+          "resolved": 608.1666666666667,
+          "signed": 217.0
+        },
+        "wrong_after": 0,
+        "wrong_before": 0,
+        "zero_after": 428
+      },
+      "eligible": {
+        "before": {
+          "resolved": 1014.0,
+          "signed": 294.0
+        },
+        "first": {
+          "resolved": 1255.0,
+          "signed": 423.0
+        },
+        "invalid_after": 0,
+        "n": 1652,
+        "off_diagonal": {
+          "resolved": 1377.1666666666665,
+          "signed": 475.5
+        },
+        "oracle": {
+          "resolved": 1557.0,
+          "signed": 549.0
+        },
+        "positive_after": 24,
+        "queries": 638,
+        "selected": {
+          "resolved": 1541.0,
+          "signed": 549.0
+        },
+        "uniform": {
+          "resolved": 1377.1666666666665,
+          "signed": 475.5
+        },
+        "wrong_after": 0,
+        "wrong_before": 0,
+        "zero_after": 992
+      },
+      "invalid_before": 0,
+      "total": 1652
+    },
+    "9": {
+      "choice": {
+        "before": {
+          "resolved": 0.0,
+          "signed": 0.0
+        },
+        "first": {
+          "resolved": 126.0,
+          "signed": 50.0
+        },
+        "invalid_after": 0,
+        "n": 523,
+        "off_diagonal": {
+          "resolved": 248.16666666666663,
+          "signed": 102.5
+        },
+        "oracle": {
+          "resolved": 428.0,
+          "signed": 176.0
+        },
+        "positive_after": 8,
+        "queries": 523,
+        "selected": {
+          "resolved": 414.0,
+          "signed": 176.0
+        },
+        "uniform": {
+          "resolved": 248.16666666666663,
+          "signed": 102.5
+        },
+        "wrong_after": 0,
+        "wrong_before": 0,
+        "zero_after": 238
+      },
+      "compatible": {
+        "before": {
+          "resolved": 1014.0,
+          "signed": 294.0
+        },
+        "first": {
+          "resolved": 1255.0,
+          "signed": 423.0
+        },
+        "invalid_after": 0,
+        "n": 1652,
+        "off_diagonal": {
+          "resolved": 1377.1666666666665,
+          "signed": 475.5
+        },
+        "oracle": {
+          "resolved": 1557.0,
+          "signed": 549.0
+        },
+        "positive_after": 24,
+        "queries": 638,
+        "selected": {
+          "resolved": 1543.0,
+          "signed": 549.0
+        },
+        "uniform": {
+          "resolved": 1377.1666666666665,
+          "signed": 475.5
+        },
+        "wrong_after": 0,
+        "wrong_before": 0,
+        "zero_after": 994
+      },
+      "different_queries": 34,
+      "distinct": {
+        "before": {
+          "resolved": 401.0,
+          "signed": 115.0
+        },
+        "first": {
+          "resolved": 585.0,
+          "signed": 205.0
+        },
+        "invalid_after": 0,
+        "n": 708,
+        "off_diagonal": {
+          "resolved": 608.1666666666667,
+          "signed": 217.0
+        },
+        "oracle": {
+          "resolved": 678.0,
+          "signed": 246.0
+        },
+        "positive_after": 11,
+        "queries": 307,
+        "selected": {
+          "resolved": 673.0,
+          "signed": 246.0
+        },
+        "uniform": {
+          "resolved": 608.1666666666667,
+          "signed": 217.0
+        },
+        "wrong_after": 0,
+        "wrong_before": 0,
+        "zero_after": 427
+      },
+      "eligible": {
+        "before": {
+          "resolved": 1014.0,
+          "signed": 294.0
+        },
+        "first": {
+          "resolved": 1255.0,
+          "signed": 423.0
+        },
+        "invalid_after": 0,
+        "n": 1652,
+        "off_diagonal": {
+          "resolved": 1377.1666666666665,
+          "signed": 475.5
+        },
+        "oracle": {
+          "resolved": 1557.0,
+          "signed": 549.0
+        },
+        "positive_after": 24,
+        "queries": 638,
+        "selected": {
+          "resolved": 1543.0,
+          "signed": 549.0
+        },
+        "uniform": {
+          "resolved": 1377.1666666666665,
+          "signed": 475.5
+        },
+        "wrong_after": 0,
+        "wrong_before": 0,
+        "zero_after": 994
+      },
+      "invalid_before": 0,
+      "total": 1652
+    }
+  },
+  "natural": [
+    {
+      "country": "EST",
+      "request": null,
+      "state": "zero",
+      "target": "2025-Q3"
+    },
+    {
+      "country": "HRV",
+      "request": null,
+      "state": "zero",
+      "target": "2023-Q3"
+    },
+    {
+      "country": "HRV",
+      "request": null,
+      "state": "zero",
+      "target": "2025-Q4"
+    },
+    {
+      "country": "LVA",
+      "request": "IU",
+      "state": "?",
+      "target": "2023-Q4"
+    },
+    {
+      "country": "MKD",
+      "request": null,
+      "state": "zero",
+      "target": "2023-Q3"
+    }
+  ],
+  "primary": {
+    "17": {
+      "choice": {
+        "before": {
+          "resolved": 0.0,
+          "signed": 0.0
+        },
+        "first": {
+          "resolved": 487.0,
+          "signed": 98.0
+        },
+        "invalid_after": 4,
+        "n": 1988,
+        "off_diagonal": {
+          "resolved": 1001.3333333333334,
+          "signed": 216.99999999999997
+        },
+        "oracle": {
+          "resolved": 1796.0,
+          "signed": 393.0
+        },
+        "positive_after": 8,
+        "queries": 1988,
+        "selected": {
+          "resolved": 1720.0,
+          "signed": 388.0
+        },
+        "uniform": {
+          "resolved": 1001.3333333333334,
+          "signed": 216.99999999999997
+        },
+        "wrong_after": 5,
+        "wrong_before": 0,
+        "zero_after": 1332
+      },
+      "compatible": {
+        "before": {
+          "resolved": 4255.0,
+          "signed": 604.0
+        },
+        "first": {
+          "resolved": 5119.0,
+          "signed": 841.0
+        },
+        "invalid_after": 0,
+        "n": 6608,
+        "off_diagonal": {
+          "resolved": 5628.666666666666,
+          "signed": 955.5
+        },
+        "oracle": {
+          "resolved": 6416.0,
+          "signed": 1120.0
+        },
+        "positive_after": 24,
+        "queries": 2353,
+        "selected": {
+          "resolved": 6344.0,
+          "signed": 1119.0
+        },
+        "uniform": {
+          "resolved": 5628.666666666666,
+          "signed": 955.5
+        },
+        "wrong_after": 0,
+        "wrong_before": 0,
+        "zero_after": 5225
+      },
+      "diagnostic": {
+        "oracle": {
+          "correct": 6453,
+          "correct_signed": 1147,
+          "incompatible": 0,
+          "resolved": 6468,
+          "signed": 1166
+        },
+        "policy": {
+          "correct": 6376,
+          "correct_signed": 1146,
+          "incompatible": 4,
+          "resolved": 6392,
+          "signed": 1161
+        },
+        "training": {
+          "correct": 6267,
+          "correct_signed": 1097,
+          "incompatible": 4,
+          "resolved": 6283,
+          "signed": 1112
+        },
+        "uniform": {
+          "correct": 5656.833333333334,
+          "correct_signed": 977.0,
+          "incompatible": 1.6666666666666665,
+          "resolved": 5673.333333333334,
+          "signed": 990.0
+        }
+      },
+      "distinct": {
+        "before": {
+          "resolved": 1714.0,
+          "signed": 249.0
+        },
+        "first": {
+          "resolved": 2396.0,
+          "signed": 429.0
+        },
+        "invalid_after": 1,
+        "n": 2855,
+        "off_diagonal": {
+          "resolved": 2500.833333333333,
+          "signed": 454.99999999999994
+        },
+        "oracle": {
+          "resolved": 2802.0,
+          "signed": 524.0
+        },
+        "positive_after": 11,
+        "queries": 1141,
+        "selected": {
+          "resolved": 2775.0,
+          "signed": 522.0
+        },
+        "uniform": {
+          "resolved": 2500.833333333333,
+          "signed": 454.99999999999994
+        },
+        "wrong_after": 8,
+        "wrong_before": 6,
+        "zero_after": 2253
+      },
+      "eligible": {
+        "before": {
+          "resolved": 4288.0,
+          "signed": 631.0
+        },
+        "first": {
+          "resolved": 5159.0,
+          "signed": 871.0
+        },
+        "invalid_after": 4,
+        "n": 6660,
+        "off_diagonal": {
+          "resolved": 5673.333333333333,
+          "signed": 990.0
+        },
+        "oracle": {
+          "resolved": 6468.0,
+          "signed": 1166.0
+        },
+        "positive_after": 24,
+        "queries": 2372,
+        "selected": {
+          "resolved": 6392.0,
+          "signed": 1161.0
+        },
+        "uniform": {
+          "resolved": 5673.333333333333,
+          "signed": 990.0
+        },
+        "wrong_after": 16,
+        "wrong_before": 11,
+        "zero_after": 5231
+      },
+      "invalid_before": 60,
+      "total": 6720
+    },
+    "33": {
+      "choice": {
+        "before": {
+          "resolved": 0.0,
+          "signed": 0.0
+        },
+        "first": {
+          "resolved": 487.0,
+          "signed": 98.0
+        },
+        "invalid_after": 4,
+        "n": 1988,
+        "off_diagonal": {
+          "resolved": 1001.3333333333334,
+          "signed": 216.99999999999997
+        },
+        "oracle": {
+          "resolved": 1796.0,
+          "signed": 393.0
+        },
+        "positive_after": 8,
+        "queries": 1988,
+        "selected": {
+          "resolved": 1716.0,
+          "signed": 388.0
+        },
+        "uniform": {
+          "resolved": 1001.3333333333334,
+          "signed": 216.99999999999997
+        },
+        "wrong_after": 5,
+        "wrong_before": 0,
+        "zero_after": 1328
+      },
+      "compatible": {
+        "before": {
+          "resolved": 4255.0,
+          "signed": 604.0
+        },
+        "first": {
+          "resolved": 5119.0,
+          "signed": 841.0
+        },
+        "invalid_after": 0,
+        "n": 6608,
+        "off_diagonal": {
+          "resolved": 5628.666666666666,
+          "signed": 955.5
+        },
+        "oracle": {
+          "resolved": 6416.0,
+          "signed": 1120.0
+        },
+        "positive_after": 24,
+        "queries": 2353,
+        "selected": {
+          "resolved": 6340.0,
+          "signed": 1119.0
+        },
+        "uniform": {
+          "resolved": 5628.666666666666,
+          "signed": 955.5
+        },
+        "wrong_after": 0,
+        "wrong_before": 0,
+        "zero_after": 5221
+      },
+      "different_queries": 110,
+      "distinct": {
+        "before": {
+          "resolved": 1714.0,
+          "signed": 249.0
+        },
+        "first": {
+          "resolved": 2396.0,
+          "signed": 429.0
+        },
+        "invalid_after": 1,
+        "n": 2855,
+        "off_diagonal": {
+          "resolved": 2500.833333333333,
+          "signed": 454.99999999999994
+        },
+        "oracle": {
+          "resolved": 2802.0,
+          "signed": 524.0
+        },
+        "positive_after": 11,
+        "queries": 1141,
+        "selected": {
+          "resolved": 2774.0,
+          "signed": 522.0
+        },
+        "uniform": {
+          "resolved": 2500.833333333333,
+          "signed": 454.99999999999994
+        },
+        "wrong_after": 8,
+        "wrong_before": 6,
+        "zero_after": 2252
+      },
+      "eligible": {
+        "before": {
+          "resolved": 4288.0,
+          "signed": 631.0
+        },
+        "first": {
+          "resolved": 5159.0,
+          "signed": 871.0
+        },
+        "invalid_after": 4,
+        "n": 6660,
+        "off_diagonal": {
+          "resolved": 5673.333333333333,
+          "signed": 990.0
+        },
+        "oracle": {
+          "resolved": 6468.0,
+          "signed": 1166.0
+        },
+        "positive_after": 24,
+        "queries": 2372,
+        "selected": {
+          "resolved": 6388.0,
+          "signed": 1161.0
+        },
+        "uniform": {
+          "resolved": 5673.333333333333,
+          "signed": 990.0
+        },
+        "wrong_after": 16,
+        "wrong_before": 11,
+        "zero_after": 5227
+      },
+      "invalid_before": 60,
+      "total": 6720
+    },
+    "9": {
+      "choice": {
+        "before": {
+          "resolved": 0.0,
+          "signed": 0.0
+        },
+        "first": {
+          "resolved": 487.0,
+          "signed": 98.0
+        },
+        "invalid_after": 4,
+        "n": 1988,
+        "off_diagonal": {
+          "resolved": 1001.3333333333334,
+          "signed": 216.99999999999997
+        },
+        "oracle": {
+          "resolved": 1796.0,
+          "signed": 393.0
+        },
+        "positive_after": 8,
+        "queries": 1988,
+        "selected": {
+          "resolved": 1710.0,
+          "signed": 389.0
+        },
+        "uniform": {
+          "resolved": 1001.3333333333334,
+          "signed": 216.99999999999997
+        },
+        "wrong_after": 5,
+        "wrong_before": 0,
+        "zero_after": 1321
+      },
+      "compatible": {
+        "before": {
+          "resolved": 4255.0,
+          "signed": 604.0
+        },
+        "first": {
+          "resolved": 5119.0,
+          "signed": 841.0
+        },
+        "invalid_after": 0,
+        "n": 6608,
+        "off_diagonal": {
+          "resolved": 5628.666666666666,
+          "signed": 955.5
+        },
+        "oracle": {
+          "resolved": 6416.0,
+          "signed": 1120.0
+        },
+        "positive_after": 24,
+        "queries": 2353,
+        "selected": {
+          "resolved": 6334.0,
+          "signed": 1120.0
+        },
+        "uniform": {
+          "resolved": 5628.666666666666,
+          "signed": 955.5
+        },
+        "wrong_after": 0,
+        "wrong_before": 0,
+        "zero_after": 5214
+      },
+      "different_queries": 157,
+      "distinct": {
+        "before": {
+          "resolved": 1714.0,
+          "signed": 249.0
+        },
+        "first": {
+          "resolved": 2396.0,
+          "signed": 429.0
+        },
+        "invalid_after": 1,
+        "n": 2855,
+        "off_diagonal": {
+          "resolved": 2500.833333333333,
+          "signed": 454.99999999999994
+        },
+        "oracle": {
+          "resolved": 2802.0,
+          "signed": 524.0
+        },
+        "positive_after": 11,
+        "queries": 1141,
+        "selected": {
+          "resolved": 2772.0,
+          "signed": 523.0
+        },
+        "uniform": {
+          "resolved": 2500.833333333333,
+          "signed": 454.99999999999994
+        },
+        "wrong_after": 8,
+        "wrong_before": 6,
+        "zero_after": 2249
+      },
+      "eligible": {
+        "before": {
+          "resolved": 4288.0,
+          "signed": 631.0
+        },
+        "first": {
+          "resolved": 5159.0,
+          "signed": 871.0
+        },
+        "invalid_after": 4,
+        "n": 6660,
+        "off_diagonal": {
+          "resolved": 5673.333333333333,
+          "signed": 990.0
+        },
+        "oracle": {
+          "resolved": 6468.0,
+          "signed": 1166.0
+        },
+        "positive_after": 24,
+        "queries": 2372,
+        "selected": {
+          "resolved": 6382.0,
+          "signed": 1162.0
+        },
+        "uniform": {
+          "resolved": 5673.333333333333,
+          "signed": 990.0
+        },
+        "wrong_after": 16,
+        "wrong_before": 11,
+        "zero_after": 5220
+      },
+      "invalid_before": 60,
+      "total": 6720
+    }
+  },
+  "training_cell_by_mask": {
+    "1": 1,
+    "125": 1,
+    "15": 1,
+    "2": 2,
+    "25": 5,
+    "35": 3,
+    "5": 5,
+    "56": 6,
+    "567": 6,
+    "57": 7,
+    "6": 6,
+    "7": 7
+  }
+}

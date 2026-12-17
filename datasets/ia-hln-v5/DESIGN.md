@@ -108,3 +108,15 @@ first hidden entry in row-major order and uniform choice among hidden
 off-diagonals (fall back to all if needed). Also isolate requests with
 multiple options. These checks are post hoc. The scored denominator is
 all initially feasible rows, not just those later found compatible.
+
+### Post hoc historical comparator
+
+One further check uses the same mask bank on **training windows only**
+(2015–20). For each distinct mask, count how often revealing each hidden
+entry alone resolved the state correctly among unresolved rows. Use the cell
+with the most hits for all subsequent requests under that mask. Ties and
+unseen masks use row-major order. This policy learns the easiest cell for a
+template, without adapting to the visible counts in the current table.
+It is an additional diagnostic after the first grid replay, not a revised
+selector. Report correct resolutions per initially eligible row as well as
+raw resolutions; a contradictory reveal earns no credit.
