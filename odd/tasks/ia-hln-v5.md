@@ -9,11 +9,15 @@ Runner: implementations/unemployment-forecast/.venv/bin/python -B -m unittest di
 - S4. "conservando intacta la versión actual" and "formulación matemática y una prueba de concepto de IA-HLN v5". Standalone local exploratory work; no change to approved documents or claim of independent confirmation.
 
 ## Tasks
-- T1 [S1,S4] inline — specification and interval certificates, in progress.
-- T2 [S2,S4] inline — conditional choice, replay and leakage tests, pending T1.
-- T3 [S3,S4] inline — paired learning on T2 disclosures and matched controls, pending T2.
-- T4 [S1–S4] inline — replay, evidence and interpretation, pending T3.
+- T1 [S1,S4] inline — done d3853b9; RED missing module, GREEN 3 tests.
+- T2 [S2,S4] inline — done e622d7d; RED missing policy and off-diagonal control, GREEN 8 tests including T1.
+- T3 [S3,S4] inline — done 0283faa; RED, GREEN 11 cumulative tests.
+- T4 [S1–S4] inline — done d7c6121; RED then 14 tests passed; fresh full replay byte-identical.
 
 ## Log
 - L1 "si" to "¿Apruebas que avancemos con la formulación matemática y una prueba de concepto de IA-HLN v5?" after the three objectives above.
 - L2 Sequential shared decision path; each unit consumes the preceding one's exact outputs. Existing tracked Eurostat snapshot, calibrated v4 bounds and training-only anchor from local implementation 2cb8478. Historical and stress data already inspected. No independent prospective inference. RDD off globally.
+- L3 T1 d3853b9 uses v4 sharp endpoints and an explicit infeasibility exclusion. Design fixed before fitting. Risk: none; RDD disabled.
+- L4 T2 e622d7d: first replay resolved 6392/6660 after one observation; added post hoc off-diagonal and first-cell controls to test how much is due to easy choices. Risk: none; RDD disabled.
+- L5 T3 0283faa implements a restricted lossless subfamily, not a claim that scalar function classes identify physics. Equal initial weights and parameter counts. Risk: none; RDD disabled.
+- L6 T4 d7c6121: 18 paired exploratory fits, 432 epochs, 8,372 mask rows. Correct resolution: primary 6376/6660 vs training rule 6267; later 1540/1652 vs 1523. No Cayley advantage over tanh. Second final run 5.76 s; all six files identical and all output hashes verified. Risk: none; RDD off. ~723 authored lines excluding generated evidence and log. Local only; no managed changes, new target labels, publication or approval.
