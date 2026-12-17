@@ -7,12 +7,15 @@ Runner: implementations/unemployment-forecast/.venv/bin/python -B -m unittest di
 - S2. "Estimar el valor de la información adicional y seleccionar qué celda revelar." Propose at most one hidden entry without inspecting its value; compare against uniform revelation and a hindsight ceiling on the same rows. Never impute a missing truth for evaluation.
 - S3. "Comparar el mecanismo hamiltoniano contra alternativas no hamiltonianas bajo idéntica información y capacidad." Pair encoders, parameter budgets, inputs, initializations and training conditions; use a shape control and an algebraic equivalence check.
 - S4. "conservando intacta la versión actual" and "formulación matemática y una prueba de concepto de IA-HLN v5". Standalone local exploratory work; no change to approved documents or claim of independent confirmation.
+- S5. "Consider freezing the selector on an independent panel with explicit costs and feasible release restrictions before promoting v5 to a managed revision." Accepted with "si" and "continua con el panel independiente". Assumptions: the independent panel is the non-peer Eurostat economies, never fitted, selected, calibrated or scored by v4/v5; design, code and tests are committed before any panel outcome is computed; costs are a declared per-request price; the feasible-release restriction is each agency's own earlier suppression history. Local only; no managed revision.
 
 ## Tasks
 - T1 [S1,S4] inline — done d3853b9; RED missing module, GREEN 3 tests.
 - T2 [S2,S4] inline — done e622d7d; RED missing policy and off-diagonal control, GREEN 8 tests including T1.
 - T3 [S3,S4] inline — done 0283faa; RED, GREEN 11 cumulative tests.
 - T4 [S1–S4] inline — done d7c6121; RED then 14 tests passed; fresh full replay byte-identical.
+- T5 [S5] inline — preregister panel/PANEL.md, panel.py and tests; commit before scoring.
+- T6 [S5] inline — run the frozen panel once, record results and README findings.
 
 ## Log
 - L1 "si" to "¿Apruebas que avancemos con la formulación matemática y una prueba de concepto de IA-HLN v5?" after the three objectives above.
@@ -21,3 +24,5 @@ Runner: implementations/unemployment-forecast/.venv/bin/python -B -m unittest di
 - L4 T2 e622d7d: first replay resolved 6392/6660 after one observation; added post hoc off-diagonal and first-cell controls to test how much is due to easy choices. Risk: none; RDD disabled.
 - L5 T3 0283faa implements a restricted lossless subfamily, not a claim that scalar function classes identify physics. Equal initial weights and parameter counts. Risk: none; RDD disabled.
 - L6 T4 d7c6121: 18 paired exploratory fits, 432 epochs, 8,372 mask rows. Correct resolution: primary 6376/6660 vs training rule 6267; later 1540/1652 vs 1523. No Cayley advantage over tanh. Second final run 5.76 s; all six files identical and all output hashes verified. Risk: none; RDD off. ~723 authored lines excluding generated evidence and log. Local only; no managed changes, new target labels, publication or approval.
+- L7 2026-12-17 "si" to the independent-panel proposal, then "continua con el panel independiente". Panel lives in datasets/ia-hln-v5/panel/ because pilot.py hashes every *.py beside it; existing modules stay byte-identical. Eligibility counts per non-peer country inspected before design (no outcomes): ~278 windows in 12 economies.
+
