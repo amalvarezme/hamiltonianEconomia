@@ -15,13 +15,13 @@ Objective: carry protocol v04 from the verified r13 proof of concept to complete
 
 ## Tasks
 
-- T1 [S1] scale + full product + package + steps — delegated (experiments-build, Smith Build stretch) — pending
-- T2 [S2] strata runner + exclusion log — delegated (experiments-build) — pending
-- T3 [S3] significance mapper, histories, sensitivity, verdict rules — delegated (experiments-build) — pending
-- T4 [S4] run manifest — delegated (experiments-build) — pending
-- T5 [S5] design-power check — delegated (experiments-build) — pending
-- T6 [S6] E5..E9 completion — delegated (experiments-build) — pending
-- T7 [S7] illustrative artefacts — delegated (experiments-build) — pending
+- T1 [S1] scale + full product + package + steps — delegated (experiments-build, Smith Build stretch) — done f831002
+- T2 [S2] strata runner + exclusion log — delegated (experiments-build) — done fe4e615
+- T3 [S3] significance mapper, histories, sensitivity, verdict rules — delegated (experiments-build) — done 503abe1
+- T4 [S4] run manifest — delegated (experiments-build) — done 8d2f6fe
+- T5 [S5] design-power check — delegated (experiments-build) — done 10ec7aa
+- T6 [S6] E5..E9 completion — delegated (experiments-build) — done 2b199c9, 9ec6044, 763acc3, 25269a8, 8c46366
+- T7 [S7] illustrative artefacts — delegated (experiments-build) — done 602a1aa (timing probe 7391380); figures need matplotlib (not installed)
 - T8 [S8] review (experiments-reviewer), walk (experiments-walk), discussion inline, diagram — pending
 
 Route evidence: Smith experimental-implementation delegates the Build stretch to `experiments-build` (SKILL.md "What this skill delegates"); one builder, sequential units, commits of ~400 lines.
@@ -33,3 +33,5 @@ Route evidence: Smith experimental-implementation delegates the Build stretch to
 - L3 (2026-12-17) Gap map (explorer): only POC scale exists; ~1700–2300 changed lines across T1–T7. Smith check: `novelty_gate.complete_poc_discussions` and `server.py:660` treat a folder with `Experimental_AGREED.md` as full, so full results go in a separate product.
 - L4 (2026-12-17) User: "si, apruebo el mapa, continúa"
 - L5 Open, non-blocking: `tests/admissibility.json` is bound to r13 (proposal-implementation ruling); experimental verify reads audit "stale" against v04.
+- L6 (2026-12-17) Build stretch closed (experiments-build, f831002..7391380, 53 files, +8490/-64). Parent spot check: `.venv/bin/python -m pytest -q` 111 passed (73 s); `git diff db8699c HEAD -- Unemployment-Forecast/` empty; diff limited to src/{Unemployment_Forecast,_Benchmark,_Full}, tests, pyproject.toml, Unemployment-Forecast-Full/. Fresh timing probe (18 arms): full local 8.65–12.97 s epochs only; builder's scratch extrapolation of non-epoch work (E5 2885 cases ≈ 280 s, power ≈ 61 s) gives ≈ 10 min total, under 1200 s (extrapolation, not tool output).
+- L7 Open after build: Full verify structure/fidelity drift (harness package `Unemployment_Forecast_Full_Benchmark` outside granted surface; scaffold materialize --stage vs --adopt); `Results/timing.json` in no step's produces; matplotlib missing (optional `figures` extra); pilot verify validation `stale-sources` because shared src changed (re-executing pilot notebooks was forbidden in the brief).
