@@ -1,9 +1,11 @@
 """Is the network (no graph, no Hamiltonian) competitive? Paired MAE differences on common cells.
 
-Network = seasonal.py "network + seasonal + scaled loss" (seed mean). Difference = network MAE - baseline
+Network = the hybrid with data-driven seasonal initialization (seasonfix.py arm "init", the default since
+2026-12-18); --v0 uses the earlier zero-start network (seasonal.py "network + seasonal + scaled loss"). Errors
+are averaged over seeds. Difference = network MAE - baseline
 MAE (negative: the network is better), 95% interval by a bootstrap over target quarters (all countries of
 a quarter resampled together, since they share shocks), 2000 draws. Also the share of countries where the
-network's MAE is lower. Usage: python3 compete.py [--with-covid]
+network's MAE is lower. Usage: python3 compete.py [--with-covid] [--v0]
 """
 import csv
 import glob
@@ -11,7 +13,8 @@ import random
 import sys
 from collections import defaultdict
 
-NET = "network + seasonal + scaled loss"
+V0 = "--v0" in sys.argv
+NET, NET_DIR = ("network + seasonal + scaled loss", "seasonal") if V0 else ("init", "seasonfix")
 BASE = {"persistence": "rolling", "seasonal naive": "rolling", "local linear, per country": "rolling",
         "SARIMA regression, per country (h=1)": "rolling", "pooled ridge": "seasonal",
         "pooled ridge + country seasonal effects": "seasonal", "network": "seasonal"}
@@ -19,11 +22,11 @@ BASE = {"persistence": "rolling", "seasonal naive": "rolling", "local linear, pe
 
 def load(covid):
     err = defaultdict(list)
-    for d in ("rolling", "seasonal"):
+    for d in ("rolling", "seasonal", "seasonfix"):
         for f in glob.glob(f"Results/{d}/*/predictions.csv"):
             for r in csv.DictReader(open(f)):
                 m = r["model"]
-                if r["pred"] == "" or (m != NET and BASE.get(m) != d) or (not covid and int(r["fold"]) in (2020, 2021)):
+                if r["pred"] == "" or (not (m == NET and d == NET_DIR) and BASE.get(m) != d) or (not covid and int(r["fold"]) in (2020, 2021)):
                     continue
                 err[(m, r["country"], int(r["origin"]), int(r["h"]))].append(abs(float(r["pred"]) - float(r["y"])))
     return {k: sum(v) / len(v) for k, v in err.items()}

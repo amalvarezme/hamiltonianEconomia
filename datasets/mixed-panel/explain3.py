@@ -1,20 +1,24 @@
 """Economic Hamiltonian contrasts in the post-hoc setting (development targets only).
 
-Three phase planes, each from 4-quarter averages (season-free) of quarterly data, standardized within
+Four phase planes, each from 4-quarter averages (season-free) of quarterly data, standardized within
 country, pooled fit dz = A z of the quarterly change, split into rotation J (conservative cycle) and
 damping R; country-cluster bootstrap; share of countries rotating the same way; lead of the first
 variable. Conventions: w > 0 = counterclockwise with the first variable on the x axis.
 - LTU plane      (unemployment rate, long-term share)      expected counterclockwise (LTU lags u)
 - Beveridge      (unemployment rate, vacancy rate)         expected counterclockwise
 - Goodwin        (employment rate = 100 - u, wage share)   expected counterclockwise and conservative (R ~ 0)
+- Informality    (unemployment rate, informal employment share; ILOSTAT EMP_NIFL from the local
+                  colombia-contrast-panel: Latin America and the Balkans, no expected sign stated in advance)
 Then the post-hoc question for the trained network (Results/posthoc rows): does the cycle explain what the
 network misses? For each fold Y the plane is fitted on quarters before Y only; its implied h-quarter change
 of the unemployment rate at the origin is correlated with the network's error y - pred (country-cluster
-bootstrap). Vacancies and the wage share are not network inputs; the long-term share is.
+bootstrap). Vacancies, the wage share and informality are not network inputs; the long-term share is.
 Usage: <venv python> explain3.py
 """
 import csv
 import glob
+import gzip
+from pathlib import Path
 from collections import defaultdict
 
 import numpy as np
@@ -27,6 +31,23 @@ panel = m.load()
 est = eurostat.load()
 
 
+def informality():
+    """ILOSTAT quarterly informal employment share, both sexes (EMP_NIFL, local colombia-contrast-panel)."""
+    out, brk_ = {}, set()
+    with gzip.open(Path(m.HERE).parent / "colombia-contrast-panel" / "panel.csv.gz", "rt") as fh:
+        for r in csv.DictReader(fh):
+            if r["freq"] == "Q" and r["sex"] == "T" and r["variable"] == "informal_rate" and r["age"] in ("", "15+"):
+                y, q = r["period"].split("-Q")
+                k = int(y) * 4 + int(q) - 1
+                out[(r["country"], k)] = float(r["value"])
+                if r["is_break"] == "True":
+                    brk_.add((r["country"], k))
+    return out, brk_
+
+
+inf, inf_brk = informality()
+
+
 def series(c, k, var):
     if var == "u":
         r = panel.get((c, k))
@@ -37,11 +58,15 @@ def series(c, k, var):
     if var == "ltu":
         r = panel.get((c, k))
         return None if r is None or np.isnan(r["ltu12"]) else r["ltu12"]
+    if var == "inf":
+        return inf.get((c, k))
     r = est.get((c, k), {})
     return r.get({"v": "vacancy", "w": "wage_share"}[var])
 
 
-def brk(c, k):
+def brk(c, k, pair=()):
+    if "inf" in pair and (c, k) in inf_brk:
+        return True
     return bool(panel.get((c, k), {}).get("brk")) or bool(est.get((c, k), {}).get("brk_v")) or bool(est.get((c, k), {}).get("brk_w"))
 
 
@@ -49,7 +74,7 @@ def averages(c, pair, until):
     out = {}
     for k in range(2000 * 4, until):
         vals = [(series(c, k - j, pair[0]), series(c, k - j, pair[1])) for j in range(4)]
-        if all(a is not None and b is not None for a, b in vals) and not any(brk(c, k - j) for j in range(3)):
+        if all(a is not None and b is not None for a, b in vals) and not any(brk(c, k - j, pair) for j in range(3)):
             out[k] = np.array([np.mean([a for a, _ in vals]), np.mean([b for _, b in vals])])
     return out
 
@@ -63,7 +88,7 @@ def plane(pair, until=m.CUTOFF):
         mu, sd = np.mean(list(ma.values()), 0), np.std(list(ma.values()), 0)
         std[c] = (mu, sd)
         for k in ma:
-            if k + 1 in ma and not brk(c, k + 1):
+            if k + 1 in ma and not brk(c, k + 1, pair):
                 Z.append((ma[k] - mu) / sd)
                 DZ.append((ma[k + 1] - ma[k]) / sd)
                 own.append(c)
@@ -76,7 +101,8 @@ def fit(Z, DZ):
 
 
 PLANES = {"LTU plane (u, long-term share)": ("u", "ltu"), "Beveridge (u, vacancies)": ("u", "v"),
-          "Goodwin (employment rate, wage share)": ("e", "w")}
+          "Goodwin (employment rate, wage share)": ("e", "w"),
+          "Informality (u, informal employment share)": ("u", "inf")}
 print("### Phase-plane contrasts, 2000-2022 (A fitted on the whole period: descriptive)")
 print("| plane | countries | pairs | rotation w (J) | damping (R) | w/damping | same sign | period (years) | lead of x over y (quarters, median) |")
 print("|---|---|---|---|---|---|---|---|---|")
