@@ -1,0 +1,57 @@
+"""Is the network (no graph, no Hamiltonian) competitive? Paired MAE differences on common cells.
+
+Network = seasonal.py "network + seasonal + scaled loss" (seed mean). Difference = network MAE - baseline
+MAE (negative: the network is better), 95% interval by a bootstrap over target quarters (all countries of
+a quarter resampled together, since they share shocks), 2000 draws. Also the share of countries where the
+network's MAE is lower. Usage: python3 compete.py [--with-covid]
+"""
+import csv
+import glob
+import random
+import sys
+from collections import defaultdict
+
+NET = "network + seasonal + scaled loss"
+BASE = {"persistence": "rolling", "seasonal naive": "rolling", "local linear, per country": "rolling",
+        "SARIMA regression, per country (h=1)": "rolling", "pooled ridge": "seasonal",
+        "pooled ridge + country seasonal effects": "seasonal", "network": "seasonal"}
+
+
+def load(covid):
+    err = defaultdict(list)
+    for d in ("rolling", "seasonal"):
+        for f in glob.glob(f"Results/{d}/*/predictions.csv"):
+            for r in csv.DictReader(open(f)):
+                m = r["model"]
+                if r["pred"] == "" or (m != NET and BASE.get(m) != d) or (not covid and int(r["fold"]) in (2020, 2021)):
+                    continue
+                err[(m, r["country"], int(r["origin"]), int(r["h"]))].append(abs(float(r["pred"]) - float(r["y"])))
+    return {k: sum(v) / len(v) for k, v in err.items()}
+
+
+def main(covid):
+    e = load(covid)
+    rng = random.Random(0)
+    print("| baseline | h | n | network - baseline | 95% interval | countries where network is better |")
+    print("|---|---|---|---|---|---|")
+    for b in BASE:
+        for h in (1, 2, 3, 4):
+            cells = [(c, o) for (m, c, o, hh) in e if m == b and hh == h and (NET, c, o, h) in e]
+            if not cells:
+                continue
+            byq = defaultdict(list)
+            for c, o in cells:
+                byq[o + h].append(e[(NET, c, o, h)] - e[(b, c, o, h)])
+            qs = list(byq)
+            mean = lambda sample: sum(sum(byq[q]) for q in sample) / sum(len(byq[q]) for q in sample)
+            boot = sorted(mean([rng.choice(qs) for _ in qs]) for _ in range(2000))
+            byc = defaultdict(lambda: [0., 0.])
+            for c, o in cells:
+                byc[c][0] += e[(NET, c, o, h)]
+                byc[c][1] += e[(b, c, o, h)]
+            win = sum(a < z for a, z in byc.values())
+            print(f"| {b} | {h} | {len(cells)} | {mean(qs):+.3f} | [{boot[50]:+.3f}, {boot[1949]:+.3f}] | {win}/{len(byc)} |")
+
+
+if __name__ == "__main__":
+    main("--with-covid" in sys.argv)
