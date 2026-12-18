@@ -107,6 +107,10 @@ The 8 largest amplitudes (COL, PER, SRB, FIN, MNE, TUR, ROU, CYP), zero start - 
 | LSTNet (pooled) | 2 | 978 | -0.010 | [-0.030, +0.009] | [-0.029, +0.006] |
 | LSTNet (pooled) | 3 | 958 | +0.015 | [-0.004, +0.034] | [-0.008, +0.036] |
 | LSTNet (pooled) | 4 | 958 | +0.011 | [-0.008, +0.029] | [-0.011, +0.033] |
+| init | 1 | 978 | +0.020 | [+0.000, +0.037] | [+0.001, +0.041] |
+| init | 2 | 978 | +0.004 | [-0.029, +0.035] | [-0.020, +0.030] |
+| init | 3 | 958 | -0.044 | [-0.087, -0.001] | [-0.086, -0.000] |
+| init | 4 | 958 | -0.119 | [-0.176, -0.064] | [-0.197, -0.049] |
 
 ## R8. Group-out: declared hybrid without the group's training targets - persistence
 

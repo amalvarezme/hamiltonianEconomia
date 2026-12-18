@@ -137,7 +137,7 @@ print("\n## R2. H8 contrasts with both bootstraps (without 2020-21 folds)\n")
 print(HEAD)
 for name, d, hs in (("local linear, per country", "rolling", (1, 2, 3, 4)), ("SARIMA regression, per country (h=1)", "rolling", (1,)),
                     ("pooled ridge", "seasonal", (1, 2, 3, 4)), ("pooled ridge + country seasonal effects", "seasonal", (1, 2, 3, 4)),
-                    ("LSTNet (pooled)", "lstnet", (1, 2, 3, 4))):
+                    ("LSTNet (pooled)", "lstnet", (1, 2, 3, 4)), ("init", "seasonfix", (1, 2, 3, 4))):    # "init": the r16 hybrid
     base = errors(f"Results/{d}/*/predictions.csv", name, drop_covid=True)
     for h in hs:
         contrast(fin_all, base, name, h)
