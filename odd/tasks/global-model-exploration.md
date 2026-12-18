@@ -22,7 +22,8 @@ Objective: decide, on development data only (targets before 2023, test never loa
 | T3 | S6 | delegated research (read-only) | done | log L3 |
 | T4 | S1 (uncertainty) | inline, after T6 | open | |
 | T5 | S7, S8 | inline | done | datasets/mixed-panel/{sources.py,fetch.py,raw/,DESIGN.md} |
-| T6 | S7 | inline | open: build panel (one survey per country), linked-vs-official control, mixed-model run | |
+| T6 | S7 | inline | done: panel, control, mixed model rolling 2012–2022 + group-out | datasets/mixed-panel/{build.py,control.py,mixed.py,Results/rolling,Results/groupout} |
+| T7 | S7 (seasonality in-model, operator request 2026-12-17) | inline | done (exploratory) | datasets/mixed-panel/{seasonal.py,Results/seasonal} |
 
 ## Log
 
@@ -31,3 +32,7 @@ Objective: decide, on development data only (targets before 2023, test never loa
 - L3 Research: no harmonized quarterly flow source spans EU, Pacific Alliance and Balkans; ILOSTAT quarterly rates (ISCED education) harmonize rates; Latin American flows only from national panel microdata (Chile ENE, Mexico ENOE, Peru, Brazil; Donovan-Lu-Schoellman QJE 2023 access table); Colombia has no quarterly flows. Fair comparison needs an information ladder (local, pooled, pooled + country effects, pooled + covariates, network); flexibility is an enabling design, not novelty; contrasts: pooled ARX with effects, global LightGBM, DLinear, DeepAR or TFT; Hamiltonian kept as a structural prior tested by J/R ablation and small-data transfer.
 - L4 Results (datasets/global-explore/README.md): rolling without 2020-21, one network deep level 0.363 vs SARIMA 0.411 vs v4 0.498; country left out 0.420 vs SARIMA 0.411 vs v4 0.523. Next: operator decision on the v6 direction.
 - L5 2026-12-17 ILOSTAT fetched for 29 countries (8 indicators, quarterly, since 2000); MEX 2000Q2.., PER 2001Q2.. (three surveys), COL two surveys, POL and DOM two. DESIGN.md written with horizons h=1..4 (h=1 primary, certificate only at h=1).
+
+- L6 (2026-12-17) Operator: "busca en engram como se ajusto la parte estacional para mekorar la red, pero en lugar de prepeocesar explora si usando una regularizacion o estrategia de arquitectura o loss podemos codigicar esos patrones directamente con nuestro modelo hibrido completo"
+- L7 Evidence (rolling 2012–2022 without 2020–21, ILOSTAT 15+ rate, MAE pp, h=1/h=2/h=3/h=4): network 0.484/0.621/0.742/0.840; network + seasonal term S[c,q(o+h)]−S[c,q(o)] with S = group + shrunk country 0.428/0.592/0.723/0.822; same + loss scaled by country seasonal-naive RMS 0.429/0.565/0.685/0.753; unshrunk ≈ shrunk (0.641 vs 0.640 overall); pooled ridge + country×season effects 0.453/0.592/0.740/0.836; local linear 0.416/0.606/0.750/0.926; SARIMA h=1 0.421; persistence 0.604/0.800/0.891/0.910. h=1 per group, scaled net vs SARIMA: Europe 0.385 vs 0.365, Balkans 0.840 vs 1.081, Pacific Alliance 0.395 vs 0.238, Other LatAm 0.427 vs 0.539; scaled net beats SARIMA in 10/28 countries at h=1. Group-out: no learned model transfers to an unseen group (Balkans h=4 network 2.064 vs persistence 1.690). Next: country-specific linear skip shrunk to the pooled one (local dynamics inside the network); uncertainty (T4).
+

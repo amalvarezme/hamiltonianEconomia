@@ -1,0 +1,1207 @@
+fold,held,model,seed,country,group,origin,h,y,pred
+2015,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8056,4,6.588,6.755
+2015,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8057,3,6.588,6.754
+2015,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8057,4,6.864,6.754
+2015,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8058,2,6.588,7.085
+2015,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8058,3,6.864,7.085
+2015,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8058,4,6.748,7.085
+2015,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8059,1,6.588,6.455
+2015,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8059,2,6.864,6.455
+2015,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8059,3,6.748,6.455
+2015,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8059,4,6.225,6.455
+2015,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8060,1,6.864,6.588
+2015,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8060,2,6.748,6.588
+2015,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8060,3,6.225,6.588
+2015,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8061,1,6.748,6.864
+2015,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8061,2,6.225,6.864
+2015,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8062,1,6.225,6.748
+2015,Pacific Alliance,persistence,0,COL,Pacific Alliance,8056,4,9.571,10.13
+2015,Pacific Alliance,persistence,0,COL,Pacific Alliance,8057,3,9.571,8.622
+2015,Pacific Alliance,persistence,0,COL,Pacific Alliance,8057,4,8.515,8.622
+2015,Pacific Alliance,persistence,0,COL,Pacific Alliance,8058,2,9.571,8.637
+2015,Pacific Alliance,persistence,0,COL,Pacific Alliance,8058,3,8.515,8.637
+2015,Pacific Alliance,persistence,0,COL,Pacific Alliance,8058,4,8.545,8.637
+2015,Pacific Alliance,persistence,0,COL,Pacific Alliance,8059,1,9.571,7.843
+2015,Pacific Alliance,persistence,0,COL,Pacific Alliance,8059,2,8.515,7.843
+2015,Pacific Alliance,persistence,0,COL,Pacific Alliance,8059,3,8.545,7.843
+2015,Pacific Alliance,persistence,0,COL,Pacific Alliance,8059,4,7.688,7.843
+2015,Pacific Alliance,persistence,0,COL,Pacific Alliance,8060,1,8.515,9.571
+2015,Pacific Alliance,persistence,0,COL,Pacific Alliance,8060,2,8.545,9.571
+2015,Pacific Alliance,persistence,0,COL,Pacific Alliance,8060,3,7.688,9.571
+2015,Pacific Alliance,persistence,0,COL,Pacific Alliance,8061,1,8.545,8.515
+2015,Pacific Alliance,persistence,0,COL,Pacific Alliance,8061,2,7.688,8.515
+2015,Pacific Alliance,persistence,0,COL,Pacific Alliance,8062,1,7.688,8.545
+2015,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8056,4,4.209,4.79
+2015,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8057,3,4.209,4.88
+2015,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8057,4,4.326,4.88
+2015,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8058,2,4.209,5.231
+2015,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8058,3,4.326,5.231
+2015,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8058,4,4.574,5.231
+2015,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8059,1,4.209,4.374
+2015,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8059,2,4.326,4.374
+2015,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8059,3,4.574,4.374
+2015,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8059,4,4.134,4.374
+2015,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8060,1,4.326,4.209
+2015,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8060,2,4.574,4.209
+2015,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8060,3,4.134,4.209
+2015,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8061,1,4.574,4.326
+2015,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8061,2,4.134,4.326
+2015,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8062,1,4.134,4.574
+2015,Pacific Alliance,persistence,0,PER,Pacific Alliance,8056,4,4.653,4.598
+2015,Pacific Alliance,persistence,0,PER,Pacific Alliance,8057,3,4.653,3.086
+2015,Pacific Alliance,persistence,0,PER,Pacific Alliance,8057,4,3.181,3.086
+2015,Pacific Alliance,persistence,0,PER,Pacific Alliance,8058,2,4.653,2.888
+2015,Pacific Alliance,persistence,0,PER,Pacific Alliance,8058,3,3.181,2.888
+2015,Pacific Alliance,persistence,0,PER,Pacific Alliance,8058,4,3.485,2.888
+2015,Pacific Alliance,persistence,0,PER,Pacific Alliance,8059,1,4.653,2.826
+2015,Pacific Alliance,persistence,0,PER,Pacific Alliance,8059,2,3.181,2.826
+2015,Pacific Alliance,persistence,0,PER,Pacific Alliance,8059,3,3.485,2.826
+2015,Pacific Alliance,persistence,0,PER,Pacific Alliance,8059,4,2.868,2.826
+2015,Pacific Alliance,persistence,0,PER,Pacific Alliance,8060,1,3.181,4.653
+2015,Pacific Alliance,persistence,0,PER,Pacific Alliance,8060,2,3.485,4.653
+2015,Pacific Alliance,persistence,0,PER,Pacific Alliance,8060,3,2.868,4.653
+2015,Pacific Alliance,persistence,0,PER,Pacific Alliance,8061,1,3.485,3.181
+2015,Pacific Alliance,persistence,0,PER,Pacific Alliance,8061,2,2.868,3.181
+2015,Pacific Alliance,persistence,0,PER,Pacific Alliance,8062,1,2.868,3.485
+2015,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8056,4,6.588,6.755
+2015,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8057,3,6.588,6.755
+2015,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8057,4,6.864,6.754
+2015,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8058,2,6.588,6.755
+2015,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8058,3,6.864,6.754
+2015,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8058,4,6.748,7.085
+2015,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8059,1,6.588,6.755
+2015,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8059,2,6.864,6.754
+2015,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8059,3,6.748,7.085
+2015,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8059,4,6.225,6.455
+2015,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8060,1,6.864,6.754
+2015,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8060,2,6.748,7.085
+2015,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8060,3,6.225,6.455
+2015,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8061,1,6.748,7.085
+2015,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8061,2,6.225,6.455
+2015,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8062,1,6.225,6.455
+2015,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8056,4,9.571,10.13
+2015,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8057,3,9.571,10.13
+2015,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8057,4,8.515,8.622
+2015,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8058,2,9.571,10.13
+2015,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8058,3,8.515,8.622
+2015,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8058,4,8.545,8.637
+2015,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8059,1,9.571,10.13
+2015,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8059,2,8.515,8.622
+2015,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8059,3,8.545,8.637
+2015,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8059,4,7.688,7.843
+2015,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8060,1,8.515,8.622
+2015,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8060,2,8.545,8.637
+2015,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8060,3,7.688,7.843
+2015,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8061,1,8.545,8.637
+2015,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8061,2,7.688,7.843
+2015,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8062,1,7.688,7.843
+2015,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8056,4,4.209,4.79
+2015,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8057,3,4.209,4.79
+2015,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8057,4,4.326,4.88
+2015,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8058,2,4.209,4.79
+2015,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8058,3,4.326,4.88
+2015,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8058,4,4.574,5.231
+2015,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8059,1,4.209,4.79
+2015,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8059,2,4.326,4.88
+2015,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8059,3,4.574,5.231
+2015,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8059,4,4.134,4.374
+2015,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8060,1,4.326,4.88
+2015,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8060,2,4.574,5.231
+2015,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8060,3,4.134,4.374
+2015,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8061,1,4.574,5.231
+2015,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8061,2,4.134,4.374
+2015,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8062,1,4.134,4.374
+2015,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8056,4,4.653,4.598
+2015,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8057,3,4.653,4.598
+2015,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8057,4,3.181,3.086
+2015,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8058,2,4.653,4.598
+2015,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8058,3,3.181,3.086
+2015,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8058,4,3.485,2.888
+2015,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8059,1,4.653,4.598
+2015,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8059,2,3.181,3.086
+2015,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8059,3,3.485,2.888
+2015,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8059,4,2.868,2.826
+2015,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8060,1,3.181,3.086
+2015,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8060,2,3.485,2.888
+2015,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8060,3,2.868,2.826
+2015,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8061,1,3.485,2.888
+2015,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8061,2,2.868,2.826
+2015,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8062,1,2.868,2.826
+2015,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8056,4,6.588,
+2015,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8057,3,6.588,
+2015,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8057,4,6.864,
+2015,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8058,2,6.588,
+2015,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8058,3,6.864,
+2015,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8058,4,6.748,
+2015,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8059,1,6.588,
+2015,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8059,2,6.864,
+2015,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8059,3,6.748,
+2015,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8059,4,6.225,
+2015,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8060,1,6.864,
+2015,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8060,2,6.748,
+2015,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8060,3,6.225,
+2015,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8061,1,6.748,
+2015,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8061,2,6.225,
+2015,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8062,1,6.225,
+2015,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8056,4,9.571,
+2015,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8057,3,9.571,
+2015,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8057,4,8.515,
+2015,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8058,2,9.571,
+2015,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8058,3,8.515,
+2015,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8058,4,8.545,
+2015,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8059,1,9.571,
+2015,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8059,2,8.515,
+2015,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8059,3,8.545,
+2015,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8059,4,7.688,
+2015,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8060,1,8.515,
+2015,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8060,2,8.545,
+2015,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8060,3,7.688,
+2015,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8061,1,8.545,
+2015,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8061,2,7.688,
+2015,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8062,1,7.688,
+2015,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8056,4,4.209,
+2015,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8057,3,4.209,
+2015,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8057,4,4.326,
+2015,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8058,2,4.209,
+2015,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8058,3,4.326,
+2015,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8058,4,4.574,
+2015,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8059,1,4.209,
+2015,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8059,2,4.326,
+2015,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8059,3,4.574,
+2015,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8059,4,4.134,
+2015,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8060,1,4.326,
+2015,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8060,2,4.574,
+2015,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8060,3,4.134,
+2015,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8061,1,4.574,
+2015,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8061,2,4.134,
+2015,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8062,1,4.134,
+2015,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8056,4,4.653,
+2015,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8057,3,4.653,
+2015,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8057,4,3.181,
+2015,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8058,2,4.653,
+2015,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8058,3,3.181,
+2015,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8058,4,3.485,
+2015,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8059,1,4.653,
+2015,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8059,2,3.181,
+2015,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8059,3,3.485,
+2015,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8059,4,2.868,
+2015,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8060,1,3.181,
+2015,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8060,2,3.485,
+2015,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8060,3,2.868,
+2015,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8061,1,3.485,
+2015,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8061,2,2.868,
+2015,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8062,1,2.868,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8056,4,6.588,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8057,3,6.588,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8057,4,6.864,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8058,2,6.588,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8058,3,6.864,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8058,4,6.748,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8059,1,6.588,6.4442
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8059,2,6.864,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8059,3,6.748,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8059,4,6.225,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8060,1,6.864,6.5604
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8060,2,6.748,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8060,3,6.225,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8061,1,6.748,6.6777
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8061,2,6.225,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8062,1,6.225,6.4789
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8056,4,9.571,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8057,3,9.571,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8057,4,8.515,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8058,2,9.571,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8058,3,8.515,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8058,4,8.545,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8059,1,9.571,10.1003
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8059,2,8.515,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8059,3,8.545,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8059,4,7.688,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8060,1,8.515,8.2914
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8060,2,8.545,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8060,3,7.688,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8061,1,8.545,8.4191
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8061,2,7.688,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8062,1,7.688,7.4743
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8056,4,4.209,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8057,3,4.209,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8057,4,4.326,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8058,2,4.209,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8058,3,4.326,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8058,4,4.574,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8059,1,4.209,4.3706
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8059,2,4.326,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8059,3,4.574,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8059,4,4.134,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8060,1,4.326,4.3711
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8060,2,4.574,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8060,3,4.134,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8061,1,4.574,4.586
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8061,2,4.134,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8062,1,4.134,4.0309
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8056,4,4.653,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8057,3,4.653,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8057,4,3.181,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8058,2,4.653,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8058,3,3.181,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8058,4,3.485,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8059,1,4.653,4.7521
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8059,2,3.181,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8059,3,3.485,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8059,4,2.868,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8060,1,3.181,3.4611
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8060,2,3.485,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8060,3,2.868,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8061,1,3.485,3.1933
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8061,2,2.868,
+2015,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8062,1,2.868,3.003
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8056,4,6.588,7.0753
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8057,3,6.588,7.4233
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8057,4,6.864,7.2013
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8058,2,6.588,7.9656
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8058,3,6.864,7.6406
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8058,4,6.748,7.577
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8059,1,6.588,7.1346
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8059,2,6.864,6.8349
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8059,3,6.748,6.7179
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8059,4,6.225,6.8157
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8060,1,6.864,6.2471
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8060,2,6.748,6.1673
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8060,3,6.225,6.1922
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8061,1,6.748,6.7476
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8061,2,6.225,6.8587
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8062,1,6.225,6.7844
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8056,4,9.571,10.1152
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8057,3,9.571,9.2091
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8057,4,8.515,8.7222
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8058,2,9.571,9.6146
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8058,3,8.515,9.0292
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8058,4,8.545,8.6527
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8059,1,9.571,8.6893
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8059,2,8.515,8.117
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8059,3,8.545,7.7177
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8059,4,7.688,7.8597
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8060,1,8.515,9.0066
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8060,2,8.545,8.6647
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8060,3,7.688,8.6654
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8061,1,8.545,8.2019
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8061,2,7.688,8.268
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8062,1,7.688,8.6237
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8056,4,4.209,5.1969
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8057,3,4.209,5.5248
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8057,4,4.326,5.4151
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8058,2,4.209,5.9225
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8058,3,4.326,5.7376
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8058,4,4.574,5.7984
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8059,1,4.209,4.9654
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8059,2,4.326,4.8094
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8059,3,4.574,4.836
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8059,4,4.134,4.8428
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8060,1,4.326,3.9548
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8060,2,4.574,4.0099
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8060,3,4.134,4.0046
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8061,1,4.574,4.3011
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8061,2,4.134,4.372
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8062,1,4.134,4.6141
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8056,4,4.653,5.3554
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8057,3,4.653,4.2768
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8057,4,3.181,3.8477
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8058,2,4.653,4.2872
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8058,3,3.181,3.8068
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8058,4,3.485,3.5144
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8059,1,4.653,3.7725
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8059,2,3.181,3.3324
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8059,3,3.485,3.0816
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8059,4,2.868,3.4792
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8060,1,3.181,4.1485
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8060,2,3.485,3.978
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8060,3,2.868,4.3053
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8061,1,3.485,2.9847
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8061,2,2.868,3.3799
+2015,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8062,1,2.868,3.8063
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8056,4,6.588,7.1186
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8057,3,6.588,7.5634
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8057,4,6.864,7.4272
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8058,2,6.588,7.983
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8058,3,6.864,7.839
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8058,4,6.748,7.8254
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8059,1,6.588,6.9923
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8059,2,6.864,6.9502
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8059,3,6.748,6.9252
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8059,4,6.225,7.0199
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8060,1,6.864,6.4529
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8060,2,6.748,6.4715
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8060,3,6.225,6.7183
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8061,1,6.748,6.9281
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8061,2,6.225,7.0722
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8062,1,6.225,6.9701
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8056,4,9.571,9.9813
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8057,3,9.571,9.028
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8057,4,8.515,8.8302
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8058,2,9.571,9.2955
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8058,3,8.515,9.0182
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8058,4,8.545,8.6134
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8059,1,9.571,8.5214
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8059,2,8.515,8.3221
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8059,3,8.545,8.1216
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8059,4,7.688,8.1686
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8060,1,8.515,9.1743
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8060,2,8.545,8.9385
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8060,3,7.688,9.0304
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8061,1,8.545,8.4421
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8061,2,7.688,8.3283
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8062,1,7.688,8.3993
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8056,4,4.209,6.0481
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8057,3,4.209,6.1597
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8057,4,4.326,6.1576
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8058,2,4.209,6.2206
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8058,3,4.326,6.3892
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8058,4,4.574,6.6525
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8059,1,4.209,5.0591
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8059,2,4.326,5.2153
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8059,3,4.574,5.6075
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8059,4,4.134,5.6651
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8060,1,4.326,4.3054
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8060,2,4.574,4.7047
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8060,3,4.134,5.0072
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8061,1,4.574,4.6275
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8061,2,4.134,4.8346
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8062,1,4.134,4.8152
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8056,4,4.653,6.0748
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8057,3,4.653,4.4584
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8057,4,3.181,4.4508
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8058,2,4.653,4.4874
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8058,3,3.181,4.5313
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8058,4,3.485,4.2935
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8059,1,4.653,4.1406
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8059,2,3.181,4.1094
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8059,3,3.485,4.0914
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8059,4,2.868,4.5802
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8060,1,3.181,4.514
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8060,2,3.485,4.2832
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8060,3,2.868,4.8805
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8061,1,3.485,2.9709
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8061,2,2.868,3.3082
+2015,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8062,1,2.868,3.8705
+2015,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8056,4,6.588,6.363
+2015,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8057,3,6.588,6.7053
+2015,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8057,4,6.864,6.4102
+2015,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8058,2,6.588,7.0782
+2015,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8058,3,6.864,6.7937
+2015,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8058,4,6.748,6.5505
+2015,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8059,1,6.588,6.6274
+2015,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8059,2,6.864,6.229
+2015,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8059,3,6.748,6.0729
+2015,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8059,4,6.225,6.0355
+2015,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8060,1,6.864,6.1973
+2015,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8060,2,6.748,5.7916
+2015,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8060,3,6.225,6.009
+2015,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8061,1,6.748,6.5715
+2015,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8061,2,6.225,6.2976
+2015,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8062,1,6.225,6.7132
+2015,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8056,4,9.571,9.5584
+2015,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8057,3,9.571,8.9573
+2015,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8057,4,8.515,8.6731
+2015,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8058,2,9.571,8.9936
+2015,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8058,3,8.515,8.8356
+2015,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8058,4,8.545,8.4784
+2015,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8059,1,9.571,8.5027
+2015,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8059,2,8.515,8.092
+2015,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8059,3,8.545,8.2656
+2015,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8059,4,7.688,8.1881
+2015,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8060,1,8.515,8.944
+2015,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8060,2,8.545,8.4011
+2015,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8060,3,7.688,8.5168
+2015,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8061,1,8.545,8.3259
+2015,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8061,2,7.688,7.7348
+2015,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8062,1,7.688,8.2067
+2015,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8056,4,4.209,7.0955
+2015,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8057,3,4.209,6.9725
+2015,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8057,4,4.326,7.0025
+2015,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8058,2,4.209,6.5235
+2015,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8058,3,4.326,7.0944
+2015,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8058,4,4.574,7.3806
+2015,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8059,1,4.209,5.3411
+2015,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8059,2,4.326,5.7514
+2015,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8059,3,4.574,6.619
+2015,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8059,4,4.134,6.733
+2015,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8060,1,4.326,4.7548
+2015,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8060,2,4.574,5.5387
+2015,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8060,3,4.134,6.381
+2015,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8061,1,4.574,4.9383
+2015,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8061,2,4.134,5.3931
+2015,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8062,1,4.134,5.0699
+2015,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8056,4,4.653,5.2005
+2015,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8057,3,4.653,4.2815
+2015,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8057,4,3.181,3.8445
+2015,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8058,2,4.653,4.3721
+2015,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8058,3,3.181,4.3393
+2015,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8058,4,3.485,3.7601
+2015,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8059,1,4.653,4.258
+2015,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8059,2,3.181,4.0453
+2015,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8059,3,3.485,4.0277
+2015,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8059,4,2.868,4.1449
+2015,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8060,1,3.181,4.347
+2015,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8060,2,3.485,3.8373
+2015,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8060,3,2.868,4.3326
+2015,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8061,1,3.485,2.8153
+2015,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8061,2,2.868,2.9083
+2015,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8062,1,2.868,3.7227
+2015,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8056,4,6.588,6.9173
+2015,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8057,3,6.588,7.1963
+2015,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8057,4,6.864,7.1516
+2015,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8058,2,6.588,7.7606
+2015,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8058,3,6.864,7.4701
+2015,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8058,4,6.748,7.545
+2015,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8059,1,6.588,6.9423
+2015,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8059,2,6.864,6.8256
+2015,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8059,3,6.748,6.6885
+2015,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8059,4,6.225,6.8933
+2015,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8060,1,6.864,6.3715
+2015,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8060,2,6.748,6.259
+2015,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8060,3,6.225,6.3949
+2015,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8061,1,6.748,6.8232
+2015,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8061,2,6.225,6.8295
+2015,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8062,1,6.225,6.9563
+2015,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8056,4,9.571,9.9568
+2015,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8057,3,9.571,9.0877
+2015,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8057,4,8.515,8.9993
+2015,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8058,2,9.571,9.3051
+2015,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8058,3,8.515,9.0754
+2015,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8058,4,8.545,8.7387
+2015,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8059,1,9.571,8.5642
+2015,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8059,2,8.515,8.3818
+2015,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8059,3,8.545,8.2725
+2015,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8059,4,7.688,8.4257
+2015,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8060,1,8.515,9.1238
+2015,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8060,2,8.545,8.8412
+2015,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8060,3,7.688,8.9611
+2015,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8061,1,8.545,8.4456
+2015,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8061,2,7.688,8.2746
+2015,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8062,1,7.688,8.3645
+2015,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8056,4,4.209,6.4667
+2015,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8057,3,4.209,6.373
+2015,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8057,4,4.326,6.5035
+2015,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8058,2,4.209,6.4012
+2015,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8058,3,4.326,6.6019
+2015,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8058,4,4.574,6.9993
+2015,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8059,1,4.209,5.1924
+2015,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8059,2,4.326,5.4504
+2015,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8059,3,4.574,5.9007
+2015,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8059,4,4.134,6.0873
+2015,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8060,1,4.326,4.4667
+2015,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8060,2,4.574,4.9916
+2015,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8060,3,4.134,5.3692
+2015,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8061,1,4.574,4.7625
+2015,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8061,2,4.134,5.0486
+2015,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8062,1,4.134,4.9366
+2015,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8056,4,4.653,6.5342
+2015,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8057,3,4.653,4.8646
+2015,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8057,4,3.181,4.9886
+2015,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8058,2,4.653,4.8132
+2015,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8058,3,3.181,5.003
+2015,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8058,4,3.485,4.857
+2015,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8059,1,4.653,4.327
+2015,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8059,2,3.181,4.4298
+2015,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8059,3,3.485,4.558
+2015,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8059,4,2.868,5.2005
+2015,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8060,1,3.181,4.591
+2015,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8060,2,3.485,4.4494
+2015,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8060,3,2.868,5.1908
+2015,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8061,1,3.485,3.0284
+2015,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8061,2,2.868,3.4879
+2015,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8062,1,2.868,3.962
+2015,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8056,4,6.588,6.8102
+2015,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8057,3,6.588,7.0065
+2015,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8057,4,6.864,6.8101
+2015,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8058,2,6.588,7.5684
+2015,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8058,3,6.864,7.2197
+2015,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8058,4,6.748,7.0985
+2015,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8059,1,6.588,6.8095
+2015,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8059,2,6.864,6.764
+2015,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8059,3,6.748,6.5917
+2015,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8059,4,6.225,6.6755
+2015,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8060,1,6.864,6.2929
+2015,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8060,2,6.748,6.256
+2015,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8060,3,6.225,6.4363
+2015,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8061,1,6.748,6.7118
+2015,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8061,2,6.225,6.7887
+2015,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8062,1,6.225,6.8405
+2015,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8056,4,9.571,9.4412
+2015,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8057,3,9.571,8.6048
+2015,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8057,4,8.515,8.3333
+2015,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8058,2,9.571,8.8369
+2015,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8058,3,8.515,8.3913
+2015,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8058,4,8.545,8.0645
+2015,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8059,1,9.571,8.179
+2015,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8059,2,8.515,7.8381
+2015,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8059,3,8.545,7.6861
+2015,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8059,4,7.688,7.6127
+2015,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8060,1,8.515,8.709
+2015,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8060,2,8.545,8.387
+2015,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8060,3,7.688,8.2995
+2015,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8061,1,8.545,8.0854
+2015,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8061,2,7.688,7.7244
+2015,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8062,1,7.688,7.9187
+2015,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8056,4,4.209,5.6832
+2015,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8057,3,4.209,5.6522
+2015,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8057,4,4.326,5.6296
+2015,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8058,2,4.209,5.7793
+2015,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8058,3,4.326,5.7593
+2015,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8058,4,4.574,6.0029
+2015,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8059,1,4.209,4.9341
+2015,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8059,2,4.326,5.0808
+2015,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8059,3,4.574,5.4136
+2015,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8059,4,4.134,5.4823
+2015,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8060,1,4.326,4.278
+2015,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8060,2,4.574,4.7615
+2015,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8060,3,4.134,5.0465
+2015,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8061,1,4.574,4.568
+2015,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8061,2,4.134,4.8008
+2015,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8062,1,4.134,4.6697
+2015,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8056,4,4.653,5.8202
+2015,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8057,3,4.653,4.5372
+2015,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8057,4,3.181,4.2816
+2015,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8058,2,4.653,4.485
+2015,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8058,3,3.181,4.3966
+2015,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8058,4,3.485,4.0114
+2015,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8059,1,4.653,4.1573
+2015,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8059,2,3.181,4.0999
+2015,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8059,3,3.485,4.1011
+2015,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8059,4,2.868,4.4165
+2015,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8060,1,3.181,4.3468
+2015,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8060,2,3.485,4.1331
+2015,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8060,3,2.868,4.642
+2015,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8061,1,3.485,2.8349
+2015,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8061,2,2.868,3.195
+2015,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8062,1,2.868,3.6685
+2015,Balkans,persistence,0,MKD,Balkans,8056,4,28.783,26.647
+2015,Balkans,persistence,0,MKD,Balkans,8057,3,28.783,28.136
+2015,Balkans,persistence,0,MKD,Balkans,8057,4,27.247,28.136
+2015,Balkans,persistence,0,MKD,Balkans,8058,2,28.783,29.008
+2015,Balkans,persistence,0,MKD,Balkans,8058,3,27.247,29.008
+2015,Balkans,persistence,0,MKD,Balkans,8058,4,23.984,29.008
+2015,Balkans,persistence,0,MKD,Balkans,8059,1,28.783,28.917
+2015,Balkans,persistence,0,MKD,Balkans,8059,2,27.247,28.917
+2015,Balkans,persistence,0,MKD,Balkans,8059,3,23.984,28.917
+2015,Balkans,persistence,0,MKD,Balkans,8059,4,25.604,28.917
+2015,Balkans,persistence,0,MKD,Balkans,8060,1,27.247,28.783
+2015,Balkans,persistence,0,MKD,Balkans,8060,2,23.984,28.783
+2015,Balkans,persistence,0,MKD,Balkans,8060,3,25.604,28.783
+2015,Balkans,persistence,0,MKD,Balkans,8061,1,23.984,27.247
+2015,Balkans,persistence,0,MKD,Balkans,8061,2,25.604,27.247
+2015,Balkans,persistence,0,MKD,Balkans,8062,1,25.604,23.984
+2015,Balkans,persistence,0,MNE,Balkans,8056,4,18.171,19.223
+2015,Balkans,persistence,0,MNE,Balkans,8057,3,18.171,18.546
+2015,Balkans,persistence,0,MNE,Balkans,8057,4,17.702,18.546
+2015,Balkans,persistence,0,MNE,Balkans,8058,2,18.171,16.407
+2015,Balkans,persistence,0,MNE,Balkans,8058,3,17.702,16.407
+2015,Balkans,persistence,0,MNE,Balkans,8058,4,16.547,16.407
+2015,Balkans,persistence,0,MNE,Balkans,8059,1,18.171,18.083
+2015,Balkans,persistence,0,MNE,Balkans,8059,2,17.702,18.083
+2015,Balkans,persistence,0,MNE,Balkans,8059,3,16.547,18.083
+2015,Balkans,persistence,0,MNE,Balkans,8059,4,17.848,18.083
+2015,Balkans,persistence,0,MNE,Balkans,8060,1,17.702,18.171
+2015,Balkans,persistence,0,MNE,Balkans,8060,2,16.547,18.171
+2015,Balkans,persistence,0,MNE,Balkans,8060,3,17.848,18.171
+2015,Balkans,persistence,0,MNE,Balkans,8061,1,16.547,17.702
+2015,Balkans,persistence,0,MNE,Balkans,8061,2,17.848,17.702
+2015,Balkans,persistence,0,MNE,Balkans,8062,1,17.848,16.547
+2015,Balkans,persistence,0,SRB,Balkans,8056,4,19.003,21.303
+2015,Balkans,persistence,0,SRB,Balkans,8057,3,19.003,20.675
+2015,Balkans,persistence,0,SRB,Balkans,8057,4,17.331,20.675
+2015,Balkans,persistence,0,SRB,Balkans,8058,2,19.003,17.951
+2015,Balkans,persistence,0,SRB,Balkans,8058,3,17.331,17.951
+2015,Balkans,persistence,0,SRB,Balkans,8058,4,16.636,17.951
+2015,Balkans,persistence,0,SRB,Balkans,8059,1,19.003,16.971
+2015,Balkans,persistence,0,SRB,Balkans,8059,2,17.331,16.971
+2015,Balkans,persistence,0,SRB,Balkans,8059,3,16.636,16.971
+2015,Balkans,persistence,0,SRB,Balkans,8059,4,17.692,16.971
+2015,Balkans,persistence,0,SRB,Balkans,8060,1,17.331,19.003
+2015,Balkans,persistence,0,SRB,Balkans,8060,2,16.636,19.003
+2015,Balkans,persistence,0,SRB,Balkans,8060,3,17.692,19.003
+2015,Balkans,persistence,0,SRB,Balkans,8061,1,16.636,17.331
+2015,Balkans,persistence,0,SRB,Balkans,8061,2,17.692,17.331
+2015,Balkans,persistence,0,SRB,Balkans,8062,1,17.692,16.636
+2015,Balkans,seasonal naive,0,MKD,Balkans,8056,4,28.783,26.647
+2015,Balkans,seasonal naive,0,MKD,Balkans,8057,3,28.783,26.647
+2015,Balkans,seasonal naive,0,MKD,Balkans,8057,4,27.247,28.136
+2015,Balkans,seasonal naive,0,MKD,Balkans,8058,2,28.783,26.647
+2015,Balkans,seasonal naive,0,MKD,Balkans,8058,3,27.247,28.136
+2015,Balkans,seasonal naive,0,MKD,Balkans,8058,4,23.984,29.008
+2015,Balkans,seasonal naive,0,MKD,Balkans,8059,1,28.783,26.647
+2015,Balkans,seasonal naive,0,MKD,Balkans,8059,2,27.247,28.136
+2015,Balkans,seasonal naive,0,MKD,Balkans,8059,3,23.984,29.008
+2015,Balkans,seasonal naive,0,MKD,Balkans,8059,4,25.604,28.917
+2015,Balkans,seasonal naive,0,MKD,Balkans,8060,1,27.247,28.136
+2015,Balkans,seasonal naive,0,MKD,Balkans,8060,2,23.984,29.008
+2015,Balkans,seasonal naive,0,MKD,Balkans,8060,3,25.604,28.917
+2015,Balkans,seasonal naive,0,MKD,Balkans,8061,1,23.984,29.008
+2015,Balkans,seasonal naive,0,MKD,Balkans,8061,2,25.604,28.917
+2015,Balkans,seasonal naive,0,MKD,Balkans,8062,1,25.604,28.917
+2015,Balkans,seasonal naive,0,MNE,Balkans,8056,4,18.171,19.223
+2015,Balkans,seasonal naive,0,MNE,Balkans,8057,3,18.171,19.223
+2015,Balkans,seasonal naive,0,MNE,Balkans,8057,4,17.702,18.546
+2015,Balkans,seasonal naive,0,MNE,Balkans,8058,2,18.171,19.223
+2015,Balkans,seasonal naive,0,MNE,Balkans,8058,3,17.702,18.546
+2015,Balkans,seasonal naive,0,MNE,Balkans,8058,4,16.547,16.407
+2015,Balkans,seasonal naive,0,MNE,Balkans,8059,1,18.171,19.223
+2015,Balkans,seasonal naive,0,MNE,Balkans,8059,2,17.702,18.546
+2015,Balkans,seasonal naive,0,MNE,Balkans,8059,3,16.547,16.407
+2015,Balkans,seasonal naive,0,MNE,Balkans,8059,4,17.848,18.083
+2015,Balkans,seasonal naive,0,MNE,Balkans,8060,1,17.702,18.546
+2015,Balkans,seasonal naive,0,MNE,Balkans,8060,2,16.547,16.407
+2015,Balkans,seasonal naive,0,MNE,Balkans,8060,3,17.848,18.083
+2015,Balkans,seasonal naive,0,MNE,Balkans,8061,1,16.547,16.407
+2015,Balkans,seasonal naive,0,MNE,Balkans,8061,2,17.848,18.083
+2015,Balkans,seasonal naive,0,MNE,Balkans,8062,1,17.848,18.083
+2015,Balkans,seasonal naive,0,SRB,Balkans,8056,4,19.003,21.303
+2015,Balkans,seasonal naive,0,SRB,Balkans,8057,3,19.003,21.303
+2015,Balkans,seasonal naive,0,SRB,Balkans,8057,4,17.331,20.675
+2015,Balkans,seasonal naive,0,SRB,Balkans,8058,2,19.003,21.303
+2015,Balkans,seasonal naive,0,SRB,Balkans,8058,3,17.331,20.675
+2015,Balkans,seasonal naive,0,SRB,Balkans,8058,4,16.636,17.951
+2015,Balkans,seasonal naive,0,SRB,Balkans,8059,1,19.003,21.303
+2015,Balkans,seasonal naive,0,SRB,Balkans,8059,2,17.331,20.675
+2015,Balkans,seasonal naive,0,SRB,Balkans,8059,3,16.636,17.951
+2015,Balkans,seasonal naive,0,SRB,Balkans,8059,4,17.692,16.971
+2015,Balkans,seasonal naive,0,SRB,Balkans,8060,1,17.331,20.675
+2015,Balkans,seasonal naive,0,SRB,Balkans,8060,2,16.636,17.951
+2015,Balkans,seasonal naive,0,SRB,Balkans,8060,3,17.692,16.971
+2015,Balkans,seasonal naive,0,SRB,Balkans,8061,1,16.636,17.951
+2015,Balkans,seasonal naive,0,SRB,Balkans,8061,2,17.692,16.971
+2015,Balkans,seasonal naive,0,SRB,Balkans,8062,1,17.692,16.971
+2015,Balkans,"local linear, per country",0,MKD,Balkans,8056,4,28.783,
+2015,Balkans,"local linear, per country",0,MKD,Balkans,8057,3,28.783,
+2015,Balkans,"local linear, per country",0,MKD,Balkans,8057,4,27.247,
+2015,Balkans,"local linear, per country",0,MKD,Balkans,8058,2,28.783,
+2015,Balkans,"local linear, per country",0,MKD,Balkans,8058,3,27.247,
+2015,Balkans,"local linear, per country",0,MKD,Balkans,8058,4,23.984,
+2015,Balkans,"local linear, per country",0,MKD,Balkans,8059,1,28.783,
+2015,Balkans,"local linear, per country",0,MKD,Balkans,8059,2,27.247,
+2015,Balkans,"local linear, per country",0,MKD,Balkans,8059,3,23.984,
+2015,Balkans,"local linear, per country",0,MKD,Balkans,8059,4,25.604,
+2015,Balkans,"local linear, per country",0,MKD,Balkans,8060,1,27.247,
+2015,Balkans,"local linear, per country",0,MKD,Balkans,8060,2,23.984,
+2015,Balkans,"local linear, per country",0,MKD,Balkans,8060,3,25.604,
+2015,Balkans,"local linear, per country",0,MKD,Balkans,8061,1,23.984,
+2015,Balkans,"local linear, per country",0,MKD,Balkans,8061,2,25.604,
+2015,Balkans,"local linear, per country",0,MKD,Balkans,8062,1,25.604,
+2015,Balkans,"local linear, per country",0,MNE,Balkans,8056,4,18.171,
+2015,Balkans,"local linear, per country",0,MNE,Balkans,8057,3,18.171,
+2015,Balkans,"local linear, per country",0,MNE,Balkans,8057,4,17.702,
+2015,Balkans,"local linear, per country",0,MNE,Balkans,8058,2,18.171,
+2015,Balkans,"local linear, per country",0,MNE,Balkans,8058,3,17.702,
+2015,Balkans,"local linear, per country",0,MNE,Balkans,8058,4,16.547,
+2015,Balkans,"local linear, per country",0,MNE,Balkans,8059,1,18.171,
+2015,Balkans,"local linear, per country",0,MNE,Balkans,8059,2,17.702,
+2015,Balkans,"local linear, per country",0,MNE,Balkans,8059,3,16.547,
+2015,Balkans,"local linear, per country",0,MNE,Balkans,8059,4,17.848,
+2015,Balkans,"local linear, per country",0,MNE,Balkans,8060,1,17.702,
+2015,Balkans,"local linear, per country",0,MNE,Balkans,8060,2,16.547,
+2015,Balkans,"local linear, per country",0,MNE,Balkans,8060,3,17.848,
+2015,Balkans,"local linear, per country",0,MNE,Balkans,8061,1,16.547,
+2015,Balkans,"local linear, per country",0,MNE,Balkans,8061,2,17.848,
+2015,Balkans,"local linear, per country",0,MNE,Balkans,8062,1,17.848,
+2015,Balkans,"local linear, per country",0,SRB,Balkans,8056,4,19.003,
+2015,Balkans,"local linear, per country",0,SRB,Balkans,8057,3,19.003,
+2015,Balkans,"local linear, per country",0,SRB,Balkans,8057,4,17.331,
+2015,Balkans,"local linear, per country",0,SRB,Balkans,8058,2,19.003,
+2015,Balkans,"local linear, per country",0,SRB,Balkans,8058,3,17.331,
+2015,Balkans,"local linear, per country",0,SRB,Balkans,8058,4,16.636,
+2015,Balkans,"local linear, per country",0,SRB,Balkans,8059,1,19.003,
+2015,Balkans,"local linear, per country",0,SRB,Balkans,8059,2,17.331,
+2015,Balkans,"local linear, per country",0,SRB,Balkans,8059,3,16.636,
+2015,Balkans,"local linear, per country",0,SRB,Balkans,8059,4,17.692,
+2015,Balkans,"local linear, per country",0,SRB,Balkans,8060,1,17.331,
+2015,Balkans,"local linear, per country",0,SRB,Balkans,8060,2,16.636,
+2015,Balkans,"local linear, per country",0,SRB,Balkans,8060,3,17.692,
+2015,Balkans,"local linear, per country",0,SRB,Balkans,8061,1,16.636,
+2015,Balkans,"local linear, per country",0,SRB,Balkans,8061,2,17.692,
+2015,Balkans,"local linear, per country",0,SRB,Balkans,8062,1,17.692,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8056,4,28.783,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8057,3,28.783,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8057,4,27.247,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8058,2,28.783,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8058,3,27.247,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8058,4,23.984,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8059,1,28.783,26.8857
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8059,2,27.247,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8059,3,23.984,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8059,4,25.604,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8060,1,27.247,28.6715
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8060,2,23.984,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8060,3,25.604,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8061,1,23.984,27.5173
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8061,2,25.604,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8062,1,25.604,26.5559
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8056,4,18.171,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8057,3,18.171,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8057,4,17.702,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8058,2,18.171,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8058,3,17.702,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8058,4,16.547,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8059,1,18.171,18.9376
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8059,2,17.702,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8059,3,16.547,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8059,4,17.848,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8060,1,17.702,18.9054
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8060,2,16.547,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8060,3,17.848,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8061,1,16.547,18.2386
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8061,2,17.848,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8062,1,17.848,17.7345
+2015,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8056,4,19.003,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8057,3,19.003,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8057,4,17.331,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8058,2,19.003,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8058,3,17.331,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8058,4,16.636,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8059,1,19.003,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8059,2,17.331,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8059,3,16.636,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8059,4,17.692,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8060,1,17.331,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8060,2,16.636,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8060,3,17.692,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8061,1,16.636,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8061,2,17.692,
+2015,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8062,1,17.692,
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8056,4,28.783,23.0856
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8057,3,28.783,25.6003
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8057,4,27.247,24.818
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8058,2,28.783,27.4872
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8058,3,27.247,26.7527
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8058,4,23.984,26.3329
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8059,1,28.783,28.3869
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8059,2,27.247,27.5018
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8059,3,23.984,26.972
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8059,4,25.604,26.2915
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8060,1,27.247,28.2016
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8060,2,23.984,27.593
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8060,3,25.604,26.8624
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8061,1,23.984,27.0532
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8061,2,25.604,26.2647
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8062,1,25.604,23.5802
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8056,4,18.171,17.2453
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8057,3,18.171,17.8495
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8057,4,17.702,16.655
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8058,2,18.171,16.7337
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8058,3,17.702,15.4016
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8058,4,16.547,14.4749
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8059,1,18.171,18.4056
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8059,2,17.702,17.0095
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8059,3,16.547,15.9741
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8059,4,17.848,16.1944
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8060,1,17.702,17.0851
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8060,2,16.547,16.0739
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8060,3,17.848,16.2527
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8061,1,16.547,16.8317
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8061,2,17.848,16.9231
+2015,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8062,1,17.848,16.7013
+2015,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8056,4,19.003,22.5681
+2015,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8057,3,19.003,20.0581
+2015,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8057,4,17.331,20.3589
+2015,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8058,2,19.003,20.0692
+2015,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8058,3,17.331,20.778
+2015,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8058,4,16.636,17.8403
+2015,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8059,1,19.003,18.2016
+2015,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8059,2,17.331,18.397
+2015,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8059,3,16.636,14.8928
+2015,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8059,4,17.692,15.7799
+2015,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8060,1,17.331,18.0548
+2015,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8060,2,16.636,14.9766
+2015,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8060,3,17.692,15.9838
+2015,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8061,1,16.636,15.4605
+2015,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8061,2,17.692,16.2051
+2015,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8062,1,17.692,16.1312
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8056,4,28.783,25.0974
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8057,3,28.783,28.2511
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8057,4,27.247,28.7996
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8058,2,28.783,29.2522
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8058,3,27.247,29.2786
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8058,4,23.984,29.1738
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8059,1,28.783,29.6542
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8059,2,27.247,29.325
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8059,3,23.984,28.66
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8059,4,25.604,27.8555
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8060,1,27.247,28.335
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8060,2,23.984,27.8187
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8060,3,25.604,26.7566
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8061,1,23.984,27.1695
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8061,2,25.604,25.3863
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8062,1,25.604,22.2837
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8056,4,18.171,15.7079
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8057,3,18.171,17.4878
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8057,4,17.702,15.355
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8058,2,18.171,16.8965
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8058,3,17.702,14.8777
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8058,4,16.547,13.9148
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8059,1,18.171,17.5425
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8059,2,17.702,15.3518
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8059,3,16.547,14.3187
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8059,4,17.848,16.1613
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8060,1,17.702,16.2536
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8060,2,16.547,14.9231
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8060,3,17.848,16.5958
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8061,1,16.547,16.2646
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8061,2,17.848,17.6512
+2015,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8062,1,17.848,17.7655
+2015,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8056,4,19.003,21.8392
+2015,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8057,3,19.003,17.2883
+2015,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8057,4,17.331,18.7275
+2015,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8058,2,19.003,19.7867
+2015,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8058,3,17.331,21.4621
+2015,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8058,4,16.636,17.7172
+2015,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8059,1,19.003,17.5591
+2015,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8059,2,17.331,18.2805
+2015,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8059,3,16.636,14.3942
+2015,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8059,4,17.692,16.9169
+2015,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8060,1,17.331,19.1017
+2015,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8060,2,16.636,15.9616
+2015,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8060,3,17.692,18.2163
+2015,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8061,1,16.636,14.8175
+2015,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8061,2,17.692,16.3678
+2015,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8062,1,17.692,17.1071
+2015,Balkans,"network [attention], all inputs",801,MKD,Balkans,8056,4,28.783,25.0487
+2015,Balkans,"network [attention], all inputs",801,MKD,Balkans,8057,3,28.783,28.4638
+2015,Balkans,"network [attention], all inputs",801,MKD,Balkans,8057,4,27.247,29.0258
+2015,Balkans,"network [attention], all inputs",801,MKD,Balkans,8058,2,28.783,29.1173
+2015,Balkans,"network [attention], all inputs",801,MKD,Balkans,8058,3,27.247,29.4944
+2015,Balkans,"network [attention], all inputs",801,MKD,Balkans,8058,4,23.984,29.3132
+2015,Balkans,"network [attention], all inputs",801,MKD,Balkans,8059,1,28.783,29.7052
+2015,Balkans,"network [attention], all inputs",801,MKD,Balkans,8059,2,27.247,29.2644
+2015,Balkans,"network [attention], all inputs",801,MKD,Balkans,8059,3,23.984,28.8508
+2015,Balkans,"network [attention], all inputs",801,MKD,Balkans,8059,4,25.604,27.9268
+2015,Balkans,"network [attention], all inputs",801,MKD,Balkans,8060,1,27.247,28.3325
+2015,Balkans,"network [attention], all inputs",801,MKD,Balkans,8060,2,23.984,27.6113
+2015,Balkans,"network [attention], all inputs",801,MKD,Balkans,8060,3,25.604,26.8875
+2015,Balkans,"network [attention], all inputs",801,MKD,Balkans,8061,1,23.984,27.1556
+2015,Balkans,"network [attention], all inputs",801,MKD,Balkans,8061,2,25.604,25.1067
+2015,Balkans,"network [attention], all inputs",801,MKD,Balkans,8062,1,25.604,22.1476
+2015,Balkans,"network [attention], all inputs",801,MNE,Balkans,8056,4,18.171,15.4001
+2015,Balkans,"network [attention], all inputs",801,MNE,Balkans,8057,3,18.171,17.5827
+2015,Balkans,"network [attention], all inputs",801,MNE,Balkans,8057,4,17.702,15.0876
+2015,Balkans,"network [attention], all inputs",801,MNE,Balkans,8058,2,18.171,16.7095
+2015,Balkans,"network [attention], all inputs",801,MNE,Balkans,8058,3,17.702,14.9662
+2015,Balkans,"network [attention], all inputs",801,MNE,Balkans,8058,4,16.547,13.6434
+2015,Balkans,"network [attention], all inputs",801,MNE,Balkans,8059,1,18.171,17.4039
+2015,Balkans,"network [attention], all inputs",801,MNE,Balkans,8059,2,17.702,15.019
+2015,Balkans,"network [attention], all inputs",801,MNE,Balkans,8059,3,16.547,14.3525
+2015,Balkans,"network [attention], all inputs",801,MNE,Balkans,8059,4,17.848,15.9018
+2015,Balkans,"network [attention], all inputs",801,MNE,Balkans,8060,1,17.702,16.1053
+2015,Balkans,"network [attention], all inputs",801,MNE,Balkans,8060,2,16.547,14.6183
+2015,Balkans,"network [attention], all inputs",801,MNE,Balkans,8060,3,17.848,16.667
+2015,Balkans,"network [attention], all inputs",801,MNE,Balkans,8061,1,16.547,16.1276
+2015,Balkans,"network [attention], all inputs",801,MNE,Balkans,8061,2,17.848,17.4385
+2015,Balkans,"network [attention], all inputs",801,MNE,Balkans,8062,1,17.848,17.6821
+2015,Balkans,"network [attention], all inputs",801,SRB,Balkans,8056,4,19.003,21.7587
+2015,Balkans,"network [attention], all inputs",801,SRB,Balkans,8057,3,19.003,17.2763
+2015,Balkans,"network [attention], all inputs",801,SRB,Balkans,8057,4,17.331,18.6266
+2015,Balkans,"network [attention], all inputs",801,SRB,Balkans,8058,2,19.003,19.8496
+2015,Balkans,"network [attention], all inputs",801,SRB,Balkans,8058,3,17.331,21.5941
+2015,Balkans,"network [attention], all inputs",801,SRB,Balkans,8058,4,16.636,17.6696
+2015,Balkans,"network [attention], all inputs",801,SRB,Balkans,8059,1,19.003,17.4812
+2015,Balkans,"network [attention], all inputs",801,SRB,Balkans,8059,2,17.331,18.2188
+2015,Balkans,"network [attention], all inputs",801,SRB,Balkans,8059,3,16.636,14.5093
+2015,Balkans,"network [attention], all inputs",801,SRB,Balkans,8059,4,17.692,16.9713
+2015,Balkans,"network [attention], all inputs",801,SRB,Balkans,8060,1,17.331,19.1308
+2015,Balkans,"network [attention], all inputs",801,SRB,Balkans,8060,2,16.636,15.8867
+2015,Balkans,"network [attention], all inputs",801,SRB,Balkans,8060,3,17.692,18.3993
+2015,Balkans,"network [attention], all inputs",801,SRB,Balkans,8061,1,16.636,14.8031
+2015,Balkans,"network [attention], all inputs",801,SRB,Balkans,8061,2,17.692,16.3077
+2015,Balkans,"network [attention], all inputs",801,SRB,Balkans,8062,1,17.692,17.1369
+2015,Balkans,"network [attention], all inputs",802,MKD,Balkans,8056,4,28.783,25.6358
+2015,Balkans,"network [attention], all inputs",802,MKD,Balkans,8057,3,28.783,28.2935
+2015,Balkans,"network [attention], all inputs",802,MKD,Balkans,8057,4,27.247,29.5326
+2015,Balkans,"network [attention], all inputs",802,MKD,Balkans,8058,2,28.783,29.5767
+2015,Balkans,"network [attention], all inputs",802,MKD,Balkans,8058,3,27.247,29.326
+2015,Balkans,"network [attention], all inputs",802,MKD,Balkans,8058,4,23.984,29.8494
+2015,Balkans,"network [attention], all inputs",802,MKD,Balkans,8059,1,28.783,29.5728
+2015,Balkans,"network [attention], all inputs",802,MKD,Balkans,8059,2,27.247,29.6787
+2015,Balkans,"network [attention], all inputs",802,MKD,Balkans,8059,3,23.984,28.6866
+2015,Balkans,"network [attention], all inputs",802,MKD,Balkans,8059,4,25.604,28.4529
+2015,Balkans,"network [attention], all inputs",802,MKD,Balkans,8060,1,27.247,28.2058
+2015,Balkans,"network [attention], all inputs",802,MKD,Balkans,8060,2,23.984,28.035
+2015,Balkans,"network [attention], all inputs",802,MKD,Balkans,8060,3,25.604,26.7164
+2015,Balkans,"network [attention], all inputs",802,MKD,Balkans,8061,1,23.984,27.0439
+2015,Balkans,"network [attention], all inputs",802,MKD,Balkans,8061,2,25.604,25.5245
+2015,Balkans,"network [attention], all inputs",802,MKD,Balkans,8062,1,25.604,22.0268
+2015,Balkans,"network [attention], all inputs",802,MNE,Balkans,8056,4,18.171,16.073
+2015,Balkans,"network [attention], all inputs",802,MNE,Balkans,8057,3,18.171,17.3682
+2015,Balkans,"network [attention], all inputs",802,MNE,Balkans,8057,4,17.702,15.7436
+2015,Balkans,"network [attention], all inputs",802,MNE,Balkans,8058,2,18.171,17.2077
+2015,Balkans,"network [attention], all inputs",802,MNE,Balkans,8058,3,17.702,14.7692
+2015,Balkans,"network [attention], all inputs",802,MNE,Balkans,8058,4,16.547,14.2762
+2015,Balkans,"network [attention], all inputs",802,MNE,Balkans,8059,1,18.171,17.3606
+2015,Balkans,"network [attention], all inputs",802,MNE,Balkans,8059,2,17.702,15.559
+2015,Balkans,"network [attention], all inputs",802,MNE,Balkans,8059,3,16.547,14.1577
+2015,Balkans,"network [attention], all inputs",802,MNE,Balkans,8059,4,17.848,16.5349
+2015,Balkans,"network [attention], all inputs",802,MNE,Balkans,8060,1,17.702,16.0546
+2015,Balkans,"network [attention], all inputs",802,MNE,Balkans,8060,2,16.547,15.1342
+2015,Balkans,"network [attention], all inputs",802,MNE,Balkans,8060,3,17.848,16.4693
+2015,Balkans,"network [attention], all inputs",802,MNE,Balkans,8061,1,16.547,16.0816
+2015,Balkans,"network [attention], all inputs",802,MNE,Balkans,8061,2,17.848,17.9225
+2015,Balkans,"network [attention], all inputs",802,MNE,Balkans,8062,1,17.848,17.6385
+2015,Balkans,"network [attention], all inputs",802,SRB,Balkans,8056,4,19.003,22.0435
+2015,Balkans,"network [attention], all inputs",802,SRB,Balkans,8057,3,19.003,17.1445
+2015,Balkans,"network [attention], all inputs",802,SRB,Balkans,8057,4,17.331,18.9537
+2015,Balkans,"network [attention], all inputs",802,SRB,Balkans,8058,2,19.003,20.141
+2015,Balkans,"network [attention], all inputs",802,SRB,Balkans,8058,3,17.331,21.4582
+2015,Balkans,"network [attention], all inputs",802,SRB,Balkans,8058,4,16.636,18.0209
+2015,Balkans,"network [attention], all inputs",802,SRB,Balkans,8059,1,19.003,17.3517
+2015,Balkans,"network [attention], all inputs",802,SRB,Balkans,8059,2,17.331,18.5775
+2015,Balkans,"network [attention], all inputs",802,SRB,Balkans,8059,3,16.636,14.357
+2015,Balkans,"network [attention], all inputs",802,SRB,Balkans,8059,4,17.692,17.289
+2015,Balkans,"network [attention], all inputs",802,SRB,Balkans,8060,1,17.331,18.9904
+2015,Balkans,"network [attention], all inputs",802,SRB,Balkans,8060,2,16.636,16.2685
+2015,Balkans,"network [attention], all inputs",802,SRB,Balkans,8060,3,17.692,18.2472
+2015,Balkans,"network [attention], all inputs",802,SRB,Balkans,8061,1,16.636,14.685
+2015,Balkans,"network [attention], all inputs",802,SRB,Balkans,8061,2,17.692,16.7449
+2015,Balkans,"network [attention], all inputs",802,SRB,Balkans,8062,1,17.692,17.0528
+2015,Balkans,"network [attention], all inputs",803,MKD,Balkans,8056,4,28.783,25.1004
+2015,Balkans,"network [attention], all inputs",803,MKD,Balkans,8057,3,28.783,28.3049
+2015,Balkans,"network [attention], all inputs",803,MKD,Balkans,8057,4,27.247,29.0443
+2015,Balkans,"network [attention], all inputs",803,MKD,Balkans,8058,2,28.783,29.1004
+2015,Balkans,"network [attention], all inputs",803,MKD,Balkans,8058,3,27.247,29.3348
+2015,Balkans,"network [attention], all inputs",803,MKD,Balkans,8058,4,23.984,29.3789
+2015,Balkans,"network [attention], all inputs",803,MKD,Balkans,8059,1,28.783,29.2602
+2015,Balkans,"network [attention], all inputs",803,MKD,Balkans,8059,2,27.247,29.2526
+2015,Balkans,"network [attention], all inputs",803,MKD,Balkans,8059,3,23.984,28.6916
+2015,Balkans,"network [attention], all inputs",803,MKD,Balkans,8059,4,25.604,27.9724
+2015,Balkans,"network [attention], all inputs",803,MKD,Balkans,8060,1,27.247,27.934
+2015,Balkans,"network [attention], all inputs",803,MKD,Balkans,8060,2,23.984,27.6071
+2015,Balkans,"network [attention], all inputs",803,MKD,Balkans,8060,3,25.604,26.7517
+2015,Balkans,"network [attention], all inputs",803,MKD,Balkans,8061,1,23.984,26.7647
+2015,Balkans,"network [attention], all inputs",803,MKD,Balkans,8061,2,25.604,25.0722
+2015,Balkans,"network [attention], all inputs",803,MKD,Balkans,8062,1,25.604,21.764
+2015,Balkans,"network [attention], all inputs",803,MNE,Balkans,8056,4,18.171,15.5335
+2015,Balkans,"network [attention], all inputs",803,MNE,Balkans,8057,3,18.171,17.5601
+2015,Balkans,"network [attention], all inputs",803,MNE,Balkans,8057,4,17.702,15.2155
+2015,Balkans,"network [attention], all inputs",803,MNE,Balkans,8058,2,18.171,16.7328
+2015,Balkans,"network [attention], all inputs",803,MNE,Balkans,8058,3,17.702,14.9437
+2015,Balkans,"network [attention], all inputs",803,MNE,Balkans,8058,4,16.547,13.7584
+2015,Balkans,"network [attention], all inputs",803,MNE,Balkans,8059,1,18.171,17.0995
+2015,Balkans,"network [attention], all inputs",803,MNE,Balkans,8059,2,17.702,15.0367
+2015,Balkans,"network [attention], all inputs",803,MNE,Balkans,8059,3,16.547,14.3195
+2015,Balkans,"network [attention], all inputs",803,MNE,Balkans,8059,4,17.848,16.033
+2015,Balkans,"network [attention], all inputs",803,MNE,Balkans,8060,1,17.702,15.7935
+2015,Balkans,"network [attention], all inputs",803,MNE,Balkans,8060,2,16.547,14.6419
+2015,Balkans,"network [attention], all inputs",803,MNE,Balkans,8060,3,17.848,16.6246
+2015,Balkans,"network [attention], all inputs",803,MNE,Balkans,8061,1,16.547,15.8284
+2015,Balkans,"network [attention], all inputs",803,MNE,Balkans,8061,2,17.848,17.4863
+2015,Balkans,"network [attention], all inputs",803,MNE,Balkans,8062,1,17.848,17.3826
+2015,Balkans,"network [attention], all inputs",803,SRB,Balkans,8056,4,19.003,21.8835
+2015,Balkans,"network [attention], all inputs",803,SRB,Balkans,8057,3,19.003,17.1208
+2015,Balkans,"network [attention], all inputs",803,SRB,Balkans,8057,4,17.331,18.7708
+2015,Balkans,"network [attention], all inputs",803,SRB,Balkans,8058,2,19.003,19.8468
+2015,Balkans,"network [attention], all inputs",803,SRB,Balkans,8058,3,17.331,21.444
+2015,Balkans,"network [attention], all inputs",803,SRB,Balkans,8058,4,16.636,17.8167
+2015,Balkans,"network [attention], all inputs",803,SRB,Balkans,8059,1,19.003,17.2115
+2015,Balkans,"network [attention], all inputs",803,SRB,Balkans,8059,2,17.331,18.2533
+2015,Balkans,"network [attention], all inputs",803,SRB,Balkans,8059,3,16.636,14.3431
+2015,Balkans,"network [attention], all inputs",803,SRB,Balkans,8059,4,17.692,17.0887
+2015,Balkans,"network [attention], all inputs",803,SRB,Balkans,8060,1,17.331,18.828
+2015,Balkans,"network [attention], all inputs",803,SRB,Balkans,8060,2,16.636,15.9101
+2015,Balkans,"network [attention], all inputs",803,SRB,Balkans,8060,3,17.692,18.2624
+2015,Balkans,"network [attention], all inputs",803,SRB,Balkans,8061,1,16.636,14.4914
+2015,Balkans,"network [attention], all inputs",803,SRB,Balkans,8061,2,17.692,16.3516
+2015,Balkans,"network [attention], all inputs",803,SRB,Balkans,8062,1,17.692,16.797
+2015,Other Latin America,persistence,0,DOM,Other Latin America,8060,1,7.77,7.662
+2015,Other Latin America,persistence,0,DOM,Other Latin America,8060,2,8.274,7.662
+2015,Other Latin America,persistence,0,DOM,Other Latin America,8060,3,6.722,7.662
+2015,Other Latin America,persistence,0,DOM,Other Latin America,8061,1,8.274,7.77
+2015,Other Latin America,persistence,0,DOM,Other Latin America,8061,2,6.722,7.77
+2015,Other Latin America,persistence,0,DOM,Other Latin America,8062,1,6.722,8.274
+2015,Other Latin America,persistence,0,URY,Other Latin America,8056,4,6.97,6.706
+2015,Other Latin America,persistence,0,URY,Other Latin America,8057,3,6.97,6.766
+2015,Other Latin America,persistence,0,URY,Other Latin America,8057,4,7.633,6.766
+2015,Other Latin America,persistence,0,URY,Other Latin America,8058,2,6.97,6.177
+2015,Other Latin America,persistence,0,URY,Other Latin America,8058,3,7.633,6.177
+2015,Other Latin America,persistence,0,URY,Other Latin America,8058,4,7.542,6.177
+2015,Other Latin America,persistence,0,URY,Other Latin America,8059,1,6.97,6.665
+2015,Other Latin America,persistence,0,URY,Other Latin America,8059,2,7.633,6.665
+2015,Other Latin America,persistence,0,URY,Other Latin America,8059,3,7.542,6.665
+2015,Other Latin America,persistence,0,URY,Other Latin America,8059,4,7.932,6.665
+2015,Other Latin America,persistence,0,URY,Other Latin America,8060,1,7.633,6.97
+2015,Other Latin America,persistence,0,URY,Other Latin America,8060,2,7.542,6.97
+2015,Other Latin America,persistence,0,URY,Other Latin America,8060,3,7.932,6.97
+2015,Other Latin America,persistence,0,URY,Other Latin America,8061,1,7.542,7.633
+2015,Other Latin America,persistence,0,URY,Other Latin America,8061,2,7.932,7.633
+2015,Other Latin America,persistence,0,URY,Other Latin America,8062,1,7.932,7.542
+2015,Other Latin America,seasonal naive,0,DOM,Other Latin America,8060,1,7.77,7.267
+2015,Other Latin America,seasonal naive,0,DOM,Other Latin America,8060,2,8.274,
+2015,Other Latin America,seasonal naive,0,DOM,Other Latin America,8060,3,6.722,6.173
+2015,Other Latin America,seasonal naive,0,DOM,Other Latin America,8061,1,8.274,
+2015,Other Latin America,seasonal naive,0,DOM,Other Latin America,8061,2,6.722,6.173
+2015,Other Latin America,seasonal naive,0,DOM,Other Latin America,8062,1,6.722,6.173
+2015,Other Latin America,seasonal naive,0,URY,Other Latin America,8056,4,6.97,6.706
+2015,Other Latin America,seasonal naive,0,URY,Other Latin America,8057,3,6.97,6.706
+2015,Other Latin America,seasonal naive,0,URY,Other Latin America,8057,4,7.633,6.766
+2015,Other Latin America,seasonal naive,0,URY,Other Latin America,8058,2,6.97,6.706
+2015,Other Latin America,seasonal naive,0,URY,Other Latin America,8058,3,7.633,6.766
+2015,Other Latin America,seasonal naive,0,URY,Other Latin America,8058,4,7.542,6.177
+2015,Other Latin America,seasonal naive,0,URY,Other Latin America,8059,1,6.97,6.706
+2015,Other Latin America,seasonal naive,0,URY,Other Latin America,8059,2,7.633,6.766
+2015,Other Latin America,seasonal naive,0,URY,Other Latin America,8059,3,7.542,6.177
+2015,Other Latin America,seasonal naive,0,URY,Other Latin America,8059,4,7.932,6.665
+2015,Other Latin America,seasonal naive,0,URY,Other Latin America,8060,1,7.633,6.766
+2015,Other Latin America,seasonal naive,0,URY,Other Latin America,8060,2,7.542,6.177
+2015,Other Latin America,seasonal naive,0,URY,Other Latin America,8060,3,7.932,6.665
+2015,Other Latin America,seasonal naive,0,URY,Other Latin America,8061,1,7.542,6.177
+2015,Other Latin America,seasonal naive,0,URY,Other Latin America,8061,2,7.932,6.665
+2015,Other Latin America,seasonal naive,0,URY,Other Latin America,8062,1,7.932,6.665
+2015,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8060,1,7.77,
+2015,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8060,2,8.274,
+2015,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8060,3,6.722,
+2015,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8061,1,8.274,
+2015,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8061,2,6.722,
+2015,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8062,1,6.722,
+2015,Other Latin America,"local linear, per country",0,URY,Other Latin America,8056,4,6.97,
+2015,Other Latin America,"local linear, per country",0,URY,Other Latin America,8057,3,6.97,
+2015,Other Latin America,"local linear, per country",0,URY,Other Latin America,8057,4,7.633,
+2015,Other Latin America,"local linear, per country",0,URY,Other Latin America,8058,2,6.97,
+2015,Other Latin America,"local linear, per country",0,URY,Other Latin America,8058,3,7.633,
+2015,Other Latin America,"local linear, per country",0,URY,Other Latin America,8058,4,7.542,
+2015,Other Latin America,"local linear, per country",0,URY,Other Latin America,8059,1,6.97,
+2015,Other Latin America,"local linear, per country",0,URY,Other Latin America,8059,2,7.633,
+2015,Other Latin America,"local linear, per country",0,URY,Other Latin America,8059,3,7.542,
+2015,Other Latin America,"local linear, per country",0,URY,Other Latin America,8059,4,7.932,
+2015,Other Latin America,"local linear, per country",0,URY,Other Latin America,8060,1,7.633,
+2015,Other Latin America,"local linear, per country",0,URY,Other Latin America,8060,2,7.542,
+2015,Other Latin America,"local linear, per country",0,URY,Other Latin America,8060,3,7.932,
+2015,Other Latin America,"local linear, per country",0,URY,Other Latin America,8061,1,7.542,
+2015,Other Latin America,"local linear, per country",0,URY,Other Latin America,8061,2,7.932,
+2015,Other Latin America,"local linear, per country",0,URY,Other Latin America,8062,1,7.932,
+2015,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8060,1,7.77,
+2015,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8060,2,8.274,
+2015,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8060,3,6.722,
+2015,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8061,1,8.274,
+2015,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8061,2,6.722,
+2015,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8062,1,6.722,
+2015,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8056,4,6.97,
+2015,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8057,3,6.97,
+2015,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8057,4,7.633,
+2015,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8058,2,6.97,
+2015,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8058,3,7.633,
+2015,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8058,4,7.542,
+2015,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8059,1,6.97,7.5546
+2015,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8059,2,7.633,
+2015,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8059,3,7.542,
+2015,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8059,4,7.932,
+2015,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8060,1,7.633,7.1114
+2015,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8060,2,7.542,
+2015,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8060,3,7.932,
+2015,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8061,1,7.542,7.5628
+2015,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8061,2,7.932,
+2015,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8062,1,7.932,7.4494
+2015,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8060,1,7.77,7.0001
+2015,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8060,2,8.274,7.2026
+2015,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8060,3,6.722,6.7909
+2015,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8061,1,8.274,7.765
+2015,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8061,2,6.722,7.4568
+2015,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8062,1,6.722,7.9803
+2015,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8056,4,6.97,6.941
+2015,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8057,3,6.97,7.3655
+2015,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8057,4,7.633,7.1305
+2015,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8058,2,6.97,7.009
+2015,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8058,3,7.633,6.6842
+2015,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8058,4,7.542,6.4895
+2015,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8059,1,6.97,7.3431
+2015,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8059,2,7.633,7.0509
+2015,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8059,3,7.542,6.811
+2015,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8059,4,7.932,7.0123
+2015,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8060,1,7.633,6.5659
+2015,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8060,2,7.542,6.3815
+2015,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8060,3,7.932,6.5174
+2015,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8061,1,7.542,7.3907
+2015,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8061,2,7.932,7.5829
+2015,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8062,1,7.932,7.6781
+2015,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8060,1,7.77,7.2879
+2015,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8060,2,8.274,6.6501
+2015,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8060,3,6.722,6.8507
+2015,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8061,1,8.274,7.7616
+2015,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8061,2,6.722,8.0432
+2015,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8062,1,6.722,8.155
+2015,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8056,4,6.97,6.393
+2015,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8057,3,6.97,6.9272
+2015,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8057,4,7.633,6.7662
+2015,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8058,2,6.97,7.8202
+2015,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8058,3,7.633,7.4594
+2015,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8058,4,7.542,5.6121
+2015,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8059,1,6.97,7.3017
+2015,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8059,2,7.633,7.2145
+2015,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8059,3,7.542,5.1667
+2015,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8059,4,7.932,5.3085
+2015,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8060,1,7.633,6.9507
+2015,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8060,2,7.542,5.0641
+2015,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8060,3,7.932,5.368
+2015,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8061,1,7.542,6.0619
+2015,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8061,2,7.932,6.5425
+2015,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8062,1,7.932,7.6811
+2015,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8060,1,7.77,7.3193
+2015,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8060,2,8.274,6.4357
+2015,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8060,3,6.722,6.6186
+2015,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8061,1,8.274,7.5095
+2015,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8061,2,6.722,7.4743
+2015,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8062,1,6.722,7.8636
+2015,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8056,4,6.97,7.293
+2015,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8057,3,6.97,7.3799
+2015,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8057,4,7.633,7.4179
+2015,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8058,2,6.97,8.9612
+2015,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8058,3,7.633,9.0002
+2015,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8058,4,7.542,6.9616
+2015,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8059,1,6.97,7.9856
+2015,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8059,2,7.633,8.556
+2015,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8059,3,7.542,6.6511
+2015,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8059,4,7.932,6.9719
+2015,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8060,1,7.633,7.6132
+2015,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8060,2,7.542,6.0386
+2015,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8060,3,7.932,6.8192
+2015,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8061,1,7.542,5.9747
+2015,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8061,2,7.932,6.758
+2015,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8062,1,7.932,7.7656
+2015,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8060,1,7.77,7.2466
+2015,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8060,2,8.274,6.5602
+2015,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8060,3,6.722,6.7068
+2015,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8061,1,8.274,7.6722
+2015,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8061,2,6.722,7.996
+2015,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8062,1,6.722,8.1457
+2015,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8056,4,6.97,6.4391
+2015,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8057,3,6.97,6.9734
+2015,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8057,4,7.633,6.8225
+2015,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8058,2,6.97,7.9266
+2015,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8058,3,7.633,7.5444
+2015,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8058,4,7.542,5.6499
+2015,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8059,1,6.97,7.3895
+2015,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8059,2,7.633,7.3081
+2015,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8059,3,7.542,5.1941
+2015,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8059,4,7.932,5.3093
+2015,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8060,1,7.633,6.9919
+2015,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8060,2,7.542,5.028
+2015,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8060,3,7.932,5.3664
+2015,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8061,1,7.542,6.0151
+2015,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8061,2,7.932,6.537
+2015,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8062,1,7.932,7.6804
+2015,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8060,1,7.77,7.5558
+2015,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8060,2,8.274,7.033
+2015,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8060,3,6.722,7.3731
+2015,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8061,1,8.274,7.6889
+2015,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8061,2,6.722,7.983
+2015,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8062,1,6.722,8.1321
+2015,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8056,4,6.97,7.1938
+2015,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8057,3,6.97,7.2944
+2015,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8057,4,7.633,7.3148
+2015,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8058,2,6.97,8.8247
+2015,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8058,3,7.633,8.6287
+2015,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8058,4,7.542,6.6227
+2015,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8059,1,6.97,7.9412
+2015,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8059,2,7.633,8.3334
+2015,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8059,3,7.542,6.232
+2015,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8059,4,7.932,6.5382
+2015,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8060,1,7.633,7.5579
+2015,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8060,2,7.542,5.935
+2015,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8060,3,7.932,6.557
+2015,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8061,1,7.542,5.8702
+2015,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8061,2,7.932,6.4805
+2015,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8062,1,7.932,7.664

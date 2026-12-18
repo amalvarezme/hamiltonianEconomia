@@ -1,0 +1,30 @@
+{
+ "folds": [
+  2012
+ ],
+ "groupout": true,
+ "seeds": [
+  801,
+  802,
+  803
+ ],
+ "horizons": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "window": 8,
+ "samples": 2245,
+ "code": {
+  "build.py": "e3414f058205567b401e97d21877f65a3b91b73a468ae1bd8cdfd3680769c86a",
+  "control.py": "3927abc5cfce86d6952971de9216a7978bcf445bb8ccaa336012680e8afe1862",
+  "fetch.py": "808657401b28ef06d1cdd1e1a350a4890e1227fb0ba22ee6726e852f3547df31",
+  "mixed.py": "b89bfab768db47d42f0baef84872b9284f64cd654f51a02bff84ed8cb832b33b",
+  "seasonal.py": "c624ccf657531687131e29d1515040cdbaf872121ddba969a1e4ab6feeecc907",
+  "sources.py": "273dea58159878639f4ef54ee7ad3277eb2a9c1607936e5b97259b3deb97fe7c",
+  "summarize.py": "15aec08c6c5786424e1a1767c0ca5a0d4dddec9e99d8ef63d99e43b5b9a3b32d",
+  "test_build.py": "8b3c804eca956bcf704ed8b2c88ae6c83c4e8ca7043c867ccefa01bf72813dcf",
+  "test_mixed.py": "8e146e4ffb7df6b56845570bbecead46dfb592c343fbcf2639e6424335806a84"
+ }
+}

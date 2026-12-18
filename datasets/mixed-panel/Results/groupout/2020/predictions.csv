@@ -1,0 +1,928 @@
+fold,held,model,seed,country,group,origin,h,y,pred
+2020,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8080,1,12.608,8.801
+2020,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8080,2,12.958,8.801
+2020,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8080,3,10.804,8.801
+2020,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8081,1,12.958,12.608
+2020,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8081,2,10.804,12.608
+2020,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8082,1,10.804,12.958
+2020,Pacific Alliance,persistence,0,COL,Pacific Alliance,8076,4,12.465,11.53
+2020,Pacific Alliance,persistence,0,COL,Pacific Alliance,8077,3,12.465,9.852
+2020,Pacific Alliance,persistence,0,COL,Pacific Alliance,8077,4,19.231,9.852
+2020,Pacific Alliance,persistence,0,COL,Pacific Alliance,8078,2,12.465,10.508
+2020,Pacific Alliance,persistence,0,COL,Pacific Alliance,8078,3,19.231,10.508
+2020,Pacific Alliance,persistence,0,COL,Pacific Alliance,8078,4,17.393,10.508
+2020,Pacific Alliance,persistence,0,COL,Pacific Alliance,8079,1,12.465,9.249
+2020,Pacific Alliance,persistence,0,COL,Pacific Alliance,8079,2,19.231,9.249
+2020,Pacific Alliance,persistence,0,COL,Pacific Alliance,8079,3,17.393,9.249
+2020,Pacific Alliance,persistence,0,COL,Pacific Alliance,8079,4,13.684,9.249
+2020,Pacific Alliance,persistence,0,COL,Pacific Alliance,8080,1,19.231,12.465
+2020,Pacific Alliance,persistence,0,COL,Pacific Alliance,8080,2,17.393,12.465
+2020,Pacific Alliance,persistence,0,COL,Pacific Alliance,8080,3,13.684,12.465
+2020,Pacific Alliance,persistence,0,COL,Pacific Alliance,8081,1,17.393,19.231
+2020,Pacific Alliance,persistence,0,COL,Pacific Alliance,8081,2,13.684,19.231
+2020,Pacific Alliance,persistence,0,COL,Pacific Alliance,8082,1,13.684,17.393
+2020,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8076,4,3.404,3.327
+2020,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8077,3,3.404,3.507
+2020,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8078,2,3.404,3.712
+2020,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8079,1,3.404,3.36
+2020,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8082,1,4.417,4.972
+2020,Pacific Alliance,persistence,0,PER,Pacific Alliance,8076,4,4.784,4.493
+2020,Pacific Alliance,persistence,0,PER,Pacific Alliance,8077,3,4.784,3.274
+2020,Pacific Alliance,persistence,0,PER,Pacific Alliance,8077,4,10.68,3.274
+2020,Pacific Alliance,persistence,0,PER,Pacific Alliance,8078,2,4.784,3.578
+2020,Pacific Alliance,persistence,0,PER,Pacific Alliance,8078,3,10.68,3.578
+2020,Pacific Alliance,persistence,0,PER,Pacific Alliance,8078,4,9.259,3.578
+2020,Pacific Alliance,persistence,0,PER,Pacific Alliance,8079,1,4.784,3.002
+2020,Pacific Alliance,persistence,0,PER,Pacific Alliance,8079,2,10.68,3.002
+2020,Pacific Alliance,persistence,0,PER,Pacific Alliance,8079,3,9.259,3.002
+2020,Pacific Alliance,persistence,0,PER,Pacific Alliance,8079,4,6.285,3.002
+2020,Pacific Alliance,persistence,0,PER,Pacific Alliance,8080,1,10.68,4.784
+2020,Pacific Alliance,persistence,0,PER,Pacific Alliance,8080,2,9.259,4.784
+2020,Pacific Alliance,persistence,0,PER,Pacific Alliance,8080,3,6.285,4.784
+2020,Pacific Alliance,persistence,0,PER,Pacific Alliance,8081,1,9.259,10.68
+2020,Pacific Alliance,persistence,0,PER,Pacific Alliance,8081,2,6.285,10.68
+2020,Pacific Alliance,persistence,0,PER,Pacific Alliance,8082,1,6.285,9.259
+2020,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8080,1,12.608,7.531
+2020,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8080,2,12.958,7.62
+2020,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8080,3,10.804,7.431
+2020,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8081,1,12.958,7.62
+2020,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8081,2,10.804,7.431
+2020,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8082,1,10.804,7.431
+2020,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8076,4,12.465,11.53
+2020,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8077,3,12.465,11.53
+2020,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8077,4,19.231,9.852
+2020,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8078,2,12.465,11.53
+2020,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8078,3,19.231,9.852
+2020,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8078,4,17.393,10.508
+2020,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8079,1,12.465,11.53
+2020,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8079,2,19.231,9.852
+2020,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8079,3,17.393,10.508
+2020,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8079,4,13.684,9.249
+2020,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8080,1,19.231,9.852
+2020,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8080,2,17.393,10.508
+2020,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8080,3,13.684,9.249
+2020,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8081,1,17.393,10.508
+2020,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8081,2,13.684,9.249
+2020,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8082,1,13.684,9.249
+2020,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8076,4,3.404,3.327
+2020,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8077,3,3.404,3.327
+2020,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8078,2,3.404,3.327
+2020,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8079,1,3.404,3.327
+2020,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8082,1,4.417,3.36
+2020,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8076,4,4.784,4.493
+2020,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8077,3,4.784,4.493
+2020,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8077,4,10.68,3.274
+2020,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8078,2,4.784,4.493
+2020,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8078,3,10.68,3.274
+2020,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8078,4,9.259,3.578
+2020,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8079,1,4.784,4.493
+2020,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8079,2,10.68,3.274
+2020,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8079,3,9.259,3.578
+2020,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8079,4,6.285,3.002
+2020,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8080,1,10.68,3.274
+2020,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8080,2,9.259,3.578
+2020,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8080,3,6.285,3.002
+2020,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8081,1,9.259,3.578
+2020,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8081,2,6.285,3.002
+2020,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8082,1,6.285,3.002
+2020,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8080,1,12.608,
+2020,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8080,2,12.958,
+2020,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8080,3,10.804,
+2020,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8081,1,12.958,
+2020,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8081,2,10.804,
+2020,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8082,1,10.804,
+2020,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8076,4,12.465,
+2020,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8077,3,12.465,
+2020,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8077,4,19.231,
+2020,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8078,2,12.465,
+2020,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8078,3,19.231,
+2020,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8078,4,17.393,
+2020,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8079,1,12.465,
+2020,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8079,2,19.231,
+2020,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8079,3,17.393,
+2020,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8079,4,13.684,
+2020,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8080,1,19.231,
+2020,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8080,2,17.393,
+2020,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8080,3,13.684,
+2020,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8081,1,17.393,
+2020,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8081,2,13.684,
+2020,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8082,1,13.684,
+2020,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8076,4,3.404,
+2020,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8077,3,3.404,
+2020,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8078,2,3.404,
+2020,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8079,1,3.404,
+2020,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8082,1,4.417,
+2020,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8076,4,4.784,
+2020,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8077,3,4.784,
+2020,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8077,4,10.68,
+2020,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8078,2,4.784,
+2020,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8078,3,10.68,
+2020,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8078,4,9.259,
+2020,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8079,1,4.784,
+2020,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8079,2,10.68,
+2020,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8079,3,9.259,
+2020,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8079,4,6.285,
+2020,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8080,1,10.68,
+2020,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8080,2,9.259,
+2020,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8080,3,6.285,
+2020,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8081,1,9.259,
+2020,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8081,2,6.285,
+2020,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8082,1,6.285,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8080,1,12.608,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8080,2,12.958,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8080,3,10.804,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8081,1,12.958,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8081,2,10.804,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8082,1,10.804,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8076,4,12.465,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8077,3,12.465,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8077,4,19.231,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8078,2,12.465,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8078,3,19.231,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8078,4,17.393,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8079,1,12.465,11.3228
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8079,2,19.231,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8079,3,17.393,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8079,4,13.684,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8080,1,19.231,10.7772
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8080,2,17.393,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8080,3,13.684,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8081,1,17.393,18.6946
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8081,2,13.684,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8082,1,13.684,14.6876
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8076,4,3.404,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8077,3,3.404,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8078,2,3.404,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8079,1,3.404,3.2785
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8082,1,4.417,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8076,4,4.784,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8077,3,4.784,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8077,4,10.68,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8078,2,4.784,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8078,3,10.68,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8078,4,9.259,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8079,1,4.784,4.5149
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8079,2,10.68,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8079,3,9.259,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8079,4,6.285,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8080,1,10.68,3.4239
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8080,2,9.259,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8080,3,6.285,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8081,1,9.259,7.0649
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8081,2,6.285,
+2020,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8082,1,6.285,7.0625
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8080,1,12.608,8.3392
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8080,2,12.958,8.2213
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8080,3,10.804,8.2622
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8081,1,12.958,12.3785
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8081,2,10.804,12.4703
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8082,1,10.804,13.0057
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8076,4,12.465,11.5993
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8077,3,12.465,10.5639
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8077,4,19.231,9.8736
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8078,2,12.465,11.5001
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8078,3,19.231,10.7822
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8078,4,17.393,10.5495
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8079,1,12.465,10.0177
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8079,2,19.231,9.3096
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8079,3,17.393,9.0406
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8079,4,13.684,9.0714
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8080,1,19.231,11.7535
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8080,2,17.393,11.5094
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8080,3,13.684,11.5143
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8081,1,17.393,18.7792
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8081,2,13.684,18.8646
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8082,1,13.684,17.351
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8076,4,3.404,3.6278
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8077,3,3.404,4.0942
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8078,2,3.404,4.3726
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8079,1,3.404,3.8862
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8082,1,4.417,5.0539
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8076,4,4.784,4.7915
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8077,3,4.784,4.0917
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8077,4,10.68,3.6128
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8078,2,4.784,4.5086
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8078,3,10.68,4.0101
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8078,4,9.259,3.918
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8079,1,4.784,3.7057
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8079,2,10.68,3.2151
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8079,3,9.259,3.1088
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8079,4,6.285,3.269
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8080,1,10.68,4.2718
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8080,2,9.259,4.1875
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8080,3,6.285,4.3215
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8081,1,9.259,10.4261
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8081,2,6.285,10.6311
+2020,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8082,1,6.285,9.3919
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8080,1,12.608,8.6589
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8080,2,12.958,8.632
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8080,3,10.804,8.737
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8081,1,12.958,12.5784
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8081,2,10.804,12.5717
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8082,1,10.804,12.9418
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8076,4,12.465,12.0919
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8077,3,12.465,10.7099
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8077,4,19.231,10.3771
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8078,2,12.465,11.4329
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8078,3,19.231,11.1181
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8078,4,17.393,11.0274
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8079,1,12.465,9.9977
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8079,2,19.231,9.7006
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8079,3,17.393,9.6093
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8079,4,13.684,9.6506
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8080,1,19.231,12.2436
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8080,2,17.393,12.0749
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8080,3,13.684,12.079
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8081,1,17.393,19.0719
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8081,2,13.684,18.9638
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8082,1,13.684,17.1848
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8076,4,3.404,4.2657
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8077,3,3.404,4.4954
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8078,2,3.404,4.5179
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8079,1,3.404,3.8992
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8082,1,4.417,5.1192
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8076,4,4.784,4.7023
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8077,3,4.784,3.6835
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8077,4,10.68,3.4113
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8078,2,4.784,4.0823
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8078,3,10.68,3.8317
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8078,4,9.259,3.7476
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8079,1,4.784,3.4442
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8079,2,10.68,3.204
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8079,3,9.259,3.1333
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8079,4,6.285,3.1636
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8080,1,10.68,4.4872
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8080,2,9.259,4.4073
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8080,3,6.285,4.4453
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8081,1,9.259,10.5202
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8081,2,6.285,10.4227
+2020,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8082,1,6.285,9.0857
+2020,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8080,1,12.608,8.5165
+2020,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8080,2,12.958,8.5507
+2020,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8080,3,10.804,8.6534
+2020,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8081,1,12.958,12.408
+2020,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8081,2,10.804,12.437
+2020,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8082,1,10.804,12.7615
+2020,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8076,4,12.465,12.001
+2020,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8077,3,12.465,10.6462
+2020,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8077,4,19.231,10.2875
+2020,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8078,2,12.465,11.3692
+2020,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8078,3,19.231,11.0505
+2020,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8078,4,17.393,10.943
+2020,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8079,1,12.465,9.9019
+2020,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8079,2,19.231,9.6431
+2020,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8079,3,17.393,9.5367
+2020,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8079,4,13.684,9.5601
+2020,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8080,1,19.231,12.1324
+2020,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8080,2,17.393,11.9948
+2020,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8080,3,13.684,11.9927
+2020,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8081,1,17.393,18.9112
+2020,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8081,2,13.684,18.7909
+2020,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8082,1,13.684,17.0232
+2020,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8076,4,3.404,4.2067
+2020,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8077,3,3.404,4.4603
+2020,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8078,2,3.404,4.4912
+2020,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8079,1,3.404,3.8144
+2020,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8082,1,4.417,5.001
+2020,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8076,4,4.784,4.5845
+2020,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8077,3,4.784,3.6252
+2020,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8077,4,10.68,3.2916
+2020,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8078,2,4.784,4.0573
+2020,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8078,3,10.68,3.7795
+2020,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8078,4,9.259,3.6391
+2020,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8079,1,4.784,3.3005
+2020,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8079,2,10.68,3.1916
+2020,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8079,3,9.259,3.0753
+2020,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8079,4,6.285,3.054
+2020,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8080,1,10.68,4.3321
+2020,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8080,2,9.259,4.3672
+2020,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8080,3,6.285,4.3707
+2020,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8081,1,9.259,10.3005
+2020,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8081,2,6.285,10.2874
+2020,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8082,1,6.285,8.8755
+2020,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8080,1,12.608,8.4838
+2020,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8080,2,12.958,8.6441
+2020,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8080,3,10.804,8.3967
+2020,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8081,1,12.958,12.5573
+2020,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8081,2,10.804,12.1068
+2020,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8082,1,10.804,12.4851
+2020,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8076,4,12.465,11.8924
+2020,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8077,3,12.465,10.572
+2020,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8077,4,19.231,10.0725
+2020,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8078,2,12.465,11.4532
+2020,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8078,3,19.231,10.9004
+2020,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8078,4,17.393,10.6613
+2020,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8079,1,12.465,10.0951
+2020,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8079,2,19.231,9.6526
+2020,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8079,3,17.393,9.3611
+2020,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8079,4,13.684,9.3234
+2020,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8080,1,19.231,11.8459
+2020,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8080,2,17.393,11.5309
+2020,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8080,3,13.684,11.3832
+2020,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8081,1,17.393,18.6296
+2020,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8081,2,13.684,18.3265
+2020,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8082,1,13.684,17.1128
+2020,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8076,4,3.404,4.1292
+2020,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8077,3,3.404,4.4385
+2020,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8078,2,3.404,4.6079
+2020,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8079,1,3.404,3.9015
+2020,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8082,1,4.417,5.0096
+2020,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8076,4,4.784,4.378
+2020,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8077,3,4.784,3.5455
+2020,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8077,4,10.68,3.1165
+2020,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8078,2,4.784,4.0696
+2020,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8078,3,10.68,3.6479
+2020,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8078,4,9.259,3.4026
+2020,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8079,1,4.784,3.4371
+2020,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8079,2,10.68,3.2279
+2020,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8079,3,9.259,3.0183
+2020,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8079,4,6.285,2.9587
+2020,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8080,1,10.68,4.2452
+2020,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8080,2,9.259,4.1755
+2020,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8080,3,6.285,4.0835
+2020,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8081,1,9.259,10.4178
+2020,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8081,2,6.285,10.3468
+2020,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8082,1,6.285,8.9163
+2020,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8080,1,12.608,8.5141
+2020,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8080,2,12.958,8.5552
+2020,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8080,3,10.804,8.6731
+2020,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8081,1,12.958,12.4198
+2020,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8081,2,10.804,12.4445
+2020,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8082,1,10.804,12.7692
+2020,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8076,4,12.465,12.0078
+2020,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8077,3,12.465,10.6524
+2020,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8077,4,19.231,10.299
+2020,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8078,2,12.465,11.3704
+2020,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8078,3,19.231,11.0597
+2020,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8078,4,17.393,10.9526
+2020,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8079,1,12.465,9.8862
+2020,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8079,2,19.231,9.6436
+2020,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8079,3,17.393,9.5427
+2020,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8079,4,13.684,9.574
+2020,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8080,1,19.231,12.1176
+2020,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8080,2,17.393,11.9962
+2020,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8080,3,13.684,11.9946
+2020,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8081,1,17.393,18.9202
+2020,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8081,2,13.684,18.798
+2020,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8082,1,13.684,17.0272
+2020,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8076,4,3.404,4.2298
+2020,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8077,3,3.404,4.4441
+2020,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8078,2,3.404,4.4999
+2020,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8079,1,3.404,3.8094
+2020,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8082,1,4.417,5.0045
+2020,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8076,4,4.784,4.6034
+2020,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8077,3,4.784,3.6231
+2020,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8077,4,10.68,3.3125
+2020,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8078,2,4.784,4.0592
+2020,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8078,3,10.68,3.7781
+2020,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8078,4,9.259,3.6625
+2020,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8079,1,4.784,3.2774
+2020,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8079,2,10.68,3.1931
+2020,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8079,3,9.259,3.0744
+2020,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8079,4,6.285,3.0788
+2020,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8080,1,10.68,4.3029
+2020,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8080,2,9.259,4.366
+2020,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8080,3,6.285,4.3717
+2020,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8081,1,9.259,10.2932
+2020,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8081,2,6.285,10.3008
+2020,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8082,1,6.285,8.8602
+2020,Balkans,persistence,0,MKD,Balkans,8076,4,16.478,18.051
+2020,Balkans,persistence,0,MKD,Balkans,8077,3,16.478,17.553
+2020,Balkans,persistence,0,MKD,Balkans,8077,4,16.795,17.553
+2020,Balkans,persistence,0,MKD,Balkans,8078,2,16.478,17.142
+2020,Balkans,persistence,0,MKD,Balkans,8078,3,16.795,17.142
+2020,Balkans,persistence,0,MKD,Balkans,8078,4,16.559,17.142
+2020,Balkans,persistence,0,MKD,Balkans,8079,1,16.478,16.916
+2020,Balkans,persistence,0,MKD,Balkans,8079,2,16.795,16.916
+2020,Balkans,persistence,0,MKD,Balkans,8079,3,16.559,16.916
+2020,Balkans,persistence,0,MKD,Balkans,8079,4,16.466,16.916
+2020,Balkans,persistence,0,MKD,Balkans,8080,1,16.795,16.478
+2020,Balkans,persistence,0,MKD,Balkans,8080,2,16.559,16.478
+2020,Balkans,persistence,0,MKD,Balkans,8080,3,16.466,16.478
+2020,Balkans,persistence,0,MKD,Balkans,8081,1,16.559,16.795
+2020,Balkans,persistence,0,MKD,Balkans,8081,2,16.466,16.795
+2020,Balkans,persistence,0,MKD,Balkans,8082,1,16.466,16.559
+2020,Balkans,persistence,0,MNE,Balkans,8076,4,16.36,15.033
+2020,Balkans,persistence,0,MNE,Balkans,8077,3,16.36,14.346
+2020,Balkans,persistence,0,MNE,Balkans,8077,4,15.239,14.346
+2020,Balkans,persistence,0,MNE,Balkans,8078,2,16.36,15.233
+2020,Balkans,persistence,0,MNE,Balkans,8078,3,15.239,15.233
+2020,Balkans,persistence,0,MNE,Balkans,8078,4,19.008,15.233
+2020,Balkans,persistence,0,MNE,Balkans,8079,1,16.36,15.91
+2020,Balkans,persistence,0,MNE,Balkans,8079,2,15.239,15.91
+2020,Balkans,persistence,0,MNE,Balkans,8079,3,19.008,15.91
+2020,Balkans,persistence,0,MNE,Balkans,8079,4,21.178,15.91
+2020,Balkans,persistence,0,MNE,Balkans,8080,1,15.239,16.36
+2020,Balkans,persistence,0,MNE,Balkans,8080,2,19.008,16.36
+2020,Balkans,persistence,0,MNE,Balkans,8080,3,21.178,16.36
+2020,Balkans,persistence,0,MNE,Balkans,8081,1,19.008,15.239
+2020,Balkans,persistence,0,MNE,Balkans,8081,2,21.178,15.239
+2020,Balkans,persistence,0,MNE,Balkans,8082,1,21.178,19.008
+2020,Balkans,persistence,0,SRB,Balkans,8076,4,9.737,12.136
+2020,Balkans,persistence,0,SRB,Balkans,8077,3,9.737,10.305
+2020,Balkans,persistence,0,SRB,Balkans,8077,4,7.27,10.305
+2020,Balkans,persistence,0,SRB,Balkans,8078,2,9.737,9.503
+2020,Balkans,persistence,0,SRB,Balkans,8078,3,7.27,9.503
+2020,Balkans,persistence,0,SRB,Balkans,8078,4,9.049,9.503
+2020,Balkans,persistence,0,SRB,Balkans,8079,1,9.737,9.663
+2020,Balkans,persistence,0,SRB,Balkans,8079,2,7.27,9.663
+2020,Balkans,persistence,0,SRB,Balkans,8079,3,9.049,9.663
+2020,Balkans,persistence,0,SRB,Balkans,8079,4,9.905,9.663
+2020,Balkans,persistence,0,SRB,Balkans,8080,1,7.27,9.737
+2020,Balkans,persistence,0,SRB,Balkans,8080,2,9.049,9.737
+2020,Balkans,persistence,0,SRB,Balkans,8080,3,9.905,9.737
+2020,Balkans,persistence,0,SRB,Balkans,8081,1,9.049,7.27
+2020,Balkans,persistence,0,SRB,Balkans,8081,2,9.905,7.27
+2020,Balkans,persistence,0,SRB,Balkans,8082,1,9.905,9.049
+2020,Balkans,seasonal naive,0,MKD,Balkans,8076,4,16.478,18.051
+2020,Balkans,seasonal naive,0,MKD,Balkans,8077,3,16.478,18.051
+2020,Balkans,seasonal naive,0,MKD,Balkans,8077,4,16.795,17.553
+2020,Balkans,seasonal naive,0,MKD,Balkans,8078,2,16.478,18.051
+2020,Balkans,seasonal naive,0,MKD,Balkans,8078,3,16.795,17.553
+2020,Balkans,seasonal naive,0,MKD,Balkans,8078,4,16.559,17.142
+2020,Balkans,seasonal naive,0,MKD,Balkans,8079,1,16.478,18.051
+2020,Balkans,seasonal naive,0,MKD,Balkans,8079,2,16.795,17.553
+2020,Balkans,seasonal naive,0,MKD,Balkans,8079,3,16.559,17.142
+2020,Balkans,seasonal naive,0,MKD,Balkans,8079,4,16.466,16.916
+2020,Balkans,seasonal naive,0,MKD,Balkans,8080,1,16.795,17.553
+2020,Balkans,seasonal naive,0,MKD,Balkans,8080,2,16.559,17.142
+2020,Balkans,seasonal naive,0,MKD,Balkans,8080,3,16.466,16.916
+2020,Balkans,seasonal naive,0,MKD,Balkans,8081,1,16.559,17.142
+2020,Balkans,seasonal naive,0,MKD,Balkans,8081,2,16.466,16.916
+2020,Balkans,seasonal naive,0,MKD,Balkans,8082,1,16.466,16.916
+2020,Balkans,seasonal naive,0,MNE,Balkans,8076,4,16.36,15.033
+2020,Balkans,seasonal naive,0,MNE,Balkans,8077,3,16.36,15.033
+2020,Balkans,seasonal naive,0,MNE,Balkans,8077,4,15.239,14.346
+2020,Balkans,seasonal naive,0,MNE,Balkans,8078,2,16.36,15.033
+2020,Balkans,seasonal naive,0,MNE,Balkans,8078,3,15.239,14.346
+2020,Balkans,seasonal naive,0,MNE,Balkans,8078,4,19.008,15.233
+2020,Balkans,seasonal naive,0,MNE,Balkans,8079,1,16.36,15.033
+2020,Balkans,seasonal naive,0,MNE,Balkans,8079,2,15.239,14.346
+2020,Balkans,seasonal naive,0,MNE,Balkans,8079,3,19.008,15.233
+2020,Balkans,seasonal naive,0,MNE,Balkans,8079,4,21.178,15.91
+2020,Balkans,seasonal naive,0,MNE,Balkans,8080,1,15.239,14.346
+2020,Balkans,seasonal naive,0,MNE,Balkans,8080,2,19.008,15.233
+2020,Balkans,seasonal naive,0,MNE,Balkans,8080,3,21.178,15.91
+2020,Balkans,seasonal naive,0,MNE,Balkans,8081,1,19.008,15.233
+2020,Balkans,seasonal naive,0,MNE,Balkans,8081,2,21.178,15.91
+2020,Balkans,seasonal naive,0,MNE,Balkans,8082,1,21.178,15.91
+2020,Balkans,seasonal naive,0,SRB,Balkans,8076,4,9.737,12.136
+2020,Balkans,seasonal naive,0,SRB,Balkans,8077,3,9.737,12.136
+2020,Balkans,seasonal naive,0,SRB,Balkans,8077,4,7.27,10.305
+2020,Balkans,seasonal naive,0,SRB,Balkans,8078,2,9.737,12.136
+2020,Balkans,seasonal naive,0,SRB,Balkans,8078,3,7.27,10.305
+2020,Balkans,seasonal naive,0,SRB,Balkans,8078,4,9.049,9.503
+2020,Balkans,seasonal naive,0,SRB,Balkans,8079,1,9.737,12.136
+2020,Balkans,seasonal naive,0,SRB,Balkans,8079,2,7.27,10.305
+2020,Balkans,seasonal naive,0,SRB,Balkans,8079,3,9.049,9.503
+2020,Balkans,seasonal naive,0,SRB,Balkans,8079,4,9.905,9.663
+2020,Balkans,seasonal naive,0,SRB,Balkans,8080,1,7.27,10.305
+2020,Balkans,seasonal naive,0,SRB,Balkans,8080,2,9.049,9.503
+2020,Balkans,seasonal naive,0,SRB,Balkans,8080,3,9.905,9.663
+2020,Balkans,seasonal naive,0,SRB,Balkans,8081,1,9.049,9.503
+2020,Balkans,seasonal naive,0,SRB,Balkans,8081,2,9.905,9.663
+2020,Balkans,seasonal naive,0,SRB,Balkans,8082,1,9.905,9.663
+2020,Balkans,"local linear, per country",0,MKD,Balkans,8076,4,16.478,
+2020,Balkans,"local linear, per country",0,MKD,Balkans,8077,3,16.478,
+2020,Balkans,"local linear, per country",0,MKD,Balkans,8077,4,16.795,
+2020,Balkans,"local linear, per country",0,MKD,Balkans,8078,2,16.478,
+2020,Balkans,"local linear, per country",0,MKD,Balkans,8078,3,16.795,
+2020,Balkans,"local linear, per country",0,MKD,Balkans,8078,4,16.559,
+2020,Balkans,"local linear, per country",0,MKD,Balkans,8079,1,16.478,
+2020,Balkans,"local linear, per country",0,MKD,Balkans,8079,2,16.795,
+2020,Balkans,"local linear, per country",0,MKD,Balkans,8079,3,16.559,
+2020,Balkans,"local linear, per country",0,MKD,Balkans,8079,4,16.466,
+2020,Balkans,"local linear, per country",0,MKD,Balkans,8080,1,16.795,
+2020,Balkans,"local linear, per country",0,MKD,Balkans,8080,2,16.559,
+2020,Balkans,"local linear, per country",0,MKD,Balkans,8080,3,16.466,
+2020,Balkans,"local linear, per country",0,MKD,Balkans,8081,1,16.559,
+2020,Balkans,"local linear, per country",0,MKD,Balkans,8081,2,16.466,
+2020,Balkans,"local linear, per country",0,MKD,Balkans,8082,1,16.466,
+2020,Balkans,"local linear, per country",0,MNE,Balkans,8076,4,16.36,
+2020,Balkans,"local linear, per country",0,MNE,Balkans,8077,3,16.36,
+2020,Balkans,"local linear, per country",0,MNE,Balkans,8077,4,15.239,
+2020,Balkans,"local linear, per country",0,MNE,Balkans,8078,2,16.36,
+2020,Balkans,"local linear, per country",0,MNE,Balkans,8078,3,15.239,
+2020,Balkans,"local linear, per country",0,MNE,Balkans,8078,4,19.008,
+2020,Balkans,"local linear, per country",0,MNE,Balkans,8079,1,16.36,
+2020,Balkans,"local linear, per country",0,MNE,Balkans,8079,2,15.239,
+2020,Balkans,"local linear, per country",0,MNE,Balkans,8079,3,19.008,
+2020,Balkans,"local linear, per country",0,MNE,Balkans,8079,4,21.178,
+2020,Balkans,"local linear, per country",0,MNE,Balkans,8080,1,15.239,
+2020,Balkans,"local linear, per country",0,MNE,Balkans,8080,2,19.008,
+2020,Balkans,"local linear, per country",0,MNE,Balkans,8080,3,21.178,
+2020,Balkans,"local linear, per country",0,MNE,Balkans,8081,1,19.008,
+2020,Balkans,"local linear, per country",0,MNE,Balkans,8081,2,21.178,
+2020,Balkans,"local linear, per country",0,MNE,Balkans,8082,1,21.178,
+2020,Balkans,"local linear, per country",0,SRB,Balkans,8076,4,9.737,
+2020,Balkans,"local linear, per country",0,SRB,Balkans,8077,3,9.737,
+2020,Balkans,"local linear, per country",0,SRB,Balkans,8077,4,7.27,
+2020,Balkans,"local linear, per country",0,SRB,Balkans,8078,2,9.737,
+2020,Balkans,"local linear, per country",0,SRB,Balkans,8078,3,7.27,
+2020,Balkans,"local linear, per country",0,SRB,Balkans,8078,4,9.049,
+2020,Balkans,"local linear, per country",0,SRB,Balkans,8079,1,9.737,
+2020,Balkans,"local linear, per country",0,SRB,Balkans,8079,2,7.27,
+2020,Balkans,"local linear, per country",0,SRB,Balkans,8079,3,9.049,
+2020,Balkans,"local linear, per country",0,SRB,Balkans,8079,4,9.905,
+2020,Balkans,"local linear, per country",0,SRB,Balkans,8080,1,7.27,
+2020,Balkans,"local linear, per country",0,SRB,Balkans,8080,2,9.049,
+2020,Balkans,"local linear, per country",0,SRB,Balkans,8080,3,9.905,
+2020,Balkans,"local linear, per country",0,SRB,Balkans,8081,1,9.049,
+2020,Balkans,"local linear, per country",0,SRB,Balkans,8081,2,9.905,
+2020,Balkans,"local linear, per country",0,SRB,Balkans,8082,1,9.905,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8076,4,16.478,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8077,3,16.478,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8077,4,16.795,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8078,2,16.478,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8078,3,16.795,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8078,4,16.559,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8079,1,16.478,16.3126
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8079,2,16.795,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8079,3,16.559,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8079,4,16.466,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8080,1,16.795,15.7671
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8080,2,16.559,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8080,3,16.466,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8081,1,16.559,15.8952
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8081,2,16.466,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8082,1,16.466,15.5751
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8076,4,16.36,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8077,3,16.36,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8077,4,15.239,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8078,2,16.36,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8078,3,15.239,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8078,4,19.008,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8079,1,16.36,15.632
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8079,2,15.239,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8079,3,19.008,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8079,4,21.178,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8080,1,15.239,14.7559
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8080,2,19.008,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8080,3,21.178,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8081,1,19.008,14.5456
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8081,2,21.178,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8082,1,21.178,18.606
+2020,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8076,4,9.737,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8077,3,9.737,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8077,4,7.27,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8078,2,9.737,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8078,3,7.27,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8078,4,9.049,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8079,1,9.737,11.3244
+2020,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8079,2,7.27,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8079,3,9.049,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8079,4,9.905,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8080,1,7.27,8.5064
+2020,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8080,2,9.049,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8080,3,9.905,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8081,1,9.049,7.5685
+2020,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8081,2,9.905,
+2020,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8082,1,9.905,9.3845
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8076,4,16.478,14.6945
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8077,3,16.478,15.2121
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8077,4,16.795,14.2699
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8078,2,16.478,15.561
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8078,3,16.795,14.5769
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8078,4,16.559,14.1291
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8079,1,16.478,16.2513
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8079,2,16.795,15.2266
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8079,3,16.559,14.7233
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8079,4,16.466,14.1253
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8080,1,16.795,15.598
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8080,2,16.559,15.0755
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8080,3,16.466,14.4063
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8081,1,16.559,16.3785
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8081,2,16.466,15.7196
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8082,1,16.466,16.1553
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8076,4,16.36,13.5698
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8077,3,16.36,14.1854
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8077,4,15.239,12.9832
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8078,2,16.36,15.3354
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8078,3,15.239,14.1015
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8078,4,19.008,14.159
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8079,1,16.36,15.7633
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8079,2,15.239,14.5219
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8079,3,19.008,14.4879
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8079,4,21.178,14.7406
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8080,1,15.239,15.307
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8080,2,19.008,15.2428
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8080,3,21.178,15.4916
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8081,1,19.008,15.2718
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8081,2,21.178,15.458
+2020,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8082,1,21.178,18.8117
+2020,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8076,4,9.737,10.7654
+2020,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8077,3,9.737,10.5177
+2020,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8077,4,7.27,8.9341
+2020,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8078,2,9.737,10.1617
+2020,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8078,3,7.27,8.5179
+2020,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8078,4,9.049,8.1778
+2020,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8079,1,9.737,9.8328
+2020,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8079,2,7.27,8.2298
+2020,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8079,3,9.049,7.7604
+2020,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8079,4,9.905,8.1084
+2020,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8080,1,7.27,8.4317
+2020,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8080,2,9.049,7.9632
+2020,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8080,3,9.905,8.2748
+2020,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8081,1,9.049,6.9037
+2020,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8081,2,9.905,7.1792
+2020,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8082,1,9.905,9.0434
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8076,4,16.478,15.3967
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8077,3,16.478,15.2576
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8077,4,16.795,14.764
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8078,2,16.478,15.5309
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8078,3,16.795,14.9679
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8078,4,16.559,14.6114
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8079,1,16.478,16.3974
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8079,2,16.795,15.8093
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8079,3,16.559,15.4081
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8079,4,16.466,14.7408
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8080,1,16.795,16.1517
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8080,2,16.559,15.8688
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8080,3,16.466,15.1816
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8081,1,16.559,16.8856
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8081,2,16.466,16.1714
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8082,1,16.466,16.2496
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8076,4,16.36,13.6195
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8077,3,16.36,13.868
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8077,4,15.239,12.5306
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8078,2,16.36,15.0563
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8078,3,15.239,13.4658
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8078,4,19.008,12.9343
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8079,1,16.36,15.6078
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8079,2,15.239,14.1979
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8079,3,19.008,13.7015
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8079,4,21.178,13.9918
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8080,1,15.239,15.1364
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8080,2,19.008,14.7179
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8080,3,21.178,15.2926
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8081,1,19.008,14.8046
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8081,2,21.178,15.381
+2020,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8082,1,21.178,19.3745
+2020,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8076,4,9.737,11.503
+2020,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8077,3,9.737,10.9818
+2020,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8077,4,7.27,9.5018
+2020,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8078,2,9.737,10.5593
+2020,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8078,3,7.27,9.1513
+2020,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8078,4,9.049,8.7682
+2020,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8079,1,9.737,9.8993
+2020,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8079,2,7.27,8.5495
+2020,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8079,3,9.049,8.2029
+2020,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8079,4,9.905,8.69
+2020,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8080,1,7.27,8.7742
+2020,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8080,2,9.049,8.4906
+2020,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8080,3,9.905,9.0156
+2020,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8081,1,9.049,7.1565
+2020,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8081,2,9.905,7.6165
+2020,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8082,1,9.905,9.1671
+2020,Balkans,"network [attention], all inputs",801,MKD,Balkans,8076,4,16.478,13.8691
+2020,Balkans,"network [attention], all inputs",801,MKD,Balkans,8077,3,16.478,13.8042
+2020,Balkans,"network [attention], all inputs",801,MKD,Balkans,8077,4,16.795,13.4678
+2020,Balkans,"network [attention], all inputs",801,MKD,Balkans,8078,2,16.478,14.3137
+2020,Balkans,"network [attention], all inputs",801,MKD,Balkans,8078,3,16.795,13.4872
+2020,Balkans,"network [attention], all inputs",801,MKD,Balkans,8078,4,16.559,13.1875
+2020,Balkans,"network [attention], all inputs",801,MKD,Balkans,8079,1,16.478,15.8811
+2020,Balkans,"network [attention], all inputs",801,MKD,Balkans,8079,2,16.795,15.051
+2020,Balkans,"network [attention], all inputs",801,MKD,Balkans,8079,3,16.559,14.2994
+2020,Balkans,"network [attention], all inputs",801,MKD,Balkans,8079,4,16.466,13.4591
+2020,Balkans,"network [attention], all inputs",801,MKD,Balkans,8080,1,16.795,15.8684
+2020,Balkans,"network [attention], all inputs",801,MKD,Balkans,8080,2,16.559,15.3223
+2020,Balkans,"network [attention], all inputs",801,MKD,Balkans,8080,3,16.466,14.2186
+2020,Balkans,"network [attention], all inputs",801,MKD,Balkans,8081,1,16.559,16.8474
+2020,Balkans,"network [attention], all inputs",801,MKD,Balkans,8081,2,16.466,15.7119
+2020,Balkans,"network [attention], all inputs",801,MKD,Balkans,8082,1,16.466,15.7932
+2020,Balkans,"network [attention], all inputs",801,MNE,Balkans,8076,4,16.36,12.3021
+2020,Balkans,"network [attention], all inputs",801,MNE,Balkans,8077,3,16.36,12.8345
+2020,Balkans,"network [attention], all inputs",801,MNE,Balkans,8077,4,15.239,11.0272
+2020,Balkans,"network [attention], all inputs",801,MNE,Balkans,8078,2,16.36,14.1668
+2020,Balkans,"network [attention], all inputs",801,MNE,Balkans,8078,3,15.239,11.6627
+2020,Balkans,"network [attention], all inputs",801,MNE,Balkans,8078,4,19.008,11.1042
+2020,Balkans,"network [attention], all inputs",801,MNE,Balkans,8079,1,16.36,14.8209
+2020,Balkans,"network [attention], all inputs",801,MNE,Balkans,8079,2,15.239,12.6047
+2020,Balkans,"network [attention], all inputs",801,MNE,Balkans,8079,3,19.008,11.3771
+2020,Balkans,"network [attention], all inputs",801,MNE,Balkans,8079,4,21.178,11.8307
+2020,Balkans,"network [attention], all inputs",801,MNE,Balkans,8080,1,15.239,14.0558
+2020,Balkans,"network [attention], all inputs",801,MNE,Balkans,8080,2,19.008,13.0763
+2020,Balkans,"network [attention], all inputs",801,MNE,Balkans,8080,3,21.178,13.2753
+2020,Balkans,"network [attention], all inputs",801,MNE,Balkans,8081,1,19.008,13.9637
+2020,Balkans,"network [attention], all inputs",801,MNE,Balkans,8081,2,21.178,14.3375
+2020,Balkans,"network [attention], all inputs",801,MNE,Balkans,8082,1,21.178,18.9832
+2020,Balkans,"network [attention], all inputs",801,SRB,Balkans,8076,4,9.737,10.9242
+2020,Balkans,"network [attention], all inputs",801,SRB,Balkans,8077,3,9.737,10.5579
+2020,Balkans,"network [attention], all inputs",801,SRB,Balkans,8077,4,7.27,8.8111
+2020,Balkans,"network [attention], all inputs",801,SRB,Balkans,8078,2,9.737,10.2715
+2020,Balkans,"network [attention], all inputs",801,SRB,Balkans,8078,3,7.27,8.6964
+2020,Balkans,"network [attention], all inputs",801,SRB,Balkans,8078,4,9.049,8.1724
+2020,Balkans,"network [attention], all inputs",801,SRB,Balkans,8079,1,9.737,9.3032
+2020,Balkans,"network [attention], all inputs",801,SRB,Balkans,8079,2,7.27,7.7521
+2020,Balkans,"network [attention], all inputs",801,SRB,Balkans,8079,3,9.049,7.3303
+2020,Balkans,"network [attention], all inputs",801,SRB,Balkans,8079,4,9.905,7.8397
+2020,Balkans,"network [attention], all inputs",801,SRB,Balkans,8080,1,7.27,8.5267
+2020,Balkans,"network [attention], all inputs",801,SRB,Balkans,8080,2,9.049,8.0565
+2020,Balkans,"network [attention], all inputs",801,SRB,Balkans,8080,3,9.905,8.6496
+2020,Balkans,"network [attention], all inputs",801,SRB,Balkans,8081,1,9.049,7.3759
+2020,Balkans,"network [attention], all inputs",801,SRB,Balkans,8081,2,9.905,7.913
+2020,Balkans,"network [attention], all inputs",801,SRB,Balkans,8082,1,9.905,8.7909
+2020,Balkans,"network [attention], all inputs",802,MKD,Balkans,8076,4,16.478,14.9468
+2020,Balkans,"network [attention], all inputs",802,MKD,Balkans,8077,3,16.478,14.6766
+2020,Balkans,"network [attention], all inputs",802,MKD,Balkans,8077,4,16.795,14.178
+2020,Balkans,"network [attention], all inputs",802,MKD,Balkans,8078,2,16.478,15.1785
+2020,Balkans,"network [attention], all inputs",802,MKD,Balkans,8078,3,16.795,14.4129
+2020,Balkans,"network [attention], all inputs",802,MKD,Balkans,8078,4,16.559,14.0936
+2020,Balkans,"network [attention], all inputs",802,MKD,Balkans,8079,1,16.478,16.263
+2020,Balkans,"network [attention], all inputs",802,MKD,Balkans,8079,2,16.795,15.7568
+2020,Balkans,"network [attention], all inputs",802,MKD,Balkans,8079,3,16.559,15.1512
+2020,Balkans,"network [attention], all inputs",802,MKD,Balkans,8079,4,16.466,14.3214
+2020,Balkans,"network [attention], all inputs",802,MKD,Balkans,8080,1,16.795,16.183
+2020,Balkans,"network [attention], all inputs",802,MKD,Balkans,8080,2,16.559,16.0354
+2020,Balkans,"network [attention], all inputs",802,MKD,Balkans,8080,3,16.466,14.965
+2020,Balkans,"network [attention], all inputs",802,MKD,Balkans,8081,1,16.559,17.0603
+2020,Balkans,"network [attention], all inputs",802,MKD,Balkans,8081,2,16.466,16.2823
+2020,Balkans,"network [attention], all inputs",802,MKD,Balkans,8082,1,16.466,16.1602
+2020,Balkans,"network [attention], all inputs",802,MNE,Balkans,8076,4,16.36,13.2235
+2020,Balkans,"network [attention], all inputs",802,MNE,Balkans,8077,3,16.36,13.6881
+2020,Balkans,"network [attention], all inputs",802,MNE,Balkans,8077,4,15.239,11.9978
+2020,Balkans,"network [attention], all inputs",802,MNE,Balkans,8078,2,16.36,14.9994
+2020,Balkans,"network [attention], all inputs",802,MNE,Balkans,8078,3,15.239,12.9182
+2020,Balkans,"network [attention], all inputs",802,MNE,Balkans,8078,4,19.008,12.305
+2020,Balkans,"network [attention], all inputs",802,MNE,Balkans,8079,1,16.36,15.3972
+2020,Balkans,"network [attention], all inputs",802,MNE,Balkans,8079,2,15.239,13.7308
+2020,Balkans,"network [attention], all inputs",802,MNE,Balkans,8079,3,19.008,13.0945
+2020,Balkans,"network [attention], all inputs",802,MNE,Balkans,8079,4,21.178,13.4117
+2020,Balkans,"network [attention], all inputs",802,MNE,Balkans,8080,1,15.239,14.7854
+2020,Balkans,"network [attention], all inputs",802,MNE,Balkans,8080,2,19.008,14.3356
+2020,Balkans,"network [attention], all inputs",802,MNE,Balkans,8080,3,21.178,15.0603
+2020,Balkans,"network [attention], all inputs",802,MNE,Balkans,8081,1,19.008,14.6277
+2020,Balkans,"network [attention], all inputs",802,MNE,Balkans,8081,2,21.178,15.5018
+2020,Balkans,"network [attention], all inputs",802,MNE,Balkans,8082,1,21.178,19.3993
+2020,Balkans,"network [attention], all inputs",802,SRB,Balkans,8076,4,9.737,11.1275
+2020,Balkans,"network [attention], all inputs",802,SRB,Balkans,8077,3,9.737,10.8887
+2020,Balkans,"network [attention], all inputs",802,SRB,Balkans,8077,4,7.27,9.1009
+2020,Balkans,"network [attention], all inputs",802,SRB,Balkans,8078,2,9.737,10.7882
+2020,Balkans,"network [attention], all inputs",802,SRB,Balkans,8078,3,7.27,8.9223
+2020,Balkans,"network [attention], all inputs",802,SRB,Balkans,8078,4,9.049,8.4842
+2020,Balkans,"network [attention], all inputs",802,SRB,Balkans,8079,1,9.737,9.6272
+2020,Balkans,"network [attention], all inputs",802,SRB,Balkans,8079,2,7.27,8.1694
+2020,Balkans,"network [attention], all inputs",802,SRB,Balkans,8079,3,9.049,7.6365
+2020,Balkans,"network [attention], all inputs",802,SRB,Balkans,8079,4,9.905,8.1809
+2020,Balkans,"network [attention], all inputs",802,SRB,Balkans,8080,1,7.27,8.5311
+2020,Balkans,"network [attention], all inputs",802,SRB,Balkans,8080,2,9.049,8.3943
+2020,Balkans,"network [attention], all inputs",802,SRB,Balkans,8080,3,9.905,8.8659
+2020,Balkans,"network [attention], all inputs",802,SRB,Balkans,8081,1,9.049,7.1535
+2020,Balkans,"network [attention], all inputs",802,SRB,Balkans,8081,2,9.905,7.8852
+2020,Balkans,"network [attention], all inputs",802,SRB,Balkans,8082,1,9.905,8.9586
+2020,Balkans,"network [attention], all inputs",803,MKD,Balkans,8076,4,16.478,14.4902
+2020,Balkans,"network [attention], all inputs",803,MKD,Balkans,8077,3,16.478,14.1563
+2020,Balkans,"network [attention], all inputs",803,MKD,Balkans,8077,4,16.795,13.7859
+2020,Balkans,"network [attention], all inputs",803,MKD,Balkans,8078,2,16.478,14.6696
+2020,Balkans,"network [attention], all inputs",803,MKD,Balkans,8078,3,16.795,13.8379
+2020,Balkans,"network [attention], all inputs",803,MKD,Balkans,8078,4,16.559,13.5948
+2020,Balkans,"network [attention], all inputs",803,MKD,Balkans,8079,1,16.478,16.0564
+2020,Balkans,"network [attention], all inputs",803,MKD,Balkans,8079,2,16.795,15.2192
+2020,Balkans,"network [attention], all inputs",803,MKD,Balkans,8079,3,16.559,14.5858
+2020,Balkans,"network [attention], all inputs",803,MKD,Balkans,8079,4,16.466,13.8371
+2020,Balkans,"network [attention], all inputs",803,MKD,Balkans,8080,1,16.795,15.9885
+2020,Balkans,"network [attention], all inputs",803,MKD,Balkans,8080,2,16.559,15.5492
+2020,Balkans,"network [attention], all inputs",803,MKD,Balkans,8080,3,16.466,14.5968
+2020,Balkans,"network [attention], all inputs",803,MKD,Balkans,8081,1,16.559,16.924
+2020,Balkans,"network [attention], all inputs",803,MKD,Balkans,8081,2,16.466,15.8943
+2020,Balkans,"network [attention], all inputs",803,MKD,Balkans,8082,1,16.466,16.0279
+2020,Balkans,"network [attention], all inputs",803,MNE,Balkans,8076,4,16.36,13.0768
+2020,Balkans,"network [attention], all inputs",803,MNE,Balkans,8077,3,16.36,13.6305
+2020,Balkans,"network [attention], all inputs",803,MNE,Balkans,8077,4,15.239,11.9326
+2020,Balkans,"network [attention], all inputs",803,MNE,Balkans,8078,2,16.36,14.8043
+2020,Balkans,"network [attention], all inputs",803,MNE,Balkans,8078,3,15.239,12.8204
+2020,Balkans,"network [attention], all inputs",803,MNE,Balkans,8078,4,19.008,12.271
+2020,Balkans,"network [attention], all inputs",803,MNE,Balkans,8079,1,16.36,15.3152
+2020,Balkans,"network [attention], all inputs",803,MNE,Balkans,8079,2,15.239,13.4833
+2020,Balkans,"network [attention], all inputs",803,MNE,Balkans,8079,3,19.008,12.7904
+2020,Balkans,"network [attention], all inputs",803,MNE,Balkans,8079,4,21.178,13.2345
+2020,Balkans,"network [attention], all inputs",803,MNE,Balkans,8080,1,15.239,14.6368
+2020,Balkans,"network [attention], all inputs",803,MNE,Balkans,8080,2,19.008,14.0034
+2020,Balkans,"network [attention], all inputs",803,MNE,Balkans,8080,3,21.178,14.6678
+2020,Balkans,"network [attention], all inputs",803,MNE,Balkans,8081,1,19.008,14.5009
+2020,Balkans,"network [attention], all inputs",803,MNE,Balkans,8081,2,21.178,15.1529
+2020,Balkans,"network [attention], all inputs",803,MNE,Balkans,8082,1,21.178,19.3005
+2020,Balkans,"network [attention], all inputs",803,SRB,Balkans,8076,4,9.737,11.2377
+2020,Balkans,"network [attention], all inputs",803,SRB,Balkans,8077,3,9.737,10.6378
+2020,Balkans,"network [attention], all inputs",803,SRB,Balkans,8077,4,7.27,8.9378
+2020,Balkans,"network [attention], all inputs",803,SRB,Balkans,8078,2,9.737,10.5407
+2020,Balkans,"network [attention], all inputs",803,SRB,Balkans,8078,3,7.27,8.7247
+2020,Balkans,"network [attention], all inputs",803,SRB,Balkans,8078,4,9.049,8.4111
+2020,Balkans,"network [attention], all inputs",803,SRB,Balkans,8079,1,9.737,9.5958
+2020,Balkans,"network [attention], all inputs",803,SRB,Balkans,8079,2,7.27,7.9017
+2020,Balkans,"network [attention], all inputs",803,SRB,Balkans,8079,3,9.049,7.2915
+2020,Balkans,"network [attention], all inputs",803,SRB,Balkans,8079,4,9.905,7.9608
+2020,Balkans,"network [attention], all inputs",803,SRB,Balkans,8080,1,7.27,8.6673
+2020,Balkans,"network [attention], all inputs",803,SRB,Balkans,8080,2,9.049,8.297
+2020,Balkans,"network [attention], all inputs",803,SRB,Balkans,8080,3,9.905,8.8421
+2020,Balkans,"network [attention], all inputs",803,SRB,Balkans,8081,1,9.049,7.3984
+2020,Balkans,"network [attention], all inputs",803,SRB,Balkans,8081,2,9.905,7.9592
+2020,Balkans,"network [attention], all inputs",803,SRB,Balkans,8082,1,9.905,9.0513
+2020,Other Latin America,persistence,0,DOM,Other Latin America,8080,1,3.389,6.002
+2020,Other Latin America,persistence,0,DOM,Other Latin America,8080,2,7.396,6.002
+2020,Other Latin America,persistence,0,DOM,Other Latin America,8080,3,7.54,6.002
+2020,Other Latin America,persistence,0,DOM,Other Latin America,8081,1,7.396,3.389
+2020,Other Latin America,persistence,0,DOM,Other Latin America,8081,2,7.54,3.389
+2020,Other Latin America,persistence,0,DOM,Other Latin America,8082,1,7.54,7.396
+2020,Other Latin America,persistence,0,URY,Other Latin America,8080,1,10.233,9.708
+2020,Other Latin America,persistence,0,URY,Other Latin America,8080,2,10.833,9.708
+2020,Other Latin America,persistence,0,URY,Other Latin America,8080,3,10.878,9.708
+2020,Other Latin America,persistence,0,URY,Other Latin America,8081,1,10.833,10.233
+2020,Other Latin America,persistence,0,URY,Other Latin America,8081,2,10.878,10.233
+2020,Other Latin America,persistence,0,URY,Other Latin America,8082,1,10.878,10.833
+2020,Other Latin America,seasonal naive,0,DOM,Other Latin America,8080,1,3.389,6.649
+2020,Other Latin America,seasonal naive,0,DOM,Other Latin America,8080,2,7.396,6.734
+2020,Other Latin America,seasonal naive,0,DOM,Other Latin America,8080,3,7.54,6.008
+2020,Other Latin America,seasonal naive,0,DOM,Other Latin America,8081,1,7.396,6.734
+2020,Other Latin America,seasonal naive,0,DOM,Other Latin America,8081,2,7.54,6.008
+2020,Other Latin America,seasonal naive,0,DOM,Other Latin America,8082,1,7.54,6.008
+2020,Other Latin America,seasonal naive,0,URY,Other Latin America,8080,1,10.233,8.844
+2020,Other Latin America,seasonal naive,0,URY,Other Latin America,8080,2,10.833,9.178
+2020,Other Latin America,seasonal naive,0,URY,Other Latin America,8080,3,10.878,8.792
+2020,Other Latin America,seasonal naive,0,URY,Other Latin America,8081,1,10.833,9.178
+2020,Other Latin America,seasonal naive,0,URY,Other Latin America,8081,2,10.878,8.792
+2020,Other Latin America,seasonal naive,0,URY,Other Latin America,8082,1,10.878,8.792
+2020,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8080,1,3.389,
+2020,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8080,2,7.396,
+2020,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8080,3,7.54,
+2020,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8081,1,7.396,
+2020,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8081,2,7.54,
+2020,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8082,1,7.54,
+2020,Other Latin America,"local linear, per country",0,URY,Other Latin America,8080,1,10.233,
+2020,Other Latin America,"local linear, per country",0,URY,Other Latin America,8080,2,10.833,
+2020,Other Latin America,"local linear, per country",0,URY,Other Latin America,8080,3,10.878,
+2020,Other Latin America,"local linear, per country",0,URY,Other Latin America,8081,1,10.833,
+2020,Other Latin America,"local linear, per country",0,URY,Other Latin America,8081,2,10.878,
+2020,Other Latin America,"local linear, per country",0,URY,Other Latin America,8082,1,10.878,
+2020,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8080,1,3.389,
+2020,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8080,2,7.396,
+2020,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8080,3,7.54,
+2020,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8081,1,7.396,
+2020,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8081,2,7.54,
+2020,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8082,1,7.54,
+2020,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8080,1,10.233,
+2020,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8080,2,10.833,
+2020,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8080,3,10.878,
+2020,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8081,1,10.833,
+2020,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8081,2,10.878,
+2020,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8082,1,10.878,
+2020,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8080,1,3.389,5.7128
+2020,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8080,2,7.396,5.7015
+2020,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8080,3,7.54,5.5762
+2020,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8081,1,7.396,3.4929
+2020,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8081,2,7.54,3.2964
+2020,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8082,1,7.54,7.0053
+2020,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8080,1,10.233,9.2307
+2020,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8080,2,10.833,9.2258
+2020,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8080,3,10.878,9.0517
+2020,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8081,1,10.833,10.075
+2020,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8081,2,10.878,9.9582
+2020,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8082,1,10.878,10.6728
+2020,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8080,1,3.389,5.7393
+2020,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8080,2,7.396,5.8072
+2020,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8080,3,7.54,5.5887
+2020,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8081,1,7.396,3.5097
+2020,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8081,2,7.54,3.3326
+2020,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8082,1,7.54,7.1058
+2020,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8080,1,10.233,9.5284
+2020,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8080,2,10.833,9.4067
+2020,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8080,3,10.878,9.6331
+2020,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8081,1,10.833,10.0724
+2020,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8081,2,10.878,10.2599
+2020,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8082,1,10.878,10.9202
+2020,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8080,1,3.389,5.8093
+2020,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8080,2,7.396,6.1468
+2020,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8080,3,7.54,5.835
+2020,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8081,1,7.396,4.3581
+2020,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8081,2,7.54,4.2234
+2020,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8082,1,7.54,6.9878
+2020,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8080,1,10.233,9.1404
+2020,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8080,2,10.833,8.8333
+2020,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8080,3,10.878,8.7403
+2020,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8081,1,10.833,9.9417
+2020,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8081,2,10.878,9.9689
+2020,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8082,1,10.878,10.6589
+2020,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8080,1,3.389,5.5702
+2020,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8080,2,7.396,5.6405
+2020,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8080,3,7.54,5.2574
+2020,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8081,1,7.396,3.925
+2020,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8081,2,7.54,3.45
+2020,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8082,1,7.54,6.4933
+2020,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8080,1,10.233,8.879
+2020,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8080,2,10.833,8.3437
+2020,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8080,3,10.878,8.1711
+2020,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8081,1,10.833,9.4079
+2020,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8081,2,10.878,8.8531
+2020,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8082,1,10.878,10.1883
+2020,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8080,1,3.389,5.7707
+2020,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8080,2,7.396,6.3375
+2020,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8080,3,7.54,5.9652
+2020,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8081,1,7.396,4.1051
+2020,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8081,2,7.54,4.0362
+2020,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8082,1,7.54,7.0512
+2020,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8080,1,10.233,9.0738
+2020,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8080,2,10.833,8.8366
+2020,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8080,3,10.878,8.7023
+2020,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8081,1,10.833,10.0641
+2020,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8081,2,10.878,10.2801
+2020,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8082,1,10.878,10.7939

@@ -1,0 +1,1081 @@
+fold,held,model,seed,country,group,origin,h,y,pred
+2012,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8044,4,6.993,7.858
+2012,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8045,3,6.993,7.336
+2012,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8045,4,6.967,7.336
+2012,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8046,2,6.993,7.761
+2012,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8046,3,6.967,7.761
+2012,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8046,4,6.779,7.761
+2012,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8047,1,6.993,7.019
+2012,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8047,2,6.967,7.019
+2012,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8047,3,6.779,7.019
+2012,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8047,4,6.424,7.019
+2012,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8048,1,6.967,6.993
+2012,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8048,2,6.779,6.993
+2012,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8048,3,6.424,6.993
+2012,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8049,1,6.779,6.967
+2012,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8049,2,6.424,6.967
+2012,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8050,1,6.424,6.779
+2012,Pacific Alliance,persistence,0,COL,Pacific Alliance,8044,4,11.113,11.897
+2012,Pacific Alliance,persistence,0,COL,Pacific Alliance,8045,3,11.113,10.46
+2012,Pacific Alliance,persistence,0,COL,Pacific Alliance,8045,4,10.139,10.46
+2012,Pacific Alliance,persistence,0,COL,Pacific Alliance,8046,2,11.113,9.903
+2012,Pacific Alliance,persistence,0,COL,Pacific Alliance,8046,3,10.139,9.903
+2012,Pacific Alliance,persistence,0,COL,Pacific Alliance,8046,4,9.813,9.903
+2012,Pacific Alliance,persistence,0,COL,Pacific Alliance,8047,1,11.113,8.956
+2012,Pacific Alliance,persistence,0,COL,Pacific Alliance,8047,2,10.139,8.956
+2012,Pacific Alliance,persistence,0,COL,Pacific Alliance,8047,3,9.813,8.956
+2012,Pacific Alliance,persistence,0,COL,Pacific Alliance,8047,4,8.777,8.956
+2012,Pacific Alliance,persistence,0,COL,Pacific Alliance,8048,1,10.139,11.113
+2012,Pacific Alliance,persistence,0,COL,Pacific Alliance,8048,2,9.813,11.113
+2012,Pacific Alliance,persistence,0,COL,Pacific Alliance,8048,3,8.777,11.113
+2012,Pacific Alliance,persistence,0,COL,Pacific Alliance,8049,1,9.813,10.139
+2012,Pacific Alliance,persistence,0,COL,Pacific Alliance,8049,2,8.777,10.139
+2012,Pacific Alliance,persistence,0,COL,Pacific Alliance,8050,1,8.777,9.813
+2012,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8044,4,4.886,5.129
+2012,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8045,3,4.886,5.215
+2012,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8045,4,4.779,5.215
+2012,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8046,2,4.886,5.526
+2012,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8046,3,4.779,5.526
+2012,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8046,4,5.076,5.526
+2012,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8047,1,4.886,4.834
+2012,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8047,2,4.779,4.834
+2012,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8047,3,5.076,4.834
+2012,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8047,4,4.826,4.834
+2012,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8048,1,4.779,4.886
+2012,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8048,2,5.076,4.886
+2012,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8048,3,4.826,4.886
+2012,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8049,1,5.076,4.779
+2012,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8049,2,4.826,4.779
+2012,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8050,1,4.826,5.076
+2012,Pacific Alliance,persistence,0,PER,Pacific Alliance,8044,4,4.314,4.507
+2012,Pacific Alliance,persistence,0,PER,Pacific Alliance,8045,3,4.314,3.497
+2012,Pacific Alliance,persistence,0,PER,Pacific Alliance,8045,4,2.864,3.497
+2012,Pacific Alliance,persistence,0,PER,Pacific Alliance,8046,2,4.314,3.138
+2012,Pacific Alliance,persistence,0,PER,Pacific Alliance,8046,3,2.864,3.138
+2012,Pacific Alliance,persistence,0,PER,Pacific Alliance,8046,4,3.012,3.138
+2012,Pacific Alliance,persistence,0,PER,Pacific Alliance,8047,1,4.314,2.872
+2012,Pacific Alliance,persistence,0,PER,Pacific Alliance,8047,2,2.864,2.872
+2012,Pacific Alliance,persistence,0,PER,Pacific Alliance,8047,3,3.012,2.872
+2012,Pacific Alliance,persistence,0,PER,Pacific Alliance,8047,4,2.164,2.872
+2012,Pacific Alliance,persistence,0,PER,Pacific Alliance,8048,1,2.864,4.314
+2012,Pacific Alliance,persistence,0,PER,Pacific Alliance,8048,2,3.012,4.314
+2012,Pacific Alliance,persistence,0,PER,Pacific Alliance,8048,3,2.164,4.314
+2012,Pacific Alliance,persistence,0,PER,Pacific Alliance,8049,1,3.012,2.864
+2012,Pacific Alliance,persistence,0,PER,Pacific Alliance,8049,2,2.164,2.864
+2012,Pacific Alliance,persistence,0,PER,Pacific Alliance,8050,1,2.164,3.012
+2012,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8044,4,6.993,7.858
+2012,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8045,3,6.993,7.858
+2012,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8045,4,6.967,7.336
+2012,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8046,2,6.993,7.858
+2012,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8046,3,6.967,7.336
+2012,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8046,4,6.779,7.761
+2012,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8047,1,6.993,7.858
+2012,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8047,2,6.967,7.336
+2012,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8047,3,6.779,7.761
+2012,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8047,4,6.424,7.019
+2012,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8048,1,6.967,7.336
+2012,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8048,2,6.779,7.761
+2012,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8048,3,6.424,7.019
+2012,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8049,1,6.779,7.761
+2012,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8049,2,6.424,7.019
+2012,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8050,1,6.424,7.019
+2012,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8044,4,11.113,11.897
+2012,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8045,3,11.113,11.897
+2012,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8045,4,10.139,10.46
+2012,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8046,2,11.113,11.897
+2012,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8046,3,10.139,10.46
+2012,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8046,4,9.813,9.903
+2012,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8047,1,11.113,11.897
+2012,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8047,2,10.139,10.46
+2012,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8047,3,9.813,9.903
+2012,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8047,4,8.777,8.956
+2012,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8048,1,10.139,10.46
+2012,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8048,2,9.813,9.903
+2012,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8048,3,8.777,8.956
+2012,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8049,1,9.813,9.903
+2012,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8049,2,8.777,8.956
+2012,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8050,1,8.777,8.956
+2012,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8044,4,4.886,5.129
+2012,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8045,3,4.886,5.129
+2012,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8045,4,4.779,5.215
+2012,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8046,2,4.886,5.129
+2012,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8046,3,4.779,5.215
+2012,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8046,4,5.076,5.526
+2012,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8047,1,4.886,5.129
+2012,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8047,2,4.779,5.215
+2012,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8047,3,5.076,5.526
+2012,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8047,4,4.826,4.834
+2012,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8048,1,4.779,5.215
+2012,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8048,2,5.076,5.526
+2012,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8048,3,4.826,4.834
+2012,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8049,1,5.076,5.526
+2012,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8049,2,4.826,4.834
+2012,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8050,1,4.826,4.834
+2012,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8044,4,4.314,4.507
+2012,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8045,3,4.314,4.507
+2012,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8045,4,2.864,3.497
+2012,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8046,2,4.314,4.507
+2012,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8046,3,2.864,3.497
+2012,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8046,4,3.012,3.138
+2012,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8047,1,4.314,4.507
+2012,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8047,2,2.864,3.497
+2012,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8047,3,3.012,3.138
+2012,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8047,4,2.164,2.872
+2012,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8048,1,2.864,3.497
+2012,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8048,2,3.012,3.138
+2012,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8048,3,2.164,2.872
+2012,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8049,1,3.012,3.138
+2012,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8049,2,2.164,2.872
+2012,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8050,1,2.164,2.872
+2012,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8044,4,6.993,
+2012,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8045,3,6.993,
+2012,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8045,4,6.967,
+2012,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8046,2,6.993,
+2012,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8046,3,6.967,
+2012,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8046,4,6.779,
+2012,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8047,1,6.993,
+2012,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8047,2,6.967,
+2012,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8047,3,6.779,
+2012,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8047,4,6.424,
+2012,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8048,1,6.967,
+2012,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8048,2,6.779,
+2012,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8048,3,6.424,
+2012,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8049,1,6.779,
+2012,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8049,2,6.424,
+2012,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8050,1,6.424,
+2012,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8044,4,11.113,
+2012,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8045,3,11.113,
+2012,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8045,4,10.139,
+2012,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8046,2,11.113,
+2012,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8046,3,10.139,
+2012,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8046,4,9.813,
+2012,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8047,1,11.113,
+2012,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8047,2,10.139,
+2012,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8047,3,9.813,
+2012,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8047,4,8.777,
+2012,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8048,1,10.139,
+2012,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8048,2,9.813,
+2012,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8048,3,8.777,
+2012,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8049,1,9.813,
+2012,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8049,2,8.777,
+2012,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8050,1,8.777,
+2012,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8044,4,4.886,
+2012,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8045,3,4.886,
+2012,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8045,4,4.779,
+2012,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8046,2,4.886,
+2012,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8046,3,4.779,
+2012,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8046,4,5.076,
+2012,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8047,1,4.886,
+2012,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8047,2,4.779,
+2012,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8047,3,5.076,
+2012,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8047,4,4.826,
+2012,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8048,1,4.779,
+2012,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8048,2,5.076,
+2012,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8048,3,4.826,
+2012,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8049,1,5.076,
+2012,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8049,2,4.826,
+2012,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8050,1,4.826,
+2012,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8044,4,4.314,
+2012,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8045,3,4.314,
+2012,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8045,4,2.864,
+2012,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8046,2,4.314,
+2012,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8046,3,2.864,
+2012,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8046,4,3.012,
+2012,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8047,1,4.314,
+2012,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8047,2,2.864,
+2012,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8047,3,3.012,
+2012,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8047,4,2.164,
+2012,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8048,1,2.864,
+2012,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8048,2,3.012,
+2012,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8048,3,2.164,
+2012,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8049,1,3.012,
+2012,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8049,2,2.164,
+2012,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8050,1,2.164,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8044,4,6.993,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8045,3,6.993,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8045,4,6.967,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8046,2,6.993,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8046,3,6.967,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8046,4,6.779,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8047,1,6.993,7.4004
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8047,2,6.967,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8047,3,6.779,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8047,4,6.424,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8048,1,6.967,6.9865
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8048,2,6.779,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8048,3,6.424,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8049,1,6.779,7.0168
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8049,2,6.424,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8050,1,6.424,6.9707
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8044,4,11.113,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8045,3,11.113,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8045,4,10.139,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8046,2,11.113,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8046,3,10.139,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8046,4,9.813,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8047,1,11.113,10.9369
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8047,2,10.139,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8047,3,9.813,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8047,4,8.777,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8048,1,10.139,10.0927
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8048,2,9.813,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8048,3,8.777,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8049,1,9.813,9.7562
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8049,2,8.777,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8050,1,8.777,8.796
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8044,4,4.886,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8045,3,4.886,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8045,4,4.779,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8046,2,4.886,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8046,3,4.779,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8046,4,5.076,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8047,1,4.886,4.68
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8047,2,4.779,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8047,3,5.076,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8047,4,4.826,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8048,1,4.779,5.0367
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8048,2,5.076,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8048,3,4.826,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8049,1,5.076,5.0894
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8049,2,4.826,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8050,1,4.826,4.7238
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8044,4,4.314,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8045,3,4.314,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8045,4,2.864,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8046,2,4.314,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8046,3,2.864,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8046,4,3.012,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8047,1,4.314,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8047,2,2.864,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8047,3,3.012,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8047,4,2.164,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8048,1,2.864,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8048,2,3.012,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8048,3,2.164,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8049,1,3.012,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8049,2,2.164,
+2012,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8050,1,2.164,
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8044,4,6.993,7.7377
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8045,3,6.993,7.7253
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8045,4,6.967,7.3402
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8046,2,6.993,8.4306
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8046,3,6.967,7.9711
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8046,4,6.779,7.8997
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8047,1,6.993,7.608
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8047,2,6.967,7.1889
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8047,3,6.779,7.079
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8047,4,6.424,7.1613
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8048,1,6.967,6.6092
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8048,2,6.779,6.5073
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8048,3,6.424,6.4223
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8049,1,6.779,6.8843
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8049,2,6.424,6.9065
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8050,1,6.424,6.8149
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8044,4,11.113,11.651
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8045,3,11.113,10.8201
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8045,4,10.139,10.1563
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8046,2,11.113,10.719
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8046,3,10.139,9.9486
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8046,4,9.813,9.6201
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8047,1,11.113,9.6458
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8047,2,10.139,8.9514
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8047,3,9.813,8.5711
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8047,4,8.777,8.6276
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8048,1,10.139,10.4627
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8048,2,9.813,10.0934
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8048,3,8.777,9.9414
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8049,1,9.813,9.7447
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8049,2,8.777,9.7257
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8050,1,8.777,9.8346
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8044,4,4.886,5.5172
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8045,3,4.886,5.8011
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8045,4,4.779,5.7242
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8046,2,4.886,6.2025
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8046,3,4.779,5.9678
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8046,4,5.076,6.0373
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8047,1,4.886,5.3735
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8047,2,4.779,5.1469
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8047,3,5.076,5.2117
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8047,4,4.826,5.2923
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8048,1,4.779,4.5866
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8048,2,5.076,4.6788
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8048,3,4.826,4.7059
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8049,1,5.076,4.7622
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8049,2,4.826,4.8995
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8050,1,4.826,5.1527
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8044,4,4.314,4.2744
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8045,3,4.314,3.8624
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8045,4,2.864,3.405
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8046,2,4.314,3.6154
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8046,3,2.864,3.1048
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8046,4,3.012,3.2073
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8047,1,4.314,3.126
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8047,2,2.864,2.6414
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8047,3,3.012,2.7886
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8047,4,2.164,3.1101
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8048,1,2.864,3.852
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8048,2,3.012,4.0203
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8048,3,2.164,4.206
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8049,1,3.012,2.9338
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8049,2,2.164,3.213
+2012,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8050,1,2.164,3.3594
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8044,4,6.993,8.6007
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8045,3,6.993,8.22
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8045,4,6.967,8.0119
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8046,2,6.993,8.5749
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8046,3,6.967,8.4254
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8046,4,6.779,8.3979
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8047,1,6.993,7.5493
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8047,2,6.967,7.3038
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8047,3,6.779,7.3718
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8047,4,6.424,7.3154
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8048,1,6.967,6.9243
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8048,2,6.779,6.9428
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8048,3,6.424,7.0337
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8049,1,6.779,7.0868
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8049,2,6.424,7.1313
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8050,1,6.424,6.9148
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8044,4,11.113,12.1191
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8045,3,11.113,11.0038
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8045,4,10.139,10.4886
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8046,2,11.113,10.7051
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8046,3,10.139,10.3128
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8046,4,9.813,9.9501
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8047,1,11.113,9.6857
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8047,2,10.139,9.3249
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8047,3,9.813,9.1486
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8047,4,8.777,8.9917
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8048,1,10.139,10.8882
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8048,2,9.813,10.6323
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8048,3,8.777,10.579
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8049,1,9.813,9.9583
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8049,2,8.777,9.9078
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8050,1,8.777,9.8393
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8044,4,4.886,5.9182
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8045,3,4.886,6.2804
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8045,4,4.779,6.0971
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8046,2,4.886,6.3337
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8046,3,4.779,6.4214
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8046,4,5.076,6.4933
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8047,1,4.886,5.4059
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8047,2,4.779,5.3883
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8047,3,5.076,5.7282
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8047,4,4.826,5.7096
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8048,1,4.779,4.9399
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8048,2,5.076,5.1651
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8048,3,4.826,5.422
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8049,1,5.076,5.0484
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8049,2,4.826,5.2206
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8050,1,4.826,5.3387
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8044,4,4.314,4.2944
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8045,3,4.314,3.7378
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8045,4,2.864,3.3341
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8046,2,4.314,3.2409
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8046,3,2.864,2.8467
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8046,4,3.012,3.042
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8047,1,4.314,2.9786
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8047,2,2.864,2.5706
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8047,3,3.012,2.7768
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8047,4,2.164,2.9915
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8048,1,2.864,3.9449
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8048,2,3.012,4.0739
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8048,3,2.164,4.2091
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8049,1,3.012,2.9897
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8049,2,2.164,3.1143
+2012,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8050,1,2.164,3.3038
+2012,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8044,4,6.993,8.6747
+2012,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8045,3,6.993,8.2421
+2012,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8045,4,6.967,8.032
+2012,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8046,2,6.993,8.5733
+2012,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8046,3,6.967,8.401
+2012,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8046,4,6.779,8.3793
+2012,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8047,1,6.993,7.4736
+2012,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8047,2,6.967,7.218
+2012,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8047,3,6.779,7.2814
+2012,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8047,4,6.424,7.2523
+2012,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8048,1,6.967,6.8401
+2012,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8048,2,6.779,6.8512
+2012,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8048,3,6.424,6.938
+2012,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8049,1,6.779,7.0029
+2012,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8049,2,6.424,7.0333
+2012,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8050,1,6.424,6.8311
+2012,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8044,4,11.113,12.0172
+2012,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8045,3,11.113,10.907
+2012,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8045,4,10.139,10.3858
+2012,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8046,2,11.113,10.6152
+2012,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8046,3,10.139,10.2164
+2012,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8046,4,9.813,9.8452
+2012,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8047,1,11.113,9.6424
+2012,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8047,2,10.139,9.2345
+2012,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8047,3,9.813,9.0373
+2012,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8047,4,8.777,8.9039
+2012,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8048,1,10.139,10.8114
+2012,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8048,2,9.813,10.5218
+2012,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8048,3,8.777,10.441
+2012,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8049,1,9.813,9.8759
+2012,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8049,2,8.777,9.778
+2012,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8050,1,8.777,9.7594
+2012,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8044,4,4.886,5.9064
+2012,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8045,3,4.886,6.2672
+2012,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8045,4,4.779,6.098
+2012,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8046,2,4.886,6.2752
+2012,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8046,3,4.779,6.4064
+2012,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8046,4,5.076,6.4871
+2012,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8047,1,4.886,5.3679
+2012,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8047,2,4.779,5.3317
+2012,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8047,3,5.076,5.7135
+2012,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8047,4,4.826,5.7109
+2012,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8048,1,4.779,4.8893
+2012,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8048,2,5.076,5.1
+2012,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8048,3,4.826,5.4031
+2012,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8049,1,5.076,4.9999
+2012,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8049,2,4.826,5.1523
+2012,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8050,1,4.826,5.3003
+2012,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8044,4,4.314,4.2523
+2012,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8045,3,4.314,3.6069
+2012,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8045,4,2.864,3.3202
+2012,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8046,2,4.314,3.1595
+2012,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8046,3,2.864,2.7003
+2012,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8046,4,3.012,3.0301
+2012,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8047,1,4.314,2.9359
+2012,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8047,2,2.864,2.4897
+2012,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8047,3,3.012,2.6468
+2012,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8047,4,2.164,3.005
+2012,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8048,1,2.864,3.8908
+2012,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8048,2,3.012,3.9744
+2012,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8048,3,2.164,4.0608
+2012,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8049,1,3.012,2.9649
+2012,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8049,2,2.164,3.021
+2012,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8050,1,2.164,3.279
+2012,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8044,4,6.993,8.6843
+2012,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8045,3,6.993,8.2366
+2012,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8045,4,6.967,8.0433
+2012,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8046,2,6.993,8.5887
+2012,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8046,3,6.967,8.3964
+2012,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8046,4,6.779,8.392
+2012,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8047,1,6.993,7.5046
+2012,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8047,2,6.967,7.236
+2012,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8047,3,6.779,7.2782
+2012,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8047,4,6.424,7.2688
+2012,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8048,1,6.967,6.8674
+2012,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8048,2,6.779,6.866
+2012,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8048,3,6.424,6.9332
+2012,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8049,1,6.779,7.0312
+2012,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8049,2,6.424,7.0485
+2012,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8050,1,6.424,6.858
+2012,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8044,4,11.113,12.0314
+2012,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8045,3,11.113,10.9095
+2012,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8045,4,10.139,10.4014
+2012,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8046,2,11.113,10.6157
+2012,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8046,3,10.139,10.2176
+2012,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8046,4,9.813,9.8599
+2012,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8047,1,11.113,9.6673
+2012,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8047,2,10.139,9.2342
+2012,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8047,3,9.813,9.0375
+2012,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8047,4,8.777,8.9178
+2012,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8048,1,10.139,10.8344
+2012,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8048,2,9.813,10.5171
+2012,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8048,3,8.777,10.4415
+2012,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8049,1,9.813,9.8998
+2012,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8049,2,8.777,9.7773
+2012,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8050,1,8.777,9.786
+2012,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8044,4,4.886,5.9245
+2012,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8045,3,4.886,6.2583
+2012,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8045,4,4.779,6.1147
+2012,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8046,2,4.886,6.2725
+2012,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8046,3,4.779,6.3989
+2012,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8046,4,5.076,6.5048
+2012,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8047,1,4.886,5.4096
+2012,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8047,2,4.779,5.3279
+2012,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8047,3,5.076,5.704
+2012,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8047,4,4.826,5.7268
+2012,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8048,1,4.779,4.9327
+2012,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8048,2,5.076,5.0972
+2012,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8048,3,4.826,5.3947
+2012,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8049,1,5.076,5.0416
+2012,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8049,2,4.826,5.1493
+2012,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8050,1,4.826,5.3424
+2012,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8044,4,4.314,4.269
+2012,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8045,3,4.314,3.6154
+2012,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8045,4,2.864,3.339
+2012,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8046,2,4.314,3.1782
+2012,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8046,3,2.864,2.711
+2012,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8046,4,3.012,3.0523
+2012,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8047,1,4.314,2.9445
+2012,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8047,2,2.864,2.5069
+2012,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8047,3,3.012,2.657
+2012,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8047,4,2.164,3.0269
+2012,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8048,1,2.864,3.9018
+2012,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8048,2,3.012,3.9889
+2012,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8048,3,2.164,4.0722
+2012,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8049,1,3.012,2.9765
+2012,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8049,2,2.164,3.038
+2012,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8050,1,2.164,3.295
+2012,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8044,4,6.993,8.6882
+2012,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8045,3,6.993,8.2336
+2012,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8045,4,6.967,8.0495
+2012,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8046,2,6.993,8.6141
+2012,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8046,3,6.967,8.3941
+2012,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8046,4,6.779,8.3984
+2012,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8047,1,6.993,7.4774
+2012,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8047,2,6.967,7.2609
+2012,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8047,3,6.779,7.2747
+2012,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8047,4,6.424,7.2743
+2012,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8048,1,6.967,6.8404
+2012,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8048,2,6.779,6.8902
+2012,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8048,3,6.424,6.9294
+2012,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8049,1,6.779,7.0034
+2012,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8049,2,6.424,7.0739
+2012,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8050,1,6.424,6.8305
+2012,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8044,4,11.113,12.0113
+2012,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8045,3,11.113,10.8787
+2012,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8045,4,10.139,10.378
+2012,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8046,2,11.113,10.6205
+2012,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8046,3,10.139,10.1862
+2012,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8046,4,9.813,9.8361
+2012,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8047,1,11.113,9.6437
+2012,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8047,2,10.139,9.2387
+2012,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8047,3,9.813,9.0058
+2012,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8047,4,8.777,8.8936
+2012,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8048,1,10.139,10.8095
+2012,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8048,2,9.813,10.5237
+2012,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8048,3,8.777,10.4137
+2012,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8049,1,9.813,9.8744
+2012,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8049,2,8.777,9.7819
+2012,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8050,1,8.777,9.7587
+2012,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8044,4,4.886,5.9041
+2012,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8045,3,4.886,6.2374
+2012,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8045,4,4.779,6.0958
+2012,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8046,2,4.886,6.2932
+2012,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8046,3,4.779,6.3778
+2012,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8046,4,5.076,6.4861
+2012,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8047,1,4.886,5.3794
+2012,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8047,2,4.779,5.3483
+2012,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8047,3,5.076,5.683
+2012,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8047,4,4.826,5.7083
+2012,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8048,1,4.779,4.9017
+2012,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8048,2,5.076,5.1168
+2012,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8048,3,4.826,5.3727
+2012,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8049,1,5.076,5.0109
+2012,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8049,2,4.826,5.1689
+2012,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8050,1,4.826,5.3108
+2012,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8044,4,4.314,4.2424
+2012,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8045,3,4.314,3.5856
+2012,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8045,4,2.864,3.3123
+2012,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8046,2,4.314,3.17
+2012,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8046,3,2.864,2.6778
+2012,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8046,4,3.012,3.0223
+2012,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8047,1,4.314,2.9381
+2012,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8047,2,2.864,2.4991
+2012,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8047,3,3.012,2.6241
+2012,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8047,4,2.164,2.9967
+2012,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8048,1,2.864,3.8902
+2012,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8048,2,3.012,3.9804
+2012,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8048,3,2.164,4.0348
+2012,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8049,1,3.012,2.9644
+2012,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8049,2,2.164,3.0264
+2012,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8050,1,2.164,3.2797
+2012,Balkans,persistence,0,MKD,Balkans,8044,4,31.77,31.429
+2012,Balkans,persistence,0,MKD,Balkans,8045,3,31.77,31.504
+2012,Balkans,persistence,0,MKD,Balkans,8045,4,31.272,31.504
+2012,Balkans,persistence,0,MKD,Balkans,8046,2,31.77,31.16
+2012,Balkans,persistence,0,MKD,Balkans,8046,3,31.272,31.16
+2012,Balkans,persistence,0,MKD,Balkans,8046,4,30.401,31.16
+2012,Balkans,persistence,0,MKD,Balkans,8047,1,31.77,32.059
+2012,Balkans,persistence,0,MKD,Balkans,8047,2,31.272,32.059
+2012,Balkans,persistence,0,MKD,Balkans,8047,3,30.401,32.059
+2012,Balkans,persistence,0,MKD,Balkans,8047,4,30.951,32.059
+2012,Balkans,persistence,0,MKD,Balkans,8048,1,31.272,31.77
+2012,Balkans,persistence,0,MKD,Balkans,8048,2,30.401,31.77
+2012,Balkans,persistence,0,MKD,Balkans,8048,3,30.951,31.77
+2012,Balkans,persistence,0,MKD,Balkans,8049,1,30.401,31.272
+2012,Balkans,persistence,0,MKD,Balkans,8049,2,30.951,31.272
+2012,Balkans,persistence,0,MKD,Balkans,8050,1,30.951,30.401
+2012,Balkans,persistence,0,MNE,Balkans,8044,4,18.656,20.784
+2012,Balkans,persistence,0,MNE,Balkans,8045,3,18.656,20.534
+2012,Balkans,persistence,0,MNE,Balkans,8045,4,18.862,20.534
+2012,Balkans,persistence,0,MNE,Balkans,8046,2,18.656,19.787
+2012,Balkans,persistence,0,MNE,Balkans,8046,3,18.862,19.787
+2012,Balkans,persistence,0,MNE,Balkans,8046,4,21.382,19.787
+2012,Balkans,persistence,0,MNE,Balkans,8047,1,18.656,17.789
+2012,Balkans,persistence,0,MNE,Balkans,8047,2,18.862,17.789
+2012,Balkans,persistence,0,MNE,Balkans,8047,3,21.382,17.789
+2012,Balkans,persistence,0,MNE,Balkans,8047,4,20.66,17.789
+2012,Balkans,persistence,0,MNE,Balkans,8048,1,18.862,18.656
+2012,Balkans,persistence,0,MNE,Balkans,8048,2,21.382,18.656
+2012,Balkans,persistence,0,MNE,Balkans,8048,3,20.66,18.656
+2012,Balkans,persistence,0,MNE,Balkans,8049,1,21.382,18.862
+2012,Balkans,persistence,0,MNE,Balkans,8049,2,20.66,18.862
+2012,Balkans,persistence,0,MNE,Balkans,8050,1,20.66,21.382
+2012,Balkans,persistence,0,SRB,Balkans,8045,4,25.492,22.185
+2012,Balkans,persistence,0,SRB,Balkans,8047,2,25.492,23.737
+2012,Balkans,persistence,0,SRB,Balkans,8047,4,22.544,23.737
+2012,Balkans,persistence,0,SRB,Balkans,8049,2,22.544,25.492
+2012,Balkans,seasonal naive,0,MKD,Balkans,8044,4,31.77,31.429
+2012,Balkans,seasonal naive,0,MKD,Balkans,8045,3,31.77,31.429
+2012,Balkans,seasonal naive,0,MKD,Balkans,8045,4,31.272,31.504
+2012,Balkans,seasonal naive,0,MKD,Balkans,8046,2,31.77,31.429
+2012,Balkans,seasonal naive,0,MKD,Balkans,8046,3,31.272,31.504
+2012,Balkans,seasonal naive,0,MKD,Balkans,8046,4,30.401,31.16
+2012,Balkans,seasonal naive,0,MKD,Balkans,8047,1,31.77,31.429
+2012,Balkans,seasonal naive,0,MKD,Balkans,8047,2,31.272,31.504
+2012,Balkans,seasonal naive,0,MKD,Balkans,8047,3,30.401,31.16
+2012,Balkans,seasonal naive,0,MKD,Balkans,8047,4,30.951,32.059
+2012,Balkans,seasonal naive,0,MKD,Balkans,8048,1,31.272,31.504
+2012,Balkans,seasonal naive,0,MKD,Balkans,8048,2,30.401,31.16
+2012,Balkans,seasonal naive,0,MKD,Balkans,8048,3,30.951,32.059
+2012,Balkans,seasonal naive,0,MKD,Balkans,8049,1,30.401,31.16
+2012,Balkans,seasonal naive,0,MKD,Balkans,8049,2,30.951,32.059
+2012,Balkans,seasonal naive,0,MKD,Balkans,8050,1,30.951,32.059
+2012,Balkans,seasonal naive,0,MNE,Balkans,8044,4,18.656,20.784
+2012,Balkans,seasonal naive,0,MNE,Balkans,8045,3,18.656,20.784
+2012,Balkans,seasonal naive,0,MNE,Balkans,8045,4,18.862,20.534
+2012,Balkans,seasonal naive,0,MNE,Balkans,8046,2,18.656,20.784
+2012,Balkans,seasonal naive,0,MNE,Balkans,8046,3,18.862,20.534
+2012,Balkans,seasonal naive,0,MNE,Balkans,8046,4,21.382,19.787
+2012,Balkans,seasonal naive,0,MNE,Balkans,8047,1,18.656,20.784
+2012,Balkans,seasonal naive,0,MNE,Balkans,8047,2,18.862,20.534
+2012,Balkans,seasonal naive,0,MNE,Balkans,8047,3,21.382,19.787
+2012,Balkans,seasonal naive,0,MNE,Balkans,8047,4,20.66,17.789
+2012,Balkans,seasonal naive,0,MNE,Balkans,8048,1,18.862,20.534
+2012,Balkans,seasonal naive,0,MNE,Balkans,8048,2,21.382,19.787
+2012,Balkans,seasonal naive,0,MNE,Balkans,8048,3,20.66,17.789
+2012,Balkans,seasonal naive,0,MNE,Balkans,8049,1,21.382,19.787
+2012,Balkans,seasonal naive,0,MNE,Balkans,8049,2,20.66,17.789
+2012,Balkans,seasonal naive,0,MNE,Balkans,8050,1,20.66,17.789
+2012,Balkans,seasonal naive,0,SRB,Balkans,8045,4,25.492,22.185
+2012,Balkans,seasonal naive,0,SRB,Balkans,8047,2,25.492,22.185
+2012,Balkans,seasonal naive,0,SRB,Balkans,8047,4,22.544,23.737
+2012,Balkans,seasonal naive,0,SRB,Balkans,8049,2,22.544,23.737
+2012,Balkans,"local linear, per country",0,MKD,Balkans,8044,4,31.77,
+2012,Balkans,"local linear, per country",0,MKD,Balkans,8045,3,31.77,
+2012,Balkans,"local linear, per country",0,MKD,Balkans,8045,4,31.272,
+2012,Balkans,"local linear, per country",0,MKD,Balkans,8046,2,31.77,
+2012,Balkans,"local linear, per country",0,MKD,Balkans,8046,3,31.272,
+2012,Balkans,"local linear, per country",0,MKD,Balkans,8046,4,30.401,
+2012,Balkans,"local linear, per country",0,MKD,Balkans,8047,1,31.77,
+2012,Balkans,"local linear, per country",0,MKD,Balkans,8047,2,31.272,
+2012,Balkans,"local linear, per country",0,MKD,Balkans,8047,3,30.401,
+2012,Balkans,"local linear, per country",0,MKD,Balkans,8047,4,30.951,
+2012,Balkans,"local linear, per country",0,MKD,Balkans,8048,1,31.272,
+2012,Balkans,"local linear, per country",0,MKD,Balkans,8048,2,30.401,
+2012,Balkans,"local linear, per country",0,MKD,Balkans,8048,3,30.951,
+2012,Balkans,"local linear, per country",0,MKD,Balkans,8049,1,30.401,
+2012,Balkans,"local linear, per country",0,MKD,Balkans,8049,2,30.951,
+2012,Balkans,"local linear, per country",0,MKD,Balkans,8050,1,30.951,
+2012,Balkans,"local linear, per country",0,MNE,Balkans,8044,4,18.656,
+2012,Balkans,"local linear, per country",0,MNE,Balkans,8045,3,18.656,
+2012,Balkans,"local linear, per country",0,MNE,Balkans,8045,4,18.862,
+2012,Balkans,"local linear, per country",0,MNE,Balkans,8046,2,18.656,
+2012,Balkans,"local linear, per country",0,MNE,Balkans,8046,3,18.862,
+2012,Balkans,"local linear, per country",0,MNE,Balkans,8046,4,21.382,
+2012,Balkans,"local linear, per country",0,MNE,Balkans,8047,1,18.656,
+2012,Balkans,"local linear, per country",0,MNE,Balkans,8047,2,18.862,
+2012,Balkans,"local linear, per country",0,MNE,Balkans,8047,3,21.382,
+2012,Balkans,"local linear, per country",0,MNE,Balkans,8047,4,20.66,
+2012,Balkans,"local linear, per country",0,MNE,Balkans,8048,1,18.862,
+2012,Balkans,"local linear, per country",0,MNE,Balkans,8048,2,21.382,
+2012,Balkans,"local linear, per country",0,MNE,Balkans,8048,3,20.66,
+2012,Balkans,"local linear, per country",0,MNE,Balkans,8049,1,21.382,
+2012,Balkans,"local linear, per country",0,MNE,Balkans,8049,2,20.66,
+2012,Balkans,"local linear, per country",0,MNE,Balkans,8050,1,20.66,
+2012,Balkans,"local linear, per country",0,SRB,Balkans,8045,4,25.492,
+2012,Balkans,"local linear, per country",0,SRB,Balkans,8047,2,25.492,
+2012,Balkans,"local linear, per country",0,SRB,Balkans,8047,4,22.544,
+2012,Balkans,"local linear, per country",0,SRB,Balkans,8049,2,22.544,
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8044,4,31.77,
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8045,3,31.77,
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8045,4,31.272,
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8046,2,31.77,
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8046,3,31.272,
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8046,4,30.401,
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8047,1,31.77,34.5017
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8047,2,31.272,
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8047,3,30.401,
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8047,4,30.951,
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8048,1,31.272,31.444
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8048,2,30.401,
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8048,3,30.951,
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8049,1,30.401,31.646
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8049,2,30.951,
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8050,1,30.951,31.0598
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8044,4,18.656,
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8045,3,18.656,
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8045,4,18.862,
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8046,2,18.656,
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8046,3,18.862,
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8046,4,21.382,
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8047,1,18.656,24.7403
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8047,2,18.862,
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8047,3,21.382,
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8047,4,20.66,
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8048,1,18.862,19.1249
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8048,2,21.382,
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8048,3,20.66,
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8049,1,21.382,18.428
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8049,2,20.66,
+2012,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8050,1,20.66,22.528
+2012,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8045,4,25.492,
+2012,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8047,2,25.492,
+2012,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8047,4,22.544,
+2012,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8049,2,22.544,
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8044,4,31.77,27.1757
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8045,3,31.77,28.8052
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8045,4,31.272,27.3433
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8046,2,31.77,29.5938
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8046,3,31.272,28.0903
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8046,4,30.401,27.0433
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8047,1,31.77,31.5764
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8047,2,31.272,30.0334
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8047,3,30.401,28.9719
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8047,4,30.951,28.1081
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8048,1,31.272,30.5764
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8048,2,30.401,29.5013
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8048,3,30.951,28.524
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8049,1,30.401,30.3901
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8049,2,30.951,29.4156
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8050,1,30.951,29.6923
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8044,4,18.656,20.4574
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8045,3,18.656,20.5072
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8045,4,18.862,19.5837
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8046,2,18.656,19.9988
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8046,3,18.862,19.252
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8046,4,21.382,18.3504
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8047,1,18.656,17.9638
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8047,2,18.862,17.1198
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8047,3,21.382,16.3454
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8047,4,20.66,15.7692
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8048,1,18.862,17.8824
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8048,2,21.382,17.0821
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8048,3,20.66,16.4236
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8049,1,21.382,18.114
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8049,2,20.66,17.47
+2012,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8050,1,20.66,20.6704
+2012,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8045,4,25.492,21.6395
+2012,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8047,2,25.492,23.8608
+2012,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8047,4,22.544,23.1895
+2012,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8049,2,22.544,25.1559
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8044,4,31.77,26.3822
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8045,3,31.77,28.1732
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8045,4,31.272,26.292
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8046,2,31.77,29.318
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8046,3,31.272,27.2431
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8046,4,30.401,25.857
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8047,1,31.77,31.8076
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8047,2,31.272,29.7826
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8047,3,30.401,28.1423
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8047,4,30.951,27.3133
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8048,1,31.272,31.1
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8048,2,30.401,29.5109
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8048,3,30.951,28.2675
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8049,1,30.401,30.5572
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8049,2,30.951,29.5543
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8050,1,30.951,30.3483
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8044,4,18.656,21.1992
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8045,3,18.656,20.0615
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8045,4,18.862,19.7745
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8046,2,18.656,19.8822
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8046,3,18.862,18.8343
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8046,4,21.382,17.1215
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8047,1,18.656,19.2636
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8047,2,18.862,18.2984
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8047,3,21.382,16.6314
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8047,4,20.66,14.3367
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8048,1,18.862,18.3342
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8048,2,21.382,17.0064
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8048,3,20.66,14.7694
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8049,1,21.382,18.0808
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8049,2,20.66,16.2236
+2012,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8050,1,20.66,20.1887
+2012,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8045,4,25.492,20.7415
+2012,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8047,2,25.492,23.9002
+2012,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8047,4,22.544,22.39
+2012,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8049,2,22.544,25.0044
+2012,Balkans,"network [attention], all inputs",801,MKD,Balkans,8044,4,31.77,26.0574
+2012,Balkans,"network [attention], all inputs",801,MKD,Balkans,8045,3,31.77,27.7692
+2012,Balkans,"network [attention], all inputs",801,MKD,Balkans,8045,4,31.272,25.8689
+2012,Balkans,"network [attention], all inputs",801,MKD,Balkans,8046,2,31.77,29.2232
+2012,Balkans,"network [attention], all inputs",801,MKD,Balkans,8046,3,31.272,26.7305
+2012,Balkans,"network [attention], all inputs",801,MKD,Balkans,8046,4,30.401,25.392
+2012,Balkans,"network [attention], all inputs",801,MKD,Balkans,8047,1,31.77,31.6261
+2012,Balkans,"network [attention], all inputs",801,MKD,Balkans,8047,2,31.272,29.5705
+2012,Balkans,"network [attention], all inputs",801,MKD,Balkans,8047,3,30.401,27.5756
+2012,Balkans,"network [attention], all inputs",801,MKD,Balkans,8047,4,30.951,26.8324
+2012,Balkans,"network [attention], all inputs",801,MKD,Balkans,8048,1,31.272,30.8857
+2012,Balkans,"network [attention], all inputs",801,MKD,Balkans,8048,2,30.401,29.2443
+2012,Balkans,"network [attention], all inputs",801,MKD,Balkans,8048,3,30.951,27.6839
+2012,Balkans,"network [attention], all inputs",801,MKD,Balkans,8049,1,30.401,30.3342
+2012,Balkans,"network [attention], all inputs",801,MKD,Balkans,8049,2,30.951,29.323
+2012,Balkans,"network [attention], all inputs",801,MKD,Balkans,8050,1,30.951,30.1906
+2012,Balkans,"network [attention], all inputs",801,MNE,Balkans,8044,4,18.656,21.3316
+2012,Balkans,"network [attention], all inputs",801,MNE,Balkans,8045,3,18.656,20.1115
+2012,Balkans,"network [attention], all inputs",801,MNE,Balkans,8045,4,18.862,19.8978
+2012,Balkans,"network [attention], all inputs",801,MNE,Balkans,8046,2,18.656,20.0177
+2012,Balkans,"network [attention], all inputs",801,MNE,Balkans,8046,3,18.862,18.958
+2012,Balkans,"network [attention], all inputs",801,MNE,Balkans,8046,4,21.382,17.1835
+2012,Balkans,"network [attention], all inputs",801,MNE,Balkans,8047,1,18.656,19.3718
+2012,Balkans,"network [attention], all inputs",801,MNE,Balkans,8047,2,18.862,18.4254
+2012,Balkans,"network [attention], all inputs",801,MNE,Balkans,8047,3,21.382,16.5702
+2012,Balkans,"network [attention], all inputs",801,MNE,Balkans,8047,4,20.66,14.391
+2012,Balkans,"network [attention], all inputs",801,MNE,Balkans,8048,1,18.862,18.3217
+2012,Balkans,"network [attention], all inputs",801,MNE,Balkans,8048,2,21.382,17.0118
+2012,Balkans,"network [attention], all inputs",801,MNE,Balkans,8048,3,20.66,14.554
+2012,Balkans,"network [attention], all inputs",801,MNE,Balkans,8049,1,21.382,17.9568
+2012,Balkans,"network [attention], all inputs",801,MNE,Balkans,8049,2,20.66,16.1656
+2012,Balkans,"network [attention], all inputs",801,MNE,Balkans,8050,1,20.66,20.0228
+2012,Balkans,"network [attention], all inputs",801,SRB,Balkans,8045,4,25.492,20.702
+2012,Balkans,"network [attention], all inputs",801,SRB,Balkans,8047,2,25.492,23.8236
+2012,Balkans,"network [attention], all inputs",801,SRB,Balkans,8047,4,22.544,22.3619
+2012,Balkans,"network [attention], all inputs",801,SRB,Balkans,8049,2,22.544,24.8947
+2012,Balkans,"network [attention], all inputs",802,MKD,Balkans,8044,4,31.77,26.0789
+2012,Balkans,"network [attention], all inputs",802,MKD,Balkans,8045,3,31.77,27.7891
+2012,Balkans,"network [attention], all inputs",802,MKD,Balkans,8045,4,31.272,25.8955
+2012,Balkans,"network [attention], all inputs",802,MKD,Balkans,8046,2,31.77,29.2173
+2012,Balkans,"network [attention], all inputs",802,MKD,Balkans,8046,3,31.272,26.7498
+2012,Balkans,"network [attention], all inputs",802,MKD,Balkans,8046,4,30.401,25.411
+2012,Balkans,"network [attention], all inputs",802,MKD,Balkans,8047,1,31.77,31.6162
+2012,Balkans,"network [attention], all inputs",802,MKD,Balkans,8047,2,31.272,29.5623
+2012,Balkans,"network [attention], all inputs",802,MKD,Balkans,8047,3,30.401,27.5916
+2012,Balkans,"network [attention], all inputs",802,MKD,Balkans,8047,4,30.951,26.8512
+2012,Balkans,"network [attention], all inputs",802,MKD,Balkans,8048,1,31.272,30.8792
+2012,Balkans,"network [attention], all inputs",802,MKD,Balkans,8048,2,30.401,29.2369
+2012,Balkans,"network [attention], all inputs",802,MKD,Balkans,8048,3,30.951,27.701
+2012,Balkans,"network [attention], all inputs",802,MKD,Balkans,8049,1,30.401,30.3304
+2012,Balkans,"network [attention], all inputs",802,MKD,Balkans,8049,2,30.951,29.3159
+2012,Balkans,"network [attention], all inputs",802,MKD,Balkans,8050,1,30.951,30.1816
+2012,Balkans,"network [attention], all inputs",802,MNE,Balkans,8044,4,18.656,21.338
+2012,Balkans,"network [attention], all inputs",802,MNE,Balkans,8045,3,18.656,20.1114
+2012,Balkans,"network [attention], all inputs",802,MNE,Balkans,8045,4,18.862,19.9042
+2012,Balkans,"network [attention], all inputs",802,MNE,Balkans,8046,2,18.656,19.9957
+2012,Balkans,"network [attention], all inputs",802,MNE,Balkans,8046,3,18.862,18.9568
+2012,Balkans,"network [attention], all inputs",802,MNE,Balkans,8046,4,21.382,17.1899
+2012,Balkans,"network [attention], all inputs",802,MNE,Balkans,8047,1,18.656,19.3455
+2012,Balkans,"network [attention], all inputs",802,MNE,Balkans,8047,2,18.862,18.4018
+2012,Balkans,"network [attention], all inputs",802,MNE,Balkans,8047,3,21.382,16.5653
+2012,Balkans,"network [attention], all inputs",802,MNE,Balkans,8047,4,20.66,14.398
+2012,Balkans,"network [attention], all inputs",802,MNE,Balkans,8048,1,18.862,18.2959
+2012,Balkans,"network [attention], all inputs",802,MNE,Balkans,8048,2,21.382,16.991
+2012,Balkans,"network [attention], all inputs",802,MNE,Balkans,8048,3,20.66,14.5527
+2012,Balkans,"network [attention], all inputs",802,MNE,Balkans,8049,1,21.382,17.9303
+2012,Balkans,"network [attention], all inputs",802,MNE,Balkans,8049,2,20.66,16.1442
+2012,Balkans,"network [attention], all inputs",802,MNE,Balkans,8050,1,20.66,19.998
+2012,Balkans,"network [attention], all inputs",802,SRB,Balkans,8045,4,25.492,20.7158
+2012,Balkans,"network [attention], all inputs",802,SRB,Balkans,8047,2,25.492,23.8176
+2012,Balkans,"network [attention], all inputs",802,SRB,Balkans,8047,4,22.544,22.376
+2012,Balkans,"network [attention], all inputs",802,SRB,Balkans,8049,2,22.544,24.8877
+2012,Balkans,"network [attention], all inputs",803,MKD,Balkans,8044,4,31.77,26.0681
+2012,Balkans,"network [attention], all inputs",803,MKD,Balkans,8045,3,31.77,27.7863
+2012,Balkans,"network [attention], all inputs",803,MKD,Balkans,8045,4,31.272,25.881
+2012,Balkans,"network [attention], all inputs",803,MKD,Balkans,8046,2,31.77,29.2343
+2012,Balkans,"network [attention], all inputs",803,MKD,Balkans,8046,3,31.272,26.7467
+2012,Balkans,"network [attention], all inputs",803,MKD,Balkans,8046,4,30.401,25.3978
+2012,Balkans,"network [attention], all inputs",803,MKD,Balkans,8047,1,31.77,31.6388
+2012,Balkans,"network [attention], all inputs",803,MKD,Balkans,8047,2,31.272,29.5902
+2012,Balkans,"network [attention], all inputs",803,MKD,Balkans,8047,3,30.401,27.5921
+2012,Balkans,"network [attention], all inputs",803,MKD,Balkans,8047,4,30.951,26.8393
+2012,Balkans,"network [attention], all inputs",803,MKD,Balkans,8048,1,31.272,30.9061
+2012,Balkans,"network [attention], all inputs",803,MKD,Balkans,8048,2,30.401,29.2673
+2012,Balkans,"network [attention], all inputs",803,MKD,Balkans,8048,3,30.951,27.7006
+2012,Balkans,"network [attention], all inputs",803,MKD,Balkans,8049,1,30.401,30.3481
+2012,Balkans,"network [attention], all inputs",803,MKD,Balkans,8049,2,30.951,29.3366
+2012,Balkans,"network [attention], all inputs",803,MKD,Balkans,8050,1,30.951,30.209
+2012,Balkans,"network [attention], all inputs",803,MNE,Balkans,8044,4,18.656,21.3456
+2012,Balkans,"network [attention], all inputs",803,MNE,Balkans,8045,3,18.656,20.1274
+2012,Balkans,"network [attention], all inputs",803,MNE,Balkans,8045,4,18.862,19.9106
+2012,Balkans,"network [attention], all inputs",803,MNE,Balkans,8046,2,18.656,20.0171
+2012,Balkans,"network [attention], all inputs",803,MNE,Balkans,8046,3,18.862,18.9706
+2012,Balkans,"network [attention], all inputs",803,MNE,Balkans,8046,4,21.382,17.1953
+2012,Balkans,"network [attention], all inputs",803,MNE,Balkans,8047,1,18.656,19.3693
+2012,Balkans,"network [attention], all inputs",803,MNE,Balkans,8047,2,18.862,18.4189
+2012,Balkans,"network [attention], all inputs",803,MNE,Balkans,8047,3,21.382,16.5713
+2012,Balkans,"network [attention], all inputs",803,MNE,Balkans,8047,4,20.66,14.3964
+2012,Balkans,"network [attention], all inputs",803,MNE,Balkans,8048,1,18.862,18.3161
+2012,Balkans,"network [attention], all inputs",803,MNE,Balkans,8048,2,21.382,17.0019
+2012,Balkans,"network [attention], all inputs",803,MNE,Balkans,8048,3,20.66,14.5546
+2012,Balkans,"network [attention], all inputs",803,MNE,Balkans,8049,1,21.382,17.9521
+2012,Balkans,"network [attention], all inputs",803,MNE,Balkans,8049,2,20.66,16.1582
+2012,Balkans,"network [attention], all inputs",803,MNE,Balkans,8050,1,20.66,20.0192
+2012,Balkans,"network [attention], all inputs",803,SRB,Balkans,8045,4,25.492,20.7149
+2012,Balkans,"network [attention], all inputs",803,SRB,Balkans,8047,2,25.492,23.8407
+2012,Balkans,"network [attention], all inputs",803,SRB,Balkans,8047,4,22.544,22.3737
+2012,Balkans,"network [attention], all inputs",803,SRB,Balkans,8049,2,22.544,24.9132
+2012,Other Latin America,persistence,0,DOM,Other Latin America,8045,4,6.202,5.907
+2012,Other Latin America,persistence,0,DOM,Other Latin America,8047,2,6.202,6.265
+2012,Other Latin America,persistence,0,DOM,Other Latin America,8047,4,7.24,6.265
+2012,Other Latin America,persistence,0,DOM,Other Latin America,8049,2,7.24,6.202
+2012,Other Latin America,persistence,0,URY,Other Latin America,8044,4,6.164,6.65
+2012,Other Latin America,persistence,0,URY,Other Latin America,8045,3,6.164,6.534
+2012,Other Latin America,persistence,0,URY,Other Latin America,8045,4,6.917,6.534
+2012,Other Latin America,persistence,0,URY,Other Latin America,8046,2,6.164,6.298
+2012,Other Latin America,persistence,0,URY,Other Latin America,8046,3,6.917,6.298
+2012,Other Latin America,persistence,0,URY,Other Latin America,8046,4,6.602,6.298
+2012,Other Latin America,persistence,0,URY,Other Latin America,8047,1,6.164,5.815
+2012,Other Latin America,persistence,0,URY,Other Latin America,8047,2,6.917,5.815
+2012,Other Latin America,persistence,0,URY,Other Latin America,8047,3,6.602,5.815
+2012,Other Latin America,persistence,0,URY,Other Latin America,8047,4,6.108,5.815
+2012,Other Latin America,persistence,0,URY,Other Latin America,8048,1,6.917,6.164
+2012,Other Latin America,persistence,0,URY,Other Latin America,8048,2,6.602,6.164
+2012,Other Latin America,persistence,0,URY,Other Latin America,8048,3,6.108,6.164
+2012,Other Latin America,persistence,0,URY,Other Latin America,8049,1,6.602,6.917
+2012,Other Latin America,persistence,0,URY,Other Latin America,8049,2,6.108,6.917
+2012,Other Latin America,persistence,0,URY,Other Latin America,8050,1,6.108,6.602
+2012,Other Latin America,seasonal naive,0,DOM,Other Latin America,8045,4,6.202,5.907
+2012,Other Latin America,seasonal naive,0,DOM,Other Latin America,8047,2,6.202,5.907
+2012,Other Latin America,seasonal naive,0,DOM,Other Latin America,8047,4,7.24,6.265
+2012,Other Latin America,seasonal naive,0,DOM,Other Latin America,8049,2,7.24,6.265
+2012,Other Latin America,seasonal naive,0,URY,Other Latin America,8044,4,6.164,6.65
+2012,Other Latin America,seasonal naive,0,URY,Other Latin America,8045,3,6.164,6.65
+2012,Other Latin America,seasonal naive,0,URY,Other Latin America,8045,4,6.917,6.534
+2012,Other Latin America,seasonal naive,0,URY,Other Latin America,8046,2,6.164,6.65
+2012,Other Latin America,seasonal naive,0,URY,Other Latin America,8046,3,6.917,6.534
+2012,Other Latin America,seasonal naive,0,URY,Other Latin America,8046,4,6.602,6.298
+2012,Other Latin America,seasonal naive,0,URY,Other Latin America,8047,1,6.164,6.65
+2012,Other Latin America,seasonal naive,0,URY,Other Latin America,8047,2,6.917,6.534
+2012,Other Latin America,seasonal naive,0,URY,Other Latin America,8047,3,6.602,6.298
+2012,Other Latin America,seasonal naive,0,URY,Other Latin America,8047,4,6.108,5.815
+2012,Other Latin America,seasonal naive,0,URY,Other Latin America,8048,1,6.917,6.534
+2012,Other Latin America,seasonal naive,0,URY,Other Latin America,8048,2,6.602,6.298
+2012,Other Latin America,seasonal naive,0,URY,Other Latin America,8048,3,6.108,5.815
+2012,Other Latin America,seasonal naive,0,URY,Other Latin America,8049,1,6.602,6.298
+2012,Other Latin America,seasonal naive,0,URY,Other Latin America,8049,2,6.108,5.815
+2012,Other Latin America,seasonal naive,0,URY,Other Latin America,8050,1,6.108,5.815
+2012,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8045,4,6.202,
+2012,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8047,2,6.202,
+2012,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8047,4,7.24,
+2012,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8049,2,7.24,
+2012,Other Latin America,"local linear, per country",0,URY,Other Latin America,8044,4,6.164,
+2012,Other Latin America,"local linear, per country",0,URY,Other Latin America,8045,3,6.164,
+2012,Other Latin America,"local linear, per country",0,URY,Other Latin America,8045,4,6.917,
+2012,Other Latin America,"local linear, per country",0,URY,Other Latin America,8046,2,6.164,
+2012,Other Latin America,"local linear, per country",0,URY,Other Latin America,8046,3,6.917,
+2012,Other Latin America,"local linear, per country",0,URY,Other Latin America,8046,4,6.602,
+2012,Other Latin America,"local linear, per country",0,URY,Other Latin America,8047,1,6.164,
+2012,Other Latin America,"local linear, per country",0,URY,Other Latin America,8047,2,6.917,
+2012,Other Latin America,"local linear, per country",0,URY,Other Latin America,8047,3,6.602,
+2012,Other Latin America,"local linear, per country",0,URY,Other Latin America,8047,4,6.108,
+2012,Other Latin America,"local linear, per country",0,URY,Other Latin America,8048,1,6.917,
+2012,Other Latin America,"local linear, per country",0,URY,Other Latin America,8048,2,6.602,
+2012,Other Latin America,"local linear, per country",0,URY,Other Latin America,8048,3,6.108,
+2012,Other Latin America,"local linear, per country",0,URY,Other Latin America,8049,1,6.602,
+2012,Other Latin America,"local linear, per country",0,URY,Other Latin America,8049,2,6.108,
+2012,Other Latin America,"local linear, per country",0,URY,Other Latin America,8050,1,6.108,
+2012,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8045,4,6.202,
+2012,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8047,2,6.202,
+2012,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8047,4,7.24,
+2012,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8049,2,7.24,
+2012,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8044,4,6.164,
+2012,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8045,3,6.164,
+2012,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8045,4,6.917,
+2012,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8046,2,6.164,
+2012,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8046,3,6.917,
+2012,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8046,4,6.602,
+2012,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8047,1,6.164,6.2071
+2012,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8047,2,6.917,
+2012,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8047,3,6.602,
+2012,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8047,4,6.108,
+2012,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8048,1,6.917,6.1378
+2012,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8048,2,6.602,
+2012,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8048,3,6.108,
+2012,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8049,1,6.602,7.3188
+2012,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8049,2,6.108,
+2012,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8050,1,6.108,6.6839
+2012,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8045,4,6.202,6.02
+2012,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8047,2,6.202,6.3001
+2012,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8047,4,7.24,6.3994
+2012,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8049,2,7.24,5.8557
+2012,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8044,4,6.164,6.6684
+2012,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8045,3,6.164,6.9585
+2012,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8045,4,6.917,6.7181
+2012,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8046,2,6.164,7.03
+2012,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8046,3,6.917,6.7165
+2012,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8046,4,6.602,6.5349
+2012,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8047,1,6.164,6.5193
+2012,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8047,2,6.917,6.2083
+2012,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8047,3,6.602,6.0018
+2012,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8047,4,6.108,6.1071
+2012,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8048,1,6.917,5.7825
+2012,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8048,2,6.602,5.6106
+2012,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8048,3,6.108,5.5777
+2012,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8049,1,6.602,6.7565
+2012,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8049,2,6.108,6.7874
+2012,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8050,1,6.108,6.6343
+2012,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8045,4,6.202,6.8276
+2012,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8047,2,6.202,6.645
+2012,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8047,4,7.24,7.2925
+2012,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8049,2,7.24,6.3273
+2012,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8044,4,6.164,6.5175
+2012,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8045,3,6.164,6.6479
+2012,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8045,4,6.917,6.0631
+2012,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8046,2,6.164,6.6166
+2012,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8046,3,6.917,5.8315
+2012,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8046,4,6.602,5.4918
+2012,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8047,1,6.164,6.23
+2012,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8047,2,6.917,5.5219
+2012,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8047,3,6.602,5.059
+2012,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8047,4,6.108,4.9228
+2012,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8048,1,6.917,5.5457
+2012,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8048,2,6.602,5.1373
+2012,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8048,3,6.108,4.8278
+2012,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8049,1,6.602,6.6484
+2012,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8049,2,6.108,6.4526
+2012,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8050,1,6.108,6.5937
+2012,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8045,4,6.202,6.9718
+2012,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8047,2,6.202,6.5937
+2012,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8047,4,7.24,7.4425
+2012,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8049,2,7.24,6.2717
+2012,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8044,4,6.164,6.52
+2012,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8045,3,6.164,6.6439
+2012,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8045,4,6.917,6.0466
+2012,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8046,2,6.164,6.5335
+2012,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8046,3,6.917,5.8123
+2012,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8046,4,6.602,5.4619
+2012,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8047,1,6.164,6.0629
+2012,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8047,2,6.917,5.4198
+2012,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8047,3,6.602,5.0097
+2012,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8047,4,6.108,4.871
+2012,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8048,1,6.917,5.3437
+2012,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8048,2,6.602,5.0026
+2012,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8048,3,6.108,4.7775
+2012,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8049,1,6.602,6.4323
+2012,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8049,2,6.108,6.3078
+2012,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8050,1,6.108,6.4132
+2012,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8045,4,6.202,6.9727
+2012,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8047,2,6.202,6.6117
+2012,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8047,4,7.24,7.4343
+2012,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8049,2,7.24,6.2886
+2012,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8044,4,6.164,6.5145
+2012,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8045,3,6.164,6.6546
+2012,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8045,4,6.917,6.0567
+2012,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8046,2,6.164,6.5609
+2012,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8046,3,6.917,5.822
+2012,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8046,4,6.602,5.4723
+2012,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8047,1,6.164,6.1193
+2012,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8047,2,6.917,5.4489
+2012,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8047,3,6.602,5.0197
+2012,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8047,4,6.108,4.8837
+2012,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8048,1,6.917,5.3994
+2012,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8048,2,6.602,5.0307
+2012,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8048,3,6.108,4.7866
+2012,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8049,1,6.602,6.4882
+2012,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8049,2,6.108,6.3326
+2012,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8050,1,6.108,6.4678
+2012,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8045,4,6.202,6.9773
+2012,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8047,2,6.202,6.6075
+2012,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8047,4,7.24,7.4447
+2012,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8049,2,7.24,6.2889
+2012,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8044,4,6.164,6.5314
+2012,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8045,3,6.164,6.6466
+2012,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8045,4,6.917,6.0533
+2012,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8046,2,6.164,6.5424
+2012,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8046,3,6.917,5.812
+2012,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8046,4,6.602,5.4665
+2012,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8047,1,6.164,6.1062
+2012,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8047,2,6.917,5.4276
+2012,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8047,3,6.602,5.0073
+2012,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8047,4,6.108,4.8747
+2012,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8048,1,6.917,5.3866
+2012,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8048,2,6.602,5.0098
+2012,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8048,3,6.108,4.7729
+2012,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8049,1,6.602,6.4766
+2012,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8049,2,6.108,6.3083
+2012,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8050,1,6.108,6.4585

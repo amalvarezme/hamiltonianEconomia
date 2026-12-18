@@ -1,0 +1,1288 @@
+fold,held,model,seed,country,group,origin,h,y,pred
+2018,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8069,3,7.787,7.61
+2018,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8069,4,7.763,7.61
+2018,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8070,2,7.787,7.405
+2018,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8070,3,7.763,7.405
+2018,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8070,4,7.766,7.405
+2018,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8071,1,7.787,6.817
+2018,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8071,2,7.763,6.817
+2018,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8071,3,7.766,6.817
+2018,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8071,4,7.381,6.817
+2018,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8072,1,7.763,7.787
+2018,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8072,2,7.766,7.787
+2018,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8072,3,7.381,7.787
+2018,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8073,1,7.766,7.763
+2018,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8073,2,7.381,7.763
+2018,Pacific Alliance,persistence,0,CHL,Pacific Alliance,8074,1,7.381,7.766
+2018,Pacific Alliance,persistence,0,COL,Pacific Alliance,8068,4,10.454,10.274
+2018,Pacific Alliance,persistence,0,COL,Pacific Alliance,8069,3,10.454,8.773
+2018,Pacific Alliance,persistence,0,COL,Pacific Alliance,8069,4,9.011,8.773
+2018,Pacific Alliance,persistence,0,COL,Pacific Alliance,8070,2,10.454,9.022
+2018,Pacific Alliance,persistence,0,COL,Pacific Alliance,8070,3,9.011,9.022
+2018,Pacific Alliance,persistence,0,COL,Pacific Alliance,8070,4,9.197,9.022
+2018,Pacific Alliance,persistence,0,COL,Pacific Alliance,8071,1,10.454,8.3
+2018,Pacific Alliance,persistence,0,COL,Pacific Alliance,8071,2,9.011,8.3
+2018,Pacific Alliance,persistence,0,COL,Pacific Alliance,8071,3,9.197,8.3
+2018,Pacific Alliance,persistence,0,COL,Pacific Alliance,8071,4,8.803,8.3
+2018,Pacific Alliance,persistence,0,COL,Pacific Alliance,8072,1,9.011,10.454
+2018,Pacific Alliance,persistence,0,COL,Pacific Alliance,8072,2,9.197,10.454
+2018,Pacific Alliance,persistence,0,COL,Pacific Alliance,8072,3,8.803,10.454
+2018,Pacific Alliance,persistence,0,COL,Pacific Alliance,8073,1,9.197,9.011
+2018,Pacific Alliance,persistence,0,COL,Pacific Alliance,8073,2,8.803,9.011
+2018,Pacific Alliance,persistence,0,COL,Pacific Alliance,8074,1,8.803,9.197
+2018,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8068,4,3.108,3.381
+2018,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8069,3,3.108,3.438
+2018,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8069,4,3.315,3.438
+2018,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8070,2,3.108,3.523
+2018,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8070,3,3.315,3.523
+2018,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8070,4,3.425,3.523
+2018,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8071,1,3.108,3.334
+2018,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8071,2,3.315,3.334
+2018,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8071,3,3.425,3.334
+2018,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8071,4,3.246,3.334
+2018,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8072,1,3.315,3.108
+2018,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8072,2,3.425,3.108
+2018,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8072,3,3.246,3.108
+2018,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8073,1,3.425,3.315
+2018,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8073,2,3.246,3.315
+2018,Pacific Alliance,persistence,0,MEX,Pacific Alliance,8074,1,3.246,3.425
+2018,Pacific Alliance,persistence,0,PER,Pacific Alliance,8068,4,4.642,4.893
+2018,Pacific Alliance,persistence,0,PER,Pacific Alliance,8069,3,4.642,4.053
+2018,Pacific Alliance,persistence,0,PER,Pacific Alliance,8069,4,3.51,4.053
+2018,Pacific Alliance,persistence,0,PER,Pacific Alliance,8070,2,4.642,3.558
+2018,Pacific Alliance,persistence,0,PER,Pacific Alliance,8070,3,3.51,3.558
+2018,Pacific Alliance,persistence,0,PER,Pacific Alliance,8070,4,3.686,3.558
+2018,Pacific Alliance,persistence,0,PER,Pacific Alliance,8071,1,4.642,3.187
+2018,Pacific Alliance,persistence,0,PER,Pacific Alliance,8071,2,3.51,3.187
+2018,Pacific Alliance,persistence,0,PER,Pacific Alliance,8071,3,3.686,3.187
+2018,Pacific Alliance,persistence,0,PER,Pacific Alliance,8071,4,2.951,3.187
+2018,Pacific Alliance,persistence,0,PER,Pacific Alliance,8072,1,3.51,4.642
+2018,Pacific Alliance,persistence,0,PER,Pacific Alliance,8072,2,3.686,4.642
+2018,Pacific Alliance,persistence,0,PER,Pacific Alliance,8072,3,2.951,4.642
+2018,Pacific Alliance,persistence,0,PER,Pacific Alliance,8073,1,3.686,3.51
+2018,Pacific Alliance,persistence,0,PER,Pacific Alliance,8073,2,2.951,3.51
+2018,Pacific Alliance,persistence,0,PER,Pacific Alliance,8074,1,2.951,3.686
+2018,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8069,3,7.787,7.375
+2018,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8069,4,7.763,7.61
+2018,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8070,2,7.787,7.375
+2018,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8070,3,7.763,7.61
+2018,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8070,4,7.766,7.405
+2018,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8071,1,7.787,7.375
+2018,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8071,2,7.763,7.61
+2018,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8071,3,7.766,7.405
+2018,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8071,4,7.381,6.817
+2018,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8072,1,7.763,7.61
+2018,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8072,2,7.766,7.405
+2018,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8072,3,7.381,6.817
+2018,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8073,1,7.766,7.405
+2018,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8073,2,7.381,6.817
+2018,Pacific Alliance,seasonal naive,0,CHL,Pacific Alliance,8074,1,7.381,6.817
+2018,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8068,4,10.454,10.274
+2018,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8069,3,10.454,10.274
+2018,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8069,4,9.011,8.773
+2018,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8070,2,10.454,10.274
+2018,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8070,3,9.011,8.773
+2018,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8070,4,9.197,9.022
+2018,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8071,1,10.454,10.274
+2018,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8071,2,9.011,8.773
+2018,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8071,3,9.197,9.022
+2018,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8071,4,8.803,8.3
+2018,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8072,1,9.011,8.773
+2018,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8072,2,9.197,9.022
+2018,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8072,3,8.803,8.3
+2018,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8073,1,9.197,9.022
+2018,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8073,2,8.803,8.3
+2018,Pacific Alliance,seasonal naive,0,COL,Pacific Alliance,8074,1,8.803,8.3
+2018,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8068,4,3.108,3.381
+2018,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8069,3,3.108,3.381
+2018,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8069,4,3.315,3.438
+2018,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8070,2,3.108,3.381
+2018,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8070,3,3.315,3.438
+2018,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8070,4,3.425,3.523
+2018,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8071,1,3.108,3.381
+2018,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8071,2,3.315,3.438
+2018,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8071,3,3.425,3.523
+2018,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8071,4,3.246,3.334
+2018,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8072,1,3.315,3.438
+2018,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8072,2,3.425,3.523
+2018,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8072,3,3.246,3.334
+2018,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8073,1,3.425,3.523
+2018,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8073,2,3.246,3.334
+2018,Pacific Alliance,seasonal naive,0,MEX,Pacific Alliance,8074,1,3.246,3.334
+2018,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8068,4,4.642,4.893
+2018,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8069,3,4.642,4.893
+2018,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8069,4,3.51,4.053
+2018,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8070,2,4.642,4.893
+2018,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8070,3,3.51,4.053
+2018,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8070,4,3.686,3.558
+2018,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8071,1,4.642,4.893
+2018,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8071,2,3.51,4.053
+2018,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8071,3,3.686,3.558
+2018,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8071,4,2.951,3.187
+2018,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8072,1,3.51,4.053
+2018,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8072,2,3.686,3.558
+2018,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8072,3,2.951,3.187
+2018,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8073,1,3.686,3.558
+2018,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8073,2,2.951,3.187
+2018,Pacific Alliance,seasonal naive,0,PER,Pacific Alliance,8074,1,2.951,3.187
+2018,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8069,3,7.787,
+2018,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8069,4,7.763,
+2018,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8070,2,7.787,
+2018,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8070,3,7.763,
+2018,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8070,4,7.766,
+2018,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8071,1,7.787,
+2018,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8071,2,7.763,
+2018,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8071,3,7.766,
+2018,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8071,4,7.381,
+2018,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8072,1,7.763,
+2018,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8072,2,7.766,
+2018,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8072,3,7.381,
+2018,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8073,1,7.766,
+2018,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8073,2,7.381,
+2018,Pacific Alliance,"local linear, per country",0,CHL,Pacific Alliance,8074,1,7.381,
+2018,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8068,4,10.454,
+2018,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8069,3,10.454,
+2018,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8069,4,9.011,
+2018,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8070,2,10.454,
+2018,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8070,3,9.011,
+2018,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8070,4,9.197,
+2018,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8071,1,10.454,
+2018,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8071,2,9.011,
+2018,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8071,3,9.197,
+2018,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8071,4,8.803,
+2018,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8072,1,9.011,
+2018,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8072,2,9.197,
+2018,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8072,3,8.803,
+2018,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8073,1,9.197,
+2018,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8073,2,8.803,
+2018,Pacific Alliance,"local linear, per country",0,COL,Pacific Alliance,8074,1,8.803,
+2018,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8068,4,3.108,
+2018,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8069,3,3.108,
+2018,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8069,4,3.315,
+2018,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8070,2,3.108,
+2018,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8070,3,3.315,
+2018,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8070,4,3.425,
+2018,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8071,1,3.108,
+2018,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8071,2,3.315,
+2018,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8071,3,3.425,
+2018,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8071,4,3.246,
+2018,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8072,1,3.315,
+2018,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8072,2,3.425,
+2018,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8072,3,3.246,
+2018,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8073,1,3.425,
+2018,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8073,2,3.246,
+2018,Pacific Alliance,"local linear, per country",0,MEX,Pacific Alliance,8074,1,3.246,
+2018,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8068,4,4.642,
+2018,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8069,3,4.642,
+2018,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8069,4,3.51,
+2018,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8070,2,4.642,
+2018,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8070,3,3.51,
+2018,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8070,4,3.686,
+2018,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8071,1,4.642,
+2018,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8071,2,3.51,
+2018,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8071,3,3.686,
+2018,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8071,4,2.951,
+2018,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8072,1,3.51,
+2018,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8072,2,3.686,
+2018,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8072,3,2.951,
+2018,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8073,1,3.686,
+2018,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8073,2,2.951,
+2018,Pacific Alliance,"local linear, per country",0,PER,Pacific Alliance,8074,1,2.951,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8069,3,7.787,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8069,4,7.763,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8070,2,7.787,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8070,3,7.763,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8070,4,7.766,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8071,1,7.787,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8071,2,7.763,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8071,3,7.766,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8071,4,7.381,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8072,1,7.763,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8072,2,7.766,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8072,3,7.381,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8073,1,7.766,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8073,2,7.381,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,CHL,Pacific Alliance,8074,1,7.381,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8068,4,10.454,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8069,3,10.454,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8069,4,9.011,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8070,2,10.454,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8070,3,9.011,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8070,4,9.197,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8071,1,10.454,10.555
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8071,2,9.011,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8071,3,9.197,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8071,4,8.803,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8072,1,9.011,8.8535
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8072,2,9.197,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8072,3,8.803,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8073,1,9.197,9.2836
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8073,2,8.803,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,COL,Pacific Alliance,8074,1,8.803,8.2889
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8068,4,3.108,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8069,3,3.108,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8069,4,3.315,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8070,2,3.108,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8070,3,3.315,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8070,4,3.425,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8071,1,3.108,3.2185
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8071,2,3.315,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8071,3,3.425,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8071,4,3.246,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8072,1,3.315,3.1554
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8072,2,3.425,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8072,3,3.246,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8073,1,3.425,3.4326
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8073,2,3.246,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,MEX,Pacific Alliance,8074,1,3.246,3.1954
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8068,4,4.642,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8069,3,4.642,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8069,4,3.51,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8070,2,4.642,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8070,3,3.51,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8070,4,3.686,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8071,1,4.642,4.864
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8071,2,3.51,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8071,3,3.686,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8071,4,2.951,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8072,1,3.51,4.0887
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8072,2,3.686,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8072,3,2.951,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8073,1,3.686,3.1742
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8073,2,2.951,
+2018,Pacific Alliance,"SARIMA regression, per country (h=1)",0,PER,Pacific Alliance,8074,1,2.951,3.182
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8069,3,7.787,8.0672
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8069,4,7.763,7.9672
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8070,2,7.787,8.0867
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8070,3,7.763,7.8869
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8070,4,7.766,7.6761
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8071,1,7.787,7.4866
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8071,2,7.763,7.3084
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8071,3,7.766,7.0912
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8071,4,7.381,7.0272
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8072,1,7.763,7.4671
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8072,2,7.766,7.2783
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8072,3,7.381,7.1869
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8073,1,7.766,7.5287
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8073,2,7.381,7.5042
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,CHL,Pacific Alliance,8074,1,7.381,7.762
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8068,4,10.454,10.3547
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8069,3,10.454,9.537
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8069,4,9.011,8.8277
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8070,2,10.454,10.076
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8070,3,9.011,9.3379
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8070,4,9.197,9.0451
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8071,1,10.454,9.1414
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8071,2,9.011,8.4435
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8071,3,9.197,8.1269
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8071,4,8.803,8.2233
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8072,1,9.011,9.7736
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8072,2,9.197,9.4978
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8072,3,8.803,9.4724
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8073,1,9.197,8.7211
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8073,2,8.803,8.7783
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,COL,Pacific Alliance,8074,1,8.803,9.2693
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8068,4,3.108,3.8086
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8069,3,3.108,4.0656
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8069,4,3.315,3.9886
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8070,2,3.108,4.2206
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8070,3,3.315,4.016
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8070,4,3.425,4.0742
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8071,1,3.108,3.8952
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8071,2,3.315,3.7316
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8071,3,3.425,3.7552
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8071,4,3.246,3.9044
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8072,1,3.315,2.864
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8072,2,3.425,2.9379
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8072,3,3.246,3.0484
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8073,1,3.425,3.3221
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8073,2,3.246,3.4998
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,MEX,Pacific Alliance,8074,1,3.246,3.5926
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8068,4,4.642,5.5777
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8069,3,4.642,5.2253
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8069,4,3.51,4.7553
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8070,2,4.642,4.9562
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8070,3,3.51,4.4438
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8070,4,3.686,4.1673
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8071,1,4.642,4.1182
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8071,2,3.51,3.6448
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8071,3,3.686,3.3632
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8071,4,2.951,3.7082
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8072,1,3.51,4.1668
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8072,2,3.686,3.9645
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8072,3,2.951,4.1863
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8073,1,3.686,3.2758
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8073,2,2.951,3.5681
+2018,Pacific Alliance,"pooled ridge + country effects, rates-only",0,PER,Pacific Alliance,8074,1,2.951,3.9024
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8069,3,7.787,8.1176
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8069,4,7.763,8.1048
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8070,2,7.787,7.9896
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8070,3,7.763,8.0048
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8070,4,7.766,7.916
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8071,1,7.787,7.3364
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8071,2,7.763,7.3657
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8071,3,7.766,7.3129
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8071,4,7.381,7.3196
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8072,1,7.763,7.8076
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8072,2,7.766,7.7373
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8072,3,7.381,7.8021
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8073,1,7.766,7.8002
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8073,2,7.381,7.8275
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,CHL,Pacific Alliance,8074,1,7.381,7.8593
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8068,4,10.454,10.8361
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8069,3,10.454,9.5501
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8069,4,9.011,9.2891
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8070,2,10.454,9.8488
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8070,3,9.011,9.6288
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8070,4,9.197,9.5115
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8071,1,10.454,8.9931
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8071,2,9.011,8.7364
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8071,3,9.197,8.6626
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8071,4,8.803,8.7868
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8072,1,9.011,10.2393
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8072,2,9.197,10.1147
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8072,3,8.803,10.2516
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8073,1,9.197,8.9868
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8073,2,8.803,9.058
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,COL,Pacific Alliance,8074,1,8.803,9.3109
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8068,4,3.108,4.1289
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8069,3,3.108,4.2868
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8069,4,3.315,4.2431
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8070,2,3.108,4.2254
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8070,3,3.315,4.2546
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8070,4,3.425,4.3593
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8071,1,3.108,3.8336
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8071,2,3.315,3.8295
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8071,3,3.425,4.0046
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8071,4,3.246,4.1783
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8072,1,3.315,3.0921
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8072,2,3.425,3.2442
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8072,3,3.246,3.5087
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8073,1,3.425,3.4904
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8073,2,3.246,3.7107
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,MEX,Pacific Alliance,8074,1,3.246,3.6906
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8068,4,4.642,5.3949
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8069,3,4.642,4.7616
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8069,4,3.51,4.6584
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8070,2,4.642,4.365
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8070,3,3.51,4.2102
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8070,4,3.686,3.9954
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8071,1,4.642,3.8152
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8071,2,3.51,3.6951
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8071,3,3.686,3.5024
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8071,4,2.951,3.7295
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8072,1,3.51,4.4231
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8072,2,3.686,4.1995
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8072,3,2.951,4.3604
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8073,1,3.686,3.2872
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8073,2,2.951,3.3907
+2018,Pacific Alliance,"pooled ridge + country effects, all inputs",0,PER,Pacific Alliance,8074,1,2.951,3.7125
+2018,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8069,3,7.787,6.9658
+2018,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8069,4,7.763,6.7466
+2018,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8070,2,7.787,7.1716
+2018,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8070,3,7.763,6.8009
+2018,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8070,4,7.766,6.5906
+2018,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8071,1,7.787,7.1416
+2018,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8071,2,7.763,7.0511
+2018,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8071,3,7.766,6.8445
+2018,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8071,4,7.381,7.1663
+2018,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8072,1,7.763,7.6482
+2018,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8072,2,7.766,7.4589
+2018,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8072,3,7.381,7.4494
+2018,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8073,1,7.766,7.7736
+2018,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8073,2,7.381,7.6171
+2018,Pacific Alliance,"network [attention], all inputs",801,CHL,Pacific Alliance,8074,1,7.381,7.7626
+2018,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8068,4,10.454,9.7966
+2018,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8069,3,10.454,9.3131
+2018,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8069,4,9.011,8.8228
+2018,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8070,2,10.454,9.7211
+2018,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8070,3,9.011,9.2417
+2018,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8070,4,9.197,8.7894
+2018,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8071,1,10.454,9.1565
+2018,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8071,2,9.011,8.713
+2018,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8071,3,9.197,8.4691
+2018,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8071,4,8.803,8.4819
+2018,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8072,1,9.011,9.7512
+2018,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8072,2,9.197,9.1538
+2018,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8072,3,8.803,8.9513
+2018,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8073,1,9.197,8.8577
+2018,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8073,2,8.803,8.7165
+2018,Pacific Alliance,"network [attention], all inputs",801,COL,Pacific Alliance,8074,1,8.803,9.0702
+2018,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8068,4,3.108,6.3014
+2018,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8069,3,3.108,6.2336
+2018,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8069,4,3.315,6.4924
+2018,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8070,2,3.108,5.6527
+2018,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8070,3,3.315,6.1378
+2018,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8070,4,3.425,6.5594
+2018,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8071,1,3.108,4.6186
+2018,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8071,2,3.315,5.2212
+2018,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8071,3,3.425,5.8131
+2018,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8071,4,3.246,6.3016
+2018,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8072,1,3.315,3.8119
+2018,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8072,2,3.425,4.6312
+2018,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8072,3,3.246,5.3847
+2018,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8073,1,3.425,4.1821
+2018,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8073,2,3.246,4.9922
+2018,Pacific Alliance,"network [attention], all inputs",801,MEX,Pacific Alliance,8074,1,3.246,4.3508
+2018,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8068,4,4.642,6.0304
+2018,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8069,3,4.642,5.4162
+2018,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8069,4,3.51,5.4279
+2018,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8070,2,4.642,5.0678
+2018,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8070,3,3.51,5.034
+2018,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8070,4,3.686,4.7928
+2018,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8071,1,4.642,4.2231
+2018,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8071,2,3.51,4.3084
+2018,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8071,3,3.686,4.1425
+2018,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8071,4,2.951,4.6374
+2018,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8072,1,3.51,4.5408
+2018,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8072,2,3.686,4.3827
+2018,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8072,3,2.951,4.7537
+2018,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8073,1,3.686,3.3507
+2018,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8073,2,2.951,3.6479
+2018,Pacific Alliance,"network [attention], all inputs",801,PER,Pacific Alliance,8074,1,2.951,3.8386
+2018,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8069,3,7.787,7.0477
+2018,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8069,4,7.763,6.6176
+2018,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8070,2,7.787,7.6352
+2018,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8070,3,7.763,7.3684
+2018,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8070,4,7.766,7.2022
+2018,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8071,1,7.787,7.2071
+2018,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8071,2,7.763,7.142
+2018,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8071,3,7.766,6.9494
+2018,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8071,4,7.381,7.1609
+2018,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8072,1,7.763,7.7086
+2018,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8072,2,7.766,7.5061
+2018,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8072,3,7.381,7.4234
+2018,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8073,1,7.766,7.8913
+2018,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8073,2,7.381,7.822
+2018,Pacific Alliance,"network [attention], all inputs",802,CHL,Pacific Alliance,8074,1,7.381,7.8132
+2018,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8068,4,10.454,10.3259
+2018,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8069,3,10.454,9.585
+2018,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8069,4,9.011,9.2181
+2018,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8070,2,10.454,9.7437
+2018,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8070,3,9.011,9.3279
+2018,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8070,4,9.197,8.9361
+2018,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8071,1,10.454,9.3088
+2018,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8071,2,9.011,9.0894
+2018,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8071,3,9.197,8.88
+2018,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8071,4,8.803,8.9549
+2018,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8072,1,9.011,9.859
+2018,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8072,2,9.197,9.3393
+2018,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8072,3,8.803,9.2091
+2018,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8073,1,9.197,8.9169
+2018,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8073,2,8.803,8.9196
+2018,Pacific Alliance,"network [attention], all inputs",802,COL,Pacific Alliance,8074,1,8.803,9.0993
+2018,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8068,4,3.108,5.3798
+2018,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8069,3,3.108,5.3757
+2018,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8069,4,3.315,5.4905
+2018,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8070,2,3.108,5.0293
+2018,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8070,3,3.315,5.2883
+2018,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8070,4,3.425,5.5771
+2018,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8071,1,3.108,4.2478
+2018,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8071,2,3.315,4.6393
+2018,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8071,3,3.425,5.0275
+2018,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8071,4,3.246,5.3874
+2018,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8072,1,3.315,3.4168
+2018,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8072,2,3.425,4.0023
+2018,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8072,3,3.246,4.5296
+2018,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8073,1,3.425,3.8508
+2018,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8073,2,3.246,4.4858
+2018,Pacific Alliance,"network [attention], all inputs",802,MEX,Pacific Alliance,8074,1,3.246,3.9968
+2018,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8068,4,4.642,5.4086
+2018,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8069,3,4.642,5.059
+2018,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8069,4,3.51,4.9931
+2018,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8070,2,4.642,5.0972
+2018,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8070,3,3.51,5.0962
+2018,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8070,4,3.686,4.799
+2018,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8071,1,4.642,4.1476
+2018,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8071,2,3.51,4.2803
+2018,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8071,3,3.686,4.074
+2018,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8071,4,2.951,4.4858
+2018,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8072,1,3.51,4.3448
+2018,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8072,2,3.686,4.113
+2018,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8072,3,2.951,4.373
+2018,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8073,1,3.686,3.1702
+2018,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8073,2,2.951,3.4984
+2018,Pacific Alliance,"network [attention], all inputs",802,PER,Pacific Alliance,8074,1,2.951,3.6658
+2018,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8069,3,7.787,6.1578
+2018,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8069,4,7.763,5.7454
+2018,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8070,2,7.787,6.6255
+2018,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8070,3,7.763,6.3146
+2018,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8070,4,7.766,5.9406
+2018,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8071,1,7.787,6.7387
+2018,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8071,2,7.763,6.1778
+2018,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8071,3,7.766,5.8981
+2018,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8071,4,7.381,6.0542
+2018,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8072,1,7.763,7.1888
+2018,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8072,2,7.766,6.414
+2018,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8072,3,7.381,6.3012
+2018,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8073,1,7.766,7.3118
+2018,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8073,2,7.381,6.4933
+2018,Pacific Alliance,"network [attention], all inputs",803,CHL,Pacific Alliance,8074,1,7.381,7.1964
+2018,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8068,4,10.454,8.3211
+2018,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8069,3,10.454,7.7665
+2018,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8069,4,9.011,7.1076
+2018,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8070,2,10.454,8.2023
+2018,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8070,3,9.011,7.5705
+2018,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8070,4,9.197,6.9891
+2018,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8071,1,10.454,8.4122
+2018,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8071,2,9.011,7.2731
+2018,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8071,3,9.197,6.8506
+2018,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8071,4,8.803,6.7102
+2018,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8072,1,9.011,9.186
+2018,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8072,2,9.197,8.0122
+2018,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8072,3,8.803,7.7503
+2018,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8073,1,9.197,8.1764
+2018,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8073,2,8.803,7.3303
+2018,Pacific Alliance,"network [attention], all inputs",803,COL,Pacific Alliance,8074,1,8.803,8.3304
+2018,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8068,4,3.108,3.9744
+2018,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8069,3,3.108,4.1767
+2018,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8069,4,3.315,4.0497
+2018,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8070,2,3.108,4.0316
+2018,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8070,3,3.315,4.0204
+2018,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8070,4,3.425,4.035
+2018,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8071,1,3.108,3.8365
+2018,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8071,2,3.315,3.6723
+2018,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8071,3,3.425,3.7604
+2018,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8071,4,3.246,3.8464
+2018,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8072,1,3.315,3.0594
+2018,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8072,2,3.425,3.1002
+2018,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8072,3,3.246,3.3439
+2018,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8073,1,3.425,3.4444
+2018,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8073,2,3.246,3.5266
+2018,Pacific Alliance,"network [attention], all inputs",803,MEX,Pacific Alliance,8074,1,3.246,3.592
+2018,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8068,4,4.642,4.7492
+2018,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8069,3,4.642,4.5432
+2018,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8069,4,3.51,4.2608
+2018,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8070,2,4.642,4.144
+2018,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8070,3,3.51,4.0009
+2018,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8070,4,3.686,3.301
+2018,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8071,1,4.642,3.7685
+2018,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8071,2,3.51,3.524
+2018,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8071,3,3.686,3.1765
+2018,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8071,4,2.951,3.385
+2018,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8072,1,3.51,4.1148
+2018,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8072,2,3.686,3.5327
+2018,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8072,3,2.951,3.791
+2018,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8073,1,3.686,2.8818
+2018,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8073,2,2.951,2.8623
+2018,Pacific Alliance,"network [attention], all inputs",803,PER,Pacific Alliance,8074,1,2.951,3.3325
+2018,Balkans,persistence,0,MKD,Balkans,8068,4,22.346,23.783
+2018,Balkans,persistence,0,MKD,Balkans,8069,3,22.346,22.931
+2018,Balkans,persistence,0,MKD,Balkans,8069,4,21.513,22.931
+2018,Balkans,persistence,0,MKD,Balkans,8070,2,22.346,22.399
+2018,Balkans,persistence,0,MKD,Balkans,8070,3,21.513,22.399
+2018,Balkans,persistence,0,MKD,Balkans,8070,4,21.024,22.399
+2018,Balkans,persistence,0,MKD,Balkans,8071,1,22.346,22.317
+2018,Balkans,persistence,0,MKD,Balkans,8071,2,21.513,22.317
+2018,Balkans,persistence,0,MKD,Balkans,8071,3,21.024,22.317
+2018,Balkans,persistence,0,MKD,Balkans,8071,4,19.962,22.317
+2018,Balkans,persistence,0,MKD,Balkans,8072,1,21.513,22.346
+2018,Balkans,persistence,0,MKD,Balkans,8072,2,21.024,22.346
+2018,Balkans,persistence,0,MKD,Balkans,8072,3,19.962,22.346
+2018,Balkans,persistence,0,MKD,Balkans,8073,1,21.024,21.513
+2018,Balkans,persistence,0,MKD,Balkans,8073,2,19.962,21.513
+2018,Balkans,persistence,0,MKD,Balkans,8074,1,19.962,21.024
+2018,Balkans,persistence,0,MNE,Balkans,8068,4,16.161,17.405
+2018,Balkans,persistence,0,MNE,Balkans,8069,3,16.161,15.082
+2018,Balkans,persistence,0,MNE,Balkans,8069,4,14.474,15.082
+2018,Balkans,persistence,0,MNE,Balkans,8070,2,16.161,14.864
+2018,Balkans,persistence,0,MNE,Balkans,8070,3,14.474,14.864
+2018,Balkans,persistence,0,MNE,Balkans,8070,4,14.118,14.864
+2018,Balkans,persistence,0,MNE,Balkans,8071,1,16.161,17.055
+2018,Balkans,persistence,0,MNE,Balkans,8071,2,14.474,17.055
+2018,Balkans,persistence,0,MNE,Balkans,8071,3,14.118,17.055
+2018,Balkans,persistence,0,MNE,Balkans,8071,4,16.071,17.055
+2018,Balkans,persistence,0,MNE,Balkans,8072,1,14.474,16.161
+2018,Balkans,persistence,0,MNE,Balkans,8072,2,14.118,16.161
+2018,Balkans,persistence,0,MNE,Balkans,8072,3,16.071,16.161
+2018,Balkans,persistence,0,MNE,Balkans,8073,1,14.118,14.474
+2018,Balkans,persistence,0,MNE,Balkans,8073,2,16.071,14.474
+2018,Balkans,persistence,0,MNE,Balkans,8074,1,16.071,14.118
+2018,Balkans,persistence,0,SRB,Balkans,8068,4,14.852,14.586
+2018,Balkans,persistence,0,SRB,Balkans,8069,3,14.852,11.769
+2018,Balkans,persistence,0,SRB,Balkans,8069,4,11.977,11.769
+2018,Balkans,persistence,0,SRB,Balkans,8070,2,14.852,12.936
+2018,Balkans,persistence,0,SRB,Balkans,8070,3,11.977,12.936
+2018,Balkans,persistence,0,SRB,Balkans,8070,4,11.267,12.936
+2018,Balkans,persistence,0,SRB,Balkans,8071,1,14.852,14.689
+2018,Balkans,persistence,0,SRB,Balkans,8071,2,11.977,14.689
+2018,Balkans,persistence,0,SRB,Balkans,8071,3,11.267,14.689
+2018,Balkans,persistence,0,SRB,Balkans,8071,4,12.929,14.689
+2018,Balkans,persistence,0,SRB,Balkans,8072,1,11.977,14.852
+2018,Balkans,persistence,0,SRB,Balkans,8072,2,11.267,14.852
+2018,Balkans,persistence,0,SRB,Balkans,8072,3,12.929,14.852
+2018,Balkans,persistence,0,SRB,Balkans,8073,1,11.267,11.977
+2018,Balkans,persistence,0,SRB,Balkans,8073,2,12.929,11.977
+2018,Balkans,persistence,0,SRB,Balkans,8074,1,12.929,11.267
+2018,Balkans,seasonal naive,0,MKD,Balkans,8068,4,22.346,23.783
+2018,Balkans,seasonal naive,0,MKD,Balkans,8069,3,22.346,23.783
+2018,Balkans,seasonal naive,0,MKD,Balkans,8069,4,21.513,22.931
+2018,Balkans,seasonal naive,0,MKD,Balkans,8070,2,22.346,23.783
+2018,Balkans,seasonal naive,0,MKD,Balkans,8070,3,21.513,22.931
+2018,Balkans,seasonal naive,0,MKD,Balkans,8070,4,21.024,22.399
+2018,Balkans,seasonal naive,0,MKD,Balkans,8071,1,22.346,23.783
+2018,Balkans,seasonal naive,0,MKD,Balkans,8071,2,21.513,22.931
+2018,Balkans,seasonal naive,0,MKD,Balkans,8071,3,21.024,22.399
+2018,Balkans,seasonal naive,0,MKD,Balkans,8071,4,19.962,22.317
+2018,Balkans,seasonal naive,0,MKD,Balkans,8072,1,21.513,22.931
+2018,Balkans,seasonal naive,0,MKD,Balkans,8072,2,21.024,22.399
+2018,Balkans,seasonal naive,0,MKD,Balkans,8072,3,19.962,22.317
+2018,Balkans,seasonal naive,0,MKD,Balkans,8073,1,21.024,22.399
+2018,Balkans,seasonal naive,0,MKD,Balkans,8073,2,19.962,22.317
+2018,Balkans,seasonal naive,0,MKD,Balkans,8074,1,19.962,22.317
+2018,Balkans,seasonal naive,0,MNE,Balkans,8068,4,16.161,17.405
+2018,Balkans,seasonal naive,0,MNE,Balkans,8069,3,16.161,17.405
+2018,Balkans,seasonal naive,0,MNE,Balkans,8069,4,14.474,15.082
+2018,Balkans,seasonal naive,0,MNE,Balkans,8070,2,16.161,17.405
+2018,Balkans,seasonal naive,0,MNE,Balkans,8070,3,14.474,15.082
+2018,Balkans,seasonal naive,0,MNE,Balkans,8070,4,14.118,14.864
+2018,Balkans,seasonal naive,0,MNE,Balkans,8071,1,16.161,17.405
+2018,Balkans,seasonal naive,0,MNE,Balkans,8071,2,14.474,15.082
+2018,Balkans,seasonal naive,0,MNE,Balkans,8071,3,14.118,14.864
+2018,Balkans,seasonal naive,0,MNE,Balkans,8071,4,16.071,17.055
+2018,Balkans,seasonal naive,0,MNE,Balkans,8072,1,14.474,15.082
+2018,Balkans,seasonal naive,0,MNE,Balkans,8072,2,14.118,14.864
+2018,Balkans,seasonal naive,0,MNE,Balkans,8072,3,16.071,17.055
+2018,Balkans,seasonal naive,0,MNE,Balkans,8073,1,14.118,14.864
+2018,Balkans,seasonal naive,0,MNE,Balkans,8073,2,16.071,17.055
+2018,Balkans,seasonal naive,0,MNE,Balkans,8074,1,16.071,17.055
+2018,Balkans,seasonal naive,0,SRB,Balkans,8068,4,14.852,14.586
+2018,Balkans,seasonal naive,0,SRB,Balkans,8069,3,14.852,14.586
+2018,Balkans,seasonal naive,0,SRB,Balkans,8069,4,11.977,11.769
+2018,Balkans,seasonal naive,0,SRB,Balkans,8070,2,14.852,14.586
+2018,Balkans,seasonal naive,0,SRB,Balkans,8070,3,11.977,11.769
+2018,Balkans,seasonal naive,0,SRB,Balkans,8070,4,11.267,12.936
+2018,Balkans,seasonal naive,0,SRB,Balkans,8071,1,14.852,14.586
+2018,Balkans,seasonal naive,0,SRB,Balkans,8071,2,11.977,11.769
+2018,Balkans,seasonal naive,0,SRB,Balkans,8071,3,11.267,12.936
+2018,Balkans,seasonal naive,0,SRB,Balkans,8071,4,12.929,14.689
+2018,Balkans,seasonal naive,0,SRB,Balkans,8072,1,11.977,11.769
+2018,Balkans,seasonal naive,0,SRB,Balkans,8072,2,11.267,12.936
+2018,Balkans,seasonal naive,0,SRB,Balkans,8072,3,12.929,14.689
+2018,Balkans,seasonal naive,0,SRB,Balkans,8073,1,11.267,12.936
+2018,Balkans,seasonal naive,0,SRB,Balkans,8073,2,12.929,14.689
+2018,Balkans,seasonal naive,0,SRB,Balkans,8074,1,12.929,14.689
+2018,Balkans,"local linear, per country",0,MKD,Balkans,8068,4,22.346,
+2018,Balkans,"local linear, per country",0,MKD,Balkans,8069,3,22.346,
+2018,Balkans,"local linear, per country",0,MKD,Balkans,8069,4,21.513,
+2018,Balkans,"local linear, per country",0,MKD,Balkans,8070,2,22.346,
+2018,Balkans,"local linear, per country",0,MKD,Balkans,8070,3,21.513,
+2018,Balkans,"local linear, per country",0,MKD,Balkans,8070,4,21.024,
+2018,Balkans,"local linear, per country",0,MKD,Balkans,8071,1,22.346,
+2018,Balkans,"local linear, per country",0,MKD,Balkans,8071,2,21.513,
+2018,Balkans,"local linear, per country",0,MKD,Balkans,8071,3,21.024,
+2018,Balkans,"local linear, per country",0,MKD,Balkans,8071,4,19.962,
+2018,Balkans,"local linear, per country",0,MKD,Balkans,8072,1,21.513,
+2018,Balkans,"local linear, per country",0,MKD,Balkans,8072,2,21.024,
+2018,Balkans,"local linear, per country",0,MKD,Balkans,8072,3,19.962,
+2018,Balkans,"local linear, per country",0,MKD,Balkans,8073,1,21.024,
+2018,Balkans,"local linear, per country",0,MKD,Balkans,8073,2,19.962,
+2018,Balkans,"local linear, per country",0,MKD,Balkans,8074,1,19.962,
+2018,Balkans,"local linear, per country",0,MNE,Balkans,8068,4,16.161,
+2018,Balkans,"local linear, per country",0,MNE,Balkans,8069,3,16.161,
+2018,Balkans,"local linear, per country",0,MNE,Balkans,8069,4,14.474,
+2018,Balkans,"local linear, per country",0,MNE,Balkans,8070,2,16.161,
+2018,Balkans,"local linear, per country",0,MNE,Balkans,8070,3,14.474,
+2018,Balkans,"local linear, per country",0,MNE,Balkans,8070,4,14.118,
+2018,Balkans,"local linear, per country",0,MNE,Balkans,8071,1,16.161,
+2018,Balkans,"local linear, per country",0,MNE,Balkans,8071,2,14.474,
+2018,Balkans,"local linear, per country",0,MNE,Balkans,8071,3,14.118,
+2018,Balkans,"local linear, per country",0,MNE,Balkans,8071,4,16.071,
+2018,Balkans,"local linear, per country",0,MNE,Balkans,8072,1,14.474,
+2018,Balkans,"local linear, per country",0,MNE,Balkans,8072,2,14.118,
+2018,Balkans,"local linear, per country",0,MNE,Balkans,8072,3,16.071,
+2018,Balkans,"local linear, per country",0,MNE,Balkans,8073,1,14.118,
+2018,Balkans,"local linear, per country",0,MNE,Balkans,8073,2,16.071,
+2018,Balkans,"local linear, per country",0,MNE,Balkans,8074,1,16.071,
+2018,Balkans,"local linear, per country",0,SRB,Balkans,8068,4,14.852,
+2018,Balkans,"local linear, per country",0,SRB,Balkans,8069,3,14.852,
+2018,Balkans,"local linear, per country",0,SRB,Balkans,8069,4,11.977,
+2018,Balkans,"local linear, per country",0,SRB,Balkans,8070,2,14.852,
+2018,Balkans,"local linear, per country",0,SRB,Balkans,8070,3,11.977,
+2018,Balkans,"local linear, per country",0,SRB,Balkans,8070,4,11.267,
+2018,Balkans,"local linear, per country",0,SRB,Balkans,8071,1,14.852,
+2018,Balkans,"local linear, per country",0,SRB,Balkans,8071,2,11.977,
+2018,Balkans,"local linear, per country",0,SRB,Balkans,8071,3,11.267,
+2018,Balkans,"local linear, per country",0,SRB,Balkans,8071,4,12.929,
+2018,Balkans,"local linear, per country",0,SRB,Balkans,8072,1,11.977,
+2018,Balkans,"local linear, per country",0,SRB,Balkans,8072,2,11.267,
+2018,Balkans,"local linear, per country",0,SRB,Balkans,8072,3,12.929,
+2018,Balkans,"local linear, per country",0,SRB,Balkans,8073,1,11.267,
+2018,Balkans,"local linear, per country",0,SRB,Balkans,8073,2,12.929,
+2018,Balkans,"local linear, per country",0,SRB,Balkans,8074,1,12.929,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8068,4,22.346,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8069,3,22.346,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8069,4,21.513,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8070,2,22.346,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8070,3,21.513,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8070,4,21.024,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8071,1,22.346,22.5628
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8071,2,21.513,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8071,3,21.024,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8071,4,19.962,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8072,1,21.513,21.6538
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8072,2,21.024,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8072,3,19.962,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8073,1,21.024,21.1742
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8073,2,19.962,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MKD,Balkans,8074,1,19.962,21.2356
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8068,4,16.161,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8069,3,16.161,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8069,4,14.474,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8070,2,16.161,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8070,3,14.474,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8070,4,14.118,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8071,1,16.161,17.2774
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8071,2,14.474,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8071,3,14.118,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8071,4,16.071,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8072,1,14.474,15.608
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8072,2,14.118,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8072,3,16.071,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8073,1,14.118,14.5574
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8073,2,16.071,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,MNE,Balkans,8074,1,16.071,16.3779
+2018,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8068,4,14.852,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8069,3,14.852,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8069,4,11.977,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8070,2,14.852,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8070,3,11.977,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8070,4,11.267,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8071,1,14.852,15.1447
+2018,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8071,2,11.977,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8071,3,11.267,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8071,4,12.929,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8072,1,11.977,9.6052
+2018,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8072,2,11.267,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8072,3,12.929,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8073,1,11.267,10.0388
+2018,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8073,2,12.929,
+2018,Balkans,"SARIMA regression, per country (h=1)",0,SRB,Balkans,8074,1,12.929,12.4331
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8068,4,22.346,20.4889
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8069,3,22.346,21.0107
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8069,4,21.513,19.8524
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8070,2,22.346,21.2759
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8070,3,21.513,20.0197
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8070,4,21.024,19.2033
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8071,1,22.346,22.1941
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8071,2,21.513,20.8638
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8071,3,21.024,19.9251
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8071,4,19.962,19.2921
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8072,1,21.513,21.1369
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8072,2,21.024,20.1634
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8072,3,19.962,19.4073
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8073,1,21.024,20.7029
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8073,2,19.962,19.9425
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MKD,Balkans,8074,1,19.962,20.46
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8068,4,16.161,15.4438
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8069,3,16.161,14.5569
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8069,4,14.474,12.9204
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8070,2,16.161,14.918
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8070,3,14.474,13.2258
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8070,4,14.118,12.7032
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8071,1,16.161,16.979
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8071,2,14.474,15.2788
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8071,3,14.118,14.724
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8071,4,16.071,15.3054
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8072,1,14.474,14.6143
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8072,2,14.118,14.0779
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8072,3,16.071,14.6048
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8073,1,14.118,14.1422
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8073,2,16.071,14.5974
+2018,Balkans,"pooled ridge + country effects, rates-only",0,MNE,Balkans,8074,1,16.071,14.6888
+2018,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8068,4,14.852,12.0741
+2018,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8069,3,14.852,11.4474
+2018,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8069,4,11.977,9.6672
+2018,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8070,2,14.852,13.3559
+2018,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8070,3,11.977,11.4599
+2018,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8070,4,11.267,11.2748
+2018,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8071,1,14.852,15.3501
+2018,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8071,2,11.977,13.5324
+2018,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8071,3,11.267,13.2681
+2018,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8071,4,12.929,13.8374
+2018,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8072,1,11.977,13.4784
+2018,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8072,2,11.267,13.1949
+2018,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8072,3,12.929,13.5394
+2018,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8073,1,11.267,12.1567
+2018,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8073,2,12.929,12.5083
+2018,Balkans,"pooled ridge + country effects, rates-only",0,SRB,Balkans,8074,1,12.929,11.9174
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8068,4,22.346,22.2702
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8069,3,22.346,22.0032
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8069,4,21.513,21.2878
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8070,2,22.346,21.8382
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8070,3,21.513,20.9471
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8070,4,21.024,20.5014
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8071,1,22.346,22.3367
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8071,2,21.513,21.7651
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8071,3,21.024,21.4519
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8071,4,19.962,21.453
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8072,1,21.513,21.752
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8072,2,21.024,21.275
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8072,3,19.962,21.0133
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8073,1,21.024,20.8495
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8073,2,19.962,20.1716
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MKD,Balkans,8074,1,19.962,20.6359
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8068,4,16.161,15.6219
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8069,3,16.161,14.569
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8069,4,14.474,13.2719
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8070,2,16.161,14.648
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8070,3,14.474,13.3102
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8070,4,14.118,13.0468
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8071,1,16.161,16.8115
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8071,2,14.474,15.3956
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8071,3,14.118,14.9111
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8071,4,16.071,15.907
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8072,1,14.474,14.8322
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8072,2,14.118,14.3812
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8072,3,16.071,15.2401
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8073,1,14.118,14.1982
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8073,2,16.071,15.0594
+2018,Balkans,"pooled ridge + country effects, all inputs",0,MNE,Balkans,8074,1,16.071,14.9995
+2018,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8068,4,14.852,13.1294
+2018,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8069,3,14.852,12.0553
+2018,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8069,4,11.977,10.2425
+2018,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8070,2,14.852,14.066
+2018,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8070,3,11.977,12.1491
+2018,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8070,4,11.267,11.9078
+2018,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8071,1,14.852,16.0027
+2018,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8071,2,11.977,14.2584
+2018,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8071,3,11.267,13.9043
+2018,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8071,4,12.929,14.4466
+2018,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8072,1,11.977,13.6961
+2018,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8072,2,11.267,13.5462
+2018,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8072,3,12.929,13.9639
+2018,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8073,1,11.267,12.1516
+2018,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8073,2,12.929,12.6231
+2018,Balkans,"pooled ridge + country effects, all inputs",0,SRB,Balkans,8074,1,12.929,11.9165
+2018,Balkans,"network [attention], all inputs",801,MKD,Balkans,8068,4,22.346,22.1148
+2018,Balkans,"network [attention], all inputs",801,MKD,Balkans,8069,3,22.346,22.0706
+2018,Balkans,"network [attention], all inputs",801,MKD,Balkans,8069,4,21.513,21.0988
+2018,Balkans,"network [attention], all inputs",801,MKD,Balkans,8070,2,22.346,21.8835
+2018,Balkans,"network [attention], all inputs",801,MKD,Balkans,8070,3,21.513,20.907
+2018,Balkans,"network [attention], all inputs",801,MKD,Balkans,8070,4,21.024,20.273
+2018,Balkans,"network [attention], all inputs",801,MKD,Balkans,8071,1,22.346,22.1549
+2018,Balkans,"network [attention], all inputs",801,MKD,Balkans,8071,2,21.513,21.8526
+2018,Balkans,"network [attention], all inputs",801,MKD,Balkans,8071,3,21.024,21.6228
+2018,Balkans,"network [attention], all inputs",801,MKD,Balkans,8071,4,19.962,21.4593
+2018,Balkans,"network [attention], all inputs",801,MKD,Balkans,8072,1,21.513,21.4564
+2018,Balkans,"network [attention], all inputs",801,MKD,Balkans,8072,2,21.024,21.2545
+2018,Balkans,"network [attention], all inputs",801,MKD,Balkans,8072,3,19.962,21.0692
+2018,Balkans,"network [attention], all inputs",801,MKD,Balkans,8073,1,21.024,20.5683
+2018,Balkans,"network [attention], all inputs",801,MKD,Balkans,8073,2,19.962,20.0552
+2018,Balkans,"network [attention], all inputs",801,MKD,Balkans,8074,1,19.962,20.3999
+2018,Balkans,"network [attention], all inputs",801,MNE,Balkans,8068,4,16.161,15.4167
+2018,Balkans,"network [attention], all inputs",801,MNE,Balkans,8069,3,16.161,14.4735
+2018,Balkans,"network [attention], all inputs",801,MNE,Balkans,8069,4,14.474,13.0871
+2018,Balkans,"network [attention], all inputs",801,MNE,Balkans,8070,2,16.161,14.6053
+2018,Balkans,"network [attention], all inputs",801,MNE,Balkans,8070,3,14.474,13.0264
+2018,Balkans,"network [attention], all inputs",801,MNE,Balkans,8070,4,14.118,12.8832
+2018,Balkans,"network [attention], all inputs",801,MNE,Balkans,8071,1,16.161,16.5814
+2018,Balkans,"network [attention], all inputs",801,MNE,Balkans,8071,2,14.474,15.1547
+2018,Balkans,"network [attention], all inputs",801,MNE,Balkans,8071,3,14.118,14.5323
+2018,Balkans,"network [attention], all inputs",801,MNE,Balkans,8071,4,16.071,15.7918
+2018,Balkans,"network [attention], all inputs",801,MNE,Balkans,8072,1,14.474,14.4698
+2018,Balkans,"network [attention], all inputs",801,MNE,Balkans,8072,2,14.118,14.146
+2018,Balkans,"network [attention], all inputs",801,MNE,Balkans,8072,3,16.071,15.1161
+2018,Balkans,"network [attention], all inputs",801,MNE,Balkans,8073,1,14.118,14.0505
+2018,Balkans,"network [attention], all inputs",801,MNE,Balkans,8073,2,16.071,15.1878
+2018,Balkans,"network [attention], all inputs",801,MNE,Balkans,8074,1,16.071,14.9787
+2018,Balkans,"network [attention], all inputs",801,SRB,Balkans,8068,4,14.852,12.8161
+2018,Balkans,"network [attention], all inputs",801,SRB,Balkans,8069,3,14.852,12.0052
+2018,Balkans,"network [attention], all inputs",801,SRB,Balkans,8069,4,11.977,9.9109
+2018,Balkans,"network [attention], all inputs",801,SRB,Balkans,8070,2,14.852,14.1274
+2018,Balkans,"network [attention], all inputs",801,SRB,Balkans,8070,3,11.977,11.879
+2018,Balkans,"network [attention], all inputs",801,SRB,Balkans,8070,4,11.267,11.6655
+2018,Balkans,"network [attention], all inputs",801,SRB,Balkans,8071,1,14.852,16.0519
+2018,Balkans,"network [attention], all inputs",801,SRB,Balkans,8071,2,11.977,14.1081
+2018,Balkans,"network [attention], all inputs",801,SRB,Balkans,8071,3,11.267,13.7115
+2018,Balkans,"network [attention], all inputs",801,SRB,Balkans,8071,4,12.929,14.3019
+2018,Balkans,"network [attention], all inputs",801,SRB,Balkans,8072,1,11.977,13.379
+2018,Balkans,"network [attention], all inputs",801,SRB,Balkans,8072,2,11.267,13.3032
+2018,Balkans,"network [attention], all inputs",801,SRB,Balkans,8072,3,12.929,13.7283
+2018,Balkans,"network [attention], all inputs",801,SRB,Balkans,8073,1,11.267,12.0697
+2018,Balkans,"network [attention], all inputs",801,SRB,Balkans,8073,2,12.929,12.6123
+2018,Balkans,"network [attention], all inputs",801,SRB,Balkans,8074,1,12.929,11.8572
+2018,Balkans,"network [attention], all inputs",802,MKD,Balkans,8068,4,22.346,22.0355
+2018,Balkans,"network [attention], all inputs",802,MKD,Balkans,8069,3,22.346,21.9991
+2018,Balkans,"network [attention], all inputs",802,MKD,Balkans,8069,4,21.513,21.0199
+2018,Balkans,"network [attention], all inputs",802,MKD,Balkans,8070,2,22.346,21.6055
+2018,Balkans,"network [attention], all inputs",802,MKD,Balkans,8070,3,21.513,20.8477
+2018,Balkans,"network [attention], all inputs",802,MKD,Balkans,8070,4,21.024,20.196
+2018,Balkans,"network [attention], all inputs",802,MKD,Balkans,8071,1,22.346,22.1208
+2018,Balkans,"network [attention], all inputs",802,MKD,Balkans,8071,2,21.513,21.5672
+2018,Balkans,"network [attention], all inputs",802,MKD,Balkans,8071,3,21.024,21.5317
+2018,Balkans,"network [attention], all inputs",802,MKD,Balkans,8071,4,19.962,21.3719
+2018,Balkans,"network [attention], all inputs",802,MKD,Balkans,8072,1,21.513,21.4198
+2018,Balkans,"network [attention], all inputs",802,MKD,Balkans,8072,2,21.024,20.9781
+2018,Balkans,"network [attention], all inputs",802,MKD,Balkans,8072,3,19.962,20.9631
+2018,Balkans,"network [attention], all inputs",802,MKD,Balkans,8073,1,21.024,20.5305
+2018,Balkans,"network [attention], all inputs",802,MKD,Balkans,8073,2,19.962,19.7933
+2018,Balkans,"network [attention], all inputs",802,MKD,Balkans,8074,1,19.962,20.3661
+2018,Balkans,"network [attention], all inputs",802,MNE,Balkans,8068,4,16.161,15.3182
+2018,Balkans,"network [attention], all inputs",802,MNE,Balkans,8069,3,16.161,14.3616
+2018,Balkans,"network [attention], all inputs",802,MNE,Balkans,8069,4,14.474,12.9922
+2018,Balkans,"network [attention], all inputs",802,MNE,Balkans,8070,2,16.161,14.4197
+2018,Balkans,"network [attention], all inputs",802,MNE,Balkans,8070,3,14.474,12.9613
+2018,Balkans,"network [attention], all inputs",802,MNE,Balkans,8070,4,14.118,12.7906
+2018,Balkans,"network [attention], all inputs",802,MNE,Balkans,8071,1,16.161,16.5786
+2018,Balkans,"network [attention], all inputs",802,MNE,Balkans,8071,2,14.474,14.9345
+2018,Balkans,"network [attention], all inputs",802,MNE,Balkans,8071,3,14.118,14.5043
+2018,Balkans,"network [attention], all inputs",802,MNE,Balkans,8071,4,16.071,15.6719
+2018,Balkans,"network [attention], all inputs",802,MNE,Balkans,8072,1,14.474,14.4676
+2018,Balkans,"network [attention], all inputs",802,MNE,Balkans,8072,2,14.118,13.922
+2018,Balkans,"network [attention], all inputs",802,MNE,Balkans,8072,3,16.071,15.0269
+2018,Balkans,"network [attention], all inputs",802,MNE,Balkans,8073,1,14.118,14.0469
+2018,Balkans,"network [attention], all inputs",802,MNE,Balkans,8073,2,16.071,15.0183
+2018,Balkans,"network [attention], all inputs",802,MNE,Balkans,8074,1,16.071,14.9733
+2018,Balkans,"network [attention], all inputs",802,SRB,Balkans,8068,4,14.852,12.7978
+2018,Balkans,"network [attention], all inputs",802,SRB,Balkans,8069,3,14.852,11.9516
+2018,Balkans,"network [attention], all inputs",802,SRB,Balkans,8069,4,11.977,9.8903
+2018,Balkans,"network [attention], all inputs",802,SRB,Balkans,8070,2,14.852,13.9942
+2018,Balkans,"network [attention], all inputs",802,SRB,Balkans,8070,3,11.977,11.8397
+2018,Balkans,"network [attention], all inputs",802,SRB,Balkans,8070,4,11.267,11.6129
+2018,Balkans,"network [attention], all inputs",802,SRB,Balkans,8071,1,14.852,16.0546
+2018,Balkans,"network [attention], all inputs",802,SRB,Balkans,8071,2,11.977,13.9553
+2018,Balkans,"network [attention], all inputs",802,SRB,Balkans,8071,3,11.267,13.6792
+2018,Balkans,"network [attention], all inputs",802,SRB,Balkans,8071,4,12.929,14.2443
+2018,Balkans,"network [attention], all inputs",802,SRB,Balkans,8072,1,11.977,13.3791
+2018,Balkans,"network [attention], all inputs",802,SRB,Balkans,8072,2,11.267,13.1275
+2018,Balkans,"network [attention], all inputs",802,SRB,Balkans,8072,3,12.929,13.7052
+2018,Balkans,"network [attention], all inputs",802,SRB,Balkans,8073,1,11.267,12.0726
+2018,Balkans,"network [attention], all inputs",802,SRB,Balkans,8073,2,12.929,12.4611
+2018,Balkans,"network [attention], all inputs",802,SRB,Balkans,8074,1,12.929,11.8648
+2018,Balkans,"network [attention], all inputs",803,MKD,Balkans,8068,4,22.346,22.0256
+2018,Balkans,"network [attention], all inputs",803,MKD,Balkans,8069,3,22.346,22.2701
+2018,Balkans,"network [attention], all inputs",803,MKD,Balkans,8069,4,21.513,21.0268
+2018,Balkans,"network [attention], all inputs",803,MKD,Balkans,8070,2,22.346,21.9559
+2018,Balkans,"network [attention], all inputs",803,MKD,Balkans,8070,3,21.513,21.1237
+2018,Balkans,"network [attention], all inputs",803,MKD,Balkans,8070,4,21.024,20.2051
+2018,Balkans,"network [attention], all inputs",803,MKD,Balkans,8071,1,22.346,22.2049
+2018,Balkans,"network [attention], all inputs",803,MKD,Balkans,8071,2,21.513,21.9351
+2018,Balkans,"network [attention], all inputs",803,MKD,Balkans,8071,3,21.024,21.8355
+2018,Balkans,"network [attention], all inputs",803,MKD,Balkans,8071,4,19.962,21.3743
+2018,Balkans,"network [attention], all inputs",803,MKD,Balkans,8072,1,21.513,21.4874
+2018,Balkans,"network [attention], all inputs",803,MKD,Balkans,8072,2,21.024,21.3239
+2018,Balkans,"network [attention], all inputs",803,MKD,Balkans,8072,3,19.962,21.2767
+2018,Balkans,"network [attention], all inputs",803,MKD,Balkans,8073,1,21.024,20.558
+2018,Balkans,"network [attention], all inputs",803,MKD,Balkans,8073,2,19.962,20.1199
+2018,Balkans,"network [attention], all inputs",803,MKD,Balkans,8074,1,19.962,20.4134
+2018,Balkans,"network [attention], all inputs",803,MNE,Balkans,8068,4,16.161,15.3672
+2018,Balkans,"network [attention], all inputs",803,MNE,Balkans,8069,3,16.161,14.5979
+2018,Balkans,"network [attention], all inputs",803,MNE,Balkans,8069,4,14.474,13.0399
+2018,Balkans,"network [attention], all inputs",803,MNE,Balkans,8070,2,16.161,14.6045
+2018,Balkans,"network [attention], all inputs",803,MNE,Balkans,8070,3,14.474,13.1766
+2018,Balkans,"network [attention], all inputs",803,MNE,Balkans,8070,4,14.118,12.8454
+2018,Balkans,"network [attention], all inputs",803,MNE,Balkans,8071,1,16.161,16.6244
+2018,Balkans,"network [attention], all inputs",803,MNE,Balkans,8071,2,14.474,15.1629
+2018,Balkans,"network [attention], all inputs",803,MNE,Balkans,8071,3,14.118,14.6901
+2018,Balkans,"network [attention], all inputs",803,MNE,Balkans,8071,4,16.071,15.7686
+2018,Balkans,"network [attention], all inputs",803,MNE,Balkans,8072,1,14.474,14.5364
+2018,Balkans,"network [attention], all inputs",803,MNE,Balkans,8072,2,14.118,14.159
+2018,Balkans,"network [attention], all inputs",803,MNE,Balkans,8072,3,16.071,15.2666
+2018,Balkans,"network [attention], all inputs",803,MNE,Balkans,8073,1,14.118,14.0816
+2018,Balkans,"network [attention], all inputs",803,MNE,Balkans,8073,2,16.071,15.1993
+2018,Balkans,"network [attention], all inputs",803,MNE,Balkans,8074,1,16.071,15.0284
+2018,Balkans,"network [attention], all inputs",803,SRB,Balkans,8068,4,14.852,12.8592
+2018,Balkans,"network [attention], all inputs",803,SRB,Balkans,8069,3,14.852,12.1136
+2018,Balkans,"network [attention], all inputs",803,SRB,Balkans,8069,4,11.977,9.9326
+2018,Balkans,"network [attention], all inputs",803,SRB,Balkans,8070,2,14.852,14.1024
+2018,Balkans,"network [attention], all inputs",803,SRB,Balkans,8070,3,11.977,11.9591
+2018,Balkans,"network [attention], all inputs",803,SRB,Balkans,8070,4,11.267,11.6872
+2018,Balkans,"network [attention], all inputs",803,SRB,Balkans,8071,1,14.852,16.0233
+2018,Balkans,"network [attention], all inputs",803,SRB,Balkans,8071,2,11.977,14.0916
+2018,Balkans,"network [attention], all inputs",803,SRB,Balkans,8071,3,11.267,13.8029
+2018,Balkans,"network [attention], all inputs",803,SRB,Balkans,8071,4,12.929,14.3258
+2018,Balkans,"network [attention], all inputs",803,SRB,Balkans,8072,1,11.977,13.3033
+2018,Balkans,"network [attention], all inputs",803,SRB,Balkans,8072,2,11.267,13.2886
+2018,Balkans,"network [attention], all inputs",803,SRB,Balkans,8072,3,12.929,13.7983
+2018,Balkans,"network [attention], all inputs",803,SRB,Balkans,8073,1,11.267,12.0271
+2018,Balkans,"network [attention], all inputs",803,SRB,Balkans,8073,2,12.929,12.6014
+2018,Balkans,"network [attention], all inputs",803,SRB,Balkans,8074,1,12.929,11.8055
+2018,Other Latin America,persistence,0,DOM,Other Latin America,8068,4,5.474,6.37
+2018,Other Latin America,persistence,0,DOM,Other Latin America,8069,3,5.474,5.649
+2018,Other Latin America,persistence,0,DOM,Other Latin America,8069,4,6.065,5.649
+2018,Other Latin America,persistence,0,DOM,Other Latin America,8070,2,5.474,5.925
+2018,Other Latin America,persistence,0,DOM,Other Latin America,8070,3,6.065,5.925
+2018,Other Latin America,persistence,0,DOM,Other Latin America,8070,4,5.834,5.925
+2018,Other Latin America,persistence,0,DOM,Other Latin America,8071,1,5.474,5.388
+2018,Other Latin America,persistence,0,DOM,Other Latin America,8071,2,6.065,5.388
+2018,Other Latin America,persistence,0,DOM,Other Latin America,8071,3,5.834,5.388
+2018,Other Latin America,persistence,0,DOM,Other Latin America,8071,4,6.065,5.388
+2018,Other Latin America,persistence,0,DOM,Other Latin America,8072,1,6.065,5.474
+2018,Other Latin America,persistence,0,DOM,Other Latin America,8072,2,5.834,5.474
+2018,Other Latin America,persistence,0,DOM,Other Latin America,8072,3,6.065,5.474
+2018,Other Latin America,persistence,0,DOM,Other Latin America,8073,1,5.834,6.065
+2018,Other Latin America,persistence,0,DOM,Other Latin America,8073,2,6.065,6.065
+2018,Other Latin America,persistence,0,DOM,Other Latin America,8074,1,6.065,5.834
+2018,Other Latin America,persistence,0,URY,Other Latin America,8068,4,8.781,8.505
+2018,Other Latin America,persistence,0,URY,Other Latin America,8069,3,8.781,8.134
+2018,Other Latin America,persistence,0,URY,Other Latin America,8069,4,8.049,8.134
+2018,Other Latin America,persistence,0,URY,Other Latin America,8070,2,8.781,7.673
+2018,Other Latin America,persistence,0,URY,Other Latin America,8070,3,8.049,7.673
+2018,Other Latin America,persistence,0,URY,Other Latin America,8070,4,8.478,7.673
+2018,Other Latin America,persistence,0,URY,Other Latin America,8071,1,8.781,7.503
+2018,Other Latin America,persistence,0,URY,Other Latin America,8071,2,8.049,7.503
+2018,Other Latin America,persistence,0,URY,Other Latin America,8071,3,8.478,7.503
+2018,Other Latin America,persistence,0,URY,Other Latin America,8071,4,8.149,7.503
+2018,Other Latin America,persistence,0,URY,Other Latin America,8072,1,8.049,8.781
+2018,Other Latin America,persistence,0,URY,Other Latin America,8072,2,8.478,8.781
+2018,Other Latin America,persistence,0,URY,Other Latin America,8072,3,8.149,8.781
+2018,Other Latin America,persistence,0,URY,Other Latin America,8073,1,8.478,8.049
+2018,Other Latin America,persistence,0,URY,Other Latin America,8073,2,8.149,8.049
+2018,Other Latin America,persistence,0,URY,Other Latin America,8074,1,8.149,8.478
+2018,Other Latin America,seasonal naive,0,DOM,Other Latin America,8068,4,5.474,6.37
+2018,Other Latin America,seasonal naive,0,DOM,Other Latin America,8069,3,5.474,6.37
+2018,Other Latin America,seasonal naive,0,DOM,Other Latin America,8069,4,6.065,5.649
+2018,Other Latin America,seasonal naive,0,DOM,Other Latin America,8070,2,5.474,6.37
+2018,Other Latin America,seasonal naive,0,DOM,Other Latin America,8070,3,6.065,5.649
+2018,Other Latin America,seasonal naive,0,DOM,Other Latin America,8070,4,5.834,5.925
+2018,Other Latin America,seasonal naive,0,DOM,Other Latin America,8071,1,5.474,6.37
+2018,Other Latin America,seasonal naive,0,DOM,Other Latin America,8071,2,6.065,5.649
+2018,Other Latin America,seasonal naive,0,DOM,Other Latin America,8071,3,5.834,5.925
+2018,Other Latin America,seasonal naive,0,DOM,Other Latin America,8071,4,6.065,5.388
+2018,Other Latin America,seasonal naive,0,DOM,Other Latin America,8072,1,6.065,5.649
+2018,Other Latin America,seasonal naive,0,DOM,Other Latin America,8072,2,5.834,5.925
+2018,Other Latin America,seasonal naive,0,DOM,Other Latin America,8072,3,6.065,5.388
+2018,Other Latin America,seasonal naive,0,DOM,Other Latin America,8073,1,5.834,5.925
+2018,Other Latin America,seasonal naive,0,DOM,Other Latin America,8073,2,6.065,5.388
+2018,Other Latin America,seasonal naive,0,DOM,Other Latin America,8074,1,6.065,5.388
+2018,Other Latin America,seasonal naive,0,URY,Other Latin America,8068,4,8.781,8.505
+2018,Other Latin America,seasonal naive,0,URY,Other Latin America,8069,3,8.781,8.505
+2018,Other Latin America,seasonal naive,0,URY,Other Latin America,8069,4,8.049,8.134
+2018,Other Latin America,seasonal naive,0,URY,Other Latin America,8070,2,8.781,8.505
+2018,Other Latin America,seasonal naive,0,URY,Other Latin America,8070,3,8.049,8.134
+2018,Other Latin America,seasonal naive,0,URY,Other Latin America,8070,4,8.478,7.673
+2018,Other Latin America,seasonal naive,0,URY,Other Latin America,8071,1,8.781,8.505
+2018,Other Latin America,seasonal naive,0,URY,Other Latin America,8071,2,8.049,8.134
+2018,Other Latin America,seasonal naive,0,URY,Other Latin America,8071,3,8.478,7.673
+2018,Other Latin America,seasonal naive,0,URY,Other Latin America,8071,4,8.149,7.503
+2018,Other Latin America,seasonal naive,0,URY,Other Latin America,8072,1,8.049,8.134
+2018,Other Latin America,seasonal naive,0,URY,Other Latin America,8072,2,8.478,7.673
+2018,Other Latin America,seasonal naive,0,URY,Other Latin America,8072,3,8.149,7.503
+2018,Other Latin America,seasonal naive,0,URY,Other Latin America,8073,1,8.478,7.673
+2018,Other Latin America,seasonal naive,0,URY,Other Latin America,8073,2,8.149,7.503
+2018,Other Latin America,seasonal naive,0,URY,Other Latin America,8074,1,8.149,7.503
+2018,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8068,4,5.474,
+2018,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8069,3,5.474,
+2018,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8069,4,6.065,
+2018,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8070,2,5.474,
+2018,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8070,3,6.065,
+2018,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8070,4,5.834,
+2018,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8071,1,5.474,
+2018,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8071,2,6.065,
+2018,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8071,3,5.834,
+2018,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8071,4,6.065,
+2018,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8072,1,6.065,
+2018,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8072,2,5.834,
+2018,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8072,3,6.065,
+2018,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8073,1,5.834,
+2018,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8073,2,6.065,
+2018,Other Latin America,"local linear, per country",0,DOM,Other Latin America,8074,1,6.065,
+2018,Other Latin America,"local linear, per country",0,URY,Other Latin America,8068,4,8.781,
+2018,Other Latin America,"local linear, per country",0,URY,Other Latin America,8069,3,8.781,
+2018,Other Latin America,"local linear, per country",0,URY,Other Latin America,8069,4,8.049,
+2018,Other Latin America,"local linear, per country",0,URY,Other Latin America,8070,2,8.781,
+2018,Other Latin America,"local linear, per country",0,URY,Other Latin America,8070,3,8.049,
+2018,Other Latin America,"local linear, per country",0,URY,Other Latin America,8070,4,8.478,
+2018,Other Latin America,"local linear, per country",0,URY,Other Latin America,8071,1,8.781,
+2018,Other Latin America,"local linear, per country",0,URY,Other Latin America,8071,2,8.049,
+2018,Other Latin America,"local linear, per country",0,URY,Other Latin America,8071,3,8.478,
+2018,Other Latin America,"local linear, per country",0,URY,Other Latin America,8071,4,8.149,
+2018,Other Latin America,"local linear, per country",0,URY,Other Latin America,8072,1,8.049,
+2018,Other Latin America,"local linear, per country",0,URY,Other Latin America,8072,2,8.478,
+2018,Other Latin America,"local linear, per country",0,URY,Other Latin America,8072,3,8.149,
+2018,Other Latin America,"local linear, per country",0,URY,Other Latin America,8073,1,8.478,
+2018,Other Latin America,"local linear, per country",0,URY,Other Latin America,8073,2,8.149,
+2018,Other Latin America,"local linear, per country",0,URY,Other Latin America,8074,1,8.149,
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8068,4,5.474,
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8069,3,5.474,
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8069,4,6.065,
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8070,2,5.474,
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8070,3,6.065,
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8070,4,5.834,
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8071,1,5.474,5.3796
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8071,2,6.065,
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8071,3,5.834,
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8071,4,6.065,
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8072,1,6.065,5.088
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8072,2,5.834,
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8072,3,6.065,
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8073,1,5.834,6.1642
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8073,2,6.065,
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,DOM,Other Latin America,8074,1,6.065,5.9419
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8068,4,8.781,
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8069,3,8.781,
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8069,4,8.049,
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8070,2,8.781,
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8070,3,8.049,
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8070,4,8.478,
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8071,1,8.781,7.9148
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8071,2,8.049,
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8071,3,8.478,
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8071,4,8.149,
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8072,1,8.049,8.8195
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8072,2,8.478,
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8072,3,8.149,
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8073,1,8.478,8.2461
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8073,2,8.149,
+2018,Other Latin America,"SARIMA regression, per country (h=1)",0,URY,Other Latin America,8074,1,8.149,8.206
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8068,4,5.474,6.2748
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8069,3,5.474,5.9045
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8069,4,6.065,5.5835
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8070,2,5.474,6.548
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8070,3,6.065,6.108
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8070,4,5.834,6.0299
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8071,1,5.474,5.9792
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8071,2,6.065,5.5171
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8071,3,5.834,5.4917
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8071,4,6.065,5.452
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8072,1,6.065,4.9907
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8072,2,5.834,4.974
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8072,3,6.065,4.9066
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8073,1,5.834,6.0168
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8073,2,6.065,6.0281
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,DOM,Other Latin America,8074,1,6.065,5.8855
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8068,4,8.781,8.5986
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8069,3,8.781,8.6587
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8069,4,8.049,8.2798
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8070,2,8.781,8.2484
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8070,3,8.049,7.844
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8070,4,8.478,7.6798
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8071,1,8.781,8.2066
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8071,2,8.049,7.8327
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8071,3,8.478,7.6071
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8071,4,8.149,7.5497
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8072,1,8.049,8.2387
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8072,2,8.478,8.0425
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8072,3,8.149,7.9753
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8073,1,8.478,7.7968
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8073,2,8.149,7.7496
+2018,Other Latin America,"pooled ridge + country effects, rates-only",0,URY,Other Latin America,8074,1,8.149,8.4694
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8068,4,5.474,5.9924
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8069,3,5.474,5.601
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8069,4,6.065,5.3107
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8070,2,5.474,6.2225
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8070,3,6.065,5.8243
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8070,4,5.834,5.7032
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8071,1,5.474,5.8144
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8071,2,6.065,5.5034
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8071,3,5.834,5.2785
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8071,4,6.065,5.1722
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8072,1,6.065,5.1649
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8072,2,5.834,5.0454
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8072,3,6.065,4.8496
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8073,1,5.834,6.0228
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8073,2,6.065,5.9096
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,DOM,Other Latin America,8074,1,6.065,5.787
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8068,4,8.781,8.3509
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8069,3,8.781,7.9324
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8069,4,8.049,7.7148
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8070,2,8.781,7.7814
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8070,3,8.049,7.7884
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8070,4,8.478,7.7783
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8071,1,8.781,7.5242
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8071,2,8.049,7.6667
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8071,3,8.478,7.7276
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8071,4,8.149,7.8797
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8072,1,8.049,8.8071
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8072,2,8.478,8.8898
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8072,3,8.149,8.9177
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8073,1,8.478,8.3601
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8073,2,8.149,8.5155
+2018,Other Latin America,"pooled ridge + country effects, all inputs",0,URY,Other Latin America,8074,1,8.149,8.5848
+2018,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8068,4,5.474,5.8124
+2018,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8069,3,5.474,5.5283
+2018,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8069,4,6.065,5.1417
+2018,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8070,2,5.474,6.2411
+2018,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8070,3,6.065,5.76
+2018,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8070,4,5.834,5.5512
+2018,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8071,1,5.474,5.8802
+2018,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8071,2,6.065,5.5289
+2018,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8071,3,5.834,5.2124
+2018,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8071,4,6.065,5.0318
+2018,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8072,1,6.065,5.2078
+2018,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8072,2,5.834,5.0409
+2018,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8072,3,6.065,4.7703
+2018,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8073,1,5.834,6.0607
+2018,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8073,2,6.065,5.905
+2018,Other Latin America,"network [attention], all inputs",801,DOM,Other Latin America,8074,1,6.065,5.8412
+2018,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8068,4,8.781,8.1336
+2018,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8069,3,8.781,7.8232
+2018,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8069,4,8.049,7.5257
+2018,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8070,2,8.781,7.8083
+2018,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8070,3,8.049,7.7775
+2018,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8070,4,8.478,7.6255
+2018,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8071,1,8.781,7.5736
+2018,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8071,2,8.049,7.778
+2018,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8071,3,8.478,7.7065
+2018,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8071,4,8.149,7.7703
+2018,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8072,1,8.049,8.8913
+2018,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8072,2,8.478,8.9655
+2018,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8072,3,8.149,8.8863
+2018,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8073,1,8.478,8.4402
+2018,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8073,2,8.149,8.6101
+2018,Other Latin America,"network [attention], all inputs",801,URY,Other Latin America,8074,1,8.149,8.6658
+2018,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8068,4,5.474,5.6398
+2018,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8069,3,5.474,5.4606
+2018,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8069,4,6.065,4.9642
+2018,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8070,2,5.474,6.143
+2018,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8070,3,6.065,5.6971
+2018,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8070,4,5.834,5.3912
+2018,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8071,1,5.474,5.7794
+2018,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8071,2,6.065,5.4182
+2018,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8071,3,5.834,5.1446
+2018,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8071,4,6.065,4.8848
+2018,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8072,1,6.065,5.0595
+2018,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8072,2,5.834,4.8984
+2018,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8072,3,6.065,4.6752
+2018,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8073,1,5.834,5.9331
+2018,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8073,2,6.065,5.7819
+2018,Other Latin America,"network [attention], all inputs",802,DOM,Other Latin America,8074,1,6.065,5.7131
+2018,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8068,4,8.781,7.9927
+2018,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8069,3,8.781,7.672
+2018,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8069,4,8.049,7.3549
+2018,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8070,2,8.781,7.7416
+2018,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8070,3,8.049,7.6344
+2018,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8070,4,8.478,7.4888
+2018,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8071,1,8.781,7.5364
+2018,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8071,2,8.049,7.711
+2018,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8071,3,8.478,7.5775
+2018,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8071,4,8.149,7.6608
+2018,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8072,1,8.049,8.8416
+2018,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8072,2,8.478,8.8964
+2018,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8072,3,8.149,8.7749
+2018,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8073,1,8.478,8.4189
+2018,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8073,2,8.149,8.5517
+2018,Other Latin America,"network [attention], all inputs",802,URY,Other Latin America,8074,1,8.149,8.6427
+2018,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8068,4,5.474,7.2686
+2018,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8069,3,5.474,6.7666
+2018,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8069,4,6.065,6.754
+2018,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8070,2,5.474,7.3616
+2018,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8070,3,6.065,7.0122
+2018,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8070,4,5.834,7.1403
+2018,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8071,1,5.474,6.6788
+2018,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8071,2,6.065,6.8022
+2018,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8071,3,5.834,6.6225
+2018,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8071,4,6.065,6.7361
+2018,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8072,1,6.065,5.8676
+2018,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8072,2,5.834,6.1426
+2018,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8072,3,6.065,5.9909
+2018,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8073,1,5.834,6.6224
+2018,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8073,2,6.065,6.8351
+2018,Other Latin America,"network [attention], all inputs",803,DOM,Other Latin America,8074,1,6.065,6.2373
+2018,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8068,4,8.781,7.7762
+2018,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8069,3,8.781,6.6242
+2018,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8069,4,8.049,6.3925
+2018,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8070,2,8.781,7.0195
+2018,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8070,3,8.049,7.0521
+2018,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8070,4,8.478,6.922
+2018,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8071,1,8.781,6.6483
+2018,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8071,2,8.049,7.2753
+2018,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8071,3,8.478,6.9009
+2018,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8071,4,8.149,7.1411
+2018,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8072,1,8.049,8.8687
+2018,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8072,2,8.478,8.8242
+2018,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8072,3,8.149,8.502
+2018,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8073,1,8.478,8.3708
+2018,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8073,2,8.149,8.4626
+2018,Other Latin America,"network [attention], all inputs",803,URY,Other Latin America,8074,1,8.149,8.4787
