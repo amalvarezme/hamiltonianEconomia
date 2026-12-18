@@ -10,7 +10,8 @@ Objective: decide, on development data only (targets before 2023, test never loa
 - S4. "seria bueno mirar errores mae por pais y horizontes y buscar discusiones por pais y agrupadas desde la prediccion y la explicabilidad de nuestro modelo" — MAE per country and per regional group.
 - S5. "revisa bien como incluir los paises latinos y los que teniamos de referencia, incluido colombia, busxamos una base de datos armonizada, si seguimos mezclando paises" — research only in this pass.
 - S6. "revisa muy bien como configurar las comparaciones contra los modelos base (incluido los sugeridos por el jurado) si son entrenados por pais, no con tofas las vairables, es jusot la comparacion? ... que otras redes deberiamos contrastar entonces? el hamiltoniano sigue como parte de nuestra red?" — research and a recommendation; baselines in the exploration get the same information set where they can use it.
-- Assumption: the horizon stays one quarter in this pass; multi-horizon is deferred.
+- S7. Operator chose option A ("A"): one mixed model; flows optional inputs for flow countries, Latin America rates-only (ILOSTAT, education).
+- S8. "si, y deja tambien en el diseño los horizontes a probar" — download authorized: public ILOSTAT API (rplumber.ilo.org), 20 European peers plus MEX and PER, quarterly since 2000; design states the horizons.
 
 ## Tasks
 
@@ -19,7 +20,9 @@ Objective: decide, on development data only (targets before 2023, test never loa
 | T1 | S1–S4 | inline | done (rolling + country-left-out; masked scoring and multi-horizon deferred) | datasets/global-explore/README.md |
 | T2 | S5 | delegated research (read-only) | done | log L3 |
 | T3 | S6 | delegated research (read-only) | done | log L3 |
-| T4 | S1 (uncertainty) | inline, after T1 | open | |
+| T4 | S1 (uncertainty) | inline, after T6 | open | |
+| T5 | S7, S8 | inline | done | datasets/mixed-panel/{sources.py,fetch.py,raw/,DESIGN.md} |
+| T6 | S7 | inline | open: build panel (one survey per country), linked-vs-official control, mixed-model run | |
 
 ## Log
 
@@ -27,3 +30,4 @@ Objective: decide, on development data only (targets before 2023, test never loa
 - L2 Facts established: pooled OLS anchor (no country effects) + certified c; 393/65/240 windows; one horizon; val 2021 has 4 windows because 2021Q1 (IESS break) has 1 complete table; Eurostat flows start 2010Q2 by design; Colombia only in E9 (monthly ILOSTAT rates plus quarterly CPI, FX, industry, advanced-education share, vacancies); probe e2e.py showed the validation set too thin to select a flexible level model.
 - L3 Research: no harmonized quarterly flow source spans EU, Pacific Alliance and Balkans; ILOSTAT quarterly rates (ISCED education) harmonize rates; Latin American flows only from national panel microdata (Chile ENE, Mexico ENOE, Peru, Brazil; Donovan-Lu-Schoellman QJE 2023 access table); Colombia has no quarterly flows. Fair comparison needs an information ladder (local, pooled, pooled + country effects, pooled + covariates, network); flexibility is an enabling design, not novelty; contrasts: pooled ARX with effects, global LightGBM, DLinear, DeepAR or TFT; Hamiltonian kept as a structural prior tested by J/R ablation and small-data transfer.
 - L4 Results (datasets/global-explore/README.md): rolling without 2020-21, one network deep level 0.363 vs SARIMA 0.411 vs v4 0.498; country left out 0.420 vs SARIMA 0.411 vs v4 0.523. Next: operator decision on the v6 direction.
+- L5 2026-12-17 ILOSTAT fetched for 29 countries (8 indicators, quarterly, since 2000); MEX 2000Q2.., PER 2001Q2.. (three surveys), COL two surveys, POL and DOM two. DESIGN.md written with horizons h=1..4 (h=1 primary, certificate only at h=1).

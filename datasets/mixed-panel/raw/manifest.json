@@ -1,0 +1,93 @@
+{
+ "retrieved": "2026-12-17",
+ "sources": [
+  {
+   "file": "ilostat/UNE_DEAP_SEX_AGE_RT_Q.csv.gz",
+   "url": "https://rplumber.ilo.org/data/indicator/?id=UNE_DEAP_SEX_AGE_RT_Q&ref_area=AUT+BEL+CHE+CYP+CZE+DEU+FIN+GRC+HUN+ITA+LTU+NLD+NOR+POL+PRT+ROU+SVN+SWE+TUR+SRB+MNE+MKD+COL+CHL+MEX+PER+URY+DOM&sex=SEX_T&classif1=AGE_YTHADULT_YGE15+AGE_YTHADULT_Y15-24+AGE_YTHADULT_YGE25&timefrom=2000&format=.csv&type=code",
+   "retrieved": "2026-12-17",
+   "bytes": 718048,
+   "sha256": "58d57a4fd181f626a8ee2d445d4a510682d11fc71a91bb8a62f9465944c0bdf3",
+   "provider": "ilostat",
+   "dataset": "UNE_DEAP_SEX_AGE_RT_Q",
+   "variable": "une_rate",
+   "unit": "pct"
+  },
+  {
+   "file": "ilostat/EAP_DWAP_SEX_AGE_RT_Q.csv.gz",
+   "url": "https://rplumber.ilo.org/data/indicator/?id=EAP_DWAP_SEX_AGE_RT_Q&ref_area=AUT+BEL+CHE+CYP+CZE+DEU+FIN+GRC+HUN+ITA+LTU+NLD+NOR+POL+PRT+ROU+SVN+SWE+TUR+SRB+MNE+MKD+COL+CHL+MEX+PER+URY+DOM&sex=SEX_T&classif1=AGE_YTHADULT_YGE15+AGE_YTHADULT_Y15-24+AGE_YTHADULT_YGE25&timefrom=2000&format=.csv&type=code",
+   "retrieved": "2026-12-17",
+   "bytes": 715435,
+   "sha256": "34937b2dda7b7408871beb4517f41dd6ac56b0f815da804ec33347f615beaf47",
+   "provider": "ilostat",
+   "dataset": "EAP_DWAP_SEX_AGE_RT_Q",
+   "variable": "participation_rate",
+   "unit": "pct"
+  },
+  {
+   "file": "ilostat/EMP_DWAP_SEX_AGE_RT_Q.csv.gz",
+   "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_DWAP_SEX_AGE_RT_Q&ref_area=AUT+BEL+CHE+CYP+CZE+DEU+FIN+GRC+HUN+ITA+LTU+NLD+NOR+POL+PRT+ROU+SVN+SWE+TUR+SRB+MNE+MKD+COL+CHL+MEX+PER+URY+DOM&sex=SEX_T&classif1=AGE_YTHADULT_YGE15+AGE_YTHADULT_Y15-24+AGE_YTHADULT_YGE25&timefrom=2000&format=.csv&type=code",
+   "retrieved": "2026-12-17",
+   "bytes": 715660,
+   "sha256": "c8cc69fc7d3330148e92fadf2547b5386a78a2e74a1743acb7d975fd19c8c85e",
+   "provider": "ilostat",
+   "dataset": "EMP_DWAP_SEX_AGE_RT_Q",
+   "variable": "employment_rate",
+   "unit": "pct"
+  },
+  {
+   "file": "ilostat/POP_XWAP_SEX_AGE_NB_Q.csv.gz",
+   "url": "https://rplumber.ilo.org/data/indicator/?id=POP_XWAP_SEX_AGE_NB_Q&ref_area=AUT+BEL+CHE+CYP+CZE+DEU+FIN+GRC+HUN+ITA+LTU+NLD+NOR+POL+PRT+ROU+SVN+SWE+TUR+SRB+MNE+MKD+COL+CHL+MEX+PER+URY+DOM&sex=SEX_T&classif1=AGE_YTHADULT_YGE15+AGE_YTHADULT_Y15-24+AGE_YTHADULT_YGE25&timefrom=2000&format=.csv&type=code",
+   "retrieved": "2026-12-17",
+   "bytes": 728173,
+   "sha256": "fe0f2a44c576a40d2364c9852d0ceccea894a8acbfce7050b44ef02081d9e1fc",
+   "provider": "ilostat",
+   "dataset": "POP_XWAP_SEX_AGE_NB_Q",
+   "variable": "population",
+   "unit": "thousands"
+  },
+  {
+   "file": "ilostat/EAP_TEAP_SEX_AGE_NB_Q.csv.gz",
+   "url": "https://rplumber.ilo.org/data/indicator/?id=EAP_TEAP_SEX_AGE_NB_Q&ref_area=AUT+BEL+CHE+CYP+CZE+DEU+FIN+GRC+HUN+ITA+LTU+NLD+NOR+POL+PRT+ROU+SVN+SWE+TUR+SRB+MNE+MKD+COL+CHL+MEX+PER+URY+DOM&sex=SEX_T&classif1=AGE_YTHADULT_YGE15+AGE_YTHADULT_Y15-24+AGE_YTHADULT_YGE25&timefrom=2000&format=.csv&type=code",
+   "retrieved": "2026-12-17",
+   "bytes": 726385,
+   "sha256": "01ac5908d7e14ed1269d8e6f8ee93fafe471cbc8280645d698dccd9e49970313",
+   "provider": "ilostat",
+   "dataset": "EAP_TEAP_SEX_AGE_NB_Q",
+   "variable": "labour_force",
+   "unit": "thousands"
+  },
+  {
+   "file": "ilostat/UNE_TUNE_SEX_AGE_DUR_NB_Q.csv.gz",
+   "url": "https://rplumber.ilo.org/data/indicator/?id=UNE_TUNE_SEX_AGE_DUR_NB_Q&ref_area=AUT+BEL+CHE+CYP+CZE+DEU+FIN+GRC+HUN+ITA+LTU+NLD+NOR+POL+PRT+ROU+SVN+SWE+TUR+SRB+MNE+MKD+COL+CHL+MEX+PER+URY+DOM&sex=SEX_T&classif1=AGE_YTHADULT_YGE15&timefrom=2000&format=.csv&type=code",
+   "retrieved": "2026-12-17",
+   "bytes": 3246169,
+   "sha256": "65e19c56ad3eb1c2bb7ca4602314c53e92e37ba9f0e54be222b502aa77204edf",
+   "provider": "ilostat",
+   "dataset": "UNE_TUNE_SEX_AGE_DUR_NB_Q",
+   "variable": "unemployed",
+   "unit": "thousands"
+  },
+  {
+   "file": "ilostat/UNE_DEAP_SEX_AGE_EDU_RT_Q.csv.gz",
+   "url": "https://rplumber.ilo.org/data/indicator/?id=UNE_DEAP_SEX_AGE_EDU_RT_Q&ref_area=AUT+BEL+CHE+CYP+CZE+DEU+FIN+GRC+HUN+ITA+LTU+NLD+NOR+POL+PRT+ROU+SVN+SWE+TUR+SRB+MNE+MKD+COL+CHL+MEX+PER+URY+DOM&sex=SEX_T&classif1=AGE_YTHADULT_YGE25&timefrom=2000&format=.csv&type=code&classif2=EDU_AGGREGATE_TOTAL+EDU_AGGREGATE_LTB+EDU_AGGREGATE_BAS+EDU_AGGREGATE_INT+EDU_AGGREGATE_ADV+EDU_AGGREGATE_X",
+   "retrieved": "2026-12-17",
+   "bytes": 1463790,
+   "sha256": "4c9b1f36e6dbdccf41ddb0b35cd76ea21eb11f0868413a3700d1fd437a5bb0e6",
+   "provider": "ilostat",
+   "dataset": "UNE_DEAP_SEX_AGE_EDU_RT_Q",
+   "variable": "une_rate_edu",
+   "unit": "pct"
+  },
+  {
+   "file": "ilostat/EAP_TEAP_SEX_AGE_EDU_NB_Q.csv.gz",
+   "url": "https://rplumber.ilo.org/data/indicator/?id=EAP_TEAP_SEX_AGE_EDU_NB_Q&ref_area=AUT+BEL+CHE+CYP+CZE+DEU+FIN+GRC+HUN+ITA+LTU+NLD+NOR+POL+PRT+ROU+SVN+SWE+TUR+SRB+MNE+MKD+COL+CHL+MEX+PER+URY+DOM&sex=SEX_T&classif1=AGE_YTHADULT_YGE25&timefrom=2000&format=.csv&type=code&classif2=EDU_AGGREGATE_TOTAL+EDU_AGGREGATE_LTB+EDU_AGGREGATE_BAS+EDU_AGGREGATE_INT+EDU_AGGREGATE_ADV+EDU_AGGREGATE_X",
+   "retrieved": "2026-12-17",
+   "bytes": 1533547,
+   "sha256": "c66b66a807905c20eb9188b5b5745b9cffaf5c432713dd6059abb3fa2365910f",
+   "provider": "ilostat",
+   "dataset": "EAP_TEAP_SEX_AGE_EDU_NB_Q",
+   "variable": "labour_force_edu",
+   "unit": "thousands"
+  }
+ ]
+}
