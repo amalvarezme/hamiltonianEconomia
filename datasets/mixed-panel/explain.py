@@ -17,6 +17,7 @@ Usage: <venv python> explain.py
 """
 import csv
 import glob
+import sys
 from collections import defaultdict
 
 import numpy as np
@@ -25,9 +26,11 @@ from scipy.stats import spearmanr
 
 import mixed as m
 
+RESULTS_DIR = sys.argv[sys.argv.index("--dir") + 1] if "--dir" in sys.argv else "Results/posthoc"  # --dir Results/final: r17 re-runs
+
 COVID = (2020, 2021)
 sh = {}
-for f in sorted(glob.glob("Results/posthoc/*/shapley.npz")):
+for f in sorted(glob.glob(f"{RESULTS_DIR}/*/shapley.npz")):
     z = np.load(f)
     year = int(f.split("/")[-2])
     names = list(z["groups"])
@@ -102,7 +105,7 @@ for k in sorted(set(lab)):
     print(f"cluster {k}: " + ", ".join(f"{c} ({GROUP[c][:3]})" for c, l in zip(Cf, lab) if l == k))
 
 print("\n### Q6 what the deep part adds (post-hoc reading), without 2020-21")
-rows = [r for f in sorted(glob.glob("Results/posthoc/*/rows.csv")) for r in csv.DictReader(open(f)) if int(r["fold"]) not in COVID]
+rows = [r for f in sorted(glob.glob(f"{RESULTS_DIR}/*/rows.csv")) for r in csv.DictReader(open(f)) if int(r["fold"]) not in COVID]
 print("| h | var share skip | deep | seasonal | MAE full | MAE without deep | MAE without seasonal |\n|---|---|---|---|---|---|---|")
 for h in "1234":
     R = [r for r in rows if r["h"] == h]

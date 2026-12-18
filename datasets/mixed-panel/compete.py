@@ -23,11 +23,15 @@ BASE = {"persistence": "rolling", "seasonal naive": "rolling", "local linear, pe
         "pooled ridge + country seasonal effects": "seasonal", "network": "seasonal"}
 if not V0:
     BASE["LSTNet (pooled)"] = "lstnet"          # lstnet.py, added 2026-12-18; --v0 keeps the old table
+if "--net" in sys.argv:                          # with another network: the r16 hybrid and the r17 arch at full weight
+    for k, v in (("init", "seasonfix"), ("LSTNet core + highway", "arch")):
+        if k != NET:
+            BASE[k] = v
 
 
 def load(covid):
     err = defaultdict(list)
-    for d in ("rolling", "seasonal", "seasonfix", "lstnet", "arch"):
+    for d in ("rolling", "seasonal", "seasonfix", "lstnet", "arch", "final"):
         for f in glob.glob(f"Results/{d}/*/predictions.csv"):
             for r in csv.DictReader(open(f)):
                 m = r["model"]

@@ -17,6 +17,7 @@ Usage: <venv python> explain3.py
 """
 import csv
 import glob
+import sys
 import gzip
 from pathlib import Path
 from collections import defaultdict
@@ -25,6 +26,8 @@ import numpy as np
 
 import eurostat
 import mixed as m
+
+RESULTS_DIR = sys.argv[sys.argv.index("--dir") + 1] if "--dir" in sys.argv else "Results/posthoc"  # --dir Results/final: r17 re-runs
 
 rng = np.random.default_rng(0)
 panel = m.load()
@@ -133,7 +136,7 @@ for name, pair in PLANES.items():
           f"{same}/{len(cs)} | {period:.1f} | {np.median(lead):+.0f} |")
 
 print("\n### Does the cycle explain the network's errors? (fold-honest planes, without 2020-21)")
-rows = [r for f in sorted(glob.glob("Results/posthoc/*/rows.csv")) for r in csv.DictReader(open(f))
+rows = [r for f in sorted(glob.glob(f"{RESULTS_DIR}/*/rows.csv")) for r in csv.DictReader(open(f))
         if int(r["fold"]) not in (2020, 2021)]
 print("| plane | h | n (countries) | Spearman(error, cycle-implied change of u) | 95% country bootstrap | MAE network | MAE network + b * implied (b from earlier folds) |")
 print("|---|---|---|---|---|---|---|")

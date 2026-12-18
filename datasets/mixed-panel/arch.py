@@ -71,25 +71,28 @@ class ArchNet(g.GraphNet):
         return lin + self.head(t.cat([h, self.country(country), self.group(group)], 1)) + self.seasonal(country, group, season0)
 
 
-def fit(d, tr, y_tr, va, y_va, stats, seed, W0, epochs, arm):
+def fit(d, tr, y_tr, va, y_va, stats, seed, W0, epochs, arm, init=True, cw=None):
+    """init: seasonal levels start from the data (default) or at zero; cw: per-cell loss weights [n_tr, 4]."""
     core, linear = ARMS[arm]
     t.manual_seed(seed)
     a = ph.tensors(d, tr, stats, y_tr)
     net = ArchNet(a[0].shape[-1], a[1].shape[-1], W0, core, linear)
-    G0, D0 = ph.season_init(d, tr, stats, y_tr, W0)
-    with t.no_grad():
-        net.G.copy_(t.tensor(G0, dtype=t.float32))
-        net.D.copy_(t.tensor(D0, dtype=t.float32))
+    if init:
+        G0, D0 = ph.season_init(d, tr, stats, y_tr, W0)
+        with t.no_grad():
+            net.G.copy_(t.tensor(G0, dtype=t.float32))
+            net.D.copy_(t.tensor(D0, dtype=t.float32))
     w = t.tensor(1. / sz.scales(d, tr, y_tr)[d["country"][tr]] ** 2, dtype=t.float32)
     w = w / w.mean()
     opt = t.optim.AdamW(net.parameters(), lr=.005, weight_decay=.01)
     b = ph.tensors(d, va, stats, y_va) if va is not None else None
     ok = ~t.isnan(a[7])
+    okw = ok.float() if cw is None else ok * t.tensor(cw, dtype=t.float32)
     best, chosen = np.inf, epochs
     for ep in range(1, epochs + 1):
         net.train()
         opt.zero_grad()
-        loss = (((net.forward_all(*a[:7]) - t.nan_to_num(a[7])).square() * ok).sum(1) * w).sum() / ok.sum()
+        loss = (((net.forward_all(*a[:7]) - t.nan_to_num(a[7])).square() * okw).sum(1) * w).sum() / ok.sum()
         loss = loss + .01 * net.country.weight.square().mean() + net.penalty()
         loss.backward()
         opt.step()

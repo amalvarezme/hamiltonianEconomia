@@ -20,8 +20,10 @@ import math
 import sys
 from collections import defaultdict
 
+RESULTS_DIR = sys.argv[sys.argv.index("--dir") + 1] if "--dir" in sys.argv else "Results/posthoc"  # --dir Results/final: r17 re-runs
+
 A, GAMMA, FIRST = .1, .05, 2014
-rows = [r for f in sorted(glob.glob("Results/posthoc/*/rows.csv")) for r in csv.DictReader(open(f))]
+rows = [r for f in sorted(glob.glob(f"{RESULTS_DIR}/*/rows.csv")) for r in csv.DictReader(open(f))]
 for r in rows:
     for k in ("y", "pred", "mc_mean", "mc_sd", "scale", "seed801", "seed802", "seed803"):
         r[k] = float(r[k])
