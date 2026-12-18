@@ -31,7 +31,7 @@ if "--net" in sys.argv:                          # with another network: the r16
 
 def load(covid):
     err = defaultdict(list)
-    for d in ("rolling", "seasonal", "seasonfix", "lstnet", "arch", "final"):
+    for d in ("rolling", "seasonal", "seasonfix", "lstnet", "arch", "final", "final0"):
         for f in glob.glob(f"Results/{d}/*/predictions.csv"):
             for r in csv.DictReader(open(f)):
                 m = r["model"]

@@ -17,7 +17,7 @@
 |---|---|---|---|
 | 0.428 | 0.585 | 0.659 | 0.687 |
 
-## R3. Seasonal start: data start - zero start (without 2020-21 folds)
+## R3. Seasonal start: data start (declared) - zero start (without 2020-21 folds)
 
 | contrast | h | n | difference | 95% quarter bootstrap | 95% country bootstrap |
 |---|---|---|---|---|---|
@@ -28,7 +28,7 @@
 
 One quarter, by economy (sorted by seasonal amplitude, fold 2022):
 
-| economy | amplitude (pp) | data - zero start |
+| economy | amplitude (pp) | data start - zero start |
 |---|---|---|
 | FIN | 1.89 | +0.004 |
 | COL | 1.83 | -0.056 |
@@ -59,7 +59,7 @@ One quarter, by economy (sorted by seasonal amplitude, fold 2022):
 | CZE | 0.35 | -0.016 |
 | DOM | 0.21 | -0.013 |
 
-Spearman(amplitude, gain) = -0.22 over 28 economies (negative: larger amplitude, larger gain).
+Spearman(amplitude, data start - zero start) = -0.22 over 28 economies.
 
 ## R4. Stability of the learned seasonal profiles
 

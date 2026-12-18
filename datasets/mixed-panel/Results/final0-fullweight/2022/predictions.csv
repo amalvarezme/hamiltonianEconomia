@@ -1,0 +1,1255 @@
+fold,model,seed,country,group,origin,h,y,pred,epochs
+2022,full weight,801,AUT,Europe,8084,4,5.522,6.4279,274
+2022,full weight,801,AUT,Europe,8085,3,5.522,6.5626,274
+2022,full weight,801,AUT,Europe,8085,4,4.578,5.7442,274
+2022,full weight,801,AUT,Europe,8086,2,5.522,5.6863,274
+2022,full weight,801,AUT,Europe,8086,3,4.578,4.9781,274
+2022,full weight,801,AUT,Europe,8086,4,4.904,4.6353,274
+2022,full weight,801,AUT,Europe,8087,1,5.522,5.6326,274
+2022,full weight,801,AUT,Europe,8087,2,4.578,4.9616,274
+2022,full weight,801,AUT,Europe,8087,3,4.904,4.6549,274
+2022,full weight,801,AUT,Europe,8087,4,4.968,4.4887,274
+2022,full weight,801,AUT,Europe,8088,1,4.578,4.8493,274
+2022,full weight,801,AUT,Europe,8088,2,4.904,4.4036,274
+2022,full weight,801,AUT,Europe,8088,3,4.968,4.3074,274
+2022,full weight,801,AUT,Europe,8089,1,4.904,4.3077,274
+2022,full weight,801,AUT,Europe,8089,2,4.968,4.219,274
+2022,full weight,801,AUT,Europe,8090,1,4.968,4.8586,274
+2022,full weight,801,BEL,Europe,8084,4,5.335,5.2398,274
+2022,full weight,801,BEL,Europe,8085,3,5.335,6.0461,274
+2022,full weight,801,BEL,Europe,8085,4,5.607,5.3804,274
+2022,full weight,801,BEL,Europe,8086,2,5.335,6.0025,274
+2022,full weight,801,BEL,Europe,8086,3,5.607,5.5349,274
+2022,full weight,801,BEL,Europe,8086,4,5.648,5.6919,274
+2022,full weight,801,BEL,Europe,8087,1,5.335,5.6523,274
+2022,full weight,801,BEL,Europe,8087,2,5.607,5.1103,274
+2022,full weight,801,BEL,Europe,8087,3,5.648,5.3401,274
+2022,full weight,801,BEL,Europe,8087,4,5.64,4.7973,274
+2022,full weight,801,BEL,Europe,8088,1,5.607,4.829,274
+2022,full weight,801,BEL,Europe,8088,2,5.648,4.9446,274
+2022,full weight,801,BEL,Europe,8088,3,5.64,4.5667,274
+2022,full weight,801,BEL,Europe,8089,1,5.648,5.759,274
+2022,full weight,801,BEL,Europe,8089,2,5.64,5.2338,274
+2022,full weight,801,BEL,Europe,8090,1,5.64,5.2457,274
+2022,full weight,801,CHE,Europe,8084,4,4.501,4.446,274
+2022,full weight,801,CHE,Europe,8085,3,4.501,4.6922,274
+2022,full weight,801,CHE,Europe,8085,4,3.975,3.7142,274
+2022,full weight,801,CHE,Europe,8086,2,4.501,4.6681,274
+2022,full weight,801,CHE,Europe,8086,3,3.975,3.7823,274
+2022,full weight,801,CHE,Europe,8086,4,4.036,3.7796,274
+2022,full weight,801,CHE,Europe,8087,1,4.501,4.3684,274
+2022,full weight,801,CHE,Europe,8087,2,3.975,3.5344,274
+2022,full weight,801,CHE,Europe,8087,3,4.036,3.6344,274
+2022,full weight,801,CHE,Europe,8087,4,3.978,2.9845,274
+2022,full weight,801,CHE,Europe,8088,1,3.975,3.5797,274
+2022,full weight,801,CHE,Europe,8088,2,4.036,3.5965,274
+2022,full weight,801,CHE,Europe,8088,3,3.978,3.0329,274
+2022,full weight,801,CHE,Europe,8089,1,4.036,3.991,274
+2022,full weight,801,CHE,Europe,8089,2,3.978,3.4681,274
+2022,full weight,801,CHE,Europe,8090,1,3.978,3.5425,274
+2022,full weight,801,CHL,Pacific Alliance,8084,4,8.271,6.9338,274
+2022,full weight,801,CHL,Pacific Alliance,8085,3,8.271,7.5053,274
+2022,full weight,801,CHL,Pacific Alliance,8085,4,8.264,6.9863,274
+2022,full weight,801,CHL,Pacific Alliance,8086,2,8.271,7.4046,274
+2022,full weight,801,CHL,Pacific Alliance,8086,3,8.264,7.1664,274
+2022,full weight,801,CHL,Pacific Alliance,8086,4,8.475,6.8174,274
+2022,full weight,801,CHL,Pacific Alliance,8087,1,8.271,7.4004,274
+2022,full weight,801,CHL,Pacific Alliance,8087,2,8.264,7.022,274
+2022,full weight,801,CHL,Pacific Alliance,8087,3,8.475,6.6573,274
+2022,full weight,801,CHL,Pacific Alliance,8087,4,8.314,5.5252,274
+2022,full weight,801,CHL,Pacific Alliance,8088,1,8.264,7.7495,274
+2022,full weight,801,CHL,Pacific Alliance,8088,2,8.475,7.0276,274
+2022,full weight,801,CHL,Pacific Alliance,8088,3,8.314,6.1307,274
+2022,full weight,801,CHL,Pacific Alliance,8089,1,8.475,7.6888,274
+2022,full weight,801,CHL,Pacific Alliance,8089,2,8.314,6.7751,274
+2022,full weight,801,CHL,Pacific Alliance,8090,1,8.314,7.7573,274
+2022,full weight,801,COL,Pacific Alliance,8088,1,10.395,11.4666,274
+2022,full weight,801,COL,Pacific Alliance,8088,2,10.176,10.7592,274
+2022,full weight,801,COL,Pacific Alliance,8088,3,9.103,9.5924,274
+2022,full weight,801,COL,Pacific Alliance,8089,1,10.176,9.9125,274
+2022,full weight,801,COL,Pacific Alliance,8089,2,9.103,8.5322,274
+2022,full weight,801,COL,Pacific Alliance,8090,1,9.103,9.1891,274
+2022,full weight,801,CYP,Europe,8084,4,6.264,6.3441,274
+2022,full weight,801,CYP,Europe,8085,3,6.264,7.7306,274
+2022,full weight,801,CYP,Europe,8085,4,6.29,6.2368,274
+2022,full weight,801,CYP,Europe,8086,2,6.264,6.8899,274
+2022,full weight,801,CYP,Europe,8086,3,6.29,5.6994,274
+2022,full weight,801,CYP,Europe,8086,4,6.135,5.4659,274
+2022,full weight,801,CYP,Europe,8087,1,6.264,6.7627,274
+2022,full weight,801,CYP,Europe,8087,2,6.29,5.6422,274
+2022,full weight,801,CYP,Europe,8087,3,6.135,5.5584,274
+2022,full weight,801,CYP,Europe,8087,4,6.406,5.2172,274
+2022,full weight,801,CYP,Europe,8088,1,6.29,5.198,274
+2022,full weight,801,CYP,Europe,8088,2,6.135,5.1598,274
+2022,full weight,801,CYP,Europe,8088,3,6.406,4.9675,274
+2022,full weight,801,CYP,Europe,8089,1,6.135,6.2161,274
+2022,full weight,801,CYP,Europe,8089,2,6.406,5.9602,274
+2022,full weight,801,CYP,Europe,8090,1,6.406,5.9177,274
+2022,full weight,801,CZE,Europe,8084,4,2.359,2.3864,274
+2022,full weight,801,CZE,Europe,8085,3,2.359,2.6954,274
+2022,full weight,801,CZE,Europe,8085,4,2.133,2.0217,274
+2022,full weight,801,CZE,Europe,8086,2,2.359,2.6506,274
+2022,full weight,801,CZE,Europe,8086,3,2.133,2.0722,274
+2022,full weight,801,CZE,Europe,8086,4,1.811,2.0072,274
+2022,full weight,801,CZE,Europe,8087,1,2.359,2.3951,274
+2022,full weight,801,CZE,Europe,8087,2,2.133,1.9576,274
+2022,full weight,801,CZE,Europe,8087,3,1.811,1.943,274
+2022,full weight,801,CZE,Europe,8087,4,2.598,1.7874,274
+2022,full weight,801,CZE,Europe,8088,1,2.133,1.9173,274
+2022,full weight,801,CZE,Europe,8088,2,1.811,2.0351,274
+2022,full weight,801,CZE,Europe,8088,3,2.598,1.8885,274
+2022,full weight,801,CZE,Europe,8089,1,1.811,2.375,274
+2022,full weight,801,CZE,Europe,8089,2,2.598,2.3481,274
+2022,full weight,801,CZE,Europe,8090,1,2.598,1.8969,274
+2022,full weight,801,DEU,Europe,8084,4,3.193,3.3183,274
+2022,full weight,801,DEU,Europe,8085,3,3.193,3.1341,274
+2022,full weight,801,DEU,Europe,8085,4,3.13,2.7644,274
+2022,full weight,801,DEU,Europe,8086,2,3.193,3.4257,274
+2022,full weight,801,DEU,Europe,8086,3,3.13,3.1412,274
+2022,full weight,801,DEU,Europe,8086,4,3.172,3.0512,274
+2022,full weight,801,DEU,Europe,8087,1,3.193,3.4854,274
+2022,full weight,801,DEU,Europe,8087,2,3.13,3.2288,274
+2022,full weight,801,DEU,Europe,8087,3,3.172,3.4453,274
+2022,full weight,801,DEU,Europe,8087,4,3.069,3.5266,274
+2022,full weight,801,DEU,Europe,8088,1,3.13,3.0334,274
+2022,full weight,801,DEU,Europe,8088,2,3.172,3.2468,274
+2022,full weight,801,DEU,Europe,8088,3,3.069,3.3971,274
+2022,full weight,801,DEU,Europe,8089,1,3.172,3.4313,274
+2022,full weight,801,DEU,Europe,8089,2,3.069,3.6113,274
+2022,full weight,801,DEU,Europe,8090,1,3.069,3.4215,274
+2022,full weight,801,DOM,Other Latin America,8084,4,6.651,7.0121,274
+2022,full weight,801,DOM,Other Latin America,8085,3,6.651,7.7149,274
+2022,full weight,801,DOM,Other Latin America,8085,4,5.385,6.8284,274
+2022,full weight,801,DOM,Other Latin America,8086,2,6.651,6.6776,274
+2022,full weight,801,DOM,Other Latin America,8086,3,5.385,5.771,274
+2022,full weight,801,DOM,Other Latin America,8086,4,5.048,6.0338,274
+2022,full weight,801,DOM,Other Latin America,8087,1,6.651,7.1828,274
+2022,full weight,801,DOM,Other Latin America,8087,2,5.385,6.2682,274
+2022,full weight,801,DOM,Other Latin America,8087,3,5.048,6.316,274
+2022,full weight,801,DOM,Other Latin America,8087,4,4.928,5.9819,274
+2022,full weight,801,DOM,Other Latin America,8088,1,5.385,5.9351,274
+2022,full weight,801,DOM,Other Latin America,8088,2,5.048,6.076,274
+2022,full weight,801,DOM,Other Latin America,8088,3,4.928,5.7347,274
+2022,full weight,801,DOM,Other Latin America,8089,1,5.048,5.3279,274
+2022,full weight,801,DOM,Other Latin America,8089,2,4.928,5.1026,274
+2022,full weight,801,DOM,Other Latin America,8090,1,4.928,4.624,274
+2022,full weight,801,FIN,Europe,8084,4,6.996,6.4551,274
+2022,full weight,801,FIN,Europe,8085,3,6.996,6.8611,274
+2022,full weight,801,FIN,Europe,8085,4,7.133,7.1964,274
+2022,full weight,801,FIN,Europe,8086,2,6.996,7.3718,274
+2022,full weight,801,FIN,Europe,8086,3,7.133,7.8588,274
+2022,full weight,801,FIN,Europe,8086,4,6.619,5.5562,274
+2022,full weight,801,FIN,Europe,8087,1,6.996,6.931,274
+2022,full weight,801,FIN,Europe,8087,2,7.133,7.3889,274
+2022,full weight,801,FIN,Europe,8087,3,6.619,5.3616,274
+2022,full weight,801,FIN,Europe,8087,4,6.123,5.3243,274
+2022,full weight,801,FIN,Europe,8088,1,7.133,7.3568,274
+2022,full weight,801,FIN,Europe,8088,2,6.619,5.2025,274
+2022,full weight,801,FIN,Europe,8088,3,6.123,5.35,274
+2022,full weight,801,FIN,Europe,8089,1,6.619,4.9559,274
+2022,full weight,801,FIN,Europe,8089,2,6.123,5.1248,274
+2022,full weight,801,FIN,Europe,8090,1,6.123,7.0996,274
+2022,full weight,801,GRC,Europe,8084,4,13.794,12.3436,274
+2022,full weight,801,GRC,Europe,8085,3,13.794,12.8493,274
+2022,full weight,801,GRC,Europe,8085,4,12.385,11.3143,274
+2022,full weight,801,GRC,Europe,8086,2,13.794,12.638,274
+2022,full weight,801,GRC,Europe,8086,3,12.385,11.4691,274
+2022,full weight,801,GRC,Europe,8086,4,11.658,10.7588,274
+2022,full weight,801,GRC,Europe,8087,1,13.794,13.0764,274
+2022,full weight,801,GRC,Europe,8087,2,12.385,11.7853,274
+2022,full weight,801,GRC,Europe,8087,3,11.658,11.1397,274
+2022,full weight,801,GRC,Europe,8087,4,11.882,11.6731,274
+2022,full weight,801,GRC,Europe,8088,1,12.385,12.2922,274
+2022,full weight,801,GRC,Europe,8088,2,11.658,11.5256,274
+2022,full weight,801,GRC,Europe,8088,3,11.882,12.3386,274
+2022,full weight,801,GRC,Europe,8089,1,11.658,11.8272,274
+2022,full weight,801,GRC,Europe,8089,2,11.882,12.4402,274
+2022,full weight,801,GRC,Europe,8090,1,11.882,12.2422,274
+2022,full weight,801,HUN,Europe,8084,4,3.686,3.4628,274
+2022,full weight,801,HUN,Europe,8085,3,3.686,3.745,274
+2022,full weight,801,HUN,Europe,8085,4,3.184,3.0935,274
+2022,full weight,801,HUN,Europe,8086,2,3.686,3.7839,274
+2022,full weight,801,HUN,Europe,8086,3,3.184,3.2468,274
+2022,full weight,801,HUN,Europe,8086,4,3.598,3.0699,274
+2022,full weight,801,HUN,Europe,8087,1,3.686,3.7743,274
+2022,full weight,801,HUN,Europe,8087,2,3.184,3.2835,274
+2022,full weight,801,HUN,Europe,8087,3,3.598,3.1117,274
+2022,full weight,801,HUN,Europe,8087,4,3.86,2.947,274
+2022,full weight,801,HUN,Europe,8088,1,3.184,3.1194,274
+2022,full weight,801,HUN,Europe,8088,2,3.598,2.963,274
+2022,full weight,801,HUN,Europe,8088,3,3.86,2.8326,274
+2022,full weight,801,HUN,Europe,8089,1,3.598,3.0602,274
+2022,full weight,801,HUN,Europe,8089,2,3.86,2.9751,274
+2022,full weight,801,HUN,Europe,8090,1,3.86,3.4266,274
+2022,full weight,801,ITA,Europe,8084,4,8.726,9.22,274
+2022,full weight,801,ITA,Europe,8085,3,8.726,9.6107,274
+2022,full weight,801,ITA,Europe,8085,4,7.941,8.6366,274
+2022,full weight,801,ITA,Europe,8086,2,8.726,9.4435,274
+2022,full weight,801,ITA,Europe,8086,3,7.941,8.6636,274
+2022,full weight,801,ITA,Europe,8086,4,7.689,8.1011,274
+2022,full weight,801,ITA,Europe,8087,1,8.726,9.0568,274
+2022,full weight,801,ITA,Europe,8087,2,7.941,8.2836,274
+2022,full weight,801,ITA,Europe,8087,3,7.689,7.7835,274
+2022,full weight,801,ITA,Europe,8087,4,7.925,8.2606,274
+2022,full weight,801,ITA,Europe,8088,1,7.941,7.9827,274
+2022,full weight,801,ITA,Europe,8088,2,7.689,7.2933,274
+2022,full weight,801,ITA,Europe,8088,3,7.925,7.9233,274
+2022,full weight,801,ITA,Europe,8089,1,7.689,7.2582,274
+2022,full weight,801,ITA,Europe,8089,2,7.925,7.7972,274
+2022,full weight,801,ITA,Europe,8090,1,7.925,8.3938,274
+2022,full weight,801,LTU,Europe,8084,4,6.342,5.8897,274
+2022,full weight,801,LTU,Europe,8085,3,6.342,6.2487,274
+2022,full weight,801,LTU,Europe,8085,4,5.241,5.4473,274
+2022,full weight,801,LTU,Europe,8086,2,6.342,6.2459,274
+2022,full weight,801,LTU,Europe,8086,3,5.241,5.6232,274
+2022,full weight,801,LTU,Europe,8086,4,5.847,4.8603,274
+2022,full weight,801,LTU,Europe,8087,1,6.342,6.8878,274
+2022,full weight,801,LTU,Europe,8087,2,5.241,6.1706,274
+2022,full weight,801,LTU,Europe,8087,3,5.847,5.5233,274
+2022,full weight,801,LTU,Europe,8087,4,6.406,5.2406,274
+2022,full weight,801,LTU,Europe,8088,1,5.241,5.6094,274
+2022,full weight,801,LTU,Europe,8088,2,5.847,4.8902,274
+2022,full weight,801,LTU,Europe,8088,3,6.406,4.7156,274
+2022,full weight,801,LTU,Europe,8089,1,5.847,4.5534,274
+2022,full weight,801,LTU,Europe,8089,2,6.406,4.4672,274
+2022,full weight,801,LTU,Europe,8090,1,6.406,5.7257,274
+2022,full weight,801,MEX,Pacific Alliance,8084,4,3.372,3.3522,274
+2022,full weight,801,MEX,Pacific Alliance,8085,3,3.372,3.3999,274
+2022,full weight,801,MEX,Pacific Alliance,8085,4,3.128,3.0271,274
+2022,full weight,801,MEX,Pacific Alliance,8086,2,3.372,3.3746,274
+2022,full weight,801,MEX,Pacific Alliance,8086,3,3.128,3.0591,274
+2022,full weight,801,MEX,Pacific Alliance,8086,4,3.308,3.443,274
+2022,full weight,801,MEX,Pacific Alliance,8087,1,3.372,3.4306,274
+2022,full weight,801,MEX,Pacific Alliance,8087,2,3.128,3.1144,274
+2022,full weight,801,MEX,Pacific Alliance,8087,3,3.308,3.5441,274
+2022,full weight,801,MEX,Pacific Alliance,8087,4,2.896,3.0759,274
+2022,full weight,801,MEX,Pacific Alliance,8088,1,3.128,3.1356,274
+2022,full weight,801,MEX,Pacific Alliance,8088,2,3.308,3.3402,274
+2022,full weight,801,MEX,Pacific Alliance,8088,3,2.896,2.877,274
+2022,full weight,801,MEX,Pacific Alliance,8089,1,3.308,3.4246,274
+2022,full weight,801,MEX,Pacific Alliance,8089,2,2.896,2.8448,274
+2022,full weight,801,MEX,Pacific Alliance,8090,1,2.896,2.8221,274
+2022,full weight,801,MKD,Balkans,8084,4,14.97,14.4982,274
+2022,full weight,801,MKD,Balkans,8085,3,14.97,15.5046,274
+2022,full weight,801,MKD,Balkans,8085,4,14.5,14.8587,274
+2022,full weight,801,MKD,Balkans,8086,2,14.97,15.4308,274
+2022,full weight,801,MKD,Balkans,8086,3,14.5,14.7736,274
+2022,full weight,801,MKD,Balkans,8086,4,14.311,14.0372,274
+2022,full weight,801,MKD,Balkans,8087,1,14.97,14.6321,274
+2022,full weight,801,MKD,Balkans,8087,2,14.5,13.9313,274
+2022,full weight,801,MKD,Balkans,8087,3,14.311,13.121,274
+2022,full weight,801,MKD,Balkans,8087,4,14.126,12.933,274
+2022,full weight,801,MKD,Balkans,8088,1,14.5,14.2191,274
+2022,full weight,801,MKD,Balkans,8088,2,14.311,13.6251,274
+2022,full weight,801,MKD,Balkans,8088,3,14.126,13.7487,274
+2022,full weight,801,MKD,Balkans,8089,1,14.311,13.8364,274
+2022,full weight,801,MKD,Balkans,8089,2,14.126,14.0158,274
+2022,full weight,801,MKD,Balkans,8090,1,14.126,14.4538,274
+2022,full weight,801,MNE,Balkans,8084,4,16.882,14.1799,274
+2022,full weight,801,MNE,Balkans,8085,3,16.882,14.8524,274
+2022,full weight,801,MNE,Balkans,8085,4,14.586,13.1403,274
+2022,full weight,801,MNE,Balkans,8086,2,16.882,14.2019,274
+2022,full weight,801,MNE,Balkans,8086,3,14.586,12.3259,274
+2022,full weight,801,MNE,Balkans,8086,4,13.257,11.4779,274
+2022,full weight,801,MNE,Balkans,8087,1,16.882,14.6079,274
+2022,full weight,801,MNE,Balkans,8087,2,14.586,12.7454,274
+2022,full weight,801,MNE,Balkans,8087,3,13.257,11.8658,274
+2022,full weight,801,MNE,Balkans,8087,4,14.806,12.0692,274
+2022,full weight,801,MNE,Balkans,8088,1,14.586,15.1471,274
+2022,full weight,801,MNE,Balkans,8088,2,13.257,14.0761,274
+2022,full weight,801,MNE,Balkans,8088,3,14.806,14.1104,274
+2022,full weight,801,MNE,Balkans,8089,1,13.257,14.1028,274
+2022,full weight,801,MNE,Balkans,8089,2,14.806,14.2872,274
+2022,full weight,801,MNE,Balkans,8090,1,14.806,13.9048,274
+2022,full weight,801,NLD,Europe,8084,4,3.628,3.8189,274
+2022,full weight,801,NLD,Europe,8085,3,3.628,3.8403,274
+2022,full weight,801,NLD,Europe,8085,4,3.32,3.23,274
+2022,full weight,801,NLD,Europe,8086,2,3.628,4.1755,274
+2022,full weight,801,NLD,Europe,8086,3,3.32,3.6857,274
+2022,full weight,801,NLD,Europe,8086,4,3.671,3.2462,274
+2022,full weight,801,NLD,Europe,8087,1,3.628,4.1143,274
+2022,full weight,801,NLD,Europe,8087,2,3.32,3.6596,274
+2022,full weight,801,NLD,Europe,8087,3,3.671,3.2772,274
+2022,full weight,801,NLD,Europe,8087,4,3.479,3.2304,274
+2022,full weight,801,NLD,Europe,8088,1,3.32,3.3584,274
+2022,full weight,801,NLD,Europe,8088,2,3.671,2.9775,274
+2022,full weight,801,NLD,Europe,8088,3,3.479,3.072,274
+2022,full weight,801,NLD,Europe,8089,1,3.671,3.2402,274
+2022,full weight,801,NLD,Europe,8089,2,3.479,3.3072,274
+2022,full weight,801,NLD,Europe,8090,1,3.479,4.1171,274
+2022,full weight,801,NOR,Europe,8084,4,3.292,3.4132,274
+2022,full weight,801,NOR,Europe,8085,3,3.292,3.6046,274
+2022,full weight,801,NOR,Europe,8085,4,3.301,3.3233,274
+2022,full weight,801,NOR,Europe,8086,2,3.292,3.5455,274
+2022,full weight,801,NOR,Europe,8086,3,3.301,3.404,274
+2022,full weight,801,NOR,Europe,8086,4,3.223,2.8634,274
+2022,full weight,801,NOR,Europe,8087,1,3.292,3.584,274
+2022,full weight,801,NOR,Europe,8087,2,3.301,3.5431,274
+2022,full weight,801,NOR,Europe,8087,3,3.223,3.2355,274
+2022,full weight,801,NOR,Europe,8087,4,3.114,2.8231,274
+2022,full weight,801,NOR,Europe,8088,1,3.301,3.4961,274
+2022,full weight,801,NOR,Europe,8088,2,3.223,3.1957,274
+2022,full weight,801,NOR,Europe,8088,3,3.114,2.9676,274
+2022,full weight,801,NOR,Europe,8089,1,3.223,3.1226,274
+2022,full weight,801,NOR,Europe,8089,2,3.114,2.9031,274
+2022,full weight,801,NOR,Europe,8090,1,3.114,3.3989,274
+2022,full weight,801,PER,Pacific Alliance,8088,1,3.624,4.0365,274
+2022,full weight,801,PER,Pacific Alliance,8088,2,3.651,3.6368,274
+2022,full weight,801,PER,Pacific Alliance,8088,3,3.428,2.9234,274
+2022,full weight,801,PER,Pacific Alliance,8089,1,3.651,3.411,274
+2022,full weight,801,PER,Pacific Alliance,8089,2,3.428,2.8884,274
+2022,full weight,801,PER,Pacific Alliance,8090,1,3.428,3.2181,274
+2022,full weight,801,POL,Europe,8084,4,3.036,2.8338,274
+2022,full weight,801,POL,Europe,8085,3,3.036,3.5669,274
+2022,full weight,801,POL,Europe,8085,4,2.585,2.837,274
+2022,full weight,801,POL,Europe,8086,2,3.036,3.5082,274
+2022,full weight,801,POL,Europe,8086,3,2.585,2.8721,274
+2022,full weight,801,POL,Europe,8086,4,2.817,2.5795,274
+2022,full weight,801,POL,Europe,8087,1,3.036,3.4853,274
+2022,full weight,801,POL,Europe,8087,2,2.585,2.9379,274
+2022,full weight,801,POL,Europe,8087,3,2.817,2.6612,274
+2022,full weight,801,POL,Europe,8087,4,2.808,2.6187,274
+2022,full weight,801,POL,Europe,8088,1,2.585,2.6723,274
+2022,full weight,801,POL,Europe,8088,2,2.817,2.5021,274
+2022,full weight,801,POL,Europe,8088,3,2.808,2.5168,274
+2022,full weight,801,POL,Europe,8089,1,2.817,2.638,274
+2022,full weight,801,POL,Europe,8089,2,2.808,2.7289,274
+2022,full weight,801,POL,Europe,8090,1,2.808,3.1446,274
+2022,full weight,801,PRT,Europe,8084,4,6.049,6.0908,274
+2022,full weight,801,PRT,Europe,8085,3,6.049,6.5175,274
+2022,full weight,801,PRT,Europe,8085,4,5.934,5.7816,274
+2022,full weight,801,PRT,Europe,8086,2,6.049,6.0626,274
+2022,full weight,801,PRT,Europe,8086,3,5.934,5.3876,274
+2022,full weight,801,PRT,Europe,8086,4,5.911,5.1913,274
+2022,full weight,801,PRT,Europe,8087,1,6.049,6.2246,274
+2022,full weight,801,PRT,Europe,8087,2,5.934,5.4739,274
+2022,full weight,801,PRT,Europe,8087,3,5.911,5.3197,274
+2022,full weight,801,PRT,Europe,8087,4,6.651,5.0749,274
+2022,full weight,801,PRT,Europe,8088,1,5.934,5.1901,274
+2022,full weight,801,PRT,Europe,8088,2,5.911,4.9115,274
+2022,full weight,801,PRT,Europe,8088,3,6.651,4.7964,274
+2022,full weight,801,PRT,Europe,8089,1,5.911,5.6376,274
+2022,full weight,801,PRT,Europe,8089,2,6.651,5.4244,274
+2022,full weight,801,PRT,Europe,8090,1,6.651,5.7548,274
+2022,full weight,801,ROU,Europe,8084,4,5.999,5.4265,274
+2022,full weight,801,ROU,Europe,8085,3,5.999,5.326,274
+2022,full weight,801,ROU,Europe,8085,4,5.28,4.1597,274
+2022,full weight,801,ROU,Europe,8086,2,5.999,5.8585,274
+2022,full weight,801,ROU,Europe,8086,3,5.28,4.9101,274
+2022,full weight,801,ROU,Europe,8086,4,5.392,4.4271,274
+2022,full weight,801,ROU,Europe,8087,1,5.999,6.2766,274
+2022,full weight,801,ROU,Europe,8087,2,5.28,5.2785,274
+2022,full weight,801,ROU,Europe,8087,3,5.392,4.7543,274
+2022,full weight,801,ROU,Europe,8087,4,5.79,4.7427,274
+2022,full weight,801,ROU,Europe,8088,1,5.28,5.1022,274
+2022,full weight,801,ROU,Europe,8088,2,5.392,4.5172,274
+2022,full weight,801,ROU,Europe,8088,3,5.79,4.5841,274
+2022,full weight,801,ROU,Europe,8089,1,5.392,4.7442,274
+2022,full weight,801,ROU,Europe,8089,2,5.79,4.8023,274
+2022,full weight,801,ROU,Europe,8090,1,5.79,5.462,274
+2022,full weight,801,SRB,Balkans,8084,4,9.75,9.447,274
+2022,full weight,801,SRB,Balkans,8085,3,9.75,9.7394,274
+2022,full weight,801,SRB,Balkans,8085,4,7.822,8.5469,274
+2022,full weight,801,SRB,Balkans,8086,2,9.75,9.6887,274
+2022,full weight,801,SRB,Balkans,8086,3,7.822,8.6219,274
+2022,full weight,801,SRB,Balkans,8086,4,7.857,8.4017,274
+2022,full weight,801,SRB,Balkans,8087,1,9.75,9.1125,274
+2022,full weight,801,SRB,Balkans,8087,2,7.822,8.4387,274
+2022,full weight,801,SRB,Balkans,8087,3,7.857,8.1724,274
+2022,full weight,801,SRB,Balkans,8087,4,8.343,8.0441,274
+2022,full weight,801,SRB,Balkans,8088,1,7.822,8.4554,274
+2022,full weight,801,SRB,Balkans,8088,2,7.857,8.2051,274
+2022,full weight,801,SRB,Balkans,8088,3,8.343,8.1108,274
+2022,full weight,801,SRB,Balkans,8089,1,7.857,7.2619,274
+2022,full weight,801,SRB,Balkans,8089,2,8.343,7.5063,274
+2022,full weight,801,SRB,Balkans,8090,1,8.343,7.6831,274
+2022,full weight,801,SVN,Europe,8084,4,4.31,4.0467,274
+2022,full weight,801,SVN,Europe,8085,3,4.31,4.6601,274
+2022,full weight,801,SVN,Europe,8085,4,4.234,3.7829,274
+2022,full weight,801,SVN,Europe,8086,2,4.31,4.8782,274
+2022,full weight,801,SVN,Europe,8086,3,4.234,4.1623,274
+2022,full weight,801,SVN,Europe,8086,4,4.021,3.8555,274
+2022,full weight,801,SVN,Europe,8087,1,4.31,4.7826,274
+2022,full weight,801,SVN,Europe,8087,2,4.234,4.0928,274
+2022,full weight,801,SVN,Europe,8087,3,4.021,3.9543,274
+2022,full weight,801,SVN,Europe,8087,4,3.472,3.934,274
+2022,full weight,801,SVN,Europe,8088,1,4.234,3.7369,274
+2022,full weight,801,SVN,Europe,8088,2,4.021,3.4737,274
+2022,full weight,801,SVN,Europe,8088,3,3.472,3.6288,274
+2022,full weight,801,SVN,Europe,8089,1,4.021,4.0335,274
+2022,full weight,801,SVN,Europe,8089,2,3.472,4.1674,274
+2022,full weight,801,SVN,Europe,8090,1,3.472,4.3317,274
+2022,full weight,801,SWE,Europe,8084,4,8.1,8.0395,274
+2022,full weight,801,SWE,Europe,8085,3,8.1,7.7275,274
+2022,full weight,801,SWE,Europe,8085,4,8.377,7.5344,274
+2022,full weight,801,SWE,Europe,8086,2,8.1,8.6393,274
+2022,full weight,801,SWE,Europe,8086,3,8.377,8.6532,274
+2022,full weight,801,SWE,Europe,8086,4,6.441,6.9606,274
+2022,full weight,801,SWE,Europe,8087,1,8.1,8.2837,274
+2022,full weight,801,SWE,Europe,8087,2,8.377,8.4197,274
+2022,full weight,801,SWE,Europe,8087,3,6.441,6.846,274
+2022,full weight,801,SWE,Europe,8087,4,6.748,6.3123,274
+2022,full weight,801,SWE,Europe,8088,1,8.377,8.1906,274
+2022,full weight,801,SWE,Europe,8088,2,6.441,6.4685,274
+2022,full weight,801,SWE,Europe,8088,3,6.748,6.1195,274
+2022,full weight,801,SWE,Europe,8089,1,6.441,6.6837,274
+2022,full weight,801,SWE,Europe,8089,2,6.748,6.4219,274
+2022,full weight,801,SWE,Europe,8090,1,6.748,6.4091,274
+2022,full weight,801,TUR,Europe,8084,4,11.6,11.1827,274
+2022,full weight,801,TUR,Europe,8085,3,11.6,11.8212,274
+2022,full weight,801,TUR,Europe,8085,4,10.2,10.4082,274
+2022,full weight,801,TUR,Europe,8086,2,11.6,11.8744,274
+2022,full weight,801,TUR,Europe,8086,3,10.2,10.5898,274
+2022,full weight,801,TUR,Europe,8086,4,10.1,11.4088,274
+2022,full weight,801,TUR,Europe,8087,1,11.6,11.5821,274
+2022,full weight,801,TUR,Europe,8087,2,10.2,10.5887,274
+2022,full weight,801,TUR,Europe,8087,3,10.1,11.4264,274
+2022,full weight,801,TUR,Europe,8087,4,10.1,11.2735,274
+2022,full weight,801,TUR,Europe,8088,1,10.2,10.1164,274
+2022,full weight,801,TUR,Europe,8088,2,10.1,10.5347,274
+2022,full weight,801,TUR,Europe,8088,3,10.1,10.6491,274
+2022,full weight,801,TUR,Europe,8089,1,10.1,10.6724,274
+2022,full weight,801,TUR,Europe,8089,2,10.1,10.8326,274
+2022,full weight,801,TUR,Europe,8090,1,10.1,10.2892,274
+2022,full weight,801,URY,Other Latin America,8088,1,8.021,6.87,274
+2022,full weight,801,URY,Other Latin America,8088,2,8.093,6.2747,274
+2022,full weight,801,URY,Other Latin America,8088,3,7.874,5.6922,274
+2022,full weight,801,URY,Other Latin America,8089,1,8.093,7.4584,274
+2022,full weight,801,URY,Other Latin America,8089,2,7.874,7.0946,274
+2022,full weight,801,URY,Other Latin America,8090,1,7.874,7.6825,274
+2022,full weight,802,AUT,Europe,8084,4,5.522,6.0773,192
+2022,full weight,802,AUT,Europe,8085,3,5.522,5.9987,192
+2022,full weight,802,AUT,Europe,8085,4,4.578,4.9781,192
+2022,full weight,802,AUT,Europe,8086,2,5.522,5.4495,192
+2022,full weight,802,AUT,Europe,8086,3,4.578,4.7501,192
+2022,full weight,802,AUT,Europe,8086,4,4.904,4.0485,192
+2022,full weight,802,AUT,Europe,8087,1,5.522,5.6146,192
+2022,full weight,802,AUT,Europe,8087,2,4.578,4.788,192
+2022,full weight,802,AUT,Europe,8087,3,4.904,4.3475,192
+2022,full weight,802,AUT,Europe,8087,4,4.968,4.1938,192
+2022,full weight,802,AUT,Europe,8088,1,4.578,4.691,192
+2022,full weight,802,AUT,Europe,8088,2,4.904,4.1829,192
+2022,full weight,802,AUT,Europe,8088,3,4.968,3.9164,192
+2022,full weight,802,AUT,Europe,8089,1,4.904,4.1666,192
+2022,full weight,802,AUT,Europe,8089,2,4.968,3.76,192
+2022,full weight,802,AUT,Europe,8090,1,4.968,4.5807,192
+2022,full weight,802,BEL,Europe,8084,4,5.335,5.4926,192
+2022,full weight,802,BEL,Europe,8085,3,5.335,5.6813,192
+2022,full weight,802,BEL,Europe,8085,4,5.607,4.8685,192
+2022,full weight,802,BEL,Europe,8086,2,5.335,5.7123,192
+2022,full weight,802,BEL,Europe,8086,3,5.607,5.1089,192
+2022,full weight,802,BEL,Europe,8086,4,5.648,5.1461,192
+2022,full weight,802,BEL,Europe,8087,1,5.335,5.5726,192
+2022,full weight,802,BEL,Europe,8087,2,5.607,4.6133,192
+2022,full weight,802,BEL,Europe,8087,3,5.648,4.7943,192
+2022,full weight,802,BEL,Europe,8087,4,5.64,4.2761,192
+2022,full weight,802,BEL,Europe,8088,1,5.607,4.5222,192
+2022,full weight,802,BEL,Europe,8088,2,5.648,4.5312,192
+2022,full weight,802,BEL,Europe,8088,3,5.64,4.0142,192
+2022,full weight,802,BEL,Europe,8089,1,5.648,5.5842,192
+2022,full weight,802,BEL,Europe,8089,2,5.64,4.9895,192
+2022,full weight,802,BEL,Europe,8090,1,5.64,5.1155,192
+2022,full weight,802,CHE,Europe,8084,4,4.501,4.2813,192
+2022,full weight,802,CHE,Europe,8085,3,4.501,4.5901,192
+2022,full weight,802,CHE,Europe,8085,4,3.975,3.561,192
+2022,full weight,802,CHE,Europe,8086,2,4.501,4.5371,192
+2022,full weight,802,CHE,Europe,8086,3,3.975,3.7818,192
+2022,full weight,802,CHE,Europe,8086,4,4.036,3.7472,192
+2022,full weight,802,CHE,Europe,8087,1,4.501,4.5161,192
+2022,full weight,802,CHE,Europe,8087,2,3.975,3.6139,192
+2022,full weight,802,CHE,Europe,8087,3,4.036,3.8322,192
+2022,full weight,802,CHE,Europe,8087,4,3.978,3.1904,192
+2022,full weight,802,CHE,Europe,8088,1,3.975,3.6022,192
+2022,full weight,802,CHE,Europe,8088,2,4.036,3.7977,192
+2022,full weight,802,CHE,Europe,8088,3,3.978,3.235,192
+2022,full weight,802,CHE,Europe,8089,1,4.036,4.2015,192
+2022,full weight,802,CHE,Europe,8089,2,3.978,3.5284,192
+2022,full weight,802,CHE,Europe,8090,1,3.978,3.4974,192
+2022,full weight,802,CHL,Pacific Alliance,8084,4,8.271,8.1463,192
+2022,full weight,802,CHL,Pacific Alliance,8085,3,8.271,7.707,192
+2022,full weight,802,CHL,Pacific Alliance,8085,4,8.264,7.1162,192
+2022,full weight,802,CHL,Pacific Alliance,8086,2,8.271,7.1428,192
+2022,full weight,802,CHL,Pacific Alliance,8086,3,8.264,6.7373,192
+2022,full weight,802,CHL,Pacific Alliance,8086,4,8.475,5.9834,192
+2022,full weight,802,CHL,Pacific Alliance,8087,1,8.271,7.3482,192
+2022,full weight,802,CHL,Pacific Alliance,8087,2,8.264,6.8003,192
+2022,full weight,802,CHL,Pacific Alliance,8087,3,8.475,6.1729,192
+2022,full weight,802,CHL,Pacific Alliance,8087,4,8.314,4.8684,192
+2022,full weight,802,CHL,Pacific Alliance,8088,1,8.264,7.5062,192
+2022,full weight,802,CHL,Pacific Alliance,8088,2,8.475,6.8784,192
+2022,full weight,802,CHL,Pacific Alliance,8088,3,8.314,5.5753,192
+2022,full weight,802,CHL,Pacific Alliance,8089,1,8.475,7.4988,192
+2022,full weight,802,CHL,Pacific Alliance,8089,2,8.314,6.4448,192
+2022,full weight,802,CHL,Pacific Alliance,8090,1,8.314,7.3499,192
+2022,full weight,802,COL,Pacific Alliance,8088,1,10.395,11.0024,192
+2022,full weight,802,COL,Pacific Alliance,8088,2,10.176,10.1873,192
+2022,full weight,802,COL,Pacific Alliance,8088,3,9.103,8.7416,192
+2022,full weight,802,COL,Pacific Alliance,8089,1,10.176,9.7933,192
+2022,full weight,802,COL,Pacific Alliance,8089,2,9.103,8.0256,192
+2022,full weight,802,COL,Pacific Alliance,8090,1,9.103,8.5445,192
+2022,full weight,802,CYP,Europe,8084,4,6.264,6.306,192
+2022,full weight,802,CYP,Europe,8085,3,6.264,7.187,192
+2022,full weight,802,CYP,Europe,8085,4,6.29,5.623,192
+2022,full weight,802,CYP,Europe,8086,2,6.264,6.05,192
+2022,full weight,802,CYP,Europe,8086,3,6.29,4.8858,192
+2022,full weight,802,CYP,Europe,8086,4,6.135,4.3319,192
+2022,full weight,802,CYP,Europe,8087,1,6.264,6.3864,192
+2022,full weight,802,CYP,Europe,8087,2,6.29,5.0079,192
+2022,full weight,802,CYP,Europe,8087,3,6.135,4.815,192
+2022,full weight,802,CYP,Europe,8087,4,6.406,4.245,192
+2022,full weight,802,CYP,Europe,8088,1,6.29,4.7306,192
+2022,full weight,802,CYP,Europe,8088,2,6.135,4.5129,192
+2022,full weight,802,CYP,Europe,8088,3,6.406,4.0082,192
+2022,full weight,802,CYP,Europe,8089,1,6.135,5.9154,192
+2022,full weight,802,CYP,Europe,8089,2,6.406,5.5421,192
+2022,full weight,802,CYP,Europe,8090,1,6.406,5.6509,192
+2022,full weight,802,CZE,Europe,8084,4,2.359,2.7189,192
+2022,full weight,802,CZE,Europe,8085,3,2.359,3.2325,192
+2022,full weight,802,CZE,Europe,8085,4,2.133,2.7865,192
+2022,full weight,802,CZE,Europe,8086,2,2.359,2.6608,192
+2022,full weight,802,CZE,Europe,8086,3,2.133,2.2432,192
+2022,full weight,802,CZE,Europe,8086,4,1.811,2.4373,192
+2022,full weight,802,CZE,Europe,8087,1,2.359,2.3542,192
+2022,full weight,802,CZE,Europe,8087,2,2.133,1.7524,192
+2022,full weight,802,CZE,Europe,8087,3,1.811,1.9285,192
+2022,full weight,802,CZE,Europe,8087,4,2.598,1.9827,192
+2022,full weight,802,CZE,Europe,8088,1,2.133,1.8106,192
+2022,full weight,802,CZE,Europe,8088,2,1.811,2.0045,192
+2022,full weight,802,CZE,Europe,8088,3,2.598,1.9045,192
+2022,full weight,802,CZE,Europe,8089,1,1.811,2.2926,192
+2022,full weight,802,CZE,Europe,8089,2,2.598,2.263,192
+2022,full weight,802,CZE,Europe,8090,1,2.598,1.7924,192
+2022,full weight,802,DEU,Europe,8084,4,3.193,3.864,192
+2022,full weight,802,DEU,Europe,8085,3,3.193,3.585,192
+2022,full weight,802,DEU,Europe,8085,4,3.13,3.3328,192
+2022,full weight,802,DEU,Europe,8086,2,3.193,3.3898,192
+2022,full weight,802,DEU,Europe,8086,3,3.13,3.1576,192
+2022,full weight,802,DEU,Europe,8086,4,3.172,3.4834,192
+2022,full weight,802,DEU,Europe,8087,1,3.193,3.4301,192
+2022,full weight,802,DEU,Europe,8087,2,3.13,3.1566,192
+2022,full weight,802,DEU,Europe,8087,3,3.172,3.3888,192
+2022,full weight,802,DEU,Europe,8087,4,3.069,3.4681,192
+2022,full weight,802,DEU,Europe,8088,1,3.13,2.934,192
+2022,full weight,802,DEU,Europe,8088,2,3.172,3.2647,192
+2022,full weight,802,DEU,Europe,8088,3,3.069,3.3833,192
+2022,full weight,802,DEU,Europe,8089,1,3.172,3.4528,192
+2022,full weight,802,DEU,Europe,8089,2,3.069,3.6031,192
+2022,full weight,802,DEU,Europe,8090,1,3.069,3.4368,192
+2022,full weight,802,DOM,Other Latin America,8084,4,6.651,6.0217,192
+2022,full weight,802,DOM,Other Latin America,8085,3,6.651,7.337,192
+2022,full weight,802,DOM,Other Latin America,8085,4,5.385,6.1195,192
+2022,full weight,802,DOM,Other Latin America,8086,2,6.651,6.5636,192
+2022,full weight,802,DOM,Other Latin America,8086,3,5.385,5.8457,192
+2022,full weight,802,DOM,Other Latin America,8086,4,5.048,5.6806,192
+2022,full weight,802,DOM,Other Latin America,8087,1,6.651,7.2425,192
+2022,full weight,802,DOM,Other Latin America,8087,2,5.385,6.3646,192
+2022,full weight,802,DOM,Other Latin America,8087,3,5.048,6.5682,192
+2022,full weight,802,DOM,Other Latin America,8087,4,4.928,6.2448,192
+2022,full weight,802,DOM,Other Latin America,8088,1,5.385,5.9676,192
+2022,full weight,802,DOM,Other Latin America,8088,2,5.048,5.8929,192
+2022,full weight,802,DOM,Other Latin America,8088,3,4.928,5.63,192
+2022,full weight,802,DOM,Other Latin America,8089,1,5.048,5.4065,192
+2022,full weight,802,DOM,Other Latin America,8089,2,4.928,4.9432,192
+2022,full weight,802,DOM,Other Latin America,8090,1,4.928,4.8906,192
+2022,full weight,802,FIN,Europe,8084,4,6.996,6.2116,192
+2022,full weight,802,FIN,Europe,8085,3,6.996,6.7739,192
+2022,full weight,802,FIN,Europe,8085,4,7.133,6.649,192
+2022,full weight,802,FIN,Europe,8086,2,6.996,7.0237,192
+2022,full weight,802,FIN,Europe,8086,3,7.133,7.1782,192
+2022,full weight,802,FIN,Europe,8086,4,6.619,4.764,192
+2022,full weight,802,FIN,Europe,8087,1,6.996,6.7015,192
+2022,full weight,802,FIN,Europe,8087,2,7.133,6.5901,192
+2022,full weight,802,FIN,Europe,8087,3,6.619,4.5348,192
+2022,full weight,802,FIN,Europe,8087,4,6.123,4.1773,192
+2022,full weight,802,FIN,Europe,8088,1,7.133,6.796,192
+2022,full weight,802,FIN,Europe,8088,2,6.619,4.5355,192
+2022,full weight,802,FIN,Europe,8088,3,6.123,4.3,192
+2022,full weight,802,FIN,Europe,8089,1,6.619,4.9408,192
+2022,full weight,802,FIN,Europe,8089,2,6.123,4.7017,192
+2022,full weight,802,FIN,Europe,8090,1,6.123,6.418,192
+2022,full weight,802,GRC,Europe,8084,4,13.794,13.499,192
+2022,full weight,802,GRC,Europe,8085,3,13.794,13.0589,192
+2022,full weight,802,GRC,Europe,8085,4,12.385,11.5054,192
+2022,full weight,802,GRC,Europe,8086,2,13.794,12.5636,192
+2022,full weight,802,GRC,Europe,8086,3,12.385,11.1001,192
+2022,full weight,802,GRC,Europe,8086,4,11.658,9.9719,192
+2022,full weight,802,GRC,Europe,8087,1,13.794,12.9124,192
+2022,full weight,802,GRC,Europe,8087,2,12.385,11.4214,192
+2022,full weight,802,GRC,Europe,8087,3,11.658,10.2497,192
+2022,full weight,802,GRC,Europe,8087,4,11.882,10.481,192
+2022,full weight,802,GRC,Europe,8088,1,12.385,12.0823,192
+2022,full weight,802,GRC,Europe,8088,2,11.658,10.823,192
+2022,full weight,802,GRC,Europe,8088,3,11.882,10.948,192
+2022,full weight,802,GRC,Europe,8089,1,11.658,11.1883,192
+2022,full weight,802,GRC,Europe,8089,2,11.882,11.3446,192
+2022,full weight,802,GRC,Europe,8090,1,11.882,11.9263,192
+2022,full weight,802,HUN,Europe,8084,4,3.686,3.6548,192
+2022,full weight,802,HUN,Europe,8085,3,3.686,4.0108,192
+2022,full weight,802,HUN,Europe,8085,4,3.184,3.4813,192
+2022,full weight,802,HUN,Europe,8086,2,3.686,3.9288,192
+2022,full weight,802,HUN,Europe,8086,3,3.184,3.535,192
+2022,full weight,802,HUN,Europe,8086,4,3.598,3.4416,192
+2022,full weight,802,HUN,Europe,8087,1,3.686,3.921,192
+2022,full weight,802,HUN,Europe,8087,2,3.184,3.3904,192
+2022,full weight,802,HUN,Europe,8087,3,3.598,3.339,192
+2022,full weight,802,HUN,Europe,8087,4,3.86,3.3148,192
+2022,full weight,802,HUN,Europe,8088,1,3.184,3.1335,192
+2022,full weight,802,HUN,Europe,8088,2,3.598,3.0216,192
+2022,full weight,802,HUN,Europe,8088,3,3.86,2.9283,192
+2022,full weight,802,HUN,Europe,8089,1,3.598,3.0656,192
+2022,full weight,802,HUN,Europe,8089,2,3.86,2.9933,192
+2022,full weight,802,HUN,Europe,8090,1,3.86,3.3907,192
+2022,full weight,802,ITA,Europe,8084,4,8.726,8.4755,192
+2022,full weight,802,ITA,Europe,8085,3,8.726,9.0418,192
+2022,full weight,802,ITA,Europe,8085,4,7.941,7.6532,192
+2022,full weight,802,ITA,Europe,8086,2,8.726,8.813,192
+2022,full weight,802,ITA,Europe,8086,3,7.941,7.6278,192
+2022,full weight,802,ITA,Europe,8086,4,7.689,6.7533,192
+2022,full weight,802,ITA,Europe,8087,1,8.726,8.8364,192
+2022,full weight,802,ITA,Europe,8087,2,7.941,7.4972,192
+2022,full weight,802,ITA,Europe,8087,3,7.689,6.7989,192
+2022,full weight,802,ITA,Europe,8087,4,7.925,7.2173,192
+2022,full weight,802,ITA,Europe,8088,1,7.941,7.6945,192
+2022,full weight,802,ITA,Europe,8088,2,7.689,6.7991,192
+2022,full weight,802,ITA,Europe,8088,3,7.925,7.0382,192
+2022,full weight,802,ITA,Europe,8089,1,7.689,7.109,192
+2022,full weight,802,ITA,Europe,8089,2,7.925,7.4677,192
+2022,full weight,802,ITA,Europe,8090,1,7.925,8.1642,192
+2022,full weight,802,LTU,Europe,8084,4,6.342,5.5944,192
+2022,full weight,802,LTU,Europe,8085,3,6.342,6.4721,192
+2022,full weight,802,LTU,Europe,8085,4,5.241,5.3636,192
+2022,full weight,802,LTU,Europe,8086,2,6.342,6.1908,192
+2022,full weight,802,LTU,Europe,8086,3,5.241,5.3748,192
+2022,full weight,802,LTU,Europe,8086,4,5.847,4.4417,192
+2022,full weight,802,LTU,Europe,8087,1,6.342,6.627,192
+2022,full weight,802,LTU,Europe,8087,2,5.241,5.8809,192
+2022,full weight,802,LTU,Europe,8087,3,5.847,5.1578,192
+2022,full weight,802,LTU,Europe,8087,4,6.406,4.7373,192
+2022,full weight,802,LTU,Europe,8088,1,5.241,5.4213,192
+2022,full weight,802,LTU,Europe,8088,2,5.847,4.6853,192
+2022,full weight,802,LTU,Europe,8088,3,6.406,4.3865,192
+2022,full weight,802,LTU,Europe,8089,1,5.847,4.5945,192
+2022,full weight,802,LTU,Europe,8089,2,6.406,4.3975,192
+2022,full weight,802,LTU,Europe,8090,1,6.406,5.7295,192
+2022,full weight,802,MEX,Pacific Alliance,8084,4,3.372,3.3803,192
+2022,full weight,802,MEX,Pacific Alliance,8085,3,3.372,3.2738,192
+2022,full weight,802,MEX,Pacific Alliance,8085,4,3.128,2.9856,192
+2022,full weight,802,MEX,Pacific Alliance,8086,2,3.372,3.2604,192
+2022,full weight,802,MEX,Pacific Alliance,8086,3,3.128,2.9269,192
+2022,full weight,802,MEX,Pacific Alliance,8086,4,3.308,3.2806,192
+2022,full weight,802,MEX,Pacific Alliance,8087,1,3.372,3.412,192
+2022,full weight,802,MEX,Pacific Alliance,8087,2,3.128,2.9533,192
+2022,full weight,802,MEX,Pacific Alliance,8087,3,3.308,3.2484,192
+2022,full weight,802,MEX,Pacific Alliance,8087,4,2.896,2.7463,192
+2022,full weight,802,MEX,Pacific Alliance,8088,1,3.128,3.0625,192
+2022,full weight,802,MEX,Pacific Alliance,8088,2,3.308,3.3681,192
+2022,full weight,802,MEX,Pacific Alliance,8088,3,2.896,2.7951,192
+2022,full weight,802,MEX,Pacific Alliance,8089,1,3.308,3.4071,192
+2022,full weight,802,MEX,Pacific Alliance,8089,2,2.896,2.8508,192
+2022,full weight,802,MEX,Pacific Alliance,8090,1,2.896,2.7562,192
+2022,full weight,802,MKD,Balkans,8084,4,14.97,13.7913,192
+2022,full weight,802,MKD,Balkans,8085,3,14.97,13.9474,192
+2022,full weight,802,MKD,Balkans,8085,4,14.5,13.0848,192
+2022,full weight,802,MKD,Balkans,8086,2,14.97,14.7838,192
+2022,full weight,802,MKD,Balkans,8086,3,14.5,13.8099,192
+2022,full weight,802,MKD,Balkans,8086,4,14.311,13.3219,192
+2022,full weight,802,MKD,Balkans,8087,1,14.97,14.5784,192
+2022,full weight,802,MKD,Balkans,8087,2,14.5,13.5785,192
+2022,full weight,802,MKD,Balkans,8087,3,14.311,13.1276,192
+2022,full weight,802,MKD,Balkans,8087,4,14.126,13.2165,192
+2022,full weight,802,MKD,Balkans,8088,1,14.5,14.1168,192
+2022,full weight,802,MKD,Balkans,8088,2,14.311,13.5388,192
+2022,full weight,802,MKD,Balkans,8088,3,14.126,13.5684,192
+2022,full weight,802,MKD,Balkans,8089,1,14.311,13.9356,192
+2022,full weight,802,MKD,Balkans,8089,2,14.126,14.0656,192
+2022,full weight,802,MKD,Balkans,8090,1,14.126,14.4448,192
+2022,full weight,802,MNE,Balkans,8084,4,16.882,14.8316,192
+2022,full weight,802,MNE,Balkans,8085,3,16.882,14.9957,192
+2022,full weight,802,MNE,Balkans,8085,4,14.586,13.2606,192
+2022,full weight,802,MNE,Balkans,8086,2,16.882,13.8218,192
+2022,full weight,802,MNE,Balkans,8086,3,14.586,12.1057,192
+2022,full weight,802,MNE,Balkans,8086,4,13.257,11.6328,192
+2022,full weight,802,MNE,Balkans,8087,1,16.882,14.445,192
+2022,full weight,802,MNE,Balkans,8087,2,14.586,12.8383,192
+2022,full weight,802,MNE,Balkans,8087,3,13.257,12.2368,192
+2022,full weight,802,MNE,Balkans,8087,4,14.806,12.8552,192
+2022,full weight,802,MNE,Balkans,8088,1,14.586,15.0304,192
+2022,full weight,802,MNE,Balkans,8088,2,13.257,14.6238,192
+2022,full weight,802,MNE,Balkans,8088,3,14.806,14.8377,192
+2022,full weight,802,MNE,Balkans,8089,1,13.257,14.1346,192
+2022,full weight,802,MNE,Balkans,8089,2,14.806,14.6612,192
+2022,full weight,802,MNE,Balkans,8090,1,14.806,14.0947,192
+2022,full weight,802,NLD,Europe,8084,4,3.628,3.7949,192
+2022,full weight,802,NLD,Europe,8085,3,3.628,3.9555,192
+2022,full weight,802,NLD,Europe,8085,4,3.32,3.4536,192
+2022,full weight,802,NLD,Europe,8086,2,3.628,4.0777,192
+2022,full weight,802,NLD,Europe,8086,3,3.32,3.703,192
+2022,full weight,802,NLD,Europe,8086,4,3.671,3.4328,192
+2022,full weight,802,NLD,Europe,8087,1,3.628,3.9729,192
+2022,full weight,802,NLD,Europe,8087,2,3.32,3.447,192
+2022,full weight,802,NLD,Europe,8087,3,3.671,3.2587,192
+2022,full weight,802,NLD,Europe,8087,4,3.479,3.5355,192
+2022,full weight,802,NLD,Europe,8088,1,3.32,3.1684,192
+2022,full weight,802,NLD,Europe,8088,2,3.671,2.9608,192
+2022,full weight,802,NLD,Europe,8088,3,3.479,3.1089,192
+2022,full weight,802,NLD,Europe,8089,1,3.671,3.1866,192
+2022,full weight,802,NLD,Europe,8089,2,3.479,3.4017,192
+2022,full weight,802,NLD,Europe,8090,1,3.479,3.9767,192
+2022,full weight,802,NOR,Europe,8084,4,3.292,3.3562,192
+2022,full weight,802,NOR,Europe,8085,3,3.292,3.7231,192
+2022,full weight,802,NOR,Europe,8085,4,3.301,3.4243,192
+2022,full weight,802,NOR,Europe,8086,2,3.292,3.425,192
+2022,full weight,802,NOR,Europe,8086,3,3.301,3.4049,192
+2022,full weight,802,NOR,Europe,8086,4,3.223,2.7796,192
+2022,full weight,802,NOR,Europe,8087,1,3.292,3.565,192
+2022,full weight,802,NOR,Europe,8087,2,3.301,3.2529,192
+2022,full weight,802,NOR,Europe,8087,3,3.223,2.9128,192
+2022,full weight,802,NOR,Europe,8087,4,3.114,2.372,192
+2022,full weight,802,NOR,Europe,8088,1,3.301,3.1348,192
+2022,full weight,802,NOR,Europe,8088,2,3.223,2.6157,192
+2022,full weight,802,NOR,Europe,8088,3,3.114,2.2154,192
+2022,full weight,802,NOR,Europe,8089,1,3.223,2.8556,192
+2022,full weight,802,NOR,Europe,8089,2,3.114,2.3623,192
+2022,full weight,802,NOR,Europe,8090,1,3.114,2.8072,192
+2022,full weight,802,PER,Pacific Alliance,8088,1,3.624,4.2318,192
+2022,full weight,802,PER,Pacific Alliance,8088,2,3.651,3.9983,192
+2022,full weight,802,PER,Pacific Alliance,8088,3,3.428,2.7384,192
+2022,full weight,802,PER,Pacific Alliance,8089,1,3.651,3.6822,192
+2022,full weight,802,PER,Pacific Alliance,8089,2,3.428,2.8551,192
+2022,full weight,802,PER,Pacific Alliance,8090,1,3.428,3.0533,192
+2022,full weight,802,POL,Europe,8084,4,3.036,3.6195,192
+2022,full weight,802,POL,Europe,8085,3,3.036,3.8985,192
+2022,full weight,802,POL,Europe,8085,4,2.585,3.4156,192
+2022,full weight,802,POL,Europe,8086,2,3.036,3.4928,192
+2022,full weight,802,POL,Europe,8086,3,2.585,3.1138,192
+2022,full weight,802,POL,Europe,8086,4,2.817,3.0332,192
+2022,full weight,802,POL,Europe,8087,1,3.036,3.3677,192
+2022,full weight,802,POL,Europe,8087,2,2.585,2.5391,192
+2022,full weight,802,POL,Europe,8087,3,2.817,2.5305,192
+2022,full weight,802,POL,Europe,8087,4,2.808,2.899,192
+2022,full weight,802,POL,Europe,8088,1,2.585,2.3293,192
+2022,full weight,802,POL,Europe,8088,2,2.817,2.1967,192
+2022,full weight,802,POL,Europe,8088,3,2.808,2.4188,192
+2022,full weight,802,POL,Europe,8089,1,2.817,2.4372,192
+2022,full weight,802,POL,Europe,8089,2,2.808,2.6205,192
+2022,full weight,802,POL,Europe,8090,1,2.808,3.0753,192
+2022,full weight,802,PRT,Europe,8084,4,6.049,5.13,192
+2022,full weight,802,PRT,Europe,8085,3,6.049,6.0102,192
+2022,full weight,802,PRT,Europe,8085,4,5.934,5.0072,192
+2022,full weight,802,PRT,Europe,8086,2,6.049,5.4232,192
+2022,full weight,802,PRT,Europe,8086,3,5.934,4.7801,192
+2022,full weight,802,PRT,Europe,8086,4,5.911,4.3293,192
+2022,full weight,802,PRT,Europe,8087,1,6.049,6.098,192
+2022,full weight,802,PRT,Europe,8087,2,5.934,5.237,192
+2022,full weight,802,PRT,Europe,8087,3,5.911,5.0782,192
+2022,full weight,802,PRT,Europe,8087,4,6.651,4.6481,192
+2022,full weight,802,PRT,Europe,8088,1,5.934,5.3069,192
+2022,full weight,802,PRT,Europe,8088,2,5.911,4.8031,192
+2022,full weight,802,PRT,Europe,8088,3,6.651,4.3783,192
+2022,full weight,802,PRT,Europe,8089,1,5.911,5.463,192
+2022,full weight,802,PRT,Europe,8089,2,6.651,5.0504,192
+2022,full weight,802,PRT,Europe,8090,1,6.651,5.6873,192
+2022,full weight,802,ROU,Europe,8084,4,5.999,5.3372,192
+2022,full weight,802,ROU,Europe,8085,3,5.999,5.6707,192
+2022,full weight,802,ROU,Europe,8085,4,5.28,4.846,192
+2022,full weight,802,ROU,Europe,8086,2,5.999,5.9373,192
+2022,full weight,802,ROU,Europe,8086,3,5.28,5.272,192
+2022,full weight,802,ROU,Europe,8086,4,5.392,5.0773,192
+2022,full weight,802,ROU,Europe,8087,1,5.999,6.29,192
+2022,full weight,802,ROU,Europe,8087,2,5.28,5.2341,192
+2022,full weight,802,ROU,Europe,8087,3,5.392,4.953,192
+2022,full weight,802,ROU,Europe,8087,4,5.79,5.4315,192
+2022,full weight,802,ROU,Europe,8088,1,5.28,5.0697,192
+2022,full weight,802,ROU,Europe,8088,2,5.392,4.6965,192
+2022,full weight,802,ROU,Europe,8088,3,5.79,5.0108,192
+2022,full weight,802,ROU,Europe,8089,1,5.392,4.8918,192
+2022,full weight,802,ROU,Europe,8089,2,5.79,5.1395,192
+2022,full weight,802,ROU,Europe,8090,1,5.79,5.7121,192
+2022,full weight,802,SRB,Balkans,8084,4,9.75,9.6844,192
+2022,full weight,802,SRB,Balkans,8085,3,9.75,9.8039,192
+2022,full weight,802,SRB,Balkans,8085,4,7.822,8.0924,192
+2022,full weight,802,SRB,Balkans,8086,2,9.75,9.5407,192
+2022,full weight,802,SRB,Balkans,8086,3,7.822,8.1451,192
+2022,full weight,802,SRB,Balkans,8086,4,7.857,7.5201,192
+2022,full weight,802,SRB,Balkans,8087,1,9.75,9.3293,192
+2022,full weight,802,SRB,Balkans,8087,2,7.822,7.8162,192
+2022,full weight,802,SRB,Balkans,8087,3,7.857,7.3954,192
+2022,full weight,802,SRB,Balkans,8087,4,8.343,7.4318,192
+2022,full weight,802,SRB,Balkans,8088,1,7.822,8.1444,192
+2022,full weight,802,SRB,Balkans,8088,2,7.857,7.4476,192
+2022,full weight,802,SRB,Balkans,8088,3,8.343,7.4693,192
+2022,full weight,802,SRB,Balkans,8089,1,7.857,7.2419,192
+2022,full weight,802,SRB,Balkans,8089,2,8.343,7.2458,192
+2022,full weight,802,SRB,Balkans,8090,1,8.343,7.9852,192
+2022,full weight,802,SVN,Europe,8084,4,4.31,4.8037,192
+2022,full weight,802,SVN,Europe,8085,3,4.31,4.5623,192
+2022,full weight,802,SVN,Europe,8085,4,4.234,3.6703,192
+2022,full weight,802,SVN,Europe,8086,2,4.31,4.8014,192
+2022,full weight,802,SVN,Europe,8086,3,4.234,4.1966,192
+2022,full weight,802,SVN,Europe,8086,4,4.021,3.9654,192
+2022,full weight,802,SVN,Europe,8087,1,4.31,4.733,192
+2022,full weight,802,SVN,Europe,8087,2,4.234,3.9494,192
+2022,full weight,802,SVN,Europe,8087,3,4.021,3.8755,192
+2022,full weight,802,SVN,Europe,8087,4,3.472,3.9307,192
+2022,full weight,802,SVN,Europe,8088,1,4.234,3.582,192
+2022,full weight,802,SVN,Europe,8088,2,4.021,3.4624,192
+2022,full weight,802,SVN,Europe,8088,3,3.472,3.6087,192
+2022,full weight,802,SVN,Europe,8089,1,4.021,4.1002,192
+2022,full weight,802,SVN,Europe,8089,2,3.472,4.213,192
+2022,full weight,802,SVN,Europe,8090,1,3.472,4.1041,192
+2022,full weight,802,SWE,Europe,8084,4,8.1,8.0128,192
+2022,full weight,802,SWE,Europe,8085,3,8.1,8.19,192
+2022,full weight,802,SWE,Europe,8085,4,8.377,7.7304,192
+2022,full weight,802,SWE,Europe,8086,2,8.1,8.3324,192
+2022,full weight,802,SWE,Europe,8086,3,8.377,8.2199,192
+2022,full weight,802,SWE,Europe,8086,4,6.441,6.2278,192
+2022,full weight,802,SWE,Europe,8087,1,8.1,8.0605,192
+2022,full weight,802,SWE,Europe,8087,2,8.377,7.6984,192
+2022,full weight,802,SWE,Europe,8087,3,6.441,6.0626,192
+2022,full weight,802,SWE,Europe,8087,4,6.748,5.3306,192
+2022,full weight,802,SWE,Europe,8088,1,8.377,7.7114,192
+2022,full weight,802,SWE,Europe,8088,2,6.441,5.8902,192
+2022,full weight,802,SWE,Europe,8088,3,6.748,5.338,192
+2022,full weight,802,SWE,Europe,8089,1,6.441,6.6481,192
+2022,full weight,802,SWE,Europe,8089,2,6.748,6.1156,192
+2022,full weight,802,SWE,Europe,8090,1,6.748,6.1448,192
+2022,full weight,802,TUR,Europe,8084,4,11.6,10.6045,192
+2022,full weight,802,TUR,Europe,8085,3,11.6,11.3761,192
+2022,full weight,802,TUR,Europe,8085,4,10.2,8.9893,192
+2022,full weight,802,TUR,Europe,8086,2,11.6,11.4124,192
+2022,full weight,802,TUR,Europe,8086,3,10.2,9.174,192
+2022,full weight,802,TUR,Europe,8086,4,10.1,8.6589,192
+2022,full weight,802,TUR,Europe,8087,1,11.6,11.4069,192
+2022,full weight,802,TUR,Europe,8087,2,10.2,9.3705,192
+2022,full weight,802,TUR,Europe,8087,3,10.1,8.8604,192
+2022,full weight,802,TUR,Europe,8087,4,10.1,8.2213,192
+2022,full weight,802,TUR,Europe,8088,1,10.2,9.5907,192
+2022,full weight,802,TUR,Europe,8088,2,10.1,9.4003,192
+2022,full weight,802,TUR,Europe,8088,3,10.1,8.5878,192
+2022,full weight,802,TUR,Europe,8089,1,10.1,10.0159,192
+2022,full weight,802,TUR,Europe,8089,2,10.1,9.4336,192
+2022,full weight,802,TUR,Europe,8090,1,10.1,9.7866,192
+2022,full weight,802,URY,Other Latin America,8088,1,8.021,6.8906,192
+2022,full weight,802,URY,Other Latin America,8088,2,8.093,6.2722,192
+2022,full weight,802,URY,Other Latin America,8088,3,7.874,5.3902,192
+2022,full weight,802,URY,Other Latin America,8089,1,8.093,7.3562,192
+2022,full weight,802,URY,Other Latin America,8089,2,7.874,6.5077,192
+2022,full weight,802,URY,Other Latin America,8090,1,7.874,7.1558,192
+2022,full weight,803,AUT,Europe,8084,4,5.522,6.7021,243
+2022,full weight,803,AUT,Europe,8085,3,5.522,6.2591,243
+2022,full weight,803,AUT,Europe,8085,4,4.578,5.2238,243
+2022,full weight,803,AUT,Europe,8086,2,5.522,5.6206,243
+2022,full weight,803,AUT,Europe,8086,3,4.578,4.5873,243
+2022,full weight,803,AUT,Europe,8086,4,4.904,4.1538,243
+2022,full weight,803,AUT,Europe,8087,1,5.522,5.4989,243
+2022,full weight,803,AUT,Europe,8087,2,4.578,4.6207,243
+2022,full weight,803,AUT,Europe,8087,3,4.904,4.3361,243
+2022,full weight,803,AUT,Europe,8087,4,4.968,4.2058,243
+2022,full weight,803,AUT,Europe,8088,1,4.578,4.551,243
+2022,full weight,803,AUT,Europe,8088,2,4.904,4.1973,243
+2022,full weight,803,AUT,Europe,8088,3,4.968,4.0913,243
+2022,full weight,803,AUT,Europe,8089,1,4.904,4.1884,243
+2022,full weight,803,AUT,Europe,8089,2,4.968,4.1391,243
+2022,full weight,803,AUT,Europe,8090,1,4.968,4.8635,243
+2022,full weight,803,BEL,Europe,8084,4,5.335,5.362,243
+2022,full weight,803,BEL,Europe,8085,3,5.335,5.3132,243
+2022,full weight,803,BEL,Europe,8085,4,5.607,4.324,243
+2022,full weight,803,BEL,Europe,8086,2,5.335,5.5849,243
+2022,full weight,803,BEL,Europe,8086,3,5.607,4.706,243
+2022,full weight,803,BEL,Europe,8086,4,5.648,4.5841,243
+2022,full weight,803,BEL,Europe,8087,1,5.335,5.4653,243
+2022,full weight,803,BEL,Europe,8087,2,5.607,4.5777,243
+2022,full weight,803,BEL,Europe,8087,3,5.648,4.5876,243
+2022,full weight,803,BEL,Europe,8087,4,5.64,3.825,243
+2022,full weight,803,BEL,Europe,8088,1,5.607,4.4929,243
+2022,full weight,803,BEL,Europe,8088,2,5.648,4.4542,243
+2022,full weight,803,BEL,Europe,8088,3,5.64,3.8028,243
+2022,full weight,803,BEL,Europe,8089,1,5.648,5.4927,243
+2022,full weight,803,BEL,Europe,8089,2,5.64,4.7321,243
+2022,full weight,803,BEL,Europe,8090,1,5.64,4.9221,243
+2022,full weight,803,CHE,Europe,8084,4,4.501,4.4923,243
+2022,full weight,803,CHE,Europe,8085,3,4.501,4.5104,243
+2022,full weight,803,CHE,Europe,8085,4,3.975,3.5884,243
+2022,full weight,803,CHE,Europe,8086,2,4.501,4.4855,243
+2022,full weight,803,CHE,Europe,8086,3,3.975,3.6048,243
+2022,full weight,803,CHE,Europe,8086,4,4.036,3.5507,243
+2022,full weight,803,CHE,Europe,8087,1,4.501,4.3185,243
+2022,full weight,803,CHE,Europe,8087,2,3.975,3.4729,243
+2022,full weight,803,CHE,Europe,8087,3,4.036,3.529,243
+2022,full weight,803,CHE,Europe,8087,4,3.978,2.8629,243
+2022,full weight,803,CHE,Europe,8088,1,3.975,3.4833,243
+2022,full weight,803,CHE,Europe,8088,2,4.036,3.4595,243
+2022,full weight,803,CHE,Europe,8088,3,3.978,2.8779,243
+2022,full weight,803,CHE,Europe,8089,1,4.036,3.9882,243
+2022,full weight,803,CHE,Europe,8089,2,3.978,3.3823,243
+2022,full weight,803,CHE,Europe,8090,1,3.978,3.5163,243
+2022,full weight,803,CHL,Pacific Alliance,8084,4,8.271,7.4826,243
+2022,full weight,803,CHL,Pacific Alliance,8085,3,8.271,7.4927,243
+2022,full weight,803,CHL,Pacific Alliance,8085,4,8.264,7.1239,243
+2022,full weight,803,CHL,Pacific Alliance,8086,2,8.271,7.5616,243
+2022,full weight,803,CHL,Pacific Alliance,8086,3,8.264,7.2546,243
+2022,full weight,803,CHL,Pacific Alliance,8086,4,8.475,6.9719,243
+2022,full weight,803,CHL,Pacific Alliance,8087,1,8.271,7.58,243
+2022,full weight,803,CHL,Pacific Alliance,8087,2,8.264,7.5255,243
+2022,full weight,803,CHL,Pacific Alliance,8087,3,8.475,7.4522,243
+2022,full weight,803,CHL,Pacific Alliance,8087,4,8.314,6.4155,243
+2022,full weight,803,CHL,Pacific Alliance,8088,1,8.264,7.9335,243
+2022,full weight,803,CHL,Pacific Alliance,8088,2,8.475,7.9021,243
+2022,full weight,803,CHL,Pacific Alliance,8088,3,8.314,7.2083,243
+2022,full weight,803,CHL,Pacific Alliance,8089,1,8.475,8.0392,243
+2022,full weight,803,CHL,Pacific Alliance,8089,2,8.314,7.4145,243
+2022,full weight,803,CHL,Pacific Alliance,8090,1,8.314,7.9692,243
+2022,full weight,803,COL,Pacific Alliance,8088,1,10.395,11.2951,243
+2022,full weight,803,COL,Pacific Alliance,8088,2,10.176,11.3061,243
+2022,full weight,803,COL,Pacific Alliance,8088,3,9.103,10.0687,243
+2022,full weight,803,COL,Pacific Alliance,8089,1,10.176,9.8003,243
+2022,full weight,803,COL,Pacific Alliance,8089,2,9.103,8.3709,243
+2022,full weight,803,COL,Pacific Alliance,8090,1,9.103,8.6169,243
+2022,full weight,803,CYP,Europe,8084,4,6.264,6.6319,243
+2022,full weight,803,CYP,Europe,8085,3,6.264,7.278,243
+2022,full weight,803,CYP,Europe,8085,4,6.29,5.5975,243
+2022,full weight,803,CYP,Europe,8086,2,6.264,6.9031,243
+2022,full weight,803,CYP,Europe,8086,3,6.29,5.6604,243
+2022,full weight,803,CYP,Europe,8086,4,6.135,5.3695,243
+2022,full weight,803,CYP,Europe,8087,1,6.264,6.8756,243
+2022,full weight,803,CYP,Europe,8087,2,6.29,5.5544,243
+2022,full weight,803,CYP,Europe,8087,3,6.135,5.4765,243
+2022,full weight,803,CYP,Europe,8087,4,6.406,5.1922,243
+2022,full weight,803,CYP,Europe,8088,1,6.29,5.0575,243
+2022,full weight,803,CYP,Europe,8088,2,6.135,4.9289,243
+2022,full weight,803,CYP,Europe,8088,3,6.406,4.6756,243
+2022,full weight,803,CYP,Europe,8089,1,6.135,6.1713,243
+2022,full weight,803,CYP,Europe,8089,2,6.406,5.9145,243
+2022,full weight,803,CYP,Europe,8090,1,6.406,5.8149,243
+2022,full weight,803,CZE,Europe,8084,4,2.359,2.6229,243
+2022,full weight,803,CZE,Europe,8085,3,2.359,2.875,243
+2022,full weight,803,CZE,Europe,8085,4,2.133,2.3168,243
+2022,full weight,803,CZE,Europe,8086,2,2.359,2.6684,243
+2022,full weight,803,CZE,Europe,8086,3,2.133,2.1133,243
+2022,full weight,803,CZE,Europe,8086,4,1.811,2.1723,243
+2022,full weight,803,CZE,Europe,8087,1,2.359,2.3221,243
+2022,full weight,803,CZE,Europe,8087,2,2.133,1.9539,243
+2022,full weight,803,CZE,Europe,8087,3,1.811,2.1245,243
+2022,full weight,803,CZE,Europe,8087,4,2.598,2.0417,243
+2022,full weight,803,CZE,Europe,8088,1,2.133,1.7993,243
+2022,full weight,803,CZE,Europe,8088,2,1.811,1.9061,243
+2022,full weight,803,CZE,Europe,8088,3,2.598,1.8606,243
+2022,full weight,803,CZE,Europe,8089,1,1.811,2.1504,243
+2022,full weight,803,CZE,Europe,8089,2,2.598,2.0104,243
+2022,full weight,803,CZE,Europe,8090,1,2.598,1.6766,243
+2022,full weight,803,DEU,Europe,8084,4,3.193,3.4722,243
+2022,full weight,803,DEU,Europe,8085,3,3.193,3.3913,243
+2022,full weight,803,DEU,Europe,8085,4,3.13,3.0002,243
+2022,full weight,803,DEU,Europe,8086,2,3.193,3.3456,243
+2022,full weight,803,DEU,Europe,8086,3,3.13,3.0046,243
+2022,full weight,803,DEU,Europe,8086,4,3.172,3.0895,243
+2022,full weight,803,DEU,Europe,8087,1,3.193,3.4721,243
+2022,full weight,803,DEU,Europe,8087,2,3.13,3.0119,243
+2022,full weight,803,DEU,Europe,8087,3,3.172,3.0611,243
+2022,full weight,803,DEU,Europe,8087,4,3.069,3.2716,243
+2022,full weight,803,DEU,Europe,8088,1,3.13,2.7299,243
+2022,full weight,803,DEU,Europe,8088,2,3.172,2.7116,243
+2022,full weight,803,DEU,Europe,8088,3,3.069,2.9686,243
+2022,full weight,803,DEU,Europe,8089,1,3.172,3.1955,243
+2022,full weight,803,DEU,Europe,8089,2,3.069,3.3934,243
+2022,full weight,803,DEU,Europe,8090,1,3.069,3.4137,243
+2022,full weight,803,DOM,Other Latin America,8084,4,6.651,6.3594,243
+2022,full weight,803,DOM,Other Latin America,8085,3,6.651,7.3536,243
+2022,full weight,803,DOM,Other Latin America,8085,4,5.385,6.4419,243
+2022,full weight,803,DOM,Other Latin America,8086,2,6.651,6.6864,243
+2022,full weight,803,DOM,Other Latin America,8086,3,5.385,5.6718,243
+2022,full weight,803,DOM,Other Latin America,8086,4,5.048,5.8878,243
+2022,full weight,803,DOM,Other Latin America,8087,1,6.651,7.2764,243
+2022,full weight,803,DOM,Other Latin America,8087,2,5.385,6.3531,243
+2022,full weight,803,DOM,Other Latin America,8087,3,5.048,6.6215,243
+2022,full weight,803,DOM,Other Latin America,8087,4,4.928,6.449,243
+2022,full weight,803,DOM,Other Latin America,8088,1,5.385,5.8865,243
+2022,full weight,803,DOM,Other Latin America,8088,2,5.048,6.1864,243
+2022,full weight,803,DOM,Other Latin America,8088,3,4.928,5.9692,243
+2022,full weight,803,DOM,Other Latin America,8089,1,5.048,5.5958,243
+2022,full weight,803,DOM,Other Latin America,8089,2,4.928,5.4885,243
+2022,full weight,803,DOM,Other Latin America,8090,1,4.928,4.9594,243
+2022,full weight,803,FIN,Europe,8084,4,6.996,6.4981,243
+2022,full weight,803,FIN,Europe,8085,3,6.996,6.709,243
+2022,full weight,803,FIN,Europe,8085,4,7.133,6.6982,243
+2022,full weight,803,FIN,Europe,8086,2,6.996,7.2889,243
+2022,full weight,803,FIN,Europe,8086,3,7.133,7.4344,243
+2022,full weight,803,FIN,Europe,8086,4,6.619,5.143,243
+2022,full weight,803,FIN,Europe,8087,1,6.996,6.7169,243
+2022,full weight,803,FIN,Europe,8087,2,7.133,7.0034,243
+2022,full weight,803,FIN,Europe,8087,3,6.619,4.9298,243
+2022,full weight,803,FIN,Europe,8087,4,6.123,4.7532,243
+2022,full weight,803,FIN,Europe,8088,1,7.133,7.0289,243
+2022,full weight,803,FIN,Europe,8088,2,6.619,4.9634,243
+2022,full weight,803,FIN,Europe,8088,3,6.123,5.0037,243
+2022,full weight,803,FIN,Europe,8089,1,6.619,4.7002,243
+2022,full weight,803,FIN,Europe,8089,2,6.123,4.6307,243
+2022,full weight,803,FIN,Europe,8090,1,6.123,6.5833,243
+2022,full weight,803,GRC,Europe,8084,4,13.794,13.2474,243
+2022,full weight,803,GRC,Europe,8085,3,13.794,13.0987,243
+2022,full weight,803,GRC,Europe,8085,4,12.385,11.4534,243
+2022,full weight,803,GRC,Europe,8086,2,13.794,12.3932,243
+2022,full weight,803,GRC,Europe,8086,3,12.385,11.0059,243
+2022,full weight,803,GRC,Europe,8086,4,11.658,9.8409,243
+2022,full weight,803,GRC,Europe,8087,1,13.794,13.0409,243
+2022,full weight,803,GRC,Europe,8087,2,12.385,11.1536,243
+2022,full weight,803,GRC,Europe,8087,3,11.658,10.5745,243
+2022,full weight,803,GRC,Europe,8087,4,11.882,10.7371,243
+2022,full weight,803,GRC,Europe,8088,1,12.385,12.319,243
+2022,full weight,803,GRC,Europe,8088,2,11.658,11.4085,243
+2022,full weight,803,GRC,Europe,8088,3,11.882,12.0601,243
+2022,full weight,803,GRC,Europe,8089,1,11.658,11.4539,243
+2022,full weight,803,GRC,Europe,8089,2,11.882,11.7916,243
+2022,full weight,803,GRC,Europe,8090,1,11.882,12.0844,243
+2022,full weight,803,HUN,Europe,8084,4,3.686,3.5392,243
+2022,full weight,803,HUN,Europe,8085,3,3.686,3.6447,243
+2022,full weight,803,HUN,Europe,8085,4,3.184,3.0839,243
+2022,full weight,803,HUN,Europe,8086,2,3.686,3.7803,243
+2022,full weight,803,HUN,Europe,8086,3,3.184,3.29,243
+2022,full weight,803,HUN,Europe,8086,4,3.598,3.2317,243
+2022,full weight,803,HUN,Europe,8087,1,3.686,3.8415,243
+2022,full weight,803,HUN,Europe,8087,2,3.184,3.375,243
+2022,full weight,803,HUN,Europe,8087,3,3.598,3.3975,243
+2022,full weight,803,HUN,Europe,8087,4,3.86,3.267,243
+2022,full weight,803,HUN,Europe,8088,1,3.184,3.119,243
+2022,full weight,803,HUN,Europe,8088,2,3.598,3.1067,243
+2022,full weight,803,HUN,Europe,8088,3,3.86,3.0384,243
+2022,full weight,803,HUN,Europe,8089,1,3.598,3.1207,243
+2022,full weight,803,HUN,Europe,8089,2,3.86,3.048,243
+2022,full weight,803,HUN,Europe,8090,1,3.86,3.4477,243
+2022,full weight,803,ITA,Europe,8084,4,8.726,9.1849,243
+2022,full weight,803,ITA,Europe,8085,3,8.726,9.1522,243
+2022,full weight,803,ITA,Europe,8085,4,7.941,8.0919,243
+2022,full weight,803,ITA,Europe,8086,2,8.726,9.3265,243
+2022,full weight,803,ITA,Europe,8086,3,7.941,8.2108,243
+2022,full weight,803,ITA,Europe,8086,4,7.689,7.4772,243
+2022,full weight,803,ITA,Europe,8087,1,8.726,8.9632,243
+2022,full weight,803,ITA,Europe,8087,2,7.941,7.9886,243
+2022,full weight,803,ITA,Europe,8087,3,7.689,7.3831,243
+2022,full weight,803,ITA,Europe,8087,4,7.925,7.8699,243
+2022,full weight,803,ITA,Europe,8088,1,7.941,7.6783,243
+2022,full weight,803,ITA,Europe,8088,2,7.689,7.0621,243
+2022,full weight,803,ITA,Europe,8088,3,7.925,7.6336,243
+2022,full weight,803,ITA,Europe,8089,1,7.689,7.2086,243
+2022,full weight,803,ITA,Europe,8089,2,7.925,7.6748,243
+2022,full weight,803,ITA,Europe,8090,1,7.925,8.3536,243
+2022,full weight,803,LTU,Europe,8084,4,6.342,4.4929,243
+2022,full weight,803,LTU,Europe,8085,3,6.342,4.9831,243
+2022,full weight,803,LTU,Europe,8085,4,5.241,3.9687,243
+2022,full weight,803,LTU,Europe,8086,2,6.342,5.4593,243
+2022,full weight,803,LTU,Europe,8086,3,5.241,4.5877,243
+2022,full weight,803,LTU,Europe,8086,4,5.847,3.7321,243
+2022,full weight,803,LTU,Europe,8087,1,6.342,6.4282,243
+2022,full weight,803,LTU,Europe,8087,2,5.241,5.217,243
+2022,full weight,803,LTU,Europe,8087,3,5.847,4.4929,243
+2022,full weight,803,LTU,Europe,8087,4,6.406,4.2985,243
+2022,full weight,803,LTU,Europe,8088,1,5.241,5.1566,243
+2022,full weight,803,LTU,Europe,8088,2,5.847,4.344,243
+2022,full weight,803,LTU,Europe,8088,3,6.406,4.377,243
+2022,full weight,803,LTU,Europe,8089,1,5.847,4.1967,243
+2022,full weight,803,LTU,Europe,8089,2,6.406,4.2697,243
+2022,full weight,803,LTU,Europe,8090,1,6.406,5.6671,243
+2022,full weight,803,MEX,Pacific Alliance,8084,4,3.372,3.3326,243
+2022,full weight,803,MEX,Pacific Alliance,8085,3,3.372,3.2711,243
+2022,full weight,803,MEX,Pacific Alliance,8085,4,3.128,2.8891,243
+2022,full weight,803,MEX,Pacific Alliance,8086,2,3.372,3.4487,243
+2022,full weight,803,MEX,Pacific Alliance,8086,3,3.128,3.0724,243
+2022,full weight,803,MEX,Pacific Alliance,8086,4,3.308,3.3767,243
+2022,full weight,803,MEX,Pacific Alliance,8087,1,3.372,3.5289,243
+2022,full weight,803,MEX,Pacific Alliance,8087,2,3.128,3.2306,243
+2022,full weight,803,MEX,Pacific Alliance,8087,3,3.308,3.477,243
+2022,full weight,803,MEX,Pacific Alliance,8087,4,2.896,2.9241,243
+2022,full weight,803,MEX,Pacific Alliance,8088,1,3.128,3.0836,243
+2022,full weight,803,MEX,Pacific Alliance,8088,2,3.308,3.3681,243
+2022,full weight,803,MEX,Pacific Alliance,8088,3,2.896,2.7792,243
+2022,full weight,803,MEX,Pacific Alliance,8089,1,3.308,3.2979,243
+2022,full weight,803,MEX,Pacific Alliance,8089,2,2.896,2.7392,243
+2022,full weight,803,MEX,Pacific Alliance,8090,1,2.896,2.7684,243
+2022,full weight,803,MKD,Balkans,8084,4,14.97,14.2282,243
+2022,full weight,803,MKD,Balkans,8085,3,14.97,14.738,243
+2022,full weight,803,MKD,Balkans,8085,4,14.5,13.9478,243
+2022,full weight,803,MKD,Balkans,8086,2,14.97,15.5055,243
+2022,full weight,803,MKD,Balkans,8086,3,14.5,14.6235,243
+2022,full weight,803,MKD,Balkans,8086,4,14.311,14.1766,243
+2022,full weight,803,MKD,Balkans,8087,1,14.97,14.8721,243
+2022,full weight,803,MKD,Balkans,8087,2,14.5,14.1577,243
+2022,full weight,803,MKD,Balkans,8087,3,14.311,13.6615,243
+2022,full weight,803,MKD,Balkans,8087,4,14.126,13.6457,243
+2022,full weight,803,MKD,Balkans,8088,1,14.5,14.1422,243
+2022,full weight,803,MKD,Balkans,8088,2,14.311,13.7962,243
+2022,full weight,803,MKD,Balkans,8088,3,14.126,13.6821,243
+2022,full weight,803,MKD,Balkans,8089,1,14.311,14.0015,243
+2022,full weight,803,MKD,Balkans,8089,2,14.126,14.1365,243
+2022,full weight,803,MKD,Balkans,8090,1,14.126,14.6733,243
+2022,full weight,803,MNE,Balkans,8084,4,16.882,14.5835,243
+2022,full weight,803,MNE,Balkans,8085,3,16.882,14.3959,243
+2022,full weight,803,MNE,Balkans,8085,4,14.586,12.6278,243
+2022,full weight,803,MNE,Balkans,8086,2,16.882,14.0599,243
+2022,full weight,803,MNE,Balkans,8086,3,14.586,12.1025,243
+2022,full weight,803,MNE,Balkans,8086,4,13.257,11.4382,243
+2022,full weight,803,MNE,Balkans,8087,1,16.882,14.6184,243
+2022,full weight,803,MNE,Balkans,8087,2,14.586,12.7403,243
+2022,full weight,803,MNE,Balkans,8087,3,13.257,12.0435,243
+2022,full weight,803,MNE,Balkans,8087,4,14.806,12.7719,243
+2022,full weight,803,MNE,Balkans,8088,1,14.586,14.8496,243
+2022,full weight,803,MNE,Balkans,8088,2,13.257,13.9153,243
+2022,full weight,803,MNE,Balkans,8088,3,14.806,14.5456,243
+2022,full weight,803,MNE,Balkans,8089,1,13.257,13.6506,243
+2022,full weight,803,MNE,Balkans,8089,2,14.806,14.3773,243
+2022,full weight,803,MNE,Balkans,8090,1,14.806,13.8537,243
+2022,full weight,803,NLD,Europe,8084,4,3.628,3.9391,243
+2022,full weight,803,NLD,Europe,8085,3,3.628,3.7636,243
+2022,full weight,803,NLD,Europe,8085,4,3.32,3.1706,243
+2022,full weight,803,NLD,Europe,8086,2,3.628,3.9926,243
+2022,full weight,803,NLD,Europe,8086,3,3.32,3.5275,243
+2022,full weight,803,NLD,Europe,8086,4,3.671,3.3108,243
+2022,full weight,803,NLD,Europe,8087,1,3.628,3.8269,243
+2022,full weight,803,NLD,Europe,8087,2,3.32,3.4751,243
+2022,full weight,803,NLD,Europe,8087,3,3.671,3.5262,243
+2022,full weight,803,NLD,Europe,8087,4,3.479,3.6388,243
+2022,full weight,803,NLD,Europe,8088,1,3.32,3.1451,243
+2022,full weight,803,NLD,Europe,8088,2,3.671,3.2255,243
+2022,full weight,803,NLD,Europe,8088,3,3.479,3.6125,243
+2022,full weight,803,NLD,Europe,8089,1,3.671,3.384,243
+2022,full weight,803,NLD,Europe,8089,2,3.479,3.8354,243
+2022,full weight,803,NLD,Europe,8090,1,3.479,4.217,243
+2022,full weight,803,NOR,Europe,8084,4,3.292,3.5219,243
+2022,full weight,803,NOR,Europe,8085,3,3.292,3.5146,243
+2022,full weight,803,NOR,Europe,8085,4,3.301,3.202,243
+2022,full weight,803,NOR,Europe,8086,2,3.292,3.3593,243
+2022,full weight,803,NOR,Europe,8086,3,3.301,3.1382,243
+2022,full weight,803,NOR,Europe,8086,4,3.223,2.7,243
+2022,full weight,803,NOR,Europe,8087,1,3.292,3.3184,243
+2022,full weight,803,NOR,Europe,8087,2,3.301,3.2621,243
+2022,full weight,803,NOR,Europe,8087,3,3.223,3.1337,243
+2022,full weight,803,NOR,Europe,8087,4,3.114,2.644,243
+2022,full weight,803,NOR,Europe,8088,1,3.301,3.1089,243
+2022,full weight,803,NOR,Europe,8088,2,3.223,2.953,243
+2022,full weight,803,NOR,Europe,8088,3,3.114,2.6601,243
+2022,full weight,803,NOR,Europe,8089,1,3.223,3.0303,243
+2022,full weight,803,NOR,Europe,8089,2,3.114,2.7033,243
+2022,full weight,803,NOR,Europe,8090,1,3.114,2.969,243
+2022,full weight,803,PER,Pacific Alliance,8088,1,3.624,4.342,243
+2022,full weight,803,PER,Pacific Alliance,8088,2,3.651,4.0719,243
+2022,full weight,803,PER,Pacific Alliance,8088,3,3.428,3.2644,243
+2022,full weight,803,PER,Pacific Alliance,8089,1,3.651,3.5307,243
+2022,full weight,803,PER,Pacific Alliance,8089,2,3.428,2.9217,243
+2022,full weight,803,PER,Pacific Alliance,8090,1,3.428,3.1435,243
+2022,full weight,803,POL,Europe,8084,4,3.036,3.3315,243
+2022,full weight,803,POL,Europe,8085,3,3.036,3.4582,243
+2022,full weight,803,POL,Europe,8085,4,2.585,2.7764,243
+2022,full weight,803,POL,Europe,8086,2,3.036,3.5147,243
+2022,full weight,803,POL,Europe,8086,3,2.585,2.8629,243
+2022,full weight,803,POL,Europe,8086,4,2.817,2.6684,243
+2022,full weight,803,POL,Europe,8087,1,3.036,3.3701,243
+2022,full weight,803,POL,Europe,8087,2,2.585,2.7668,243
+2022,full weight,803,POL,Europe,8087,3,2.817,2.6786,243
+2022,full weight,803,POL,Europe,8087,4,2.808,2.7085,243
+2022,full weight,803,POL,Europe,8088,1,2.585,2.4446,243
+2022,full weight,803,POL,Europe,8088,2,2.817,2.2829,243
+2022,full weight,803,POL,Europe,8088,3,2.808,2.3203,243
+2022,full weight,803,POL,Europe,8089,1,2.817,2.4753,243
+2022,full weight,803,POL,Europe,8089,2,2.808,2.5369,243
+2022,full weight,803,POL,Europe,8090,1,2.808,2.9721,243
+2022,full weight,803,PRT,Europe,8084,4,6.049,6.4427,243
+2022,full weight,803,PRT,Europe,8085,3,6.049,6.6322,243
+2022,full weight,803,PRT,Europe,8085,4,5.934,5.9201,243
+2022,full weight,803,PRT,Europe,8086,2,6.049,6.0938,243
+2022,full weight,803,PRT,Europe,8086,3,5.934,5.2572,243
+2022,full weight,803,PRT,Europe,8086,4,5.911,5.2314,243
+2022,full weight,803,PRT,Europe,8087,1,6.049,6.3141,243
+2022,full weight,803,PRT,Europe,8087,2,5.934,5.4549,243
+2022,full weight,803,PRT,Europe,8087,3,5.911,5.4592,243
+2022,full weight,803,PRT,Europe,8087,4,6.651,5.3852,243
+2022,full weight,803,PRT,Europe,8088,1,5.934,5.1897,243
+2022,full weight,803,PRT,Europe,8088,2,5.911,5.1732,243
+2022,full weight,803,PRT,Europe,8088,3,6.651,5.0854,243
+2022,full weight,803,PRT,Europe,8089,1,5.911,5.8701,243
+2022,full weight,803,PRT,Europe,8089,2,6.651,5.6425,243
+2022,full weight,803,PRT,Europe,8090,1,6.651,5.83,243
+2022,full weight,803,ROU,Europe,8084,4,5.999,5.9386,243
+2022,full weight,803,ROU,Europe,8085,3,5.999,5.6112,243
+2022,full weight,803,ROU,Europe,8085,4,5.28,4.8692,243
+2022,full weight,803,ROU,Europe,8086,2,5.999,6.0761,243
+2022,full weight,803,ROU,Europe,8086,3,5.28,5.3238,243
+2022,full weight,803,ROU,Europe,8086,4,5.392,5.165,243
+2022,full weight,803,ROU,Europe,8087,1,5.999,6.2538,243
+2022,full weight,803,ROU,Europe,8087,2,5.28,5.4278,243
+2022,full weight,803,ROU,Europe,8087,3,5.392,5.3093,243
+2022,full weight,803,ROU,Europe,8087,4,5.79,5.5843,243
+2022,full weight,803,ROU,Europe,8088,1,5.28,5.1424,243
+2022,full weight,803,ROU,Europe,8088,2,5.392,4.9887,243
+2022,full weight,803,ROU,Europe,8088,3,5.79,5.2757,243
+2022,full weight,803,ROU,Europe,8089,1,5.392,4.8279,243
+2022,full weight,803,ROU,Europe,8089,2,5.79,4.9414,243
+2022,full weight,803,ROU,Europe,8090,1,5.79,5.6704,243
+2022,full weight,803,SRB,Balkans,8084,4,9.75,9.8524,243
+2022,full weight,803,SRB,Balkans,8085,3,9.75,9.2847,243
+2022,full weight,803,SRB,Balkans,8085,4,7.822,7.8114,243
+2022,full weight,803,SRB,Balkans,8086,2,9.75,9.6455,243
+2022,full weight,803,SRB,Balkans,8086,3,7.822,7.825,243
+2022,full weight,803,SRB,Balkans,8086,4,7.857,7.6016,243
+2022,full weight,803,SRB,Balkans,8087,1,9.75,9.1803,243
+2022,full weight,803,SRB,Balkans,8087,2,7.822,7.7546,243
+2022,full weight,803,SRB,Balkans,8087,3,7.857,7.2695,243
+2022,full weight,803,SRB,Balkans,8087,4,8.343,7.7178,243
+2022,full weight,803,SRB,Balkans,8088,1,7.822,8.3295,243
+2022,full weight,803,SRB,Balkans,8088,2,7.857,7.8581,243
+2022,full weight,803,SRB,Balkans,8088,3,8.343,8.0174,243
+2022,full weight,803,SRB,Balkans,8089,1,7.857,7.5252,243
+2022,full weight,803,SRB,Balkans,8089,2,8.343,7.8869,243
+2022,full weight,803,SRB,Balkans,8090,1,8.343,8.4114,243
+2022,full weight,803,SVN,Europe,8084,4,4.31,4.3504,243
+2022,full weight,803,SVN,Europe,8085,3,4.31,3.9653,243
+2022,full weight,803,SVN,Europe,8085,4,4.234,2.8617,243
+2022,full weight,803,SVN,Europe,8086,2,4.31,4.5308,243
+2022,full weight,803,SVN,Europe,8086,3,4.234,3.6041,243
+2022,full weight,803,SVN,Europe,8086,4,4.021,3.3094,243
+2022,full weight,803,SVN,Europe,8087,1,4.31,4.4998,243
+2022,full weight,803,SVN,Europe,8087,2,4.234,3.5287,243
+2022,full weight,803,SVN,Europe,8087,3,4.021,3.4292,243
+2022,full weight,803,SVN,Europe,8087,4,3.472,3.2771,243
+2022,full weight,803,SVN,Europe,8088,1,4.234,3.334,243
+2022,full weight,803,SVN,Europe,8088,2,4.021,3.1417,243
+2022,full weight,803,SVN,Europe,8088,3,3.472,3.0634,243
+2022,full weight,803,SVN,Europe,8089,1,4.021,4.0639,243
+2022,full weight,803,SVN,Europe,8089,2,3.472,3.9163,243
+2022,full weight,803,SVN,Europe,8090,1,3.472,3.984,243
+2022,full weight,803,SWE,Europe,8084,4,8.1,8.5942,243
+2022,full weight,803,SWE,Europe,8085,3,8.1,8.2486,243
+2022,full weight,803,SWE,Europe,8085,4,8.377,7.9398,243
+2022,full weight,803,SWE,Europe,8086,2,8.1,8.5811,243
+2022,full weight,803,SWE,Europe,8086,3,8.377,8.4849,243
+2022,full weight,803,SWE,Europe,8086,4,6.441,7.1266,243
+2022,full weight,803,SWE,Europe,8087,1,8.1,7.976,243
+2022,full weight,803,SWE,Europe,8087,2,8.377,7.9309,243
+2022,full weight,803,SWE,Europe,8087,3,6.441,6.6345,243
+2022,full weight,803,SWE,Europe,8087,4,6.748,6.2025,243
+2022,full weight,803,SWE,Europe,8088,1,8.377,7.8029,243
+2022,full weight,803,SWE,Europe,8088,2,6.441,6.4934,243
+2022,full weight,803,SWE,Europe,8088,3,6.748,6.1684,243
+2022,full weight,803,SWE,Europe,8089,1,6.441,6.7983,243
+2022,full weight,803,SWE,Europe,8089,2,6.748,6.3084,243
+2022,full weight,803,SWE,Europe,8090,1,6.748,5.9251,243
+2022,full weight,803,TUR,Europe,8084,4,11.6,11.2343,243
+2022,full weight,803,TUR,Europe,8085,3,11.6,11.348,243
+2022,full weight,803,TUR,Europe,8085,4,10.2,9.3873,243
+2022,full weight,803,TUR,Europe,8086,2,11.6,11.5499,243
+2022,full weight,803,TUR,Europe,8086,3,10.2,9.6566,243
+2022,full weight,803,TUR,Europe,8086,4,10.1,10.1531,243
+2022,full weight,803,TUR,Europe,8087,1,11.6,11.2997,243
+2022,full weight,803,TUR,Europe,8087,2,10.2,9.5367,243
+2022,full weight,803,TUR,Europe,8087,3,10.1,10.1233,243
+2022,full weight,803,TUR,Europe,8087,4,10.1,10.2194,243
+2022,full weight,803,TUR,Europe,8088,1,10.2,9.7415,243
+2022,full weight,803,TUR,Europe,8088,2,10.1,10.2315,243
+2022,full weight,803,TUR,Europe,8088,3,10.1,10.446,243
+2022,full weight,803,TUR,Europe,8089,1,10.1,10.3647,243
+2022,full weight,803,TUR,Europe,8089,2,10.1,10.4834,243
+2022,full weight,803,TUR,Europe,8090,1,10.1,9.9872,243
+2022,full weight,803,URY,Other Latin America,8088,1,8.021,7.218,243
+2022,full weight,803,URY,Other Latin America,8088,2,8.093,6.8072,243
+2022,full weight,803,URY,Other Latin America,8088,3,7.874,6.2737,243
+2022,full weight,803,URY,Other Latin America,8089,1,8.093,7.3917,243
+2022,full weight,803,URY,Other Latin America,8089,2,7.874,6.8765,243
+2022,full weight,803,URY,Other Latin America,8090,1,7.874,7.558,243

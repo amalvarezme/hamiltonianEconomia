@@ -20,7 +20,10 @@ Options:
   only; nothing is evaluated and no target from 2023 onward is built (R4, "trained through 2022").
 - --hold GROUP: group-out (R8): the group's economies contribute no training or inner-validation
   target; only that group is scored, as predictions.csv with arm "final, group out".
-Usage: <venv python> final.py OUT --fold Y [--hold GROUP | --profile-only]
+- --zero-start (r18): the declared configuration starts the seasonal levels at zero; the comparison arm
+  and rows column are then "data start".
+- --full-weight: pandemic targets at full weight (R1 contrast); writes predictions.csv with arm "full weight" only.
+Usage: <venv python> final.py OUT --fold Y [--hold GROUP | --profile-only] [--zero-start]
 """
 from __future__ import annotations
 
@@ -41,6 +44,7 @@ import seasonal as sz
 
 ARM = "LSTNet core + highway"
 PASSES = 50
+INIT = True          # --zero-start (r18, 2026-12-18): seasonal levels start at zero; the comparison arm is then "data start"
 
 
 def profile(net):
@@ -81,7 +85,12 @@ def setup(d, year, arm="downweight", hold=None):
                 istats=istats, W=W, Wi=Wi, cw=cw, icw=icw, kappa2=k2, inner=inner)
 
 
-def train(d, s, seed, init=True):
+def other():
+    return "zero start" if INIT else "data start"
+
+
+def train(d, s, seed, init=None):
+    init = INIT if init is None else init
     _, chosen = arch.fit(d, s["itr"], s["y_in"], s["iva"], s["y_iv"], s["istats"], seed, s["Wi"], 300, ARM,
                          init=init, cw=s["icw"])
     net, _ = arch.fit(d, s["tr"], s["y_tr"], None, None, s["stats"], seed, s["W"], chosen, ARM, init=init, cw=s["cw"])
@@ -119,12 +128,12 @@ def evaluate(d, year):
         net.train()
         with t.no_grad():
             mc += [net.forward_all(*b[:7]).numpy() for _ in range(PASSES)]
-        z, zc = train(d, s, seed, init=False)
+        z, zc = train(d, s, seed, init=not INIT)
         with t.no_grad():
             zp = z.forward_all(*b[:7]).numpy()
         zeros.append(zp)
-        emit(d, year, s, "zero start", seed, zp, zc, rows)
-        prof[f"zero start|{seed}"] = profile(z)
+        emit(d, year, s, other(), seed, zp, zc, rows)
+        prof[f"{other()}|{seed}"] = profile(z)
     if year in (2021, 2022):
         x = setup(d, year, "exclude 2020-21")
         for seed in m.SEEDS:
@@ -145,14 +154,14 @@ def evaluate(d, year):
                             mc_mean=round(float(mc[:, i, j].mean() + base), 4), mc_sd=round(float(mc[:, i, j].std()), 4),
                             skip=round(float(parts[0, i, j]), 4), deep=round(float(parts[1, i, j]), 4),
                             seasonal=round(float(parts[2, i, j]), 4), scale=round(float(scale[d["country"][k]]), 4),
-                            zero_start=round(float(zeros[:, i, j].mean() + base), 4)))
+                            **{other().replace(" ", "_"): round(float(zeros[:, i, j].mean() + base), 4)}))
     keys = np.array([f"{d['keys'][k][0]}|{d['keys'][k][1]}" for k in s["ev"]])
     sh = dict(keys=keys, phi=np.array(phis).mean(0), empty=np.array(empties).mean(0), y=s["y_ev"][s["ev"]])
     return out, rows, sh, prof, dict(kappa2=round(s["kappa2"], 3))
 
 
-def group_out(d, year, hold):
-    s = setup(d, year, hold=hold)
+def group_out(d, year, hold, arm="downweight", model="final, group out"):
+    s = setup(d, year, arm, hold=hold)
     if not len(s["ev"]):
         return []
     b = ph.tensors(d, s["ev"], s["stats"], d["y"])
@@ -160,7 +169,7 @@ def group_out(d, year, hold):
     for seed in m.SEEDS:
         net, chosen = train(d, s, seed)
         with t.no_grad():
-            emit(d, year, s, "final, group out", seed, net.forward_all(*b[:7]).numpy(), chosen, rows)
+            emit(d, year, s, model, seed, net.forward_all(*b[:7]).numpy(), chosen, rows)
     return rows
 
 
@@ -177,12 +186,15 @@ if __name__ == "__main__":
     a.add_argument("--fold", type=int, required=True)
     a.add_argument("--hold")
     a.add_argument("--profile-only", action="store_true")
+    a.add_argument("--zero-start", action="store_true")
+    a.add_argument("--full-weight", action="store_true")
     o = a.parse_args()
+    INIT = not o.zero_start
     out = Path(o.out)
     if out.exists():
         raise FileExistsError(out)
     d = sz.prepare()
-    meta = dict(fold=o.fold, arm=ARM, pandemic_rule="downweight", hold=o.hold, passes=PASSES)
+    meta = dict(fold=o.fold, arm=ARM, pandemic_rule="downweight", hold=o.hold, passes=PASSES, season_init=INIT)
     if o.profile_only:
         assert o.fold == 2023
         s = setup(d, 2023)
@@ -190,8 +202,9 @@ if __name__ == "__main__":
         out.mkdir(parents=True)
         np.savez_compressed(out / "profiles.npz", countries=np.array(list(m.COUNTRY)), **prof)
         meta["kappa2"] = round(s["kappa2"], 3)
-    elif o.hold:
-        rows = group_out(d, o.fold, o.hold)
+    elif o.hold or o.full_weight:
+        rows = (group_out(d, o.fold, o.hold) if o.hold else
+                group_out(d, o.fold, None, "include", "full weight"))
         out.mkdir(parents=True)
         if rows:
             write_csv(out / "predictions.csv", rows)
