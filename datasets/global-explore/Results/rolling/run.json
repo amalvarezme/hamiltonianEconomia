@@ -1,0 +1,22 @@
+{
+ "loco": false,
+ "folds": [
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022
+ ],
+ "seeds": [
+  801,
+  802,
+  803
+ ],
+ "cutoff": 8092,
+ "windows": 723,
+ "code": {
+  "explore.py": "a7347153c4c07025140168c6f983835fa542384dac8b711f008fd23c1ea3f357",
+  "test_explore.py": "89c85c174bf568d6462286c2b6baaed1e77e87eb0313b4206bb417d95248beec"
+ }
+}

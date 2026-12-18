@@ -1,0 +1,25 @@
+{
+ "loco": true,
+ "folds": [
+  2017
+ ],
+ "encoders": [
+  "attention"
+ ],
+ "arms": [
+  "v4 (OLS + certified c)",
+  "one-net deep level"
+ ],
+ "seeds": [
+  801,
+  802,
+  803
+ ],
+ "cutoff": 8092,
+ "windows": 723,
+ "code": {
+  "explore.py": "aea012f3e7ad95e79ae76e43c78b62f0600734e42a017e8820d481a0d2df0028",
+  "summarize.py": "e0874e59d4592708a74081293d927c5389e505bfee559e76428d3bfd0f7ddbb8",
+  "test_explore.py": "89c85c174bf568d6462286c2b6baaed1e77e87eb0313b4206bb417d95248beec"
+ }
+}
