@@ -81,4 +81,4 @@ deep term helps most where (MAE without deep - full, h=4, by group): {'Europe': 
 n=169; median |affinity| 0.602; median spectral gap 0.103
 Spearman with |phi_flows| h=1 -0.13, h=4 -0.09; with signed phi_flows h=1 -0.21, h=4 -0.09  [|circulation affinity|]
 Spearman with |phi_flows| h=1 +0.16, h=4 +0.13; with signed phi_flows h=1 +0.24, h=4 +0.12  [circulation affinity (signed)]
-Spearman with |phi_flows| h=1 -0.10, h=4 -0.13; with signed phi_flows h=1 -0.05, h=4 +0.11  [dissipation (spectral gap)]
+Spearman with |phi_flows| h=1 -0.10, h=4 -0.13; with signed phi_flows h=1 -0.05, h=4 +0.11  [relaxation rate (spectral gap)]

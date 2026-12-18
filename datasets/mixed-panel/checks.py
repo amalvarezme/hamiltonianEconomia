@@ -10,6 +10,11 @@ C4. Phase planes under three treatments of the season, so that the cycles cannot
     quarterly values minus each economy's quarter-of-year means (no smoothing). For each: eigenvalues of A, rotation
     w = (A21 - A12)/2, damping -tr(A)/2, the eigenvalues of R = -(A + A')/2, and over 500 country-bootstrap draws
     the share with R positive semidefinite and the interval of its smallest eigenvalue.
+C6. Bootstrap-seed sensitivity of the H9 five-economy contrast: data start minus zero start at one quarter in the five
+    economies with the largest fold-2022 seasonal amplitude, intervals over target quarters and over economies for
+    bootstrap seeds 0 to 7 (R3 in Results/final.md uses seed 0).
+C7. Seasonal amplitudes (max - min of the four seasonal levels) of fold 2022 by seed, data start and zero start, for
+    the five most seasonal economies, with the lowest seed-pair correlation of the 28 x 4 profiles per start.
 C5. Slutsky-Yule surrogates: within each economy the second series of the moving-average plane is shifted
     cyclically against the first by a random offset of at least two years (each series keeps its own smoothing and
     autocorrelation, the alignment between them is destroyed); 500 draws give the rotation that smoothing alone
@@ -24,7 +29,7 @@ import numpy as np
 
 import explain3 as e3
 import mixed as m
-from paired import COVID, HEAD, contrast, errors
+from paired import COVID, HEAD, boot, contrast, errors
 
 DRAWS = 500
 
@@ -170,11 +175,53 @@ def c5(rng):
     print()
 
 
+def top5():
+    prof = np.load("Results/final/2022/profiles.npz")
+    countries = list(prof["countries"])
+    P = np.mean([prof[k] for k in prof.files if k.startswith("final|")], 0)
+    amp = {c: float(P[i].max() - P[i].min()) for i, c in enumerate(countries)}
+    return sorted(amp, key=lambda c: -amp[c])[:5], prof, countries
+
+
+def c6():
+    top, _, _ = top5()
+    fin = errors("Results/final/*/predictions.csv", "final", drop_covid=True)
+    zero = errors("Results/final/*/predictions.csv", "zero start", drop_covid=True)
+    cells = [((c, o), fin[(c, o, h)] - zero[(c, o, h)]) for (c, o, h) in fin if h == 1 and c in top and (c, o, h) in zero]
+    print(f"## C6. H9 five-economy contrast at one quarter over bootstrap seeds ({', '.join(top)}; n = {len(cells)})\n")
+    print(f"Mean difference, data start minus zero start: {np.mean([v for _, v in cells]):+.3f}.\n")
+    print("| bootstrap seed | 95% quarter bootstrap | 95% country bootstrap |\n|---|---|---|")
+    for seed in range(8):
+        q = boot(cells, lambda k: k[1] + 1, seed)
+        cb = boot(cells, lambda k: k[0], seed)
+        print(f"| {seed} | [{q[0]:+.3f}, {q[1]:+.3f}] | [{cb[0]:+.3f}, {cb[1]:+.3f}] |")
+    print()
+
+
+def c7():
+    top, prof, countries = top5()
+    print("## C7. Seasonal amplitudes of fold 2022 by seed (percentage points)\n")
+    print("| economy | " + " | ".join(f"{a} {s}" for a in ("data start", "zero start") for s in (801, 802, 803)) + " |")
+    print("|---|" + "---|" * 6)
+    for c in top:
+        i = countries.index(c)
+        v = [prof[f"{k}|{s}"][i] for k in ("final", "zero start") for s in (801, 802, 803)]
+        print(f"| {c} | " + " | ".join(f"{x.max() - x.min():.2f}" for x in v) + " |")
+    for k, name in (("final", "data start"), ("zero start", "zero start")):
+        P3 = [prof[f"{k}|{s}"].ravel() for s in (801, 802, 803)]
+        pairs = {(a, b): np.corrcoef(P3[i], P3[j])[0, 1] for i, a in enumerate((801, 802, 803)) for j, b in enumerate((801, 802, 803)) if i < j}
+        lo = min(pairs, key=pairs.get)
+        print(f"\n- {name}: lowest seed-pair correlation {pairs[lo]:.3f} (seeds {lo[0]} and {lo[1]})")
+    print()
+
+
 if __name__ == "__main__":
     print("# Checks owed by the r20 review\n")
     c1()
     c2()
     c3()
+    c6()
+    c7()
     rng = np.random.default_rng(0)
     c4(rng)
     c5(rng)

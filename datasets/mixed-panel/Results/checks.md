@@ -26,6 +26,35 @@
 | 3 | 0.659 | 0.616 |
 | 4 | 0.687 | 0.632 |
 
+## C6. H9 five-economy contrast at one quarter over bootstrap seeds (FIN, COL, TUR, PER, SRB; n = 168)
+
+Mean difference, data start minus zero start: -0.039.
+
+| bootstrap seed | 95% quarter bootstrap | 95% country bootstrap |
+|---|---|---|
+| 0 | [-0.078, -0.000] | [-0.057, -0.015] |
+| 1 | [-0.077, +0.000] | [-0.057, -0.015] |
+| 2 | [-0.079, +0.002] | [-0.057, -0.015] |
+| 3 | [-0.078, +0.001] | [-0.057, -0.015] |
+| 4 | [-0.079, +0.002] | [-0.057, -0.015] |
+| 5 | [-0.078, -0.001] | [-0.057, -0.015] |
+| 6 | [-0.079, -0.003] | [-0.057, -0.015] |
+| 7 | [-0.076, +0.003] | [-0.057, -0.015] |
+
+## C7. Seasonal amplitudes of fold 2022 by seed (percentage points)
+
+| economy | data start 801 | data start 802 | data start 803 | zero start 801 | zero start 802 | zero start 803 |
+|---|---|---|---|---|---|---|
+| FIN | 1.87 | 1.86 | 1.94 | 0.64 | 0.62 | 1.30 |
+| COL | 1.82 | 1.81 | 1.86 | 0.67 | 0.64 | 1.70 |
+| TUR | 1.63 | 1.61 | 1.64 | 0.62 | 0.60 | 1.40 |
+| PER | 1.46 | 1.47 | 1.48 | 0.66 | 0.63 | 1.42 |
+| SRB | 1.14 | 1.19 | 1.14 | 0.67 | 0.64 | 1.15 |
+
+- data start: lowest seed-pair correlation 0.997 (seeds 802 and 803)
+
+- zero start: lowest seed-pair correlation 0.899 (seeds 802 and 803)
+
 ## C4. Phase planes under three treatments of the season (2000-2022)
 
 Steps are quarters except for calendar-year means (one step = one year). R = -(A + A')/2.

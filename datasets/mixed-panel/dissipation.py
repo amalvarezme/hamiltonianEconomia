@@ -1,9 +1,9 @@
-"""Does the dissipation of the labour-market flows explain how much the network relies on them? (r18 check)
+"""Does the relaxation rate of the labour-market flow chain explain how much the network relies on the flows? (r18 check)
 
 explain.py Q7 reads each European origin's employment / unemployment / inactivity transition matrix P as a
-Markov chain and splits it into circulation (cycle affinity, the skew, J-like part) and dissipation (spectral
+Markov chain and splits it into circulation (cycle affinity, the skew, J-like part) and relaxation rate (spectral
 gap 1 - |lambda_2|, the speed of return to the stationary state: the R-like part), and correlates them with
-the Shapley value of the flows group. On the r17 hybrid the dissipation correlation was about -0.48, against
+the Shapley value of the flows group. On the r17 hybrid the relaxation-rate correlation was about -0.48, against
 -0.10 on the r16 hybrid. This script tests whether that holds as a statement about the dynamics or only
 reflects differences between countries:
 
@@ -94,10 +94,10 @@ def boot(rows, x, y, within=False):
 def report(d):
     rows = records(d)
     cs = sorted({r["c"] for r in rows})
-    print(f"\n### {d}: {len(rows)} European origins, {len(cs)} countries (without 2020-21)")
+    print(f"\n### {d}: {len(rows)} origins with linked flows, {len(cs)} European and Balkan economies (without 2020-21)")
     print("| variable | target | pooled | 95% country bootstrap | between countries (n) | within countries | 95% country bootstrap | countries with the pooled sign |")
     print("|---|---|---|---|---|---|---|---|")
-    for x, xn in (("gap", "dissipation (spectral gap)"), ("aff", "|circulation affinity|")):
+    for x, xn in (("gap", "relaxation rate (spectral gap)"), ("aff", "|circulation affinity|")):
         for yk, yn in (("abs1", "|phi_flows| h=1"), ("abs4", "|phi_flows| h=4"), ("share1", "flows share h=1"), ("share4", "flows share h=4")):
             p = rho(rows, x, yk)
             lo, hi = boot(rows, x, yk)

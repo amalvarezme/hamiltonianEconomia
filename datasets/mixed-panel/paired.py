@@ -25,8 +25,8 @@ def errors(pattern, model, folds=None, drop_covid=False):
     return {k: sum(v) / len(v) for k, v in e.items()}
 
 
-def boot(cells, unit):
-    rng = random.Random(0)                 # one stream per contrast: intervals do not depend on call order
+def boot(cells, unit, seed=0):
+    rng = random.Random(seed)              # one stream per contrast: intervals do not depend on call order
     by = defaultdict(list)
     for k, v in cells:
         by[unit(k)].append(v)

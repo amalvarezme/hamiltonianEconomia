@@ -11,7 +11,7 @@ Q6  What does the deep part add?  Variance shares of skip / deep / seasonal term
     without the deep term (a reading of the trained model, not a retrained ablation).
 Q7  Post-hoc Hamiltonian reading (countries with flows): split the origin's E/U/I transition matrix into
     circulation (cycle affinity A = log(p_EU p_UI p_IE / p_EI p_IU p_UE), zero under detailed balance:
-    the skew, J-like part) and dissipation (spectral gap 1 - |lambda_2|, the speed of return: the R-like
+    the skew, J-like part) and relaxation rate (spectral gap 1 - |lambda_2|, the speed of return: the R-like
     part); correlate them with the flows' Shapley value.
 Usage: <venv python> explain.py
 """
@@ -135,6 +135,6 @@ for (y, c, o), (phi, yy) in sh.items():
     ph4.append(phi[i_f, 3])
 A_, gap, ph1, ph4 = map(np.array, (A_, gap, ph1, ph4))
 print(f"n={len(A_)}; median |affinity| {np.median(np.abs(A_)):.3f}; median spectral gap {np.median(gap):.3f}")
-for nm, v in (("|circulation affinity|", np.abs(A_)), ("circulation affinity (signed)", A_), ("dissipation (spectral gap)", gap)):
+for nm, v in (("|circulation affinity|", np.abs(A_)), ("circulation affinity (signed)", A_), ("relaxation rate (spectral gap)", gap)):
     print(f"Spearman with |phi_flows| h=1 {spearmanr(v, np.abs(ph1))[0]:+.2f}, h=4 {spearmanr(v, np.abs(ph4))[0]:+.2f};"
           f" with signed phi_flows h=1 {spearmanr(v, ph1)[0]:+.2f}, h=4 {spearmanr(v, ph4)[0]:+.2f}  [{nm}]")
