@@ -5,7 +5,7 @@ Network = the hybrid with data-driven seasonal initialization (seasonfix.py arm 
 are averaged over seeds. Difference = network MAE - baseline
 MAE (negative: the network is better), 95% interval by a bootstrap over target quarters (all countries of
 a quarter resampled together, since they share shocks), 2000 draws. Also the share of countries where the
-network's MAE is lower. Usage: python3 compete.py [--with-covid] [--v0]
+network's MAE is lower. The pooled LSTNet (lstnet.py) is a comparator except under --v0. Usage: python3 compete.py [--with-covid] [--v0]
 """
 import csv
 import glob
@@ -18,11 +18,13 @@ NET, NET_DIR = ("network + seasonal + scaled loss", "seasonal") if V0 else ("ini
 BASE = {"persistence": "rolling", "seasonal naive": "rolling", "local linear, per country": "rolling",
         "SARIMA regression, per country (h=1)": "rolling", "pooled ridge": "seasonal",
         "pooled ridge + country seasonal effects": "seasonal", "network": "seasonal"}
+if not V0:
+    BASE["LSTNet (pooled)"] = "lstnet"          # lstnet.py, added 2026-12-18; --v0 keeps the old table
 
 
 def load(covid):
     err = defaultdict(list)
-    for d in ("rolling", "seasonal", "seasonfix"):
+    for d in ("rolling", "seasonal", "seasonfix", "lstnet"):
         for f in glob.glob(f"Results/{d}/*/predictions.csv"):
             for r in csv.DictReader(open(f)):
                 m = r["model"]
