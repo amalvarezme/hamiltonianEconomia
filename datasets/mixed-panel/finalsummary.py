@@ -26,49 +26,12 @@ from collections import defaultdict
 import numpy as np
 from scipy.stats import spearmanr
 
-COVID = (2020, 2021)
+from paired import COVID, HEAD, contrast, errors
+
 DIR = sys.argv[sys.argv.index("--dir") + 1] if "--dir" in sys.argv else "Results/final"
 INIT = json.load(open(f"{DIR}/2016/run.json")).get("season_init", True)
 OTHER = "zero start" if INIT else "data start"
 MAIN = "data start" if INIT else "zero start"
-rng = random.Random(0)
-
-
-def errors(pattern, model, folds=None, drop_covid=False):
-    e = defaultdict(list)
-    for f in glob.glob(pattern):
-        for r in csv.DictReader(open(f)):
-            if r["model"] != model or r["pred"] == "":
-                continue
-            Y = int(r["fold"])
-            if (folds and Y not in folds) or (drop_covid and Y in COVID):
-                continue
-            e[(r["country"], int(r["origin"]), int(r["h"]))].append(abs(float(r["pred"]) - float(r["y"])))
-    return {k: sum(v) / len(v) for k, v in e.items()}
-
-
-def boot(cells, unit):
-    rng = random.Random(0)                 # one stream per contrast: intervals do not depend on call order
-    by = defaultdict(list)
-    for k, v in cells:
-        by[unit(k)].append(v)
-    units = list(by)
-    mean = lambda s: sum(sum(by[u]) for u in s) / sum(len(by[u]) for u in s)
-    d = sorted(mean([rng.choice(units) for _ in units]) for _ in range(2000))
-    return d[50], d[1949]
-
-
-def contrast(a, b, label, h):
-    cells = [((c, o), a[(c, o, hh)] - b[(c, o, hh)]) for (c, o, hh) in a if hh == h and (c, o, hh) in b]
-    if not cells:
-        return
-    q = boot(cells, lambda k: k[1] + h)
-    cb = boot(cells, lambda k: k[0])
-    mean = sum(v for _, v in cells) / len(cells)
-    print(f"| {label} | {h} | {len(cells)} | {mean:+.3f} | [{q[0]:+.3f}, {q[1]:+.3f}] | [{cb[0]:+.3f}, {cb[1]:+.3f}] |")
-
-
-HEAD = "| contrast | h | n | difference | 95% quarter bootstrap | 95% country bootstrap |\n|---|---|---|---|---|---|"
 
 print("## R1. Pandemic rule for the declared hybrid (folds 2021 and 2022)\n")
 print(HEAD)

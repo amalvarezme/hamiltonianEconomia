@@ -23,6 +23,7 @@ from pathlib import Path
 from collections import defaultdict
 
 import numpy as np
+from scipy.stats import spearmanr
 
 import eurostat
 import mixed as m
@@ -106,75 +107,79 @@ def fit(Z, DZ):
 PLANES = {"LTU plane (u, long-term share)": ("u", "ltu"), "Beveridge (u, vacancies)": ("u", "v"),
           "Goodwin (employment rate, wage share)": ("e", "w"),
           "Informality (u, informal employment share)": ("u", "inf")}
-print("### Phase-plane contrasts, 2000-2022 (A fitted on the whole period: descriptive)")
-print("| plane | countries | pairs | rotation w (J) | damping (R) | w/damping | same sign | period (years) | lead of x over y (quarters, median) |")
-print("|---|---|---|---|---|---|---|---|---|")
-for name, pair in PLANES.items():
-    Z, DZ, own, std = plane(pair)
-    A, w, d = fit(Z, DZ)
-    cs = sorted(set(own))
-    bw, bd = [], []
-    for _ in range(500):
-        idx = np.concatenate([np.where(own == c)[0] for c in rng.choice(cs, len(cs))])
-        _, a, b = fit(Z[idx], DZ[idx])
-        bw.append(a)
-        bd.append(b)
-    per = [fit(Z[own == c], DZ[own == c])[1] for c in cs]
-    ev = np.linalg.eigvals(A)
-    period = 2 * np.pi / abs(ev[0].imag) / 4 if abs(ev[0].imag) > 1e-9 else float("inf")
-    lead = []
-    for c in cs:
-        ma = averages(c, pair, m.CUTOFF)
-        ks = sorted(ma)
-        x, y = np.array([ma[k][0] for k in ks]), np.array([ma[k][1] for k in ks])
-        cor = {lag: np.corrcoef(x[max(0, -lag):len(x) - max(0, lag)], y[max(0, lag):len(y) - max(0, -lag)])[0, 1] for lag in range(-8, 9)}
-        sign = 1 if np.median([v for v in cor.values()]) >= 0 else -1
-        lead.append(max(cor, key=lambda l: sign * cor[l]))
-    same = sum(np.sign(p) == np.sign(w) for p in per)
-    print(f"| {name} | {len(cs)} | {len(Z)} | {w:+.3f} [{np.percentile(bw, 2.5):+.3f}, {np.percentile(bw, 97.5):+.3f}] | "
-          f"{d:+.3f} [{np.percentile(bd, 2.5):+.3f}, {np.percentile(bd, 97.5):+.3f}] | {abs(w) / d if d > 0 else float('inf'):.2f} | "
-          f"{same}/{len(cs)} | {period:.1f} | {np.median(lead):+.0f} |")
+def main():
+    print("### Phase-plane contrasts, 2000-2022 (A fitted on the whole period: descriptive)")
+    print("| plane | countries | pairs | rotation w (J) | damping (R) | w/damping | same sign | period (years) | lead of x over y (quarters, median) |")
+    print("|---|---|---|---|---|---|---|---|---|")
+    for name, pair in PLANES.items():
+        Z, DZ, own, std = plane(pair)
+        A, w, d = fit(Z, DZ)
+        cs = sorted(set(own))
+        bw, bd = [], []
+        for _ in range(500):
+            idx = np.concatenate([np.where(own == c)[0] for c in rng.choice(cs, len(cs))])
+            _, a, b = fit(Z[idx], DZ[idx])
+            bw.append(a)
+            bd.append(b)
+        per = [fit(Z[own == c], DZ[own == c])[1] for c in cs]
+        ev = np.linalg.eigvals(A)
+        period = 2 * np.pi / abs(ev[0].imag) / 4 if abs(ev[0].imag) > 1e-9 else float("inf")
+        lead = []
+        for c in cs:
+            ma = averages(c, pair, m.CUTOFF)
+            ks = sorted(ma)
+            x, y = np.array([ma[k][0] for k in ks]), np.array([ma[k][1] for k in ks])
+            cor = {lag: np.corrcoef(x[max(0, -lag):len(x) - max(0, lag)], y[max(0, lag):len(y) - max(0, -lag)])[0, 1] for lag in range(-8, 9)}
+            sign = 1 if np.median([v for v in cor.values()]) >= 0 else -1
+            lead.append(max(cor, key=lambda l: sign * cor[l]))
+        same = sum(np.sign(p) == np.sign(w) for p in per)
+        print(f"| {name} | {len(cs)} | {len(Z)} | {w:+.3f} [{np.percentile(bw, 2.5):+.3f}, {np.percentile(bw, 97.5):+.3f}] | "
+              f"{d:+.3f} [{np.percentile(bd, 2.5):+.3f}, {np.percentile(bd, 97.5):+.3f}] | {abs(w) / d if d > 0 else float('inf'):.2f} | "
+              f"{same}/{len(cs)} | {period:.1f} | {np.median(lead):+.0f} |")
 
-print("\n### Does the cycle explain the network's errors? (fold-honest planes, without 2020-21)")
-rows = [r for f in sorted(glob.glob(f"{RESULTS_DIR}/*/rows.csv")) for r in csv.DictReader(open(f))
-        if int(r["fold"]) not in (2020, 2021)]
-print("| plane | h | n (countries) | Spearman(error, cycle-implied change of u) | 95% country bootstrap | MAE network | MAE network + b * implied (b from earlier folds) |")
-print("|---|---|---|---|---|---|---|")
-from scipy.stats import spearmanr
-for name, pair in PLANES.items():
-    cache = {}
-    for Y in sorted({int(r["fold"]) for r in rows}):
-        Z, DZ, own, std = plane(pair, until=4 * Y)
-        if len(Z) < 50:
-            continue
-        cache[Y] = (fit(Z, DZ)[0], std)
-    for h in (1, 4):
-        recs = []
-        for r in rows:
-            Y, c, o = int(r["fold"]), r["country"], int(r["origin"])
-            if int(r["h"]) != h or Y not in cache or c not in cache[Y][1]:
+    print("\n### Does the cycle explain the network's errors? (fold-honest planes, without 2020-21)")
+    rows = [r for f in sorted(glob.glob(f"{RESULTS_DIR}/*/rows.csv")) for r in csv.DictReader(open(f))
+            if int(r["fold"]) not in (2020, 2021)]
+    print("| plane | h | n (countries) | Spearman(error, cycle-implied change of u) | 95% country bootstrap | MAE network | MAE network + b * implied (b from earlier folds) |")
+    print("|---|---|---|---|---|---|---|")
+    for name, pair in PLANES.items():
+        cache = {}
+        for Y in sorted({int(r["fold"]) for r in rows}):
+            Z, DZ, own, std = plane(pair, until=4 * Y)
+            if len(Z) < 50:
                 continue
-            A, std = cache[Y]
-            ma = averages(c, pair, o + 1).get(o)
-            if ma is None:
+            cache[Y] = (fit(Z, DZ)[0], std)
+        for h in (1, 4):
+            recs = []
+            for r in rows:
+                Y, c, o = int(r["fold"]), r["country"], int(r["origin"])
+                if int(r["h"]) != h or Y not in cache or c not in cache[Y][1]:
+                    continue
+                A, std = cache[Y]
+                ma = averages(c, pair, o + 1).get(o)
+                if ma is None:
+                    continue
+                mu, sd = std[c]
+                z = (ma - mu) / sd
+                dz = (np.linalg.matrix_power(np.eye(2) + A, h) - np.eye(2)) @ z
+                du = dz[0] * sd[0] * (-1 if pair[0] == "e" else 1)
+                recs.append((Y, c, float(r["y"]) - float(r["pred"]), du, float(r["y"]), float(r["pred"])))
+            if len(recs) < 30:
+                print(f"| {name} | {h} | {len(recs)} | — | — | — | — |")
                 continue
-            mu, sd = std[c]
-            z = (ma - mu) / sd
-            dz = (np.linalg.matrix_power(np.eye(2) + A, h) - np.eye(2)) @ z
-            du = dz[0] * sd[0] * (-1 if pair[0] == "e" else 1)
-            recs.append((Y, c, float(r["y"]) - float(r["pred"]), du, float(r["y"]), float(r["pred"])))
-        if len(recs) < 30:
-            print(f"| {name} | {h} | {len(recs)} | — | — | — | — |")
-            continue
-        R = np.array([x[2:] for x in recs])
-        cs = np.array([x[1] for x in recs])
-        rho = spearmanr(R[:, 0], R[:, 1])[0]
-        uc = sorted(set(cs))
-        boot = [spearmanr(*R[np.concatenate([np.where(cs == c)[0] for c in rng.choice(uc, len(uc))])][:, :2].T)[0] for _ in range(300)]
-        adj = []
-        for i, (Y, c, e, du, y, p) in enumerate(recs):
-            past = np.array([[x[2], x[3]] for x in recs if x[0] < Y])
-            b = (past[:, 0] @ past[:, 1]) / max(past[:, 1] @ past[:, 1], 1e-9) if len(past) >= 30 else 0.
-            adj.append(abs(y - p - b * du))
-        print(f"| {name} | {h} | {len(recs)} ({len(uc)}) | {rho:+.2f} | [{np.percentile(boot, 2.5):+.2f}, {np.percentile(boot, 97.5):+.2f}] | "
-              f"{np.mean(np.abs(R[:, 0])):.3f} | {np.mean(adj):.3f} |")
+            R = np.array([x[2:] for x in recs])
+            cs = np.array([x[1] for x in recs])
+            rho = spearmanr(R[:, 0], R[:, 1])[0]
+            uc = sorted(set(cs))
+            boot = [spearmanr(*R[np.concatenate([np.where(cs == c)[0] for c in rng.choice(uc, len(uc))])][:, :2].T)[0] for _ in range(300)]
+            adj = []
+            for i, (Y, c, e, du, y, p) in enumerate(recs):
+                past = np.array([[x[2], x[3]] for x in recs if x[0] < Y])
+                b = (past[:, 0] @ past[:, 1]) / max(past[:, 1] @ past[:, 1], 1e-9) if len(past) >= 30 else 0.
+                adj.append(abs(y - p - b * du))
+            print(f"| {name} | {h} | {len(recs)} ({len(uc)}) | {rho:+.2f} | [{np.percentile(boot, 2.5):+.2f}, {np.percentile(boot, 97.5):+.2f}] | "
+                  f"{np.mean(np.abs(R[:, 0])):.3f} | {np.mean(adj):.3f} |")
+
+
+if __name__ == "__main__":
+    main()
