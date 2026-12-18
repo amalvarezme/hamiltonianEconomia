@@ -75,6 +75,12 @@ def rho(rows, x, y, within=False):
 
 
 def boot(rows, x, y, within=False):
+    vals = draws(rows, x, y, within)
+    return np.percentile(vals, 2.5), np.percentile(vals, 97.5)
+
+
+def draws(rows, x, y, within=False):
+    """The country-bootstrap Spearman draws (seeded), countries drawn twice counted as two."""
     rng = random.Random(0)
     by = defaultdict(list)
     for r in rows:
@@ -88,7 +94,7 @@ def boot(rows, x, y, within=False):
         v = rho(sample, x, y, within)
         if not np.isnan(v):
             vals.append(v)
-    return np.percentile(vals, 2.5), np.percentile(vals, 97.5)
+    return vals
 
 
 def report(d):

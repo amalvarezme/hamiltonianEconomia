@@ -140,6 +140,12 @@ def main():
     print("\n### Does the cycle explain the network's errors? (fold-honest planes, without 2020-21)")
     rows = [r for f in sorted(glob.glob(f"{RESULTS_DIR}/*/rows.csv")) for r in csv.DictReader(open(f))
             if int(r["fold"]) not in (2020, 2021)]
+    cycle_table(rows)
+
+
+def cycle_table(rows, result=None):
+    """H11 (Ec. 9): Spearman(error, cycle-implied change of u) per plane and horizon, planes refitted before each
+    fold. Prints the table; when `result` is a dict, also stores per (plane, h) the records and statistics."""
     print("| plane | h | n (countries) | Spearman(error, cycle-implied change of u) | 95% country bootstrap | MAE network | MAE network + b * implied (b from earlier folds) |")
     print("|---|---|---|---|---|---|---|")
     for name, pair in PLANES.items():
@@ -179,6 +185,10 @@ def main():
                 adj.append(abs(y - p - b * du))
             print(f"| {name} | {h} | {len(recs)} ({len(uc)}) | {rho:+.2f} | [{np.percentile(boot, 2.5):+.2f}, {np.percentile(boot, 97.5):+.2f}] | "
                   f"{np.mean(np.abs(R[:, 0])):.3f} | {np.mean(adj):.3f} |")
+            if result is not None:
+                result[name, h] = dict(records=recs, rho=float(rho), lo=float(np.percentile(boot, 2.5)),
+                                       hi=float(np.percentile(boot, 97.5)), countries=len(uc), draws=[float(b) for b in boot],
+                                       mae=float(np.mean(np.abs(R[:, 0]))), mae_adjusted=float(np.mean(adj)))
 
 
 if __name__ == "__main__":

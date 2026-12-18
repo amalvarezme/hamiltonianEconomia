@@ -5,19 +5,21 @@
 - namq_10_gdp: compensation of employees (D1) and GDP (B1GQ), current prices in national currency, not
   seasonally adjusted; wage share = 100 D1 / B1GQ (Goodwin plane: employment rate against wage share).
 Latin American countries are not covered by Eurostat. Raw JSON is kept gzipped with a manifest of URL,
-date and sha256 of the uncompressed bytes. Usage: python3 eurostat.py fetch | python3 eurostat.py (load check)
+date and sha256 of the uncompressed bytes. MIXED_PANEL_EUROSTAT_RAW names another snapshot directory
+(protocol v05: raw-v05/eurostat, the frozen held-out download). Usage: python3 eurostat.py fetch | python3 eurostat.py (load check)
 """
 import datetime
 import gzip
 import hashlib
 import json
+import os
 import sys
 import urllib.request
 from pathlib import Path
 from urllib.parse import urlencode
 
 HERE = Path(__file__).resolve().parent
-RAW = HERE / "raw" / "eurostat"
+RAW = Path(os.environ.get("MIXED_PANEL_EUROSTAT_RAW", HERE / "raw" / "eurostat"))   # v05: raw-v05/eurostat
 URL = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/"
 GEO = {"AT": "AUT", "BE": "BEL", "CH": "CHE", "CY": "CYP", "CZ": "CZE", "DE": "DEU", "FI": "FIN", "EL": "GRC",
        "HU": "HUN", "IT": "ITA", "LT": "LTU", "NL": "NLD", "NO": "NOR", "PL": "POL", "PT": "PRT", "RO": "ROU",

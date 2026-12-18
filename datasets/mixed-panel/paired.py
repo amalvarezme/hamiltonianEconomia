@@ -25,15 +25,25 @@ def errors(pattern, model, folds=None, drop_covid=False):
     return {k: sum(v) / len(v) for k, v in e.items()}
 
 
-def boot(cells, unit, seed=0):
+def draws(cells, unit, seed=0):
+    """The 2,000 sorted bootstrap means of the paired differences, resampling whole units."""
     rng = random.Random(seed)              # one stream per contrast: intervals do not depend on call order
     by = defaultdict(list)
     for k, v in cells:
         by[unit(k)].append(v)
     units = list(by)
     mean = lambda s: sum(sum(by[u]) for u in s) / sum(len(by[u]) for u in s)
-    d = sorted(mean([rng.choice(units) for _ in units]) for _ in range(2000))
+    return sorted(mean([rng.choice(units) for _ in units]) for _ in range(2000))
+
+
+def boot(cells, unit, seed=0):
+    d = draws(cells, unit, seed)
     return d[50], d[1949]
+
+
+def upper(cells, unit, seed=0):
+    """One-sided upper 95% bound (protocol v05): the 95th percentile of the same 2,000 draws."""
+    return draws(cells, unit, seed)[1899]
 
 
 def contrast(a, b, label, h):

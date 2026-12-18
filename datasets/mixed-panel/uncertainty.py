@@ -23,11 +23,19 @@ from collections import defaultdict
 RESULTS_DIR = sys.argv[sys.argv.index("--dir") + 1] if "--dir" in sys.argv else "Results/posthoc"  # --dir Results/final: r17 re-runs
 
 A, GAMMA, FIRST = .1, .05, 2014
-rows = [r for f in sorted(glob.glob(f"{RESULTS_DIR}/*/rows.csv")) for r in csv.DictReader(open(f))]
-for r in rows:
-    for k in ("y", "pred", "mc_mean", "mc_sd", "scale", "seed801", "seed802", "seed803"):
-        r[k] = float(r[k])
-    r["fold"], r["h"] = int(r["fold"]), int(r["h"])
+
+
+def load_rows(*dirs):
+    """rows.csv of every fold under each results directory, numbers parsed (protocol v05 passes two)."""
+    out = [r for d in dirs for f in sorted(glob.glob(f"{d}/*/rows.csv")) for r in csv.DictReader(open(f))]
+    for r in out:
+        for k in ("y", "pred", "mc_mean", "mc_sd", "scale", "seed801", "seed802", "seed803"):
+            r[k] = float(r[k])
+        r["fold"], r["h"] = int(r["fold"]), int(r["h"])
+    return out
+
+
+rows = load_rows(RESULTS_DIR)
 
 
 def quantile(v, a):
@@ -36,10 +44,11 @@ def quantile(v, a):
     return v[k] if v else float("inf")
 
 
-def intervals():
+def intervals(rows=rows, years=range(FIRST, 2023)):
+    """Every method's interval per scored row; fold Y is calibrated on the rows of folds before Y."""
     out = defaultdict(list)
     aci = defaultdict(lambda: A)
-    for Y in range(FIRST, 2023):
+    for Y in years:
         past = [r for r in rows if r["fold"] < Y]
         now = [r for r in rows if r["fold"] == Y]
         for h in (1, 2, 3, 4):
