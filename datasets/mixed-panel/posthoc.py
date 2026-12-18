@@ -100,11 +100,12 @@ def season_init(d, idx, stats, y, W):
     return grp, dev
 
 
-def fit(d, tr, y_tr, va, y_va, stats, seed, W0, epochs, cls, init=True):
+def fit(d, tr, y_tr, va, y_va, stats, seed, W0, epochs, cls, init=True, cw=None):
     """graph.fit for the base arm, with a selectable network class.
 
     init (default since 2026-12-18, operator decision; Results/seasonfix.md): the seasonal levels start from
     season_init instead of zero. init=False reproduces the earlier runs kept under Results/*-v0.
+    cw: optional per-cell loss weights [len(tr), horizons] (covid.py); None leaves the loss unchanged.
     """
     t.manual_seed(seed)
     a = tensors(d, tr, stats, y_tr)
@@ -119,12 +120,13 @@ def fit(d, tr, y_tr, va, y_va, stats, seed, W0, epochs, cls, init=True):
     w = w / w.mean()
     opt = t.optim.AdamW(net.parameters(), lr=.005, weight_decay=.01)
     b = tensors(d, va, stats, y_va) if va is not None else None
+    ok = ~t.isnan(a[7])
+    okw = ok.float() if cw is None else ok * t.tensor(cw, dtype=t.float32)
     best, chosen = np.inf, epochs
     for ep in range(1, epochs + 1):
         net.train()
         opt.zero_grad()
-        ok = ~t.isnan(a[7])
-        loss = (((net.forward_all(*a[:7]) - t.nan_to_num(a[7])).square() * ok).sum(1) * w).sum() / ok.sum()
+        loss = (((net.forward_all(*a[:7]) - t.nan_to_num(a[7])).square() * okw).sum(1) * w).sum() / ok.sum()
         loss = loss + .01 * net.country.weight.square().mean() + net.penalty()
         loss.backward()
         opt.step()
