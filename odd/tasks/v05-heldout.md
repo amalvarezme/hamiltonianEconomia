@@ -14,7 +14,7 @@ Objective: score proposal r25's frozen model once on 2023 Q1–2025 Q4 from raw-
 - T2 (S3,S4) heldout.py + tests + product holder — inline — done (target c753bb0; 9 held-out tests, suite 177 passed)
 - T3 (S5) timing probe — inline — done (Results/timing.json: 8.2-12.2 min local CPU, placement local)
 - T4 (S3) held-out run (needs operator launch authorization) — review fixes committed (target a215821); done: run 2026-12-18 22:27-22:37 UTC, no fault (target 7a010ba)
-- T5 (S6) discussion, judge type, diagrams — pending
+- T5 (S6) discussion, judge type, diagrams — done (target 12a4eab); G-NOVELTY is the operator's
 
 ## Log
 - L1 (2026-12-18) "si, apruebo el nombre y el mapa, implementa"
