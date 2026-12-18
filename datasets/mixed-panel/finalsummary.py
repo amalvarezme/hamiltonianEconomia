@@ -2,7 +2,9 @@
 --dir Results/final, R6 uncertainty.py --dir Results/final, R7 explain3.py --dir Results/final.
 
 Errors are absolute errors averaged over the three seeds per cell; differences are paired on common cells
-with 95% intervals from 2,000 bootstrap draws over target quarters and, separately, over economies.
+with 95% intervals from 2,000 bootstrap draws over target quarters and, separately, over economies, each
+contrast with its own generator seeded at 0 (since 2026-12-18; before, one stream was shared and the
+interval ends moved by about 0.002 with the order of the contrasts).
 - R1: pandemic rule on folds 2021 and 2022: "final" (downweight) against arch.py's "LSTNet core + highway"
   (the same configuration at full weight) and against "exclude 2020-21".
 - R3: "final" against "zero start" (seasonal levels started at zero), all folds without 2020-21, by horizon;
@@ -46,6 +48,7 @@ def errors(pattern, model, folds=None, drop_covid=False):
 
 
 def boot(cells, unit):
+    rng = random.Random(0)                 # one stream per contrast: intervals do not depend on call order
     by = defaultdict(list)
     for k, v in cells:
         by[unit(k)].append(v)
@@ -105,6 +108,12 @@ for c in cs:
     print(f"| {c} | {amp[c]:.2f} | {gain[c]:+.3f} |")
 rho = spearmanr([amp[c] for c in cs], [gain[c] for c in cs])[0]
 print(f"\nSpearman(amplitude, {MAIN} - {OTHER}) = {rho:+.2f} over {len(cs)} economies.")
+for k in (5, 8):
+    top = cs[:k]
+    print(f"\nThe {k} largest amplitudes ({', '.join(top)}), {MAIN} - {OTHER}:\n")
+    print(HEAD)
+    for h in (1, 2, 3, 4):
+        contrast({q: v for q, v in fin_all.items() if q[0] in top}, {q: v for q, v in zero.items() if q[0] in top}, f"{k} most seasonal", h)
 
 print("\n## R4. Stability of the learned seasonal profiles\n")
 seeds = [prof[k].ravel() for k in prof.files if k.startswith("final|")]
@@ -113,8 +122,25 @@ p19 = np.load(f"{DIR}/2020/profiles.npz")
 p22 = np.load(f"{DIR}-profile2022/profiles.npz")
 m19 = np.mean([p19[k] for k in p19.files if k.startswith("final|")], 0).ravel()
 m22 = np.mean([p22[k] for k in p22.files if k.startswith("final|")], 0).ravel()
+for arm in (MAIN, OTHER):
+    key = "final" if arm == MAIN else arm
+    low = []
+    for f in sorted(glob.glob(f"{DIR}/20*/profiles.npz")):
+        pr = np.load(f)
+        P3 = [pr[f"{key}|{s}"].ravel() for s in (801, 802, 803)]
+        low.append(min(np.corrcoef(P3[i], P3[j])[0, 1] for i in range(3) for j in range(i + 1, 3)))
+    print(f"- {arm}: lowest seed-pair correlation per fold 2012-2022: " + ", ".join(f"{x:.3f}" for x in low) + f" (minimum {min(low):.3f})")
 print(f"- across seeds (fold 2022): mean correlation {np.mean(pairs):.3f} (pairs {', '.join(f'{x:.3f}' for x in pairs)})")
 print(f"- trained through 2019 (fold 2020) vs through 2022: correlation {np.corrcoef(m19, m22)[0, 1]:.3f}")
+
+print("\n## R2. H8 contrasts with both bootstraps (without 2020-21 folds)\n")
+print(HEAD)
+for name, d, hs in (("local linear, per country", "rolling", (1, 2, 3, 4)), ("SARIMA regression, per country (h=1)", "rolling", (1,)),
+                    ("pooled ridge", "seasonal", (1, 2, 3, 4)), ("pooled ridge + country seasonal effects", "seasonal", (1, 2, 3, 4)),
+                    ("LSTNet (pooled)", "lstnet", (1, 2, 3, 4))):
+    base = errors(f"Results/{d}/*/predictions.csv", name, drop_covid=True)
+    for h in hs:
+        contrast(fin_all, base, name, h)
 
 print("\n## R8. Group-out: declared hybrid without the group's training targets - persistence\n")
 print(HEAD)
