@@ -1,0 +1,33 @@
+{
+ "fold": 2016,
+ "groups": [
+  "own unemployment history",
+  "youth and prime-age unemployment",
+  "participation and employment",
+  "long-term unemployment share",
+  "education composition",
+  "unemployment by education",
+  "labour-market flows",
+  "regime flags (break, COVID)",
+  "country identity"
+ ],
+ "p_drop": 0.1,
+ "passes": 50,
+ "code": {
+  "build.py": "e3414f058205567b401e97d21877f65a3b91b73a468ae1bd8cdfd3680769c86a",
+  "compete.py": "c1778d83940fdc8a4da5ca998b797989396bf29059a9643785d04e7b9d28bfb3",
+  "control.py": "3927abc5cfce86d6952971de9216a7978bcf445bb8ccaa336012680e8afe1862",
+  "fetch.py": "808657401b28ef06d1cdd1e1a350a4890e1227fb0ba22ee6726e852f3547df31",
+  "graph.py": "9ea69c898a0e1f7bf9884297523c30d66fb284d8a12a1fe068af279baf00eabc",
+  "mixed.py": "b89bfab768db47d42f0baef84872b9284f64cd654f51a02bff84ed8cb832b33b",
+  "posthoc.py": "9175ab66c5e9128d954e664a158f26647cc3fb673241fdbd05f4a47aa2272738",
+  "seasonal.py": "c624ccf657531687131e29d1515040cdbaf872121ddba969a1e4ab6feeecc907",
+  "sources.py": "273dea58159878639f4ef54ee7ad3277eb2a9c1607936e5b97259b3deb97fe7c",
+  "summarize.py": "15aec08c6c5786424e1a1767c0ca5a0d4dddec9e99d8ef63d99e43b5b9a3b32d",
+  "test_build.py": "8b3c804eca956bcf704ed8b2c88ae6c83c4e8ca7043c867ccefa01bf72813dcf",
+  "test_graph.py": "ac6c33def94e5365a9383f9c70fe9b17c358f507b63c17771105d1538ae448d1",
+  "test_mixed.py": "8e146e4ffb7df6b56845570bbecead46dfb592c343fbcf2639e6424335806a84",
+  "test_seasonal.py": "42773a7bee77211a91203768ab724d54bde8988156ce62487ce85b7897563fcc",
+  "uncertainty.py": "2d3c9bd84748d98da6cb6a28ea41c7577e93c933913455eb9d239fc3abb57a67"
+ }
+}

@@ -42,5 +42,34 @@ class InitTests(unittest.TestCase):
         self.assertTrue(np.allclose(G1, G2) and np.allclose(D1, D2))
 
 
+
+class DefaultTests(unittest.TestCase):
+    """posthoc.fit, the canonical training, starts the seasonal levels from season_init by default."""
+
+    @classmethod
+    def setUpClass(cls):
+        import seasonal as sz
+        cls.d = d = sz.prepare()
+        n = len(d["y"])
+        cls.tr = np.array([k for k in range(n) if d["keys"][k][1] + 1 < 4 * 2016])
+        cls.y, _ = sz.labels(d, 2016)
+        cls.stats = m.fit_stats(d, cls.tr)
+        F, nfe = m.ridge_features(d, cls.tr, cls.stats, sz.KIND)
+        cls.W = m.ridge(F, cls.y[cls.tr], 1., nfe)
+
+    def test_default_starts_from_season_init(self):
+        import posthoc as ph
+        net, _ = ph.fit(self.d, self.tr, self.y, None, None, self.stats, 801, self.W, 0, None)
+        G, D = ph.season_init(self.d, self.tr, self.stats, self.y, self.W)
+        self.assertTrue(np.allclose(net.G.detach().numpy(), G, atol=1e-6))
+        self.assertTrue(np.allclose(net.D.detach().numpy(), D, atol=1e-6))
+        self.assertGreater(np.abs(G).max(), .1)
+
+    def test_init_false_keeps_the_zero_start(self):
+        import posthoc as ph
+        net, _ = ph.fit(self.d, self.tr, self.y, None, None, self.stats, 801, self.W, 0, None, init=False)
+        self.assertEqual(float(net.G.abs().sum() + net.D.abs().sum()), 0.)
+
+
 if __name__ == "__main__":
     unittest.main()

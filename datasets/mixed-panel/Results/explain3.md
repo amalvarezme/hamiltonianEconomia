@@ -8,9 +8,9 @@
 ### Does the cycle explain the network's errors? (fold-honest planes, without 2020-21)
 | plane | h | n (countries) | Spearman(error, cycle-implied change of u) | 95% country bootstrap | MAE network | MAE network + b * implied (b from earlier folds) |
 |---|---|---|---|---|---|---|
-| LTU plane (u, long-term share) | 1 | 769 (25) | +0.06 | [-0.03, +0.17] | 0.386 | 0.391 |
-| LTU plane (u, long-term share) | 4 | 748 (26) | +0.10 | [-0.05, +0.24] | 0.674 | 0.683 |
-| Beveridge (u, vacancies) | 1 | 546 (19) | +0.09 | [-0.03, +0.19] | 0.358 | 0.366 |
-| Beveridge (u, vacancies) | 4 | 537 (19) | +0.16 | [+0.02, +0.33] | 0.633 | 0.621 |
-| Goodwin (employment rate, wage share) | 1 | 681 (21) | +0.14 | [+0.06, +0.22] | 0.389 | 0.388 |
-| Goodwin (employment rate, wage share) | 4 | 663 (21) | +0.20 | [+0.06, +0.32] | 0.701 | 0.709 |
+| LTU plane (u, long-term share) | 1 | 769 (25) | +0.08 | [-0.00, +0.17] | 0.359 | 0.363 |
+| LTU plane (u, long-term share) | 4 | 748 (26) | +0.13 | [-0.01, +0.27] | 0.687 | 0.688 |
+| Beveridge (u, vacancies) | 1 | 546 (19) | +0.10 | [-0.01, +0.21] | 0.344 | 0.350 |
+| Beveridge (u, vacancies) | 4 | 537 (19) | +0.17 | [+0.02, +0.32] | 0.642 | 0.620 |
+| Goodwin (employment rate, wage share) | 1 | 681 (21) | +0.12 | [+0.05, +0.18] | 0.372 | 0.373 |
+| Goodwin (employment rate, wage share) | 4 | 663 (21) | +0.16 | [+0.01, +0.28] | 0.717 | 0.730 |

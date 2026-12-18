@@ -3,6 +3,9 @@
 Per rolling fold Y (same samples, labels, inner selection and refit as graph.py's "base" arm, which is
 seasonal.py's "network + seasonal + scaled loss"):
 
+Since 2026-12-18 the seasonal levels start from the training data (fit(init=True), see season_init);
+the earlier zero-start runs are kept under Results/posthoc-v0.
+
 1. Base network, 3 seeds: predictions, their split into linear skip, deep term and seasonal term, and
    exact group Shapley values. A coalition keeps the listed input groups; an absent group is set to
    missing, which the network already handles through its masks (flows are missing for every
@@ -69,12 +72,49 @@ def tensors(d, idx, stats, y, x=None, country=None):
             t.tensor(y[idx], dtype=t.float32))
 
 
-def fit(d, tr, y_tr, va, y_va, stats, seed, W0, epochs, cls):
-    """graph.fit for the base arm, with a selectable network class."""
+def season_init(d, idx, stats, y, W):
+    """Group and country season levels from the h=1 residual of the linear warm start."""
+    F, _ = m.ridge_features(d, idx, stats, sz.KIND)
+    res = y[idx, 0] - F @ W[:, 0]
+    q1 = (d["season0"][idx] + 1) % 4
+    n_c = len(m.COUNTRY) + 1
+    level = np.zeros((n_c, 4))
+    for c in set(d["country"][idx]):
+        means = np.zeros(4)
+        for q in range(4):
+            ok = (d["country"][idx] == c) & (q1 == q) & ~np.isnan(res)
+            means[q] = res[ok].mean() if ok.sum() >= 2 else 0.
+        means -= means.mean()                                   # no drift: one year returns to its start
+        lv = np.cumsum(means)
+        level[c] = lv - lv.mean()
+    grp = np.zeros((len(m.GROUPS), 4))
+    gof = {c: m.GROUPS.index(m.s.GROUP[name]) for name, c in m.COUNTRY.items()}
+    for gi in range(len(m.GROUPS)):
+        members = [c for c, gg in gof.items() if gg == gi and level[c].any()]
+        if members:
+            grp[gi] = level[members].mean(0)
+    dev = np.zeros_like(level)
+    for c, gi in gof.items():
+        if level[c].any():
+            dev[c] = level[c] - grp[gi]
+    return grp, dev
+
+
+def fit(d, tr, y_tr, va, y_va, stats, seed, W0, epochs, cls, init=True):
+    """graph.fit for the base arm, with a selectable network class.
+
+    init (default since 2026-12-18, operator decision; Results/seasonfix.md): the seasonal levels start from
+    season_init instead of zero. init=False reproduces the earlier runs kept under Results/*-v0.
+    """
     t.manual_seed(seed)
     a = tensors(d, tr, stats, y_tr)
     net = cls(a[0].shape[-1], a[1].shape[-1], "attention", W0) if cls is DropNet else \
         g.GraphNet(a[0].shape[-1], a[1].shape[-1], "attention", W0, mode="base")
+    if init:
+        G0, D0 = season_init(d, tr, stats, y_tr, W0)
+        with t.no_grad():
+            net.G.copy_(t.tensor(G0, dtype=t.float32))
+            net.D.copy_(t.tensor(D0, dtype=t.float32))
     w = t.tensor(1. / sz.scales(d, tr, y_tr)[d["country"][tr]] ** 2, dtype=t.float32)
     w = w / w.mean()
     opt = t.optim.AdamW(net.parameters(), lr=.005, weight_decay=.01)
@@ -212,4 +252,4 @@ if __name__ == "__main__":
         w.writerows(rows)
     np.savez_compressed(out / "shapley.npz", groups=np.array(NAMES), horizons=np.array(m.H), **sh)
     code = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(Path(m.HERE).glob("*.py"))}
-    (out / "run.json").write_text(json.dumps(dict(fold=o.fold, groups=NAMES, p_drop=P_DROP, passes=PASSES, code=code), indent=1) + "\n")
+    (out / "run.json").write_text(json.dumps(dict(fold=o.fold, season_init=True, groups=NAMES, p_drop=P_DROP, passes=PASSES, code=code), indent=1) + "\n")

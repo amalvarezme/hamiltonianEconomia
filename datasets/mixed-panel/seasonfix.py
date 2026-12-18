@@ -33,32 +33,7 @@ ARMS = {"base": (False, False), "init": (True, False), "own lr": (False, True), 
 SEASON_LR = .05
 
 
-def season_init(d, idx, stats, y, W):
-    """Group and country season levels from the h=1 residual of the linear warm start."""
-    F, _ = m.ridge_features(d, idx, stats, sz.KIND)
-    res = y[idx, 0] - F @ W[:, 0]
-    q1 = (d["season0"][idx] + 1) % 4
-    n_c = len(m.COUNTRY) + 1
-    level = np.zeros((n_c, 4))
-    for c in set(d["country"][idx]):
-        means = np.zeros(4)
-        for q in range(4):
-            ok = (d["country"][idx] == c) & (q1 == q) & ~np.isnan(res)
-            means[q] = res[ok].mean() if ok.sum() >= 2 else 0.
-        means -= means.mean()                                   # no drift: one year returns to its start
-        lv = np.cumsum(means)
-        level[c] = lv - lv.mean()
-    grp = np.zeros((len(m.GROUPS), 4))
-    gof = {c: m.GROUPS.index(m.s.GROUP[name]) for name, c in m.COUNTRY.items()}
-    for gi in range(len(m.GROUPS)):
-        members = [c for c, gg in gof.items() if gg == gi and level[c].any()]
-        if members:
-            grp[gi] = level[members].mean(0)
-    dev = np.zeros_like(level)
-    for c, gi in gof.items():
-        if level[c].any():
-            dev[c] = level[c] - grp[gi]
-    return grp, dev
+season_init = ph.season_init
 
 
 def fit(d, tr, y_tr, va, y_va, stats, seed, W0, epochs, arm):
