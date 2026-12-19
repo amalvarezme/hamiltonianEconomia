@@ -4,6 +4,53 @@ Debugging harness for the r06 model (Ec. 1-6) on a seeded synthetic panel with k
 Toy results are debugging evidence, not evidence for H1-H3. Findings: `REPORT.md`. Generating
 parameters: `generated/TOY.md`.
 
+For the r07 analytical check of output Shapley accounting and identifiability,
+see [v4a design](PREREG_v4a.md) and [findings](REPORT_v4a.md). Run
+`.venv/bin/python -B test_v4a.py` here to print the diagnostics and run the
+three analytical tests. No training, panel data or remote execution is needed.
+
+For v4b, see the [design and pre-fit amendment](PREREG_v4b.md),
+[three-arm report](REPORT_v4b.md) and [seed-level results](results_v4b.json).
+From this directory, run `.venv/bin/python -B evaluate_v4b.py` to train on
+synthetic states and emit JSON to stdout (progress goes to stderr).
+Run `.venv/bin/python -B -m unittest test_v4b` for the oracle and scoring checks.
+
+For v4b.2 (nonlinear, scalar observations only), see the [design](PREREG_v4b2.md),
+[report](REPORT_v4b2.md) and [scores](results_v4b2.json). Run
+`.venv/bin/python -B evaluate_v4b2.py` for JSON on stdout and progress on stderr,
+or `.venv/bin/python -B -m unittest test_v4b2` for the targeted checks.
+
+For v4b.3 (frozen transfer across systems and perturbation families), see the
+[design](PREREG_v4b3.md), [report](REPORT_v4b3.md) and [results](results_v4b3.json).
+Run `.venv/bin/python -B evaluate_v4b3.py` for JSON on stdout. It first
+reconstructs the six source fits and verifies them against the v4b.2 record;
+there is no target training. Run `.venv/bin/python -B -m unittest test_v4b3`
+for the analytical, numerical and aggregation checks.
+
+For v4b.4 (partial identification over multiple representation families),
+see the [design](PREREG_v4b4.md), [report](REPORT_v4b4.md) and
+[results](results_v4b4.json). Run `.venv/bin/python -B evaluate_v4b4.py`
+to replay the frozen ensemble and print JSON, or
+`.venv/bin/python -B -m unittest test_v4b4` for interval and reporting tests.
+
+For v4b.5 (internal-sum fallback only where interaction signs were withheld),
+see the [design](PREREG_v4b5.md), [report](REPORT_v4b5.md) and
+[results](results_v4b5.json). Run `.venv/bin/python -B evaluate_v4b5.py`
+here for JSON on stdout, or `.venv/bin/python -B -m unittest test_v4b5`
+for the conditional reporting and oracle checks.
+
+For v4b.7 (independent training blocks and calibration of abstention), see the
+[design](PREREG_v4b7.md), [report and r08 discussion brief](REPORT_v4b7.md)
+and [results](results_v4b7.json). Run `.venv/bin/python -B evaluate_v4b7.py`
+for the five-block pilot (JSON on stdout, progress on stderr), or
+`.venv/bin/python -B -m unittest test_v4b7` for the calibration checks.
+
+For v4b.6 (neural readout, state-dependent input gains and paired port
+controls), see the [design](PREREG_v4b6.md), [report](REPORT_v4b6.md) and
+[results](results_v4b6.json). Run `.venv/bin/python -B evaluate_v4b6.py`
+to fit 18 models and print JSON on stdout, or
+`.venv/bin/python -B -m unittest test_v4b6` for the targeted checks.
+
 Environment (isolated, CPU only; exact versions in `requirements.lock.txt`):
 
 ```bash

@@ -1,0 +1,46 @@
+iso,variable,panel_column,concept,unit,candidate_only,risk,nonempty,first,last,legacy_grid_run,evidence_points,legacy_disposition,native_frequency
+ALB,unemployment,desempleo_mensual_pct,national unemployment rate,percent of labor force,UNE_DEAP_SEX_AGE_RT_M or _Q; IMF LUR_PT,mixed_frequency_and_possible_derived_denominator,228,2005-01,2023-12,228,1,quarantine,not_recoverable_from_csv
+ALB,inflation,inflacion_interanual_mensual_pct,"headline consumer prices, year on year",percent,PCPI_PC_CP_A_PT; PCPI_IX,reported_or_computed_from_index,246,2005-01,2025-06,246,1,quarantine,not_recoverable_from_csv
+ALB,fx,tipo_cambio_lcu_usd,nominal USD exchange rate,local currency per USD,ENDA_XDC_USD_RATE; Yahoo fallback,average_or_close_unresolved,260,2005-01,2026-09,249,0,quarantine,not_recoverable_from_csv
+ALB,rate,tasa_interes_politica_pct,policy rate,percent per year,FPOLM_PA,possible_treasury_deposit_or_lending_substitute,246,2005-01,2025-06,246,0,quarantine,not_recoverable_from_csv
+ALB,production,produccion_industrial_indice,industrial production,index,AIP_IX; AIP_SA_IX,adjustment_and_base_unresolved,204,2005-01,2021-12,204,0,quarantine,not_recoverable_from_csv
+BIH,unemployment,desempleo_mensual_pct,national unemployment rate,percent of labor force,UNE_DEAP_SEX_AGE_RT_M or _Q; IMF LUR_PT,mixed_frequency_and_possible_derived_denominator,78,2018-01,2024-06,78,1,quarantine,not_recoverable_from_csv
+BIH,inflation,inflacion_interanual_mensual_pct,"headline consumer prices, year on year",percent,PCPI_PC_CP_A_PT; PCPI_IX,reported_or_computed_from_index,234,2006-01,2025-06,234,1,quarantine,not_recoverable_from_csv
+BIH,fx,tipo_cambio_lcu_usd,nominal USD exchange rate,local currency per USD,ENDA_XDC_USD_RATE; Yahoo fallback,average_or_close_unresolved,243,2005-01,2025-03,243,0,quarantine,not_recoverable_from_csv
+BIH,rate,tasa_interes_politica_pct,policy rate,percent per year,FPOLM_PA,possible_treasury_deposit_or_lending_substitute,243,2005-01,2025-03,243,0,quarantine,not_recoverable_from_csv
+BIH,production,produccion_industrial_indice,industrial production,index,AIP_IX; AIP_SA_IX,adjustment_and_base_unresolved,216,2006-01,2023-12,216,0,quarantine,not_recoverable_from_csv
+CHL,unemployment,desempleo_mensual_pct,national unemployment rate,percent of labor force,UNE_DEAP_SEX_AGE_RT_M or _Q; IMF LUR_PT,mixed_frequency_and_possible_derived_denominator,241,2005-01,2025-01,241,1,quarantine,not_recoverable_from_csv
+CHL,inflation,inflacion_interanual_mensual_pct,"headline consumer prices, year on year",percent,PCPI_PC_CP_A_PT; PCPI_IX,reported_or_computed_from_index,246,2005-01,2025-06,246,1,quarantine,not_recoverable_from_csv
+CHL,fx,tipo_cambio_lcu_usd,nominal USD exchange rate,local currency per USD,ENDA_XDC_USD_RATE; Yahoo fallback,average_or_close_unresolved,260,2005-01,2026-09,249,0,quarantine,not_recoverable_from_csv
+CHL,rate,tasa_interes_politica_pct,policy rate,percent per year,FPOLM_PA,possible_treasury_deposit_or_lending_substitute,247,2005-01,2025-07,247,0,quarantine,not_recoverable_from_csv
+CHL,production,produccion_industrial_indice,industrial production,index,AIP_IX; AIP_SA_IX,adjustment_and_base_unresolved,197,2005-01,2021-05,197,0,quarantine,not_recoverable_from_csv
+COL,unemployment,desempleo_mensual_pct,national unemployment rate,percent of labor force,UNE_DEAP_SEX_AGE_RT_M or _Q; IMF LUR_PT,mixed_frequency_and_possible_derived_denominator,235,2005-01,2025-01,217,1,quarantine,not_recoverable_from_csv
+COL,inflation,inflacion_interanual_mensual_pct,"headline consumer prices, year on year",percent,PCPI_PC_CP_A_PT; PCPI_IX,reported_or_computed_from_index,247,2005-01,2025-07,247,1,quarantine,not_recoverable_from_csv
+COL,fx,tipo_cambio_lcu_usd,nominal USD exchange rate,local currency per USD,ENDA_XDC_USD_RATE; Yahoo fallback,average_or_close_unresolved,260,2005-01,2026-09,249,0,quarantine,not_recoverable_from_csv
+COL,rate,tasa_interes_politica_pct,policy rate,percent per year,FPOLM_PA,possible_treasury_deposit_or_lending_substitute,247,2005-01,2025-07,247,0,quarantine,not_recoverable_from_csv
+COL,production,produccion_industrial_indice,industrial production,index,AIP_IX; AIP_SA_IX,adjustment_and_base_unresolved,177,2005-01,2019-09,177,0,quarantine,not_recoverable_from_csv
+MEX,unemployment,desempleo_mensual_pct,national unemployment rate,percent of labor force,UNE_DEAP_SEX_AGE_RT_M or _Q; IMF LUR_PT,mixed_frequency_and_possible_derived_denominator,243,2005-01,2025-03,243,33,quarantine,not_recoverable_from_csv
+MEX,inflation,inflacion_interanual_mensual_pct,"headline consumer prices, year on year",percent,PCPI_PC_CP_A_PT; PCPI_IX,reported_or_computed_from_index,246,2005-01,2025-06,246,1,quarantine,not_recoverable_from_csv
+MEX,fx,tipo_cambio_lcu_usd,nominal USD exchange rate,local currency per USD,ENDA_XDC_USD_RATE; Yahoo fallback,average_or_close_unresolved,260,2005-01,2026-09,249,0,quarantine,not_recoverable_from_csv
+MEX,rate,tasa_interes_politica_pct,policy rate,percent per year,FPOLM_PA,possible_treasury_deposit_or_lending_substitute,247,2005-01,2025-07,247,0,quarantine,not_recoverable_from_csv
+MEX,production,produccion_industrial_indice,industrial production,index,AIP_IX; AIP_SA_IX,adjustment_and_base_unresolved,202,2005-01,2021-10,202,0,quarantine,not_recoverable_from_csv
+MKD,unemployment,desempleo_mensual_pct,national unemployment rate,percent of labor force,UNE_DEAP_SEX_AGE_RT_M or _Q; IMF LUR_PT,mixed_frequency_and_possible_derived_denominator,240,2005-01,2024-12,240,1,quarantine,not_recoverable_from_csv
+MKD,inflation,inflacion_interanual_mensual_pct,"headline consumer prices, year on year",percent,PCPI_PC_CP_A_PT; PCPI_IX,reported_or_computed_from_index,246,2005-01,2025-06,246,1,quarantine,not_recoverable_from_csv
+MKD,fx,tipo_cambio_lcu_usd,nominal USD exchange rate,local currency per USD,ENDA_XDC_USD_RATE; Yahoo fallback,average_or_close_unresolved,260,2005-01,2026-09,249,0,quarantine,not_recoverable_from_csv
+MKD,rate,tasa_interes_politica_pct,policy rate,percent per year,FPOLM_PA,possible_treasury_deposit_or_lending_substitute,246,2005-01,2025-06,246,0,quarantine,not_recoverable_from_csv
+MKD,production,produccion_industrial_indice,industrial production,index,AIP_IX; AIP_SA_IX,adjustment_and_base_unresolved,243,2005-01,2025-03,243,0,quarantine,not_recoverable_from_csv
+MNE,unemployment,desempleo_mensual_pct,national unemployment rate,percent of labor force,UNE_DEAP_SEX_AGE_RT_M or _Q; IMF LUR_PT,mixed_frequency_and_possible_derived_denominator,168,2010-01,2023-12,168,1,quarantine,not_recoverable_from_csv
+MNE,inflation,inflacion_interanual_mensual_pct,"headline consumer prices, year on year",percent,PCPI_PC_CP_A_PT; PCPI_IX,reported_or_computed_from_index,234,2006-01,2025-06,234,1,quarantine,not_recoverable_from_csv
+MNE,fx,tipo_cambio_lcu_usd,nominal USD exchange rate,local currency per USD,ENDA_XDC_USD_RATE; Yahoo fallback,average_or_close_unresolved,260,2005-01,2026-09,249,0,quarantine,not_recoverable_from_csv
+MNE,rate,tasa_interes_politica_pct,policy rate,percent per year,FPOLM_PA,possible_treasury_deposit_or_lending_substitute,238,2005-01,2025-04,150,0,quarantine,not_recoverable_from_csv
+MNE,production,produccion_industrial_indice,industrial production,index,AIP_IX; AIP_SA_IX,adjustment_and_base_unresolved,243,2005-01,2025-03,243,0,quarantine,not_recoverable_from_csv
+PER,unemployment,desempleo_mensual_pct,national unemployment rate,percent of labor force,UNE_DEAP_SEX_AGE_RT_M or _Q; IMF LUR_PT,mixed_frequency_and_possible_derived_denominator,240,2005-01,2024-12,240,1,quarantine,not_recoverable_from_csv
+PER,inflation,inflacion_interanual_mensual_pct,"headline consumer prices, year on year",percent,PCPI_PC_CP_A_PT; PCPI_IX,reported_or_computed_from_index,245,2005-01,2025-05,245,1,quarantine,not_recoverable_from_csv
+PER,fx,tipo_cambio_lcu_usd,nominal USD exchange rate,local currency per USD,ENDA_XDC_USD_RATE; Yahoo fallback,average_or_close_unresolved,260,2005-01,2026-09,249,2,quarantine,not_recoverable_from_csv
+PER,rate,tasa_interes_politica_pct,policy rate,percent per year,FPOLM_PA,possible_treasury_deposit_or_lending_substitute,220,2005-01,2023-04,220,0,quarantine,not_recoverable_from_csv
+PER,production,produccion_industrial_indice,industrial production,index,AIP_IX; AIP_SA_IX,adjustment_and_base_unresolved,0,,,0,0,quarantine,not_recoverable_from_csv
+SRB,unemployment,desempleo_mensual_pct,national unemployment rate,percent of labor force,UNE_DEAP_SEX_AGE_RT_M or _Q; IMF LUR_PT,mixed_frequency_and_possible_derived_denominator,168,2008-04,2024-12,135,1,quarantine,not_recoverable_from_csv
+SRB,inflation,inflacion_interanual_mensual_pct,"headline consumer prices, year on year",percent,PCPI_PC_CP_A_PT; PCPI_IX,reported_or_computed_from_index,247,2005-01,2025-07,247,1,quarantine,not_recoverable_from_csv
+SRB,fx,tipo_cambio_lcu_usd,nominal USD exchange rate,local currency per USD,ENDA_XDC_USD_RATE; Yahoo fallback,average_or_close_unresolved,260,2005-01,2026-09,249,0,quarantine,not_recoverable_from_csv
+SRB,rate,tasa_interes_politica_pct,policy rate,percent per year,FPOLM_PA,possible_treasury_deposit_or_lending_substitute,247,2005-01,2025-07,247,0,quarantine,not_recoverable_from_csv
+SRB,production,produccion_industrial_indice,industrial production,index,AIP_IX; AIP_SA_IX,adjustment_and_base_unresolved,244,2005-01,2025-04,244,0,quarantine,not_recoverable_from_csv

@@ -1,0 +1,10 @@
+{
+  "url": "https://www.ine.gob.cl/docs/default-source/ocupacion-y-desocupacion/cuadros-estadisticos/series-vigentes/indicadores_principales.xlsx?sfvrsn=afbd6d15_206",
+  "retrieved_utc": "2026-12-13T04:15:28+00:00",
+  "status": 200,
+  "sha256": "64eb543deb4ac5e72b434457a48b8637e7a9325ca708f760232944efc3461065",
+  "bytes": 988095,
+  "landing": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion",
+  "title": "Serie: Indicadores principales de empleo",
+  "file": "indicadores_principales.xlsx"
+}

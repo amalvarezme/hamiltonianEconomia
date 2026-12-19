@@ -1,0 +1,331 @@
+[
+  {
+    "files": [
+      "datasets/e0-chl-cpi/observations.csv"
+    ],
+    "license": {
+      "decided": "2026-12-12",
+      "decision": "allowed",
+      "host_license": "CC-BY-SA-4.0",
+      "reason": "attribution share-alike (redistribute under the same terms)",
+      "source_name": "CC BY-SA 4.0"
+    },
+    "preparation": null,
+    "qc": {
+      "report": "datasets/e0-chl-cpi/qc.json",
+      "status": "warn"
+    },
+    "remote": null,
+    "role": "full",
+    "slug": "e0-chl-cpi",
+    "source": {
+      "kind": "external",
+      "retrieved": "2026-12-12",
+      "url": "https://www.ine.gob.cl/estadisticas-por-tema/precios-e-inflacion/indice-de-precios-al-consumidor"
+    },
+    "title": "Chile INE: linked all-items consumer price index and published 12-month variations"
+  },
+  {
+    "files": [
+      "datasets/e0-chl-ene/observations.csv"
+    ],
+    "license": {
+      "decided": "2026-12-12",
+      "decision": "allowed",
+      "host_license": "CC-BY-SA-4.0",
+      "reason": "attribution share-alike (redistribute under the same terms)",
+      "source_name": "CC BY-SA 4.0"
+    },
+    "preparation": null,
+    "qc": {
+      "report": "datasets/e0-chl-ene/qc.json",
+      "status": "warn"
+    },
+    "remote": null,
+    "role": "full",
+    "slug": "e0-chl-ene",
+    "source": {
+      "kind": "external",
+      "retrieved": "2026-12-12",
+      "url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion"
+    },
+    "title": "Chile INE: national unemployment, ENE rolling quarters from 2010 (INE website aggregates only)"
+  },
+  {
+    "files": [],
+    "license": {
+      "decided": "2026-12-12",
+      "decision": "refused",
+      "host_license": "other",
+      "reason": "unrecognized terms: read them and decide with --override",
+      "source_name": "Condiciones generales para el uso de la informaci\u00f3n contenida en www.dane.gov.co \u2014 https://www.dane.gov.co/index.php/servicios-al-ciudadano/tramites/ayudas-de-navegabilidad/politica-de-uso"
+    },
+    "preparation": null,
+    "qc": null,
+    "remote": null,
+    "role": "full",
+    "slug": "e0-col-geih",
+    "source": {
+      "kind": "external",
+      "retrieved": "2026-12-12",
+      "url": "https://www.dane.gov.co/index.php?catid=1&id=2921&option=com_content&view=article"
+    },
+    "title": "Colombia DANE: GEIH national monthly unemployment aggregates"
+  },
+  {
+    "files": [],
+    "license": {
+      "decided": "2026-12-12",
+      "decision": "refused",
+      "host_license": "other",
+      "reason": "unrecognized terms: read them and decide with --override",
+      "source_name": "Copyright notice and free re-use of data (General principles, 2; Exceptions) \u2014 https://ec.europa.eu/eurostat/help/copyright-notice"
+    },
+    "preparation": null,
+    "qc": null,
+    "remote": null,
+    "role": "full",
+    "slug": "e0-eurostat",
+    "source": {
+      "kind": "external",
+      "retrieved": "2026-12-12",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_q/default/table"
+    },
+    "title": "Eurostat: Unemployment by sex and age - quarterly data (une_rt_q)"
+  },
+  {
+    "files": [
+      "datasets/e0-fao-fx/observations.csv"
+    ],
+    "license": {
+      "decided": "2026-12-12",
+      "decision": "allowed",
+      "host_license": "CC-BY-4.0",
+      "reason": "attribution (credit the source on the dataset page)",
+      "source_name": "CC-BY-4.0"
+    },
+    "preparation": null,
+    "qc": {
+      "report": "datasets/e0-fao-fx/qc.json",
+      "status": "warn"
+    },
+    "remote": null,
+    "role": "full",
+    "slug": "e0-fao-fx",
+    "source": {
+      "kind": "external",
+      "retrieved": "2026-12-12",
+      "url": "https://data.fao.org/catalog/iso/d247b19f-e165-4f71-818a-45f4ca791b85"
+    },
+    "title": "FAOSTAT PE: monthly exchange rates (LCU per USD; aggregation convention to verify)"
+  },
+  {
+    "files": [
+      "datasets/e0-ilo-archive/observations.csv"
+    ],
+    "license": {
+      "decided": "2026-12-12",
+      "decision": "allowed",
+      "host_license": "CC-BY-4.0",
+      "reason": "attribution (credit the source on the dataset page)",
+      "source_name": "Creative Commons CC BY 4.0"
+    },
+    "preparation": null,
+    "qc": {
+      "report": "datasets/e0-ilo-archive/qc.json",
+      "status": "pass"
+    },
+    "remote": null,
+    "role": "full",
+    "slug": "e0-ilo-archive",
+    "source": {
+      "kind": "external",
+      "retrieved": "2026-12-12",
+      "url": "https://db.nomics.world/ILO"
+    },
+    "title": "ILOSTAT aggregates via DBnomics: unemployment (2024-02-20 archive) and CPI YoY (2023-11-07 archive)"
+  },
+  {
+    "files": [
+      "datasets/e0-ilo-zenodo/observations.csv"
+    ],
+    "license": {
+      "decided": "2026-12-12",
+      "decision": "allowed",
+      "host_license": "CC-BY-4.0",
+      "reason": "attribution (credit the source on the dataset page)",
+      "source_name": "CC-BY-4.0"
+    },
+    "preparation": null,
+    "qc": {
+      "report": "datasets/e0-ilo-zenodo/qc.json",
+      "status": "pass"
+    },
+    "remote": null,
+    "role": "full",
+    "slug": "e0-ilo-zenodo",
+    "source": {
+      "kind": "external",
+      "retrieved": "2026-12-12",
+      "url": "https://doi.org/10.5281/zenodo.24486853"
+    },
+    "title": "ILOSTAT unemployment rates via Statistics of the World (2026-11-20 Zenodo snapshot)"
+  },
+  {
+    "files": [],
+    "license": {
+      "decided": "2026-12-12",
+      "decision": "allowed",
+      "host_license": "CC-BY-4.0",
+      "reason": "attribution (credit the source on the dataset page)",
+      "source_name": "Creative Commons CC BY 4.0"
+    },
+    "preparation": null,
+    "qc": null,
+    "remote": null,
+    "role": "full",
+    "slug": "e0-ilostat",
+    "source": {
+      "kind": "external",
+      "retrieved": "2026-12-12",
+      "url": "https://ilostat.ilo.org/data/"
+    },
+    "title": "ILOSTAT: public unemployment aggregates (current release published on or after 3 May 2023; no microdata)"
+  },
+  {
+    "files": [],
+    "license": {
+      "decided": "2026-12-12",
+      "decision": "refused",
+      "host_license": "other",
+      "reason": "unrecognized terms: read them and decide with --override",
+      "source_name": "IMF Copyright and Usage: Special Terms for Statistical Data (\u201cData\u201d); Prohibitions and Restrictions \u2014 https://www.imf.org/en/about/copyright-and-terms"
+    },
+    "preparation": null,
+    "qc": null,
+    "remote": null,
+    "role": "full",
+    "slug": "e0-imf",
+    "source": {
+      "kind": "external",
+      "retrieved": "2026-12-12",
+      "url": "https://data.imf.org/en/datasets"
+    },
+    "title": "IMF: Consumer Price Index (CPI) and Exchange Rates (ER), IMF-attributed statistics only"
+  },
+  {
+    "files": [],
+    "license": {
+      "decided": "2026-12-12",
+      "decision": "refused",
+      "host_license": "other",
+      "reason": "unrecognized terms: read them and decide with --override",
+      "source_name": "T\u00e9rminos de Libre Uso de la Informaci\u00f3n del INEGI \u2014 https://www.inegi.org.mx/inegi/terminos.html"
+    },
+    "preparation": null,
+    "qc": null,
+    "remote": null,
+    "role": "full",
+    "slug": "e0-mex-enoe",
+    "source": {
+      "kind": "external",
+      "retrieved": "2026-12-12",
+      "url": "https://www.inegi.org.mx/programas/enoe/15ymas/"
+    },
+    "title": "Mexico INEGI: ENOE national unemployment aggregates ages 15 and over"
+  },
+  {
+    "files": [
+      "datasets/e0-mne-monstat/observations.csv"
+    ],
+    "license": {
+      "decided": "2026-12-12",
+      "decision": "allowed",
+      "host_license": "CC-BY-4.0",
+      "reason": "attribution (credit the source on the dataset page)",
+      "source_name": "CC BY 4.0"
+    },
+    "preparation": null,
+    "qc": {
+      "report": "datasets/e0-mne-monstat/qc.json",
+      "status": "warn"
+    },
+    "remote": null,
+    "role": "full",
+    "slug": "e0-mne-monstat",
+    "source": {
+      "kind": "external",
+      "retrieved": "2026-12-12",
+      "url": "https://monstat.org/DS/bilten/indicators.html"
+    },
+    "title": "Montenegro MONSTAT: national quarterly Labour Force Survey and monthly CPI (MONSTAT-owned aggregates only)"
+  },
+  {
+    "files": [],
+    "license": {
+      "decided": "2026-12-12",
+      "decision": "refused",
+      "host_license": "other",
+      "reason": "no license stated: unknown terms are refused",
+      "source_name": "Unknown"
+    },
+    "preparation": null,
+    "qc": null,
+    "remote": null,
+    "role": "full",
+    "slug": "e0-per-epen",
+    "source": {
+      "kind": "external",
+      "retrieved": "2026-12-12",
+      "url": "https://www.inei.gob.pe/media/MenuRecursivo/boletines/01-informe-tecnico-empleo-nacional.pdf"
+    },
+    "title": "Peru INEI: EPEN national quarterly labour market report (2025 Q4)"
+  },
+  {
+    "files": [
+      "datasets/e0-wb-gem/observations.csv"
+    ],
+    "license": {
+      "decided": "2026-12-12",
+      "decision": "allowed",
+      "host_license": "CC-BY-4.0",
+      "reason": "attribution (credit the source on the dataset page)",
+      "source_name": "CC-BY 4.0"
+    },
+    "preparation": null,
+    "qc": {
+      "report": "datasets/e0-wb-gem/qc.json",
+      "status": "warn"
+    },
+    "remote": null,
+    "role": "full",
+    "slug": "e0-wb-gem",
+    "source": {
+      "kind": "external",
+      "retrieved": "2026-12-12",
+      "url": "https://datacatalog.worldbank.org/search/dataset/0037798/global-economic-monitor"
+    },
+    "title": "World Bank: Global Economic Monitor (GEM)"
+  },
+  {
+    "files": [],
+    "license": {
+      "decided": "2026-12-12",
+      "decision": "refused",
+      "host_license": "other",
+      "reason": "no license stated: unknown terms are refused",
+      "source_name": "Unknown"
+    },
+    "preparation": null,
+    "qc": null,
+    "remote": null,
+    "role": "full",
+    "slug": "e0-wb-inflation",
+    "source": {
+      "kind": "external",
+      "retrieved": "2026-12-12",
+      "url": "https://www.worldbank.org/en/research/brief/inflation-database"
+    },
+    "title": "World Bank: A Global Database of Inflation (current monthly and quarterly series)"
+  }
+]

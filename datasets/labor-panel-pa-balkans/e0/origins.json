@@ -1,0 +1,28 @@
+{
+  "status": "HOLD",
+  "reason": "No documented target history reaches the required minimum.",
+  "grid": "2019-01/2024-12",
+  "quorum": {
+    "M": 48,
+    "Q": 16
+  },
+  "admitted": [],
+  "evidence_scope": "Audit only. Empty admission is not evidence of absent national data.",
+  "inputs": {
+    "panel_mensual_2005_2026.csv": "e232f98832fe858f2b0a7244a9dc65f63cb351d02bba95ac461da9437ea6fe91",
+    "mexico-inegi-first-release-rates-2026-extension.json": "141a0102e8d9b4bc8a85675603199f949f945ca3eddac327478d0139e18c8707",
+    "official_checks.json": "f1b36c18301eedc595aa0e6d85867e398445639c9aa08ec461a8266919b841bb"
+  },
+  "observations": {
+    "rows": 52,
+    "sha256": "aebac9fbdd4b59a1abe7709e161f884f2ae10a5b17707faadd87271327225e55"
+  },
+  "inventory": {
+    "rows": 45,
+    "sha256": "4f7ca7c6c709f2617551832c2ac5bc430db90c322110ff0b5dd9f2db7821b01d"
+  },
+  "exclusions": {
+    "rows": 540,
+    "sha256": "b0224d70ae2f0d764a7e222bbf6197ac23d2c8c16885c5c1eadc5aa2bf1251de"
+  }
+}

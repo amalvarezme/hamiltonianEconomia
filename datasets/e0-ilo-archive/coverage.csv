@@ -1,0 +1,28 @@
+iso,source_id,source_name,geographic_scope,indicator,frequency,observations,first,last,breaks,break_periods,internal_gaps,gap_periods
+ALB,BA_480,LFS - Labour Force Survey,not_confirmed,UNE_DEAP_SEX_AGE_RT,Q,32,2012-Q1,2019-Q4,1,2012-Q1,0,
+ALB,GA_481,CPS - Consumer Price Survey,not_confirmed,CPI_NCYR_COI_RT,M,188,2008-01,2023-08,0,,0,
+BIH,BA_493,LFS - Labour Force Survey,not_confirmed,UNE_DEAP_SEX_AGE_RT,Q,15,2020-Q1,2023-Q3,1,2020-Q1,0,
+BIH,GA_2291,CPS - Consumer Price Survey,not_confirmed,CPI_NCYR_COI_RT,M,211,2006-01,2023-08,0,,1,2007-06
+CHL,BA_460,LFS - National Employment Survey,not_confirmed,UNE_DEAP_SEX_AGE_RT,M,164,2010-02,2023-09,2,2010-02;2019-12,0,
+CHL,BA_460,LFS - National Employment Survey,not_confirmed,UNE_DEAP_SEX_AGE_RT,Q,55,2010-Q1,2023-Q3,2,2010-Q1;2020-Q1,0,
+CHL,GA_2529,CPS - Consumer Price Index,not_confirmed,CPI_NCYR_COI_RT,M,633,1971-01,2023-09,0,,0,
+COL,BA_358,LFS - Integrated Household Survey,not_confirmed,UNE_DEAP_SEX_AGE_RT,M,201,2007-01,2023-09,3,2007-01;2010-01;2022-01,0,
+COL,BA_358,LFS - Integrated Household Survey,not_confirmed,UNE_DEAP_SEX_AGE_RT,Q,67,2007-Q1,2023-Q3,2,2007-Q1;2010-Q1,0,
+COL,BX_2226,HS - Continuous Household Survey,not_confirmed,UNE_DEAP_SEX_AGE_RT,M,60,2001-07,2006-06,1,2001-07,0,
+COL,BX_2226,HS - Continuous Household Survey,not_confirmed,UNE_DEAP_SEX_AGE_RT,Q,20,2001-Q3,2006-Q2,0,,0,
+COL,GA_360,CPS - Consumer Price Index,not_confirmed,CPI_NCYR_COI_RT,M,633,1971-01,2023-09,0,,0,
+MEX,BA_463,LFS - National Occupation and Employment Survey,not_confirmed,UNE_DEAP_SEX_AGE_RT,M,39,2020-07,2023-09,0,,0,
+MEX,BA_463,LFS - National Occupation and Employment Survey,not_confirmed,UNE_DEAP_SEX_AGE_RT,Q,95,1995-Q2,2023-Q3,5,1995-Q2;2005-Q1;2007-Q1;2020-Q2;2020-Q3,19,1995-Q3;1995-Q4;1996-Q1;1996-Q3;1996-Q4;1997-Q1;1997-Q3;1997-Q4;1998-Q1;1998-Q3;1998-Q4;1999-Q1;1999-Q3;1999-Q4;2000-Q1;2001-Q1;2001-Q2;2001-Q3;2001-Q4
+MEX,GA_2421,CPS - Consumer Price Index,not_confirmed,CPI_NCYR_COI_RT,M,645,1970-01,2023-09,0,,0,
+MKD,BA_501,LFS - Labour Force Survey,not_confirmed,UNE_DEAP_SEX_AGE_RT,Q,74,2005-Q1,2023-Q2,1,2006-Q1,0,
+MKD,GA_2412,CPS - Cost of Living Index,not_confirmed,CPI_NCYR_COI_RT,M,247,2003-01,2023-07,0,,0,
+MNE,BA_14129,LFS - Labour Force Survey,not_confirmed,UNE_DEAP_SEX_AGE_RT,Q,44,2011-Q1,2021-Q4,0,,0,
+MNE,GA_2277,CPS - Consumer Price Survey,not_confirmed,CPI_NCYR_COI_RT,M,152,2011-01,2023-09,0,,1,2020-03
+PER,BA_1532,"LFS - Permanent Employment Survey, Urban",urban,UNE_DEAP_SEX_AGE_RT,M,248,2001-04,2021-12,1,2001-04,1,2012-09
+PER,BA_1532,"LFS - Permanent Employment Survey, Urban",urban,UNE_DEAP_SEX_AGE_RT,Q,39,2001-Q2,2010-Q4,1,2001-Q2,0,
+PER,BA_16208,"LFS - Permanent Employment Survey, National",national,UNE_DEAP_SEX_AGE_RT,M,21,2022-01,2023-09,1,2022-01,0,
+PER,BA_16208,"LFS - Permanent Employment Survey, National",national,UNE_DEAP_SEX_AGE_RT,Q,7,2022-Q1,2023-Q3,1,2022-Q1,0,
+PER,BX_375,HS - National Household Survey,not_confirmed,UNE_DEAP_SEX_AGE_RT,Q,44,2011-Q1,2021-Q4,1,2011-Q1,0,
+PER,GA_2432,CPS - Consumer Price Index,not_confirmed,CPI_NCYR_COI_RT,M,152,2011-01,2023-08,0,,0,
+SRB,BA_467,LFS - Labour Force Survey,not_confirmed,UNE_DEAP_SEX_AGE_RT,Q,48,2008-Q2,2022-Q4,3,2008-Q2;2014-Q1;2021-Q1,11,2008-Q3;2009-Q1;2009-Q3;2010-Q1;2010-Q3;2011-Q1;2011-Q3;2012-Q1;2012-Q3;2013-Q1;2013-Q3
+SRB,GA_2274,CPS - Consumer Price Survey,not_confirmed,CPI_NCYR_COI_RT,M,189,2008-01,2023-09,0,,0,

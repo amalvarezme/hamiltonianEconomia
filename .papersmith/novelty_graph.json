@@ -1,0 +1,391 @@
+{
+  "title": "Revision-Stable Explainable Neural Forecasting of Labour Market Dynamics under Partial Identification",
+  "project": "IA-HLN v4",
+  "target_journal": "Unspecified",
+  "authors": "Not assigned",
+  "summary": "How often does a signed correction disappear or reverse when an agency releases missing worker transitions? IA-HLN v4 jointly bounds the observable net cycle and its latent forecast response. The structural guarantee requires compatible nested disclosures. The empirical comparison is mixed at equal declaration counts.",
+  "nodes": [
+    {
+      "id": "study",
+      "group": "core",
+      "label": "Revision-Stable Explainable Neural Forecasting of Labour Market Dynamics under Partial Identification",
+      "category": "Research question",
+      "badge": "r13",
+      "desc": "How often does a signed correction disappear or reverse when an agency releases missing worker transitions? IA-HLN v4 jointly bounds the observable net cycle and its latent forecast response. The structural guarantee requires compatible nested disclosures. The empirical comparison is mixed at equal declaration counts.",
+      "rhetorical_question": "",
+      "paragraph_text": "How often does a signed correction disappear or reverse when an agency releases missing worker transitions? IA-HLN v4 jointly bounds the observable net cycle and its latent forecast response. The structural guarantee requires compatible nested disclosures. The empirical comparison is mixed at equal declaration counts.",
+      "metrics": [],
+      "novelty_claim": "A joint certificate links the feasible direction of a normalized net cycle to the sign of its nonlinear forecast contribution under nested disclosures.",
+      "thesis_ref": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r13.md",
+      "section_ref": "Research question and provisional contribution",
+      "paper_blocks": []
+    },
+    {
+      "id": "problem",
+      "group": "problem",
+      "label": "Retractions after new releases",
+      "category": "Central problem",
+      "badge": "problem",
+      "desc": "Unstable signs of flow-based explanations when incomplete labour tables are updated in quarterly unemployment forecasting.",
+      "rhetorical_question": "",
+      "paragraph_text": "Unstable signs of flow-based explanations when incomplete labour tables are updated in quarterly unemployment forecasting.",
+      "metrics": [],
+      "novelty_claim": "",
+      "thesis_ref": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r13.md",
+      "section_ref": "Problem tree",
+      "paper_blocks": []
+    },
+    {
+      "id": "DC1",
+      "group": "problem",
+      "label": "Unobserved transitions",
+      "category": "Direct cause",
+      "badge": "DC1",
+      "desc": "Short national series with survey breaks leave per-country models with few training windows at longer horizons.",
+      "rhetorical_question": "",
+      "paragraph_text": "Missing transitions and uncertain population totals leave opposite or zero net cycles compatible with the same published evidence.",
+      "metrics": [],
+      "novelty_claim": "",
+      "thesis_ref": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r13.md",
+      "section_ref": "Problem tree",
+      "paper_blocks": []
+    },
+    {
+      "id": "DC2",
+      "group": "problem",
+      "label": "Encoder drift",
+      "category": "Direct cause",
+      "badge": "DC2",
+      "desc": "Pooled networks under-learn strong country-specific seasonality when their seasonal parameters start from zero.",
+      "rhetorical_question": "",
+      "paragraph_text": "Mask-dependent encoders can change the mapping from a measured flow to a forecast correction when additional cells arrive.",
+      "metrics": [],
+      "novelty_claim": "",
+      "thesis_ref": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r13.md",
+      "section_ref": "Problem tree",
+      "paper_blocks": []
+    },
+    {
+      "id": "DC3",
+      "group": "problem",
+      "label": "Unequal quotas",
+      "category": "Direct cause",
+      "badge": "DC3",
+      "desc": "Black-box forecasts carry only approximate attributions, readings of observable labour-market cycles rest on untested dissipation conditions, and seed or dropout spreads leave forecast uncertainty uncalibrated.",
+      "rhetorical_question": "",
+      "paragraph_text": "Frozen-mask evaluations overlook retractions after re-encoding, and unpaired reporting rates confound stability with abstention.",
+      "metrics": [],
+      "novelty_claim": "",
+      "thesis_ref": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r13.md",
+      "section_ref": "Problem tree",
+      "paper_blocks": []
+    },
+    {
+      "id": "EF1",
+      "group": "problem",
+      "label": "Withdrawn directions",
+      "category": "Effect",
+      "badge": "EF1",
+      "desc": "Errors at longer horizons and in Latin American economies prevent a single regional forecasting model.",
+      "rhetorical_question": "",
+      "paragraph_text": "A reported direction can disappear or reverse after disclosure, even when the original projected unemployment rate was accurate.",
+      "metrics": [],
+      "novelty_claim": "",
+      "thesis_ref": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r13.md",
+      "section_ref": "Problem tree",
+      "paper_blocks": []
+    },
+    {
+      "id": "EF2",
+      "group": "problem",
+      "label": "Misleading comparisons",
+      "category": "Effect",
+      "badge": "EF2",
+      "desc": "Country comparisons of the forecasts rest on approximate attributions without a reliable error margin, and cycle readings carry a port-Hamiltonian label their data may not support.",
+      "rhetorical_question": "",
+      "paragraph_text": "Model comparisons can favour methods that issue fewer explanations rather than more reliable ones.",
+      "metrics": [],
+      "novelty_claim": "",
+      "thesis_ref": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r13.md",
+      "section_ref": "Problem tree",
+      "paper_blocks": []
+    },
+    {
+      "id": "cycle",
+      "group": "sota",
+      "label": "Cycle decomposition",
+      "category": "Prior work and control",
+      "badge": "cycle",
+      "desc": "Pair cancellation is prior art; assess sharpness under incomplete releases and uncertain mass.",
+      "rhetorical_question": "",
+      "paragraph_text": "Pair cancellation is prior art; assess sharpness under incomplete releases and uncertain mass.",
+      "metrics": [],
+      "novelty_claim": "",
+      "thesis_ref": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r13.md",
+      "section_ref": "Evidence and boundaries",
+      "paper_blocks": []
+    },
+    {
+      "id": "step",
+      "group": "sota",
+      "label": "Port-Hamiltonian learning",
+      "category": "Prior work and control",
+      "badge": "step",
+      "desc": "The integrator alone is not novel. A non-Hamiltonian rational map can reproduce its scalar response.",
+      "rhetorical_question": "",
+      "paragraph_text": "The integrator alone is not novel. A non-Hamiltonian rational map can reproduce its scalar response.",
+      "metrics": [],
+      "novelty_claim": "",
+      "thesis_ref": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r13.md",
+      "section_ref": "Evidence and boundaries",
+      "paper_blocks": []
+    },
+    {
+      "id": "control",
+      "group": "sota",
+      "label": "Matched forecasts",
+      "category": "Prior work and control",
+      "badge": "control",
+      "desc": "Report seasonal and SARIMA comparators and unclosed vs reconciled rates on comparable observations. Do not pool national and linked errors.",
+      "rhetorical_question": "",
+      "paragraph_text": "The jury's coherence test is separate: v4 closes employment after fitting U. In the supplementary linked check, post-projection has lower U MAE than closure during training. See proposals/discussion-draft-jury-audit-r13.md.",
+      "metrics": [],
+      "novelty_claim": "",
+      "thesis_ref": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r13.md",
+      "section_ref": "Evidence and boundaries",
+      "paper_blocks": []
+    },
+    {
+      "id": "P8",
+      "group": "novelty",
+      "label": "A pooled hybrid with in-model seasonality",
+      "category": "Pillar",
+      "badge": "P8",
+      "desc": "One network for all economies, with LSTNet's autoregressive highway and convolutional-recurrent core, country and group embeddings, country seasonal profiles shrunk toward the group and started from the data, a loss scaled by each country's seasonal-naive error and downweighted pandemic targets.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r25",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "P9",
+      "group": "novelty",
+      "label": "Post-hoc economic lenses",
+      "category": "Pillar",
+      "badge": "P9",
+      "desc": "Exact group Shapley values over nine input groups, damped phase-plane cycles of observable pairs fitted outside the network, and a relaxation and circulation reading of the labour-market flows.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r25",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "P10",
+      "group": "novelty",
+      "label": "Calibrated uncertainty and honest evaluation",
+      "category": "Pillar",
+      "badge": "P10",
+      "desc": "Group-conditional conformal intervals, rolling-origin development folds, group-out checks and a single held-out test.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r25",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "H8",
+      "group": "novelty",
+      "label": "Pooled hybrid accuracy",
+      "category": "Hypothesis",
+      "badge": "H8",
+      "desc": "On targets from 2023 onward, the upper 95% bound of the paired absolute-error difference is below zero against per-country local linear models and against both pooled ridge regressions at three and four quarters, and against a pooled LSTNet at one quarter.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r25",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "H9",
+      "group": "novelty",
+      "label": "Seasonal start: stable profiles, seasonal economies",
+      "category": "Hypothesis",
+      "badge": "H9",
+      "desc": "Against a zero start, starting the seasonal profiles from the training data keeps every fold's lowest seed-pair profile correlation at or above 0.9 and lowers the one-quarter absolute error, with an upper 95% bound below zero, in the five economies with the largest seasonal amplitude in fold 2022.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r25",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "H10",
+      "group": "novelty",
+      "label": "Damped labour-market cycles",
+      "category": "Hypothesis",
+      "badge": "H10",
+      "desc": "For the planes of unemployment against the long-term share, vacancies and informality, and of the employment rate against the wage share, the dynamics fitted through 2022 form a stable spiral, rotate one way in at least two thirds of the economies and decay with an interval excluding zero.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r25",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "H11",
+      "group": "novelty",
+      "label": "Cycles explain network errors",
+      "category": "Hypothesis",
+      "badge": "H11",
+      "desc": "In European economies, the four-quarter change of unemployment implied by the Goodwin and Beveridge cycles, fitted only on data before each evaluation year, correlates positively with the hybrid's four-quarter error.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r25",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "H12",
+      "group": "novelty",
+      "label": "Comparable country seasonal profiles",
+      "category": "Hypothesis",
+      "badge": "H12",
+      "desc": "The learned country seasonal profiles agree with a correlation of at least 0.9 across seeds and between the model trained through 2022 and the model trained through 2019.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r25",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "H13",
+      "group": "novelty",
+      "label": "Group-conditional coverage",
+      "category": "Hypothesis",
+      "badge": "H13",
+      "desc": "On targets from 2023 onward, 90% conformal intervals calibrated by horizon and group, with pandemic residuals kept in the calibration set, cover between 85% and 95% of outcomes in each of the four groups.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r25",
+      "section_ref": "",
+      "paper_blocks": []
+    },
+    {
+      "id": "H14",
+      "group": "novelty",
+      "label": "Flow relaxation and circulation explain flows reliance",
+      "category": "Hypothesis",
+      "badge": "H14",
+      "desc": "In European and Balkan economies, the flows' share of the network's one-quarter attribution falls with the relaxation rate of the employment, unemployment and inactivity transition chain across economies, and with the strength of its circulation within each economy.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r25",
+      "section_ref": "",
+      "paper_blocks": []
+    }
+  ],
+  "links": [
+    {
+      "source": "study",
+      "target": "problem",
+      "relation": "addresses"
+    },
+    {
+      "source": "DC1",
+      "target": "problem",
+      "relation": "contributes to"
+    },
+    {
+      "source": "DC2",
+      "target": "problem",
+      "relation": "contributes to"
+    },
+    {
+      "source": "DC3",
+      "target": "problem",
+      "relation": "contributes to"
+    },
+    {
+      "source": "problem",
+      "target": "EF1",
+      "relation": "can lead to"
+    },
+    {
+      "source": "problem",
+      "target": "EF2",
+      "relation": "can lead to"
+    },
+    {
+      "source": "P8",
+      "target": "study",
+      "relation": "pillar of"
+    },
+    {
+      "source": "P9",
+      "target": "study",
+      "relation": "pillar of"
+    },
+    {
+      "source": "P10",
+      "target": "study",
+      "relation": "pillar of"
+    },
+    {
+      "source": "H8",
+      "target": "P8",
+      "relation": "tests"
+    },
+    {
+      "source": "H9",
+      "target": "P8",
+      "relation": "tests"
+    },
+    {
+      "source": "H10",
+      "target": "P9",
+      "relation": "tests"
+    },
+    {
+      "source": "H11",
+      "target": "P9",
+      "relation": "tests"
+    },
+    {
+      "source": "H12",
+      "target": "P9",
+      "relation": "tests"
+    },
+    {
+      "source": "H13",
+      "target": "P10",
+      "relation": "tests"
+    },
+    {
+      "source": "H14",
+      "target": "P9",
+      "relation": "tests"
+    }
+  ]
+}

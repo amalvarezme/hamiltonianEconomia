@@ -14,8 +14,10 @@ browse the paper's state without installing anything.
 
 ## What the page is
 
-- A **snapshot**: every read-only answer the dashboard shows (pipeline, model,
-  experiments, citations, novelty, atlas, the PDF preview) written as files on
+- A **snapshot**: every read-only answer the dashboard shows (pipeline, idea,
+  paper type, the line's own tab — Study or Review —, model and its findings,
+  experiments, citations, novelty, atlas, revisions, the PDF preview and its
+  final-judge rounds) written as files on
   the date it was published. It does not change until it is published again.
 - **Nothing runs.** There is no backend: buttons that type a slash command,
   launch a phase, open the terminal or write a file are hidden or refused
@@ -41,7 +43,13 @@ smith ui . --publish-pages --yes [--no-ai-history] [--snapshot-lang en,es]
 
 Treat `$ARGUMENTS` as flags for this command and pass them through
 (`--no-ai-history`, `--snapshot-lang es`, `--pages-branch <name>`,
-`--pages-remote <name>`); never add `--yes` before step 2.
+`--pages-remote <name>`, `--no-refresh`); never add `--yes` before step 2.
+
+The command updates the board first (the same refresh as `smith ui` at start
+and the dashboard's **Update board**: ideas, the latest proposal drawn in the
+SOTA sky, the graphs, the citations check), so the site shows the current
+state. Do not rebuild the board's artifacts by hand before publishing;
+`--no-refresh` publishes what is on disk.
 
 ## Steps
 

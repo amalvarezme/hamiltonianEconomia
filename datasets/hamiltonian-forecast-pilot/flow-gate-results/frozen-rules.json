@@ -1,0 +1,79 @@
+{
+  "fitted": {
+    "interval": {
+      "proposed": {
+        "feature": -1,
+        "below": true,
+        "cut": 0.0,
+        "step": 0.0
+      },
+      "validation_delta_pp": 0.0
+    },
+    "smooth": {
+      "proposed": {
+        "feature": 0,
+        "below": true,
+        "cut": 0.007062513670952979,
+        "step": 1.0
+      },
+      "validation_delta_pp": -0.0016043497184604558
+    },
+    "placebo": {
+      "proposed": {
+        "feature": -1,
+        "below": true,
+        "cut": 0.0,
+        "step": 0.0
+      },
+      "validation_delta_pp": 0.0
+    },
+    "constant": {
+      "proposed": {
+        "feature": -1,
+        "below": true,
+        "cut": 0.0,
+        "step": 0.0
+      },
+      "validation_delta_pp": 0.0
+    }
+  },
+  "deployed": {
+    "interval": {
+      "feature": -1,
+      "below": true,
+      "cut": 0.0,
+      "step": 0.0
+    },
+    "smooth": {
+      "feature": 0,
+      "below": true,
+      "cut": 0.007062513670952979,
+      "step": 1.0
+    },
+    "placebo": {
+      "feature": -1,
+      "below": true,
+      "cut": 0.0,
+      "step": 0.0
+    },
+    "constant": {
+      "feature": -1,
+      "below": true,
+      "cut": 0.0,
+      "step": 0.0
+    }
+  },
+  "seeds": {
+    "train": 614101,
+    "fit": 614107,
+    "validation": 614111,
+    "test": 614117,
+    "challenge_fixture": 700151
+  },
+  "hashes": {
+    "flow_gate.py": "98348253a16c8bd69457c2347977fb111d816f3c116a869c9d8d8bd1a3b5f1c0",
+    "FLOW_GATE_DESIGN.md": "09f386033560c3647439d2a85616c5aca2ea882a72c2d4a22374252f7314c5da",
+    "cost_uncertainty.py": "1d0b6dba5a329da5d125b04fa355cb8c062efd1be10ade42df03f2b6c593815b",
+    "pilot.py": "8ca2ad8e4206602bcb3d1e66c937cb710c9b563655fbba22c04479e992a97180"
+  }
+}

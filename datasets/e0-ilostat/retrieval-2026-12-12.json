@@ -1,0 +1,93 @@
+{
+  "status": "blocked",
+  "source": "International Labour Organization, ILOSTAT (https://ilostat.ilo.org/data/). Current public statistical aggregates and metadata only, CC BY 4.0, https://www.ilo.org/rights-and-permissions",
+  "scope": {
+    "countries": [
+      "COL",
+      "CHL",
+      "MEX",
+      "PER",
+      "ALB",
+      "BIH",
+      "MKD",
+      "MNE",
+      "SRB"
+    ],
+    "start_year": 2005,
+    "end_year": 2025,
+    "selection": "National, non-modelled, all sexes, total age and total marital status where applicable. No conversion between frequencies."
+  },
+  "attempts": {
+    "notebook": {
+      "url": "https://rplumber.ilo.org/data/indicator/?id=UNE_DEAP_SEX_AGE_MTS_RT&ref_area=COL+CHL+MEX+PER+ALB+BIH+MKD+MNE+SRB&timefrom=2005&timeto=2025&type=code&format=.csv",
+      "accessed": "2026-12-12T22:58:59-05:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "M": {
+      "url": "https://rplumber.ilo.org/data/indicator/?id=UNE_DEAP_SEX_AGE_RT_M",
+      "accessed": "2026-12-12T22:59:09-05:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "Q": {
+      "url": "https://rplumber.ilo.org/data/indicator/?id=UNE_DEAP_SEX_AGE_RT_Q",
+      "accessed": "2026-12-12T22:59:09-05:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "ilo-page": {
+      "url": "https://rplumber.ilo.org/files/website/bulk/indicator.html",
+      "accessed": "2026-12-12T22:59:23-05:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "RT_M": {
+      "url": "https://rplumber.ilo.org/data/indicator?format=.csv.gz&id=UNE_DEAP_SEX_AGE_RT_M",
+      "accessed": "2026-12-12T22:59:34-05:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "RT_Q": {
+      "url": "https://rplumber.ilo.org/data/indicator?format=.csv.gz&id=UNE_DEAP_SEX_AGE_RT_Q",
+      "accessed": "2026-12-12T22:59:34-05:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "MTS_RT_Q": {
+      "url": "https://rplumber.ilo.org/data/indicator?format=.csv.gz&id=UNE_DEAP_SEX_AGE_MTS_RT_Q",
+      "accessed": "2026-12-12T22:59:34-05:00",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "dataflows": {
+      "url": "https://sdmx.ilo.org/rest/dataflow/ILO?detail=allstubs",
+      "accessed": "2026-12-12T23:00:11-05:00",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  },
+  "catalogue": {
+    "url": "https://rplumber.ilo.org/files/website/bulk/indicator.html",
+    "access": "Public web listing inspected separately from direct HTTP attempts; not a download of observations.",
+    "listing_update": "2026-12-12",
+    "scope": "Global table metadata only. Table updates do not identify the first public release of individual observations.",
+    "tables": {
+      "UNE_DEAP_SEX_AGE_RT_M": {
+        "last_update": "2026-12-11",
+        "records": 396385,
+        "ref_areas": 86
+      },
+      "UNE_DEAP_SEX_AGE_RT_Q": {
+        "last_update": "2026-12-11",
+        "records": 663848,
+        "ref_areas": 125
+      },
+      "UNE_DEAP_SEX_AGE_MTS_RT_Q": {
+        "last_update": "2026-12-11",
+        "records": 1106159,
+        "ref_areas": 86
+      },
+      "UNE_DEAP_SEX_AGE_MTS_RT_A": {
+        "last_update": "2026-11-29",
+        "records": 728914,
+        "ref_areas": 177
+      }
+    }
+  },
+  "bulk_documentation": "https://ilostat.ilo.org/data/bulk/",
+  "sdmx_documentation": "https://www.ilo.org/resource/other/ilostat-sdmx-user-guide",
+  "outcome": "No data response received. Error pages not retained. Payload hashes, QC, country-level coverage, notes and national sources remain unverified."
+}

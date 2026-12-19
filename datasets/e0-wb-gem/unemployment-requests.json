@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://api.worldbank.org/v2/country/COL;CHL;MEX;PER;ALB;BIH;MKD;MNE;SRB/indicator/UNEMPSA_?source=15&date=2004M01:2025M12&format=json&per_page=10000",
+    "error": "AssertionError()"
+  },
+  {
+    "url": "https://api.worldbank.org/v2/country/COL;CHL;MEX;PER;ALB;BIH;MKD;MNE;SRB/indicator/UNEMPSA_?source=15&date=2004Q1:2025Q4&format=json&per_page=10000",
+    "error": "AssertionError()"
+  }
+]

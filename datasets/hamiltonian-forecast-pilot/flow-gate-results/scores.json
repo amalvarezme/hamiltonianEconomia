@@ -1,0 +1,118 @@
+{
+  "families": 72,
+  "groups": {
+    "all": {
+      "n": 10368,
+      "eligible": 2880,
+      "activated": 0,
+      "harmful": 0,
+      "helpful": 0,
+      "activated_delta_pp": null,
+      "mae_pp": {
+        "accounting": 1.1036793230509654,
+        "interval": 1.1036793230509654,
+        "smooth": 1.1029567686502058,
+        "placebo": 1.1036793230509654,
+        "constant": 1.1036793230509654
+      }
+    },
+    "eligible": {
+      "n": 2880,
+      "eligible": 2880,
+      "activated": 0,
+      "harmful": 0,
+      "helpful": 0,
+      "activated_delta_pp": null,
+      "mae_pp": {
+        "accounting": 0.49214739629128845,
+        "interval": 0.49214739629128845,
+        "smooth": 0.48954620044855424,
+        "placebo": 0.49214739629128845,
+        "constant": 0.49214739629128845
+      }
+    },
+    "constant": {
+      "n": 2592,
+      "eligible": 720,
+      "activated": 0,
+      "harmful": 0,
+      "helpful": 0,
+      "activated_delta_pp": null,
+      "mae_pp": {
+        "accounting": 0.7218685773635442,
+        "interval": 0.7218685773635442,
+        "smooth": 0.7196568144422835,
+        "placebo": 0.7218685773635442,
+        "constant": 0.7218685773635442
+      }
+    },
+    "heterogeneous": {
+      "n": 2592,
+      "eligible": 720,
+      "activated": 0,
+      "harmful": 0,
+      "helpful": 0,
+      "activated_delta_pp": null,
+      "mae_pp": {
+        "accounting": 0.719985572262618,
+        "interval": 0.719985572262618,
+        "smooth": 0.7193087950186181,
+        "placebo": 0.719985572262618,
+        "constant": 0.719985572262618
+      }
+    },
+    "feedback": {
+      "n": 2592,
+      "eligible": 720,
+      "activated": 0,
+      "harmful": 0,
+      "helpful": 0,
+      "activated_delta_pp": null,
+      "mae_pp": {
+        "accounting": 1.3074208805752792,
+        "interval": 1.3074208805752792,
+        "smooth": 1.3074192031375016,
+        "placebo": 1.3074208805752792,
+        "constant": 1.3074208805752792
+      }
+    },
+    "reversal": {
+      "n": 2592,
+      "eligible": 720,
+      "activated": 0,
+      "harmful": 0,
+      "helpful": 0,
+      "activated_delta_pp": null,
+      "mae_pp": {
+        "accounting": 1.6654422620024203,
+        "interval": 1.6654422620024203,
+        "smooth": 1.6654422620024203,
+        "placebo": 1.6654422620024203,
+        "constant": 1.6654422620024203
+      }
+    }
+  },
+  "interval_minus_control": {
+    "accounting": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "smooth": [
+      0.0007225544007594926,
+      0.00045428742867877065,
+      0.0009935112348719215
+    ],
+    "placebo": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "constant": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "support": false
+}

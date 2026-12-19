@@ -1,0 +1,51 @@
+{
+  "scope": "Retrospective coverage only; no official enrollment or training",
+  "dated_origins": [],
+  "inputs": {
+    "ilo-zenodo": {
+      "source.json": "3387c99d18f91841fe54dd910eb8740f440cad7f1b7a987e5196696776cd97ca",
+      "source-rows.csv": "8f48c71919b9d17dc0e0ffe2dd89f50bdffe0a3695919d82a37d03b1ca4750c9",
+      "observations.csv": "c6038dc286b5ea6d3af449b80b24b6cd67044bddc5d4f49099bf4813e614f66a"
+    },
+    "fao-fx": {
+      "source.json": "515bdf8ac23c9c12dac3352e84dd1273291384ce14044eda5593cb902311de7a",
+      "source-rows.csv": "5725113156ebff474a3bd00577944bee99376e3b372bc381c23dcb592fedea0e",
+      "observations.csv": "30ba3f5af9c4a11a147ef3fe95bfa9e49894347f1b886e46b3005a06e4383d07"
+    },
+    "prior_manifest": "d3de05745d3ff8e9a5ba67831a3692c8f354e2022168c12c15a181b1a13a85cf"
+  },
+  "outputs": {
+    "additional_series.csv": {
+      "rows": 1170,
+      "sha256": "87af38754ae5aed61901443439e0a74356b1bcf3f13a21f39ce2a3232b54ce6e"
+    },
+    "new_support.csv": {
+      "rows": 48,
+      "sha256": "0d24965bbb4aa7b32e9f713a662c093e76ab6616cfe104727c36085155652269"
+    },
+    "new_windows.csv": {
+      "rows": 243,
+      "sha256": "9ce518e26dc7707d9f3bf3eb7623411558c2cb07a88452310f4e97385e13b05c"
+    },
+    "common_quarterly.csv": {
+      "rows": 135,
+      "sha256": "22c92f26be7e4a541d7cc3210ffc3015c2c85f2311b8eba56b8c4f5cc00abb7e"
+    },
+    "quarterly_grid.csv": {
+      "rows": 140,
+      "sha256": "08365eead42e687ba6e9aab4cacab476d10b57cae6bf0136c7b24c7099cbfb0a"
+    },
+    "overlap.csv": {
+      "rows": 15,
+      "sha256": "0ebaa610df89cd328b2982f8b7834e1619805b2156daec2c2ebfced0bff64c30"
+    },
+    "fx_checks.csv": {
+      "rows": 2184,
+      "sha256": "e630a94223a51ce70f5c7d061a314f7e643527f86665cd83278d19f165dfdfdb"
+    },
+    "early_sensitivity.csv": {
+      "rows": 825,
+      "sha256": "fe0e80653eac319b660349e0416b3df95d6355f7cafcb990972573fa44083fb3"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "lp_max_error": 4.927649399633083e-09,
+  "mean_twin_target_difference": 8.751765562370235,
+  "no_carry_clock_identity": true,
+  "primary_pass": false,
+  "comparisons": {
+    "accounting": {
+      "correct_delta": [
+        0.2765625,
+        0.246875,
+        0.30625
+      ],
+      "wrong_delta": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    "rate_only": {
+      "correct_delta": [
+        0.2765625,
+        0.246875,
+        0.30625
+      ],
+      "wrong_delta": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pass": true
+    },
+    "survival": {
+      "correct_delta": [
+        -0.3375,
+        -0.3671875,
+        -0.3109375
+      ],
+      "wrong_delta": [
+        -0.0015625,
+        -0.0046875,
+        0.0
+      ],
+      "pass": false
+    }
+  }
+}

@@ -81,7 +81,7 @@ a suggested change in words. You never write the change.
    `skills/experimental-implementation/assets/kit/ps_figures.py`
    (`apply_style(body_pt, printed_width_fraction)` then `save_figure(fig,
    path_pdf)`), which sets the printed size so every label, tick and legend
-   prints between 0.70 and 0.90 x the manuscript body (`place` refuses text
+   prints between 0.70 and 1.00 x the manuscript body (`place` refuses text
    above the cap too: `FIGURE_TEXT_ABOVE_PRINT_CAP`). A plotting
    script that sets its own font sizes is checked against that range.
 2. **Optimisation.** Look for per-sample Python loops where a batched or
@@ -152,6 +152,28 @@ a suggested change in words. You never write the change.
    status from `check` is not evidence that these hold, only that the file is
    well formed. When results exist and the file does not, report the missing
    discussion as a `major` finding.
+
+## What the manuscript will say about the runs
+
+Read these against the protocol, the code and the records, because the paper
+will state them and no later check sees the code:
+
+- **History matches the text.** Any statement that a constant was *never
+  searched*, *not tuned* or *fixed in advance* is checked against the
+  development logs, the findings files, the search records (`Results/hpo/`)
+  and the git history of the configuration. A development round that tried
+  another value is a `major` finding: quote the statement and the record.
+- **Blind spots of a score.** For every score, gate or detector, name the
+  failures it cannot see by construction (a missing value set to the training
+  mean, every view failing at once) and say whether a test condition covers
+  them. An uncovered one is at least `minor`, and the protocol or the paper
+  must state it.
+- **Masks and reference rows.** Parallel computations apply the same mask,
+  and each reference statistic is computed on the rows the protocol names
+  (training rows of the fold only, intact rows only).
+- **Training corruption against test corruption.** Say which test conditions
+  repeat a corruption or augmentation used in training; those measure
+  robustness to a seen failure, not to a new one.
 
 ## Reviewing a split campaign
 

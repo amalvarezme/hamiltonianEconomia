@@ -1,0 +1,94 @@
+{
+  "hashes": {
+    "compatibility.py": "1f7e61d3b18636e9e2b60c6fb4b5d408f457b8d46bb71f246fb6784e9fcb718c",
+    "measurement-stress/DESIGN.md": "fdf9bf93c335fbcd4344f8a52b001daf90af595f052542a45e0e16c1b6c0cffb",
+    "measurement_stress.py": "1d957a1ad63922bdc665ba825505459fac17036d1900dd26da99566bff429405",
+    "pilot.py": "8ca2ad8e4206602bcb3d1e66c937cb710c9b563655fbba22c04479e992a97180"
+  },
+  "thresholds": {
+    "coverage": {
+      "hamiltonian": {
+        "n": 160,
+        "rank": 153,
+        "tau": 0.10078322010524197
+      },
+      "inverse_dp": {
+        "n": 160,
+        "rank": 153,
+        "tau": 0.0800718205758077
+      }
+    },
+    "joint": {
+      "hamiltonian": {
+        "n": 36,
+        "rank": 36,
+        "tau": 0.14688007231513178
+      },
+      "inverse_dp": {
+        "n": 36,
+        "rank": 36,
+        "tau": 0.13944118001805447
+      }
+    },
+    "late": {
+      "hamiltonian": {
+        "n": 115,
+        "rank": 111,
+        "tau": 0.017758301006367244
+      },
+      "inverse_dp": {
+        "n": 115,
+        "rank": 111,
+        "tau": 0.029640887300905402
+      }
+    },
+    "missing": {
+      "hamiltonian": {
+        "n": 109,
+        "rank": 105,
+        "tau": 0.01585865451482099
+      },
+      "inverse_dp": {
+        "n": 109,
+        "rank": 105,
+        "tau": 0.02790818998309988
+      }
+    },
+    "noise": {
+      "hamiltonian": {
+        "n": 160,
+        "rank": 153,
+        "tau": 0.08198320323359516
+      },
+      "inverse_dp": {
+        "n": 160,
+        "rank": 153,
+        "tau": 0.10455569076367663
+      }
+    },
+    "reconciled": {
+      "hamiltonian": {
+        "n": 160,
+        "rank": 153,
+        "tau": 0.01915718399723916
+      },
+      "inverse_dp": {
+        "n": 160,
+        "rank": 153,
+        "tau": 0.031619487789171244
+      }
+    },
+    "reference": {
+      "hamiltonian": {
+        "n": 160,
+        "rank": 153,
+        "tau": 0.01915718399723916
+      },
+      "inverse_dp": {
+        "n": 160,
+        "rank": 153,
+        "tau": 0.031619487789171244
+      }
+    }
+  }
+}

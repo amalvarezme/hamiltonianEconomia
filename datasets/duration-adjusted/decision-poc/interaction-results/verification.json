@@ -1,0 +1,17 @@
+{
+  "scenarios": 120,
+  "allocations": 360,
+  "frontier_points": 320,
+  "midpoint_leaders": {
+    "entrants": 66,
+    "retention": 54
+  },
+  "midpoint_leader_changes": 0,
+  "anchor_leader_changes": 0,
+  "sources": {
+    "scenarios.csv": "fbead927fc72c68b14e5a7569cb5d3defa264f5a85e021aa128604556648a42e",
+    "interactions.py": "119a4b2d3f4297c27dcbac83e6d51c9d4e8ab8e47f53b5bc8b55fa19e9404c9d",
+    "explain.py": "2a342944ea9a3acddec7f3c91d9db04c19137b1f61bfb265ffd3e1fa9e70f52e",
+    "decision.py": "f0d756179b8ea9e9bfc203cfba89491ae3d12db78283866a73b01c17b02eddbd"
+  }
+}

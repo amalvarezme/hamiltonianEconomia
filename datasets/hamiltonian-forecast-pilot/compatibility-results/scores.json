@@ -1,0 +1,113 @@
+{
+  "groups": {
+    "feedback": {
+      "hamiltonian": {
+        "incompatible": 200,
+        "inconclusive": 0,
+        "not_rejected_informative": 0
+      },
+      "myopic": {
+        "incompatible": 164,
+        "inconclusive": 0,
+        "not_rejected_informative": 36
+      }
+    },
+    "flat": {
+      "hamiltonian": {
+        "incompatible": 0,
+        "inconclusive": 200,
+        "not_rejected_informative": 0
+      },
+      "myopic": {
+        "incompatible": 0,
+        "inconclusive": 200,
+        "not_rejected_informative": 0
+      }
+    },
+    "myopic": {
+      "hamiltonian": {
+        "incompatible": 122,
+        "inconclusive": 0,
+        "not_rejected_informative": 78
+      },
+      "myopic": {
+        "incompatible": 0,
+        "inconclusive": 193,
+        "not_rejected_informative": 7
+      }
+    },
+    "optimal": {
+      "hamiltonian": {
+        "incompatible": 2,
+        "inconclusive": 5,
+        "not_rejected_informative": 193,
+        "planted_cost_in_set": 188
+      },
+      "myopic": {
+        "incompatible": 0,
+        "inconclusive": 138,
+        "not_rejected_informative": 62,
+        "planted_cost_in_set": 193
+      }
+    },
+    "replay": {
+      "hamiltonian": {
+        "incompatible": 2,
+        "inconclusive": 5,
+        "not_rejected_informative": 193
+      },
+      "myopic": {
+        "incompatible": 0,
+        "inconclusive": 138,
+        "not_rejected_informative": 62
+      }
+    },
+    "swapped": {
+      "hamiltonian": {
+        "incompatible": 196,
+        "inconclusive": 0,
+        "not_rejected_informative": 4
+      },
+      "myopic": {
+        "incompatible": 2,
+        "inconclusive": 78,
+        "not_rejected_informative": 120
+      }
+    }
+  },
+  "identical_replays": true,
+  "n_families": 200,
+  "rejection_difference_hamiltonian_minus_myopic": {
+    "feedback": [
+      0.18,
+      0.13,
+      0.235
+    ],
+    "flat": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "myopic": [
+      0.61,
+      0.545,
+      0.68
+    ],
+    "optimal": [
+      0.01,
+      0.0,
+      0.025
+    ],
+    "replay": [
+      0.01,
+      0.0,
+      0.025
+    ],
+    "swapped": [
+      0.97,
+      0.945,
+      0.99
+    ]
+  },
+  "screen_pass": true
+}

@@ -1,0 +1,14 @@
+{
+ "idea": "Can a deep port-Hamiltonian forecaster of Colombian monthly unemployment, built as coupled subsystems for sex, age, education and unemployment-duration groups whose labour-force-weighted readout must reproduce the aggregate rate, use that structure as a regularizer that keeps forecasts competitive while making group-level explanations checkable? The v03 replay showed a fixed port-Hamiltonian hybrid missing a 5% MAE margin at every horizon, so the claim shifts from forecast superiority to reliable, selectively reported explanations: we test whether learned group dissipation orders match exit patterns observed in native duration data, whether per-group measurement noise and survey-break classes yield calibrated intervals, and whether the structure transfers from Colombia to similar Latin American markets (Chile, Uruguay, Dominican Republic) and to Balkan markets with persistent long-term unemployment (Serbia, Montenegro, North Macedonia).",
+ "idea_sha256": "7831e8f4fcebb02529a6b83a915856b9ac2515be5e10775b209f890942fcb551",
+ "accepted_by": "operator",
+ "accepted_at": "2026-12-14T21:57:52Z",
+ "pool_sha256": "8261db3fc3f601b71b0e792d5e0ae42415ec7d082efac44e1cd201358cc1e452",
+ "top5": [
+  "2212.00893",
+  "2411.05730",
+  "10.1111/obes.12222",
+  "10.17016/IFDP.2024.1396",
+  "10.1002/jae.2944"
+ ]
+}

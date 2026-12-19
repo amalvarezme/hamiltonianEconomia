@@ -1,0 +1,62 @@
+{
+  "source": "Statistical Office of Montenegro (MONSTAT)",
+  "license": "CC BY 4.0",
+  "terms": "https://monstat.org/eng/page.php?id=2242&pageid=1",
+  "method": "Numeric table lines from web-readable versions of official MONSTAT releases, UTF-8, LF, no page headers. Each hash applies to the named extract, not the PDF or workbook binary.",
+  "unavailable_workbooks": [
+    "https://monstat.org/uploads/files/ARS/2026/ArsPodaci/ARS%20podaci.xls",
+    "https://monstat.org/uploads/files/cijene/CPI/2026/11%20mjesec/Podaci_Data%20base%20%28CPI%29%202026.xls"
+  ],
+  "sources": [
+    {
+      "source": "LFS-revision",
+      "url": "https://monstat.org/uploads/files/ARS/2026/rev/Labour%20Force%20Survey%20revision.pdf",
+      "date": "2026-09-17",
+      "title": "Labour Force Survey: Revision of Quarterly and Annual Data for the Period 2021–2025",
+      "location": "Tables 1 and 2, pages 2–3",
+      "file": "extracts/LFS-revision.txt",
+      "extract_sha256": "8a166844c9c36454511f8857d8319fe3f2764edc885526ed136e3f3e50780ff1",
+      "accessed_utc": "2026-12-13"
+    },
+    {
+      "source": "CPI-2019",
+      "url": "https://monstat.org/userfiles/file/cijene/cpi/2020/CPI_Eng_Dec_2019.pdf",
+      "date": "2020-01-16",
+      "title": "Consumer price indices, December 2019",
+      "location": "Table 1, annual inflation rate, January–December, page 1",
+      "file": "extracts/CPI-2019.txt",
+      "extract_sha256": "d960e16142034ff60e4fd27431722d4386f2e6e1a4d39475aac926f1c14770db",
+      "accessed_utc": "2026-12-13"
+    },
+    {
+      "source": "CPI-2021",
+      "url": "https://monstat.org/uploads/files/cijene/CPI/2021/12/CPI_Eng_Dec%202021.pdf",
+      "date": "2022-01-18",
+      "title": "Consumer price indices, December 2021",
+      "location": "Table 1, annual inflation rate, January–December, page 1",
+      "file": "extracts/CPI-2021.txt",
+      "extract_sha256": "eeeda78db4a0a605407685539f9985e6a0942e921d6cdf3c35bcd40b0c03833a",
+      "accessed_utc": "2026-12-13"
+    },
+    {
+      "source": "CPI-2023",
+      "url": "https://monstat.org/uploads/files/cijene/CPI/2023/12/CPI_EN_Decembar_2023.pdf",
+      "date": "2024-01-16",
+      "title": "Consumer price indices, December 2023",
+      "location": "Table 1, annual inflation rate, January–December, page 2",
+      "file": "extracts/CPI-2023.txt",
+      "extract_sha256": "ae51c0a32dc1f835feb78026e15d5ef5e351ab5a7834004d0e7b2ec106722010",
+      "accessed_utc": "2026-12-13"
+    },
+    {
+      "source": "CPI-2025",
+      "url": "https://monstat.org/uploads/files/cijene/CPI/2025/12/CPI_EN_Decembar_2025.pdf",
+      "date": "2026-01-15",
+      "title": "Consumer price indices, December 2025",
+      "location": "Table 1, annual inflation rate, January–December, page 2",
+      "file": "extracts/CPI-2025.txt",
+      "extract_sha256": "2037b3479ab9c00616ac2936d9a1a0461047b81e99bde1c16dd9ef0e8276bfd1",
+      "accessed_utc": "2026-12-13"
+    }
+  ]
+}

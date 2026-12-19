@@ -1,0 +1,9 @@
+# Chile — national linked all-items CPI
+
+Source: Instituto Nacional de Estadísticas de Chile (INE), [Índice de Precios al Consumidor](https://www.ine.gob.cl/estadisticas-por-tema/precios-e-inflacion/indice-de-precios-al-consumidor), *Serie Histórica Empalmada IPC Diciembre 2009 a la fecha*, base 2023 = 100. The downloaded workbook is unchanged; see `source.json` for its versioned URL, UTC retrieval time and SHA-256. This independent extract and its notes are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) under [INE's open data terms](https://www.ine.gob.cl/terminos-de-uso-y-licencia-de-datos-abiertos). INE did not prepare or endorse this extraction.
+
+## Coverage and transformations
+
+- `observations.csv` contains 180 consecutive monthly observations, January 2011 through December 2025. Each row refers to the same-numbered `source_row` on sheet `Serie_empalmada`. Columns A–B become YYYY-MM, C is the linked index and E is the published percentage change over 12 months. Labels were translated and the ISO code added. No interpolation, rebasing, backcasting or recomputation.
+- The source has index levels from December 2009 but no 12-month changes before January 2011. The earlier historical product covered Greater Santiago rather than the national urban coverage adopted in 2010. No observations from that product were spliced. See [INE methodology, p. 39](https://www.ine.gob.cl/docs/default-source/%C3%ADndice-de-precios-al-consumidor/metodologias/base-anual-2023-100/metodolog%C3%ADa-base-anual-2023-%3D-100.pdf#page=39).
+- January 2024: E174 = 3.8%, consistent with [INE's release of 8 February 2024](https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2024/02/08/ipc-de-enero-present%C3%B3-una-variaci%C3%B3n-mensual-de-0-7). This is the linked series, not the reference series. Published changes, rather than ratios of displayed index levels, are authoritative. This snapshot is not a historical release calendar.

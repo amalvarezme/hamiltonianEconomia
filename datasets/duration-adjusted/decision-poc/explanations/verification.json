@@ -1,0 +1,15 @@
+{
+  "public_cards": 120,
+  "public_endpoint_checks": 240,
+  "synthetic_perturbation_cases": 512,
+  "public_gradient_max_error": 7.249583156010431e-10,
+  "synthetic_gradient_max_error": 1.7107169014707324e-09,
+  "sources": {
+    "explain.py": "2a342944ea9a3acddec7f3c91d9db04c19137b1f61bfb265ffd3e1fa9e70f52e",
+    "decision.py": "f0d756179b8ea9e9bfc203cfba89491ae3d12db78283866a73b01c17b02eddbd",
+    "public.py": "bfbe700492c378d3397110c739e21a59224b8709aed138f8fa77870f90f8bb73",
+    "scenario-lock.json": "997cfc8184d1cd7d06c347d280af074ebb2a9b0efeb8f26fd504053bdfd389f8",
+    "colombia-scenarios.csv": "d0f042cdd19af7d4fdf1dc92232aa264c8361df14ef2eb6b1c4266c1562de4e9",
+    "colombia-stocks.csv": "7d9968a75ec4b62e0e7edbc1d3dcf24e9464ed57d36f77838be3d27c624102d1"
+  }
+}

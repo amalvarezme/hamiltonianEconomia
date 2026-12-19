@@ -358,16 +358,16 @@ su fuente. La cita se adjunta a la idea que sustenta, dentro de la oración que 
 
 Una tabla se imprime dentro de `\textwidth` a un tamaño legible, con la misma regla que
 una figura (etiquetas, marcas de eje, leyendas y anotaciones incluidas): **todo texto de
-una tabla o de una figura se imprime entre 0,70 y 0,90 veces el tamaño de la fuente del
-cuerpo** (de 7 a 9 pt en un documento de 10 pt): nunca más pequeño, y nunca al tamaño
-del cuerpo.
+una tabla o de una figura se imprime entre 0,70 y 1,00 veces el tamaño de la fuente del
+cuerpo** (de 7 a 10 pt en un documento de 10 pt): nunca más pequeño, y nunca más grande
+que el cuerpo.
 
 - **Las reglas son de `booktabs`** — `\toprule`, `\midrule`, `\bottomrule` — sin reglas
   verticales; una columna de prosa es una columna `X` de `tabularx`, de modo que la
   tabla toma el ancho del texto en lugar de excederlo.
 - **La tabla va por debajo del tamaño del cuerpo, dentro del rango.** `\footnotesize`
-  lo cumple a 10, 11 y 12 pt; `\small` solo con un cuerpo de 10 pt (supera 0,90 a 11 y
-  12 pt); nunca `\normalsize`, el tamaño por defecto cuando la tabla no declara ninguno;
+  lo cumple a 10, 11 y 12 pt; `\small` a cualquier tamaño de cuerpo; `\normalsize`, el tamaño por defecto cuando la tabla
+  no declara ninguno, queda justo en el tope y se admite, nunca `\large` ni mayores;
   `\scriptsize` y `\tiny` nunca cuando quedan por debajo del mínimo (`\scriptsize` lo
   alcanza solo a 10 pt).
 - **Una tabla nunca se escala para que quepa.** Ni `\resizebox`, ni `\scalebox`, ni
@@ -497,10 +497,16 @@ explícita. Las subsecciones cierran con una síntesis *Taken together*; ninguna
 - La sección cerrando con un párrafo de síntesis.
 - Una tabla con valores en negrita cuya leyenda no dice qué marca la negrita.
 - Una tabla que excede `\textwidth`, o cuyo texto se imprime por debajo de 0,70 o por
-  encima de 0,90 veces el tamaño de la fuente del cuerpo (incluida una tabla dejada al
-  tamaño del cuerpo).
+  encima de 1,00 veces el tamaño de la fuente del cuerpo.
 - Una tabla escalada con `\resizebox`, `\scalebox` o `adjustbox` por debajo de 0,85, o
   escalada a `\textwidth`.
 - Una tabla con reglas verticales, o una tabla cuya leyenda queda debajo de ella.
 - Una ronda, un intento, una corrida piloto, una prueba de concepto o un experimento reemplazado narrado o discutido: solo aparecen los experimentos finales aprobados y sus resultados.
 - Una idea, un modelo o un resultado discutido que ninguna figura ni tabla del artículo muestra.
+- Un párrafo que no sirve a ningún problema ni contribución declarados y que ningún
+  bloque de este contrato exige: pasa al suplemento o se elimina.
+- Una ablación o un brazo más simple que iguala o supera a la propuesta en una métrica
+  reportada, sin una oración que diga qué agrega de forma medida el método completo, o
+  que no agrega nada medido.
+- Una ganancia atribuida a aprender las partes de forma conjunta, o dentro de un solo
+  modelo, sin un resultado que compare el modelo conjunto con sus partes.

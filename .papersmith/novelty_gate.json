@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "status": "approved",
+  "decided_at": "2026-12-18T22:46:44+00:00",
+  "actor": "operator",
+  "rationale": "Operator, verbatim, 2026-12-18: \"si, apruebo la novedad\". Read on the v05 held-out run (Unemployment-Forecast-Heldout): novelty partially justified at one quarter (pooled LSTNet h1 -0.088 pp, both bounds below zero); H8 inconclusive, H13 not supported, H9/H12 supported, H10/H11 inconclusive, H14 supported; contribution type Use-Inspired.",
+  "target_stage": "scaffolding",
+  "history": [],
+  "poc": {
+    "status": "approved",
+    "decided_at": "2026-12-18T21:26:54+00:00",
+    "actor": "operator",
+    "rationale": "Operator approval in conversation, verbatim: 'apruebo desde acac, sigue'. r25 PoC verified on development folds 2012-2022 (Unemployment-Forecast-R25-Dev): H8 and H13 supported, H9 fragile, H10 and H14 partial, E14 owed to the held-out run.",
+    "target_stage": "full_experiments"
+  }
+}

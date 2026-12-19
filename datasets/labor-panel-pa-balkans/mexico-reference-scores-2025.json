@@ -1,0 +1,202 @@
+{
+  "origins": 12,
+  "rows": [
+    {
+      "origin_date": "2025-01-15",
+      "target_month": "2025-02",
+      "persistence_month": "2024-11",
+      "persistence_release": "2025-01-03",
+      "persistence": "2.6",
+      "seasonal_naive_month": "2024-02",
+      "seasonal_naive_release": "2024-03-27",
+      "seasonal_naive": "2.5",
+      "actual": "2.5",
+      "target_release": "2025-03-28",
+      "absolute_error_pp": {
+        "persistence": "0.1",
+        "seasonal_naive": "0.0"
+      }
+    },
+    {
+      "origin_date": "2025-02-15",
+      "target_month": "2025-03",
+      "persistence_month": "2024-12",
+      "persistence_release": "2025-01-29",
+      "persistence": "2.4",
+      "seasonal_naive_month": "2024-03",
+      "seasonal_naive_release": "2024-04-26",
+      "seasonal_naive": "2.3",
+      "actual": "2.2",
+      "target_release": "2025-04-28",
+      "absolute_error_pp": {
+        "persistence": "0.2",
+        "seasonal_naive": "0.1"
+      }
+    },
+    {
+      "origin_date": "2025-03-15",
+      "target_month": "2025-04",
+      "persistence_month": "2025-01",
+      "persistence_release": "2025-02-27",
+      "persistence": "2.7",
+      "seasonal_naive_month": "2024-04",
+      "seasonal_naive_release": "2024-05-30",
+      "seasonal_naive": "2.6",
+      "actual": "2.5",
+      "target_release": "2025-05-30",
+      "absolute_error_pp": {
+        "persistence": "0.2",
+        "seasonal_naive": "0.1"
+      }
+    },
+    {
+      "origin_date": "2025-04-15",
+      "target_month": "2025-05",
+      "persistence_month": "2025-02",
+      "persistence_release": "2025-03-28",
+      "persistence": "2.5",
+      "seasonal_naive_month": "2024-05",
+      "seasonal_naive_release": "2024-06-27",
+      "seasonal_naive": "2.6",
+      "actual": "2.7",
+      "target_release": "2025-06-27",
+      "absolute_error_pp": {
+        "persistence": "0.2",
+        "seasonal_naive": "0.1"
+      }
+    },
+    {
+      "origin_date": "2025-05-15",
+      "target_month": "2025-06",
+      "persistence_month": "2025-03",
+      "persistence_release": "2025-04-28",
+      "persistence": "2.2",
+      "seasonal_naive_month": "2024-06",
+      "seasonal_naive_release": "2024-08-02",
+      "seasonal_naive": "2.8",
+      "actual": "2.7",
+      "target_release": "2025-07-28",
+      "absolute_error_pp": {
+        "persistence": "0.5",
+        "seasonal_naive": "0.1"
+      }
+    },
+    {
+      "origin_date": "2025-06-15",
+      "target_month": "2025-07",
+      "persistence_month": "2025-04",
+      "persistence_release": "2025-05-30",
+      "persistence": "2.5",
+      "seasonal_naive_month": "2024-07",
+      "seasonal_naive_release": "2024-09-03",
+      "seasonal_naive": "2.9",
+      "actual": "2.8",
+      "target_release": "2025-08-28",
+      "absolute_error_pp": {
+        "persistence": "0.3",
+        "seasonal_naive": "0.1"
+      }
+    },
+    {
+      "origin_date": "2025-07-15",
+      "target_month": "2025-08",
+      "persistence_month": "2025-05",
+      "persistence_release": "2025-06-27",
+      "persistence": "2.7",
+      "seasonal_naive_month": "2024-08",
+      "seasonal_naive_release": "2024-10-04",
+      "seasonal_naive": "3.0",
+      "actual": "2.9",
+      "target_release": "2025-09-29",
+      "absolute_error_pp": {
+        "persistence": "0.2",
+        "seasonal_naive": "0.1"
+      }
+    },
+    {
+      "origin_date": "2025-08-15",
+      "target_month": "2025-09",
+      "persistence_month": "2025-06",
+      "persistence_release": "2025-07-28",
+      "persistence": "2.7",
+      "seasonal_naive_month": "2024-09",
+      "seasonal_naive_release": "2024-11-01",
+      "seasonal_naive": "2.9",
+      "actual": "3.0",
+      "target_release": "2025-10-28",
+      "absolute_error_pp": {
+        "persistence": "0.3",
+        "seasonal_naive": "0.1"
+      }
+    },
+    {
+      "origin_date": "2025-09-15",
+      "target_month": "2025-10",
+      "persistence_month": "2025-07",
+      "persistence_release": "2025-08-28",
+      "persistence": "2.8",
+      "seasonal_naive_month": "2024-10",
+      "seasonal_naive_release": "2024-12-03",
+      "seasonal_naive": "2.5",
+      "actual": "2.6",
+      "target_release": "2025-11-28",
+      "absolute_error_pp": {
+        "persistence": "0.2",
+        "seasonal_naive": "0.1"
+      }
+    },
+    {
+      "origin_date": "2025-10-15",
+      "target_month": "2025-11",
+      "persistence_month": "2025-08",
+      "persistence_release": "2025-09-29",
+      "persistence": "2.9",
+      "seasonal_naive_month": "2024-11",
+      "seasonal_naive_release": "2025-01-03",
+      "seasonal_naive": "2.6",
+      "actual": "2.7",
+      "target_release": "2025-12-24",
+      "absolute_error_pp": {
+        "persistence": "0.2",
+        "seasonal_naive": "0.1"
+      }
+    },
+    {
+      "origin_date": "2025-11-15",
+      "target_month": "2025-12",
+      "persistence_month": "2025-09",
+      "persistence_release": "2025-10-28",
+      "persistence": "3.0",
+      "seasonal_naive_month": "2024-12",
+      "seasonal_naive_release": "2025-01-29",
+      "seasonal_naive": "2.4",
+      "actual": "2.4",
+      "target_release": "2026-01-26",
+      "absolute_error_pp": {
+        "persistence": "0.6",
+        "seasonal_naive": "0.0"
+      }
+    },
+    {
+      "origin_date": "2025-12-15",
+      "target_month": "2026-01",
+      "persistence_month": "2025-10",
+      "persistence_release": "2025-11-28",
+      "persistence": "2.6",
+      "seasonal_naive_month": "2025-01",
+      "seasonal_naive_release": "2025-02-27",
+      "seasonal_naive": "2.7",
+      "actual": "2.7",
+      "target_release": "2026-02-26",
+      "absolute_error_pp": {
+        "persistence": "0.1",
+        "seasonal_naive": "0.0"
+      }
+    }
+  ],
+  "mae_pp": {
+    "persistence": "0.2583333333333333333333333333",
+    "seasonal_naive": "0.075"
+  },
+  "predictions_sha256": "ccaf56c4a1c3cf3e73461d095263392b907cc0843d06f7185767880b44c91a05"
+}

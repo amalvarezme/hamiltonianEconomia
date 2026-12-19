@@ -1,0 +1,99 @@
+{
+  "first_origin": "2025-08",
+  "last_origin": "2026-04",
+  "screen_pass": false,
+  "summary": {
+    "raw": {
+      "reach": {
+        "origins": 9,
+        "full": 7,
+        "partial": 2,
+        "disjoint": 0,
+        "width": 14.378645173633387,
+        "best": 14.378645173633387,
+        "worst": 15.261730915462508,
+        "planning_above_2": 4,
+        "planning_above_5": 0
+      },
+      "accounting": {
+        "origins": 9,
+        "full": 9,
+        "partial": 0,
+        "disjoint": 0,
+        "width": 20.332359110865706,
+        "best": 20.332359110865706,
+        "worst": 20.332359110865706,
+        "planning_above_2": 0,
+        "planning_above_5": 0
+      },
+      "survival": {
+        "origins": 9,
+        "full": 0,
+        "partial": 2,
+        "disjoint": 7,
+        "width": 0.0,
+        "best": 18.303404408719793,
+        "worst": 106.42508279262573,
+        "planning_above_2": 9,
+        "planning_above_5": 9
+      },
+      "persistence": {
+        "origins": 9,
+        "full": 3,
+        "partial": 6,
+        "disjoint": 0,
+        "width": 4.6117499076687345,
+        "best": 4.6117499076687345,
+        "worst": 37.3567524429036,
+        "planning_above_2": 5,
+        "planning_above_5": 0
+      }
+    },
+    "calibrated": {
+      "reach": {
+        "origins": 9,
+        "full": 9,
+        "partial": 0,
+        "disjoint": 0,
+        "width": 15.743606880675694,
+        "best": 15.743606880675694,
+        "worst": 15.743606880675694,
+        "planning_above_2": 1,
+        "planning_above_5": 0
+      },
+      "accounting": {
+        "origins": 9,
+        "full": 9,
+        "partial": 0,
+        "disjoint": 0,
+        "width": 18.982161579737156,
+        "best": 18.982161579737156,
+        "worst": 18.982161579737156,
+        "planning_above_2": 0,
+        "planning_above_5": 0
+      },
+      "survival": {
+        "origins": 9,
+        "full": 9,
+        "partial": 0,
+        "disjoint": 0,
+        "width": 13.840492054025322,
+        "best": 13.840492054025322,
+        "worst": 13.840492054025322,
+        "planning_above_2": 2,
+        "planning_above_5": 0
+      },
+      "persistence": {
+        "origins": 9,
+        "full": 6,
+        "partial": 3,
+        "disjoint": 0,
+        "width": 9.587529701193308,
+        "best": 9.587529701193308,
+        "worst": 13.49928363267525,
+        "planning_above_2": 0,
+        "planning_above_5": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "url": "https://bulks-faostat.fao.org/production/Exchange_rate_E_All_Data_(Normalized).zip",
+  "accessed_utc": "2026-12-13T04:45:52+00:00",
+  "bytes": 1274156,
+  "sha256": "53f4dff4a42669eaa45c4946986e80d82130eadd96989b2d98d72b398187c1da",
+  "member": "Exchange_rate_E_All_Data_(Normalized).csv",
+  "member_sha256": "08deaf47fdf092d95c15f2fa38a0da47540351a1481e7830030206fb046470aa",
+  "extract_sha256": "5725113156ebff474a3bd00577944bee99376e3b372bc381c23dcb592fedea0e"
+}

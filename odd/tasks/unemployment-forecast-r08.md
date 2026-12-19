@@ -1,0 +1,23 @@
+# Local r08 unemployment forecast pilot
+Target: implementations/unemployment-forecast, feat/r08-pilot. Delivery: ask-on-risk, local only, forecast ~950 authored lines plus generated kit. Runner: target .venv/bin/python -m pytest.
+Scope: approved E1 implementation and reduced rehearsal only; not the full campaign, remote execution or publication.
+
+## Specs
+- S1. "¿Apruebas crear este repositorio local con esta estructura e implementar allí el ejecutor y la prueba de concepto reducida?" — "si". Local Unemployment-Forecast / Unemployment_Forecast, isolated environment, r08 with v01 E1. Verify layout, provenance and target interpreter.
+- S2. Approved map: "data.py" — "Panel y ventanas temporales"; "dynamics.py" — "Port-Hamiltoniano y controles A/B"; "forecast.py" — "Entrenamiento y predicción"; "attribution.py" — "Shapley y sensibilidad"; "evaluation.py" — "MASE, MAE, CRPS e inferencia"; "runner.py" — "Paralelismo y recuperación". Use approved additive B. Test mathematical, cutoff and recovery invariants; no changes to older pilots.
+- S3. "pronóstico de desempleo por origen temporal y minimización de MASE como criterio principal." Rehearse locally on reduced support, label limitations and do not infer H1 from it. Preserve human verification of the PoC.
+
+## Tasks
+- T1 [S1] inline: done, scaffold 05db4da + 503bb8e; independent verification passed; RDD disabled/unmanaged. Risk: item 5 (target dependencies).
+- T2 [S2] done: delegated skill build 049de15 then inline benchmark cd5ebdd + 62c49be; 21 tests passed; independent recovery probes and parent recheck passed. Risk: item 4 (parallel recovery).
+- T3 [S3] done: inline timing and report, required local walk and findings agents; 73af878/a626532 placement, 0bfd696 first run, daaa51f scope, 6d278f1/0c4fc68 reporting, 17928f4 replay, 2c35515 findings. No campaign authorized.
+
+## Log
+- L1. User: "si" to the S1 question following "dale aprobado". User chose a new local target rather than reusing the dirty H3 vacancy pilot.
+- L2. 2026-12-13: Smith latest r08, v01; no experiment citations owed. No managed PoC discussion or approval. Reuse timing seed 0 for the rehearsal fixtures; confirmatory seeds and full launch are outside the rehearsal.
+- L3. Target branch created from scratch; kit generated 1,392 lines, kept as a single setup unit. Target Python 3.14.10, torch 2.15.0+cpu, numpy 2.5.5, pip check clean. Smith plan compliant, no LFS pointers or stale references. Verify sees r08 and premises; object and harness files still pending. RDD assessed 503bb8e high (generated remote_stamp.py). No remote activity.
+- L4. Independent S1 import/path, autograd and isolation checks passed; parent repeated version and CPU check. Setup review pending user choice, lineage review-2f3bcc2aff9076ea. Next: finish setup review decision, then proposal-implementation build on the approved map. No execution or approval of the full experiment.
+- L5. 2026-12-13 user: "continua sin revsiones gentle". Global mode now off, no review started. Continue with ordinary tests.
+- L6. 049de15 includes 200 synthetic cases, 17 passing checks, package and executed notebook. cd5ebdd adds benchmark runner, synthetic block tests and exclusive atomic resume (RED missing runner, then fixed sum order after JSON key sorting; GREEN 21 tests). Each target slice includes kit/test code; ~1,000 authored lines so far. No RDD. Proposal verification: structure, fidelity, audit ok. Pilot notebook and report pending. Test first/last COL origins in three tracks; six development seeds 0–5 and 300 updates. Missing R forecast ETS/ARIMA and optional NHITS explicitly excluded from the rehearsal, no H1 verdict.
+- L7. Reproduced failure-table reordering on restart; fixed stable ordering (62c49be). Verified lock rejection, byte-identical resumes, one missing unit, failure preservation and corrupt/stale checkpoint refusal. Timing schema normalized without changing measurements. Local placement 12 processes; estimated 135–203 s. The first walk took 230 s; after declaring diagnostic dimensions and moving the notebook objective ahead of rendering, the second took 235 s. Both ran 108/108 fits; all four tables byte-identical, all member histories, trajectories and solver checks identical after removing timing and stamp fields.
+- L8. Final r08 structure, fidelity, audit, notebooks and report ok; agreement settled, position complete, discussion complete, classification Concept & Feasibility. Smith PoC verification remains operator-only and pending. H1–H3 inconclusive. Full experimental v01 audit is not the PoC audit: shared admissibility is r08 only. Before a full experiment, verify the PoC manually, close reference and protocol checks and decide placement. No remote use, push or full evaluation.

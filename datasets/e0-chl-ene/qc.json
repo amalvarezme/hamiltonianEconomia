@@ -1,0 +1,42 @@
+{
+  "rows": 190,
+  "columns": 9,
+  "missing": {},
+  "constant_columns": [
+    "iso",
+    "quality_status"
+  ],
+  "duplicates": 0,
+  "ranges": {
+    "is_calendar_quarter": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "unemployment_pct": {
+      "min": 5.781731968928167,
+      "max": 13.09121639614392
+    },
+    "unemployed_thousands": {
+      "min": 497.51832067248233,
+      "max": 1065.7961689582596
+    },
+    "labour_force_thousands": {
+      "min": 7883.686476900227,
+      "max": 10302.576938224756
+    },
+    "source_row": {
+      "min": 8.0,
+      "max": 197.0
+    }
+  },
+  "class_balance": null,
+  "groups": null,
+  "status": "warn",
+  "reasons": [
+    "constant columns ['iso', 'quality_status']"
+  ],
+  "file": "datasets/e0-chl-ene/observations.csv",
+  "sha256": "5aa9c513513e455b573fd04ff1d20b696855286231f7d80f11f86a9cd627b1c8",
+  "checked": "2026-12-12",
+  "domain_checks": []
+}

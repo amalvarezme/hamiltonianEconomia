@@ -1,0 +1,30 @@
+{
+  "rows": 1170,
+  "columns": 8,
+  "missing": {},
+  "constant_columns": [],
+  "duplicates": 0,
+  "ranges": {
+    "value": {
+      "min": 2.173,
+      "max": 38.6
+    },
+    "source_line": {
+      "min": 806172.0,
+      "max": 825035.0
+    }
+  },
+  "class_balance": null,
+  "groups": {
+    "count": 9,
+    "min_size": 24,
+    "max_size": 302,
+    "single_class_groups": 0
+  },
+  "status": "pass",
+  "reasons": [],
+  "file": "datasets/e0-ilo-zenodo/observations.csv",
+  "sha256": "c6038dc286b5ea6d3af449b80b24b6cd67044bddc5d4f49099bf4813e614f66a",
+  "checked": "2026-12-12",
+  "domain_checks": []
+}

@@ -1,0 +1,56 @@
+{
+  "audit_date": "2026-12-10",
+  "proposal": "r02",
+  "scope": "Public aggregate queries and source documentation only; not a prepared dataset, acceptance decision, or empirical run.",
+  "h1": {
+    "source": "https://doi.org/10.2908/lfsi_long_q",
+    "methodology": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Labour_market_flow_statistics_in_the_EU",
+    "api_endpoint": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_long_q",
+    "filters": {"sex": "T", "unit": "THS_PER", "s_adj": "SA", "wstatus": ["EMP_UNE", "UNE_EMP"]},
+    "common_quarters_with_both_nonmissing_2019Q1_to_2025Q4": {"BA": 0, "ME": 1, "MK": 25, "RS": 27},
+    "extended_window_2010Q1_to_2025Q4": {
+      "MK": {"joint_count": 60, "first": "2010-Q2", "last": "2025-Q4"},
+      "RS": {"joint_count": 46, "first": "2014-Q2", "last": "2025-Q4"}
+    },
+    "mexico_candidate": {
+      "source": "https://www.inegi.org.mx/programas/enoe/",
+      "linkage_guide": "https://inegi.org.mx/contenidos/programas/enoe/15ymas/doc/seguimiento_enoe-etoe-enoen.pdf",
+      "state": "Rotating survey can support linkage; no person records downloaded or linked. Verify attrition, weights, and the 2020 change in collection mode before declaring data ready."
+    },
+    "interpretation": "Counts establish published target availability, not historical release dates. These are weighted linked-survey transition estimates, not direct administrative counts. Exclude the 2020Q4-2021Q1 break and do not use revised historical transitions as real-time inputs without release evidence."
+  },
+  "h2": {
+    "eurostat_vintage_sample": {
+      "source": "https://doi.org/10.2908/ei_lm_m_vtg",
+      "filters": {"sex": "T", "unit": "PC_ACT", "s_adj": "SA", "age": "TOTAL", "window": "2021-01 to 2025-12"},
+      "rule": "Count days from end of reference month to earliest nonmissing revdate in this archive. This is archive availability, not necessarily the first national release.",
+      "BA": {"months_ever_present": 60, "within_60_days": 2, "within_90_days": 18},
+      "MK": {"months_ever_present": 60, "within_60_days": 2, "within_90_days": 3}
+    },
+    "alfred_sample": {
+      "download_documentation": "https://alfred.stlouisfed.org/help/downloaddata",
+      "endpoint": "https://alfred.stlouisfed.org/graph/alfredgraph.csv",
+      "mexico_series": "https://alfred.stlouisfed.org/series?seid=LRHUTTTTMXM156S",
+      "start_filter": "2016-01-01",
+      "last_available_observation_by_requested_snapshot": {
+        "LRHUTTTTMXM156S": {"2019-02-15": "2018-12", "2021-02-15": "2020-12", "2024-02-15": "2023-11", "2026-02-15": "2025-11"},
+        "LRHUTTTTCLM156S": {"2024-02-15": "2023-10"},
+        "COLLRUNTTTTSTM": {"2024-02-15": "2023-11"}
+      },
+      "mexico_monthly_origin_check_2025": {
+        "origin": "15th of each calendar month",
+        "origins_verified": 12,
+        "lag_in_calendar_months_counts": {"2": 8, "3": 4},
+        "last_reference_months_in_origin_order": ["2024-11", "2024-11", "2024-12", "2025-02", "2025-03", "2025-03", "2025-05", "2025-06", "2025-07", "2025-08", "2025-08", "2025-10"],
+        "interpretation": "Archive availability lag at these origins, not the national publication lag. Do not assume month t-1 is available."
+      },
+      "status": "Selected snapshots verified; continuous rolling-origin availability has not been verified. OECD series descriptions change over time. Rights for redistribution are not inferred from public access."
+    },
+    "national_release_cross_checks": [
+      {"country": "MX", "reference_month": "2025-12", "publication_date": "2026-01-26", "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/iooe/IOE2026_01.pdf"},
+      {"country": "CO", "reference_month": "2025-12", "publication_date": "2026-01-30", "source": "https://www.dane.gov.co/files/operaciones/GEIH/bol-GEIH-dic2025.pdf"}
+    ],
+    "unresolved": "Reconstruct a complete release calendar and contemporaneous availability of model predictors and flow benchmark inputs. Verify consistent frequency, estimates, seasonal adjustment and rights before staged preparation."
+  },
+  "next_step": "Audit a contiguous INEGI release window and contemporaneous availability of model controls in Mexico, using the ALFRED check as independent lag evidence. For H1, pick a common nonmissing target window in MK and RS without treating ex-post targets as available predictors. Keep both windows out of model fitting until the empirical protocol is defined."
+}

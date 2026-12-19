@@ -1,0 +1,92 @@
+{
+  "settings": {
+    "41": {
+      "model": "da1fa23e29904f19fad86391bbfc02a3784e9c0792e8026f13d3b6a69dffbc23",
+      "estimates": "0cbec280267e8fe46d3da2f533f3d9704437b8d70966257badeec28d0dbd703a",
+      "widths": "ef7ea01162c2d0e6de7167ca730172aa4b8297627319f3a41ee34469865ce6e4",
+      "library_sha": "6be1cb38b9d1fc8f5756a7d31e590b086680a7d87194475c3feef02c442f88aa",
+      "offsets": {
+        "fixed-stat": 4.128723460128668,
+        "fixed-joint": 2.2120743896993638,
+        "pooled-stat": 4.16536985003426,
+        "pooled-joint": 0.19402121514728776,
+        "latent-stat": 4.147319451352086,
+        "latent-joint": 0.7111427821265544,
+        "fixed-box": -1.8976643796251906
+      },
+      "error": {
+        "fixed": 4.263256414560601e-14,
+        "pooled": 4.263256414560601e-14,
+        "latent": 4.263256414560601e-14,
+        "box": 4.263256414560601e-14
+      }
+    },
+    "67": {
+      "model": "c51f97d72d82d14f01141433339b1271ee9111bab4adf78a0bde90e1e1d3af67",
+      "estimates": "ae981eadfec2ec54db42eebf42fb425380d9941307ae21557363e829317e8879",
+      "widths": "64b80471033f77e80186cf0b8de484c76905d45ff9a4e5f04a0fed1176f532d6",
+      "library_sha": "f0a7aa0a56601c8513939ab32a2ff889e95588355ac9ca85621d239070a9adad",
+      "offsets": {
+        "fixed-stat": 4.589193589411352,
+        "fixed-joint": 2.2120743896993638,
+        "pooled-stat": 4.6398473006348695,
+        "pooled-joint": 0.19402121514728776,
+        "latent-stat": 4.7535347904510346,
+        "latent-joint": 0.9336831361919025,
+        "fixed-box": -1.8976643796251906
+      },
+      "error": {
+        "fixed": 4.263256414560601e-14,
+        "pooled": 4.263256414560601e-14,
+        "latent": 4.263256414560601e-14,
+        "box": 4.263256414560601e-14
+      }
+    },
+    "89": {
+      "model": "9a07f4063ff652d46769f9b8b0c24a76e0aaf70135c12a0ff60ac4cc69abc565",
+      "estimates": "39f51ea091ec23af32f140ca912a3b8ebb2e1d0730dc39ea564de632eb8caf96",
+      "widths": "1215005ba076e9829cb5004f0a522573b0b6aa0f6c6515e7997410d5bdee01b5",
+      "library_sha": "35ffa35820a02b4890d418e9256483a79d92f4a444f15d69ac238de19ab4d466",
+      "offsets": {
+        "fixed-stat": 4.5285445667437365,
+        "fixed-joint": 2.2120743896993638,
+        "pooled-stat": 4.607403975610897,
+        "pooled-joint": 0.19402121514728776,
+        "latent-stat": 4.569618317389811,
+        "latent-joint": 1.164600590357587,
+        "fixed-box": -1.8976643796251906
+      },
+      "error": {
+        "fixed": 4.263256414560601e-14,
+        "pooled": 4.263256414560601e-14,
+        "latent": 4.263256414560601e-14,
+        "box": 4.263256414560601e-14
+      }
+    }
+  },
+  "splits": [
+    [
+      861101,
+      240
+    ],
+    [
+      861103,
+      120
+    ],
+    [
+      861107,
+      100
+    ],
+    [
+      861109,
+      200
+    ]
+  ],
+  "source": {
+    "latent-transition-poc/DESIGN.md": "7b4b700462c305ab47b2ca96e3280eb43a69322ecf2ea8da31ccced43242f056",
+    "latent-transition-poc/latent.py": "5bcedaf43608997ab6d949c792cf9fee94bf0f4ae3bd7f3906e1f71354e36713",
+    "transition-gate/gate.py": "d6c70cb8292d82b685ab129525b34df624a42fcaeeb12b1b71113789da54b2f8",
+    "neural-poc/neural.py": "eff820a6eb0900cc54e01f8b9bb643338ed8f416b27a742edb230d993ef493da"
+  },
+  "numpy": "2.3.5"
+}

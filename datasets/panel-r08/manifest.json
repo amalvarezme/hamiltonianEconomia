@@ -1,0 +1,69 @@
+{
+  "inputs": {
+    "ilo": {
+      "file": "e0-ilo-archive/observations.csv",
+      "sha256": "7ba6c5a2272f670b110078a14570d02c4030c27908455e822ddbf05021f76e22",
+      "license": "CC-BY-4.0",
+      "rows": 4323,
+      "source_url": "https://db.nomics.world/ILO",
+      "qc": "pass"
+    },
+    "gem": {
+      "file": "e0-wb-gem/observations.csv",
+      "sha256": "9041350ca583cc2a8c93009bb4137c74b7a2b40eeeca02aae3e877051624e70c",
+      "license": "CC-BY-4.0",
+      "rows": 6552,
+      "source_url": "https://datacatalog.worldbank.org/search/dataset/0037798/global-economic-monitor",
+      "qc": "warn"
+    },
+    "ine": {
+      "file": "e0-chl-ene/observations.csv",
+      "sha256": "5aa9c513513e455b573fd04ff1d20b696855286231f7d80f11f86a9cd627b1c8",
+      "license": "CC-BY-SA-4.0",
+      "rows": 190,
+      "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral/ocupacion-y-desocupacion",
+      "qc": "warn"
+    },
+    "monstat": {
+      "file": "e0-mne-monstat/observations.csv",
+      "sha256": "605f002d4aa2af41b8128a7b27e1dcc9cfc373a1388739e4d46b45dd6526c2ff",
+      "license": "CC-BY-4.0",
+      "rows": 116,
+      "source_url": "https://monstat.org/DS/bilten/indicators.html",
+      "qc": "warn"
+    },
+    "ine_prices": {
+      "file": "e0-chl-cpi/observations.csv",
+      "sha256": "2e2fa913322fa61474f9442482fc440d6b6066160f35ffd0e77d642d7d76e230",
+      "license": "CC-BY-SA-4.0",
+      "rows": 180,
+      "source_url": "https://www.ine.gob.cl/estadisticas-por-tema/precios-e-inflacion/indice-de-precios-al-consumidor",
+      "qc": "warn"
+    }
+  },
+  "dated_origins": [],
+  "model_runs": 0,
+  "scope": "Reference-period feasibility only; no historical first releases inferred",
+  "outputs": {
+    "panel.csv": {
+      "rows": 2665,
+      "sha256": "b1887bcbce0f800e22fa1118b0d1aa5e1d6f03c3265931c6965efbeaf3703889"
+    },
+    "support.csv": {
+      "rows": 75,
+      "sha256": "3bae7edab5d55ca39089d1f78037cdec6b73d4626d67eea0b37486ae627e3956"
+    },
+    "origins.csv": {
+      "rows": 273,
+      "sha256": "81c10126a0270eae266b84fe14740e3c455159ba8009d17f88ee33daa3d49dc1"
+    },
+    "signals.csv": {
+      "rows": 3429,
+      "sha256": "8fa0521db84ee62847f544173d2b61f8b902db28c46b03393f0acc4621f7e4ea"
+    },
+    "common_quarterly.csv": {
+      "rows": 108,
+      "sha256": "43bb73be3d5982d582654f271de787ca6c0ad3777a9df9b6d15545b71f7db572"
+    }
+  }
+}

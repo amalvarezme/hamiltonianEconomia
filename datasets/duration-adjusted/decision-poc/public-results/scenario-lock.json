@@ -1,0 +1,52 @@
+{
+  "scenarios": [
+    [
+      "broad",
+      0.55,
+      0.85,
+      4.4
+    ],
+    [
+      "zero_carry",
+      0.55,
+      0.85,
+      0.0
+    ],
+    [
+      "half_carry",
+      0.55,
+      0.85,
+      2.2
+    ],
+    [
+      "low_retention",
+      0.55,
+      0.7,
+      4.4
+    ],
+    [
+      "high_retention",
+      0.7,
+      0.85,
+      4.4
+    ]
+  ],
+  "horizons": [
+    25,
+    26,
+    27
+  ],
+  "thresholds": [
+    18,
+    24,
+    30
+  ],
+  "clocks": [
+    "search",
+    "minimum"
+  ],
+  "age_limit": [
+    15,
+    74
+  ]
+}

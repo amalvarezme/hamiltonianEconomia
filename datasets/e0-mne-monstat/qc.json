@@ -1,0 +1,25 @@
+{
+  "rows": 116,
+  "columns": 7,
+  "missing": {},
+  "constant_columns": [
+    "iso"
+  ],
+  "duplicates": 0,
+  "ranges": {
+    "value": {
+      "min": -1.0,
+      "max": 18.7
+    }
+  },
+  "class_balance": null,
+  "groups": null,
+  "status": "warn",
+  "reasons": [
+    "constant columns ['iso']"
+  ],
+  "file": "datasets/e0-mne-monstat/observations.csv",
+  "sha256": "605f002d4aa2af41b8128a7b27e1dcc9cfc373a1388739e4d46b45dd6526c2ff",
+  "checked": "2026-12-12",
+  "domain_checks": []
+}

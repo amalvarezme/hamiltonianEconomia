@@ -1,0 +1,37 @@
+{
+  "domain": {
+    "DatasetCode": "PE",
+    "DatasetName": "Prices: Exchange rates",
+    "Topic": "Annual exchange rates of Standard Local Currency Units (SLC) per US dollar are available for 213 countries and territories from 1970 to 2025.Annual exchange rates of Local Currency Units (LCU) per US dollar are available for 219 countries and territories from 1970 to 2025.Monthly exchange rates of Local Currency Units (LCU) per US dollar are available for 217 countries and territories from January 1970 to March 2026.",
+    "DatasetDescription": "Exchange rates represent the nominal value of a national currency expressed in terms of the value of another currency. The nominal value of a national currency in a specific month or year is defined as Local Currency Units (LCU). Standard Local Currency Units (SLC) are the values of an old national currency expressed in terms of the most recent national currency against the US dollar. Annual exchange rates data are expressed as SLC and LCU against the US dollar. Monthly exchange rates data are expressed as LCU against the US dollar.",
+    "Contact": "Food and Agriculture Organization of the United Nations (FAO): Statistics Division (ESS), Social and Economic Statistics Team",
+    "Email": "faostat@fao.org",
+    "DateUpdate": "2026-09-16T00:00:00",
+    "CompressionFormat": "zip",
+    "FileType": "csv",
+    "FileSize": "1245KB",
+    "FileRows": 151212,
+    "FileLocation": "https://bulks-faostat.fao.org/production/Exchange_rate_E_All_Data_(Normalized).zip"
+  },
+  "catalogue": {
+    "url": "https://bulks-faostat.fao.org/production/datasets_E.json",
+    "retrieved_utc": "2026-12-13T04:47:13+00:00",
+    "status": 200,
+    "sha256": "3757f7db4d4d009d85ed525f48e41c0674729def7eabe327abb51e9329b2b1e8",
+    "bytes": 106291
+  },
+  "licence": "CC-BY-4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "catalogue_licence_request": {
+    "url": "https://data.fao.org/catalog/api/3/action/package_show?id=d247b19f-e165-4f71-818a-45f4ca791b85",
+    "retrieved_utc": "2026-12-13T04:47:13+00:00",
+    "status": 200,
+    "sha256": "9b21f9d78e9fba745819d77943937d16003f7c29187da4617611d96542e232af",
+    "bytes": 16166
+  },
+  "terms_url": "https://www.fao.org/contact-us/terms/db-terms-of-use/en",
+  "frequency": "monthly",
+  "within_month_statistic": "not specified",
+  "unit": "local currency units per US dollar",
+  "lineage": "FAO names IMF as the principal source for monthly LCU per USD; exact upstream source is not provided per row."
+}

@@ -1,0 +1,34 @@
+{
+  "rows": 6552,
+  "columns": 7,
+  "missing": {},
+  "constant_columns": [
+    "frequency"
+  ],
+  "duplicates": 0,
+  "ranges": {
+    "value": {
+      "min": 1.24013043478,
+      "max": 44320335651.8467
+    },
+    "source_index": {
+      "min": 0.0,
+      "max": 1847.0
+    }
+  },
+  "class_balance": null,
+  "groups": {
+    "count": 7,
+    "min_size": 528,
+    "max_size": 1056,
+    "single_class_groups": 0
+  },
+  "status": "warn",
+  "reasons": [
+    "constant columns ['frequency']"
+  ],
+  "file": "datasets/e0-wb-gem/observations.csv",
+  "sha256": "9041350ca583cc2a8c93009bb4137c74b7a2b40eeeca02aae3e877051624e70c",
+  "checked": "2026-12-12",
+  "domain_checks": []
+}

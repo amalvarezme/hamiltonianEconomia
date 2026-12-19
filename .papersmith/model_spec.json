@@ -1,0 +1,463 @@
+{
+  "contribution_type_revision": "r25",
+  "contribution_type": {
+    "type": "Use-Inspired",
+    "why": "r25 builds one forecaster for one use, quarterly unemployment changes in 28 economies: break-admissible targets (Ec. 1), a pandemic weight (Ec. 6), country seasonal profiles that \"shrink toward their group and start from the training data\" (Ec. 3-4) and intervals \"calibrated by horizon and group\" (Ec. 10), judged against per-country SARIMA, local linear and pooled ridge. The four-quarter gain \"comes from replacing a ridge skip ... by an autoregressive highway\", and the pooled LSTNet is \"ahead by 0.010 to 0.032\" at two to four quarters: the value lies in fit to the use.",
+    "affinity": {
+      "Use-Inspired": {
+        "score": 78,
+        "why": "Ec. 1, 4, 6 and 10, the econometric comparators (SARIMA, local linear, pooled ridge) and the Goodwin, Beveridge and flow lenses all serve multi-economy unemployment forecasting. Missing: a named decision or user, and Beveridge, Goodwin and informality explained for an ML reader."
+      },
+      "General": {
+        "score": 28,
+        "why": "Ec. 2 is LSTNet's highway and core plus embeddings and a seasonal term; the factorial credits the four-quarter gain to the highway (-0.108) and the pooled LSTNet without the additions leads at two to four quarters. One panel and one domain cannot carry a general-method claim."
+      },
+      "Concept & Feasibility": {
+        "score": 24,
+        "why": "Exact group Shapley through the network's own masks and port-Hamiltonian readings of observable planes are ideas, but neither is shown to change how forecasting is approached; under Ec. 8 only the wage-share plane has a positive semidefinite R (PSD shares 0.01, 0.02, 0.98, 0.77)."
+      },
+      "Negative Results": {
+        "score": 22,
+        "why": "Measured negatives (no transfer to a left-out group, H11 not supported, learned port-Hamiltonian couplings \"add no accuracy\", the pooled LSTNet ahead at two to four quarters) are reported as boundaries, not as the deeper analysis a negative-results paper leads with."
+      },
+      "Theory": {
+        "score": 5,
+        "why": "No theorem or proof: Ec. 7 is the standard Shapley formula and Ec. 8 a fitted linear split whose port-Hamiltonian reading is checked on bootstrap draws, not derived."
+      }
+    }
+  },
+  "title": "Shapley-Explained Seasonal Autoregressive–Neural Hybrid for Pooled Unemployment Forecasting, with Port-Hamiltonian Cycle Readings",
+  "target_journal": "Unspecified",
+  "authors": "Not assigned",
+  "trl": "Phase 4: managed proposal r25 published 2026-12-18 (Pooled title kept; checks C6-C7 recorded; H13 deterministic); development re-runs R1-R8 done on the LSTNet-core hybrid with the data-driven seasonal start (datasets/mixed-panel/Results/final*); configuration frozen; held-out targets from 2023 onward not yet built.",
+  "executive_summary": "One pooled hybrid network, LSTNet's convolutional-recurrent core and autoregressive highway plus country and group embeddings and in-model country seasonal profiles started from the training data, forecasts the change in ILOSTAT unemployment one to four quarters ahead for 28 European and Latin American economies. In development it beats per-country and pooled linear models at three and four quarters and a pooled LSTNet at one quarter; the seasonal start keeps the country profiles stable and helps the most seasonal economies. Exact Shapley values, damped phase-plane cycles and group-conditional conformal intervals explain and qualify its forecasts; no version transfers to an unseen region.",
+  "novelty": {
+    "pillars": [
+      {
+        "id": "P8",
+        "name": "A pooled hybrid with in-model seasonality",
+        "contribution": "pooled_hybrid",
+        "summary": "One network for all economies, with LSTNet's autoregressive highway and convolutional-recurrent core, country and group embeddings, country seasonal profiles shrunk toward the group and started from the data, a loss scaled by each country's seasonal-naive error and downweighted pandemic targets.",
+        "badge": "Forecaster",
+        "color": "#38bdf8"
+      },
+      {
+        "id": "P9",
+        "name": "Post-hoc economic lenses",
+        "contribution": "posthoc_lenses",
+        "summary": "Exact group Shapley values over nine input groups, damped phase-plane cycles of observable pairs fitted outside the network, and a relaxation and circulation reading of the labour-market flows.",
+        "badge": "Lenses",
+        "color": "#a78bfa"
+      },
+      {
+        "id": "P10",
+        "name": "Calibrated uncertainty and honest evaluation",
+        "contribution": "calibrated_intervals",
+        "summary": "Group-conditional conformal intervals, rolling-origin development folds, group-out checks and a single held-out test.",
+        "badge": "Uncertainty",
+        "color": "#34d399"
+      }
+    ],
+    "hypotheses": [
+      {
+        "id": "H8",
+        "statement": "On targets from 2023 onward, the upper 95% bound of the paired absolute-error difference is below zero against per-country local linear models and against both pooled ridge regressions at three and four quarters, and against a pooled LSTNet at one quarter.",
+        "pillars": [
+          "P8"
+        ],
+        "experiments": [],
+        "title": "Pooled hybrid accuracy",
+        "status": "Confirmatory, untested on 2023+; supported in development (R2)",
+        "evidence": "Development without 2020-21, pandemic weight included: vs local linear -0.103 and -0.258 at h3-h4 (h2 -0.041, upper bound 0); vs both pooled ridges -0.095 to -0.170 at h3-h4; vs pooled LSTNet h1 -0.025 [-0.047,-0.004], country [-0.051,-0.003]; both bootstraps (Results/final.md, Results/compete_final.md)."
+      },
+      {
+        "id": "H9",
+        "statement": "Against a zero start, starting the seasonal profiles from the training data keeps every fold's lowest seed-pair profile correlation at or above 0.9 and lowers the one-quarter absolute error, with an upper 95% bound below zero, in the five economies with the largest seasonal amplitude in fold 2022.",
+        "pillars": [
+          "P8"
+        ],
+        "experiments": [],
+        "title": "Seasonal start: stable profiles, seasonal economies",
+        "status": "Descriptive, restated in r18; profile stability supported, the five-economy gain only under the country bootstrap (R3)",
+        "evidence": "Data minus zero start: average h1 -0.001 [-0.012,+0.011]; five most seasonal economies h1 -0.039, country [-0.057,-0.015], quarter upper bound -0.003 to +0.003 over bootstrap seeds; lowest seed-pair profile correlation >= 0.961 in every fold with the data start, 0.899 in fold 2022 with a zero start, where two of three seeds learned amplitudes of 0.60-0.67 pp in the five most seasonal economies (Results/final.md; Results/checks.md C6-C7)."
+      },
+      {
+        "id": "H10",
+        "statement": "For the planes of unemployment against the long-term share, vacancies and informality, and of the employment rate against the wage share, the dynamics fitted through 2022 form a stable spiral, rotate one way in at least two thirds of the economies and decay with an interval excluding zero.",
+        "pillars": [
+          "P9"
+        ],
+        "experiments": [],
+        "title": "Damped labour-market cycles",
+        "status": "Descriptive, supported on 2000-2022",
+        "evidence": "Stable spirals: long-term share -0.042+-0.089i (24/26), vacancies -0.022+-0.045i (14/19), wage share -0.023+-0.068i (21/21), informality -0.054+-0.075i (6/6); decay intervals exclude zero (Results/explain3.md). Robustness (Results/checks.md): rotation outside Slutsky-Yule surrogates (|w| <= 0.031 vs observed 0.068-0.110; informality p = 0.026); R indefinite for LTU and Beveridge only with overlapping 4-quarter averages, PSD in 85-100% of draws with calendar-year means and 96-100% without smoothing."
+      },
+      {
+        "id": "H11",
+        "statement": "In European economies, the four-quarter change of unemployment implied by the Goodwin and Beveridge cycles, fitted only on data before each evaluation year, correlates positively with the hybrid's four-quarter error.",
+        "pillars": [
+          "P9"
+        ],
+        "experiments": [],
+        "title": "Cycles explain network errors",
+        "status": "Exploratory; not supported in development (R7)",
+        "evidence": "Spearman of error with cycle-implied change -0.15 to +0.09 across four planes at h1 and h4, every country-bootstrap interval containing zero; adding the implied change raises the error (Results/final_explain3.md)."
+      },
+      {
+        "id": "H12",
+        "statement": "The learned country seasonal profiles agree with a correlation of at least 0.9 across seeds and between the model trained through 2022 and the model trained through 2019.",
+        "pillars": [
+          "P9"
+        ],
+        "experiments": [],
+        "title": "Comparable country seasonal profiles",
+        "status": "Descriptive; supported in development (R4)",
+        "evidence": "Profile correlation 0.998 across seeds in fold 2022 and 0.995 between training through 2019 and through 2022 (Results/final.md)."
+      },
+      {
+        "id": "H13",
+        "statement": "On targets from 2023 onward, 90% conformal intervals calibrated by horizon and group, with pandemic residuals kept in the calibration set, cover between 85% and 95% of outcomes in each of the four groups.",
+        "pillars": [
+          "P10"
+        ],
+        "experiments": [],
+        "title": "Group-conditional coverage",
+        "status": "Confirmatory, untested on 2023+; supported in development (R6)",
+        "evidence": "Development without pandemic targets in scoring: coverage 0.915, groups 0.88-0.94, width 2.68 pp; with them 0.879, groups 0.80-0.92; by horizon only, Balkans 0.67; seed range 0.26, MC dropout 0.50 (Results/final_uncertainty.md)."
+      },
+      {
+        "id": "H14",
+        "statement": "In European and Balkan economies, the flows' share of the network's one-quarter attribution falls with the relaxation rate of the employment, unemployment and inactivity transition chain across economies, and with the strength of its circulation within each economy.",
+        "pillars": [
+          "P9"
+        ],
+        "experiments": [],
+        "title": "Flow relaxation and circulation explain flows reliance",
+        "status": "Exploratory, added in r20; supported in development (Results/dissipation.md)",
+        "evidence": "169 origins in 22 European and Balkan economies, without 2020-21: flows share of the h1 attribution vs relaxation rate gamma -0.42 [-0.58,-0.18] pooled (country bootstrap), -0.76 across economy means, +0.03 [-0.16,+0.23] within; vs circulation |chi| -0.11 pooled, -0.21 [-0.37,-0.04] within (15/19 economies). Zero start -0.34 and -0.25; r16 hybrid not supported."
+      }
+    ],
+    "problem_statement": "Inaccurate and non-comparable one- to four-quarter unemployment forecasts across European and Latin American economies with short, seasonal and break-prone series.",
+    "problem_tree": {
+      "central": {
+        "text": "Inaccurate and non-comparable one- to four-quarter unemployment forecasts across European and Latin American economies with short, seasonal and break-prone series."
+      },
+      "causes": [
+        {
+          "id": "DC1",
+          "text": "Short national series with survey breaks leave per-country models with few training windows at longer horizons."
+        },
+        {
+          "id": "DC2",
+          "text": "Pooled networks under-learn strong country-specific seasonality when their seasonal parameters start from zero."
+        },
+        {
+          "id": "DC3",
+          "text": "Black-box forecasts carry only approximate attributions, readings of observable labour-market cycles rest on untested dissipation conditions, and seed or dropout spreads leave forecast uncertainty uncalibrated."
+        }
+      ],
+      "effects": [
+        {
+          "id": "EF1",
+          "text": "Errors at longer horizons and in Latin American economies prevent a single regional forecasting model.",
+          "caused_by": [
+            "DC1",
+            "DC2"
+          ]
+        },
+        {
+          "id": "EF2",
+          "text": "Country comparisons of the forecasts rest on approximate attributions without a reliable error margin, and cycle readings carry a port-Hamiltonian label their data may not support.",
+          "caused_by": [
+            "DC3"
+          ]
+        }
+      ]
+    },
+    "source_revision": "r25",
+    "retired": {
+      "pillars": [
+        {
+          "id": "C4",
+          "name": "Paired duration measurement",
+          "contribution": "paired",
+          "summary": "Preserve search-only and shorter-clock counts on the same weighted support.",
+          "badge": "Paired clocks",
+          "details": "Exact boundary reports and missing dates stay explicit.",
+          "color": "#38bdf8",
+          "last_revision": "r03"
+        },
+        {
+          "id": "C5",
+          "name": "Joint trajectory and sensitivity",
+          "contribution": "joint",
+          "summary": "Compare separate ranges, order-only restrictions and a single feasible history.",
+          "badge": "Shared feasibility",
+          "details": "Verify the selected contrast and sensitivities with an independent LP and forward replay.",
+          "color": "#a78bfa",
+          "last_revision": "r03"
+        },
+        {
+          "id": "C6",
+          "name": "Observed flow information",
+          "contribution": "flows",
+          "summary": "Use native measurement comparisons and restore observed transition margins.",
+          "badge": "External information",
+          "details": "No imported hazards, pooled frequencies or inference about uninterrupted spells.",
+          "color": "#2dd4bf",
+          "last_revision": "r03"
+        },
+        {
+          "id": "C1",
+          "badge": "Forecasting",
+          "color": "#0284c7",
+          "summary": "Learn dissipative latent dynamics with a neural encoder and decoder, using only measurements available at the forecast origin.",
+          "details": "Use only released histories, compare both matched neural controls, and report classical baselines separately. Repeated quarterly rows are not monthly evidence.",
+          "name": "Structure-preserving deep learning",
+          "contribution": "phdyn",
+          "last_revision": "r08"
+        },
+        {
+          "id": "C2",
+          "badge": "Resolution",
+          "color": "#16a34a",
+          "summary": "Resolve output Shapley values into signed internal and external contributions and withhold unsupported finer signs.",
+          "details": "For each representation add signed interaction and resistance before taking extrema (Ec. 9). If a fine sign is unsupported, assess the internal sum separately. An aggregate sign never identifies its two components.",
+          "name": "Hierarchical Shapley decomposition",
+          "contribution": "output",
+          "last_revision": "r08"
+        },
+        {
+          "id": "C3",
+          "badge": "Selective reporting",
+          "color": "#d97706",
+          "summary": "Calibrate reporting on independent simulations and disclose coverage, unsupported signs and silence by driver and horizon.",
+          "details": "Separate training, validation, risk calibration and testing. Report unsupported signs, coverage and useful recovery by input and horizon (Ec. 10). Silence is not success. On the panel, measure stability rather than sign truth.",
+          "name": "Selective mechanism reporting",
+          "contribution": "ambiguity",
+          "last_revision": "r08"
+        },
+        {
+          "id": "P1",
+          "name": "Group-coupled structure",
+          "contribution": "groupph",
+          "summary": "Four sex-by-age port-Hamiltonian subsystems with energy-conserving coupling and a labor-force-weighted readout that reproduces the aggregate rate by construction; education enters as nested readouts of the adult subsystems.",
+          "badge": "Structure",
+          "color": "#16a34a",
+          "details": "Four sex-by-age port-Hamiltonian subsystems with energy-conserving coupling and a labor-force-weighted readout that reproduces the aggregate rate by construction; education enters as nested readouts of the adult subsystems.",
+          "last_revision": "r12"
+        },
+        {
+          "id": "P2",
+          "name": "Return rates checked against measured flows",
+          "contribution": "dissip",
+          "summary": "Read each subsystem's learned return rate, the decay rate of its own decoded forecast under constant inputs, and compare it with the return rate computed from published unemployment-duration counts, which never enter the model.",
+          "badge": "Check",
+          "color": "#0284c7",
+          "details": "Read each subsystem's learned return rate, the decay rate of its own decoded forecast under constant inputs, and compare it with the return rate computed from published unemployment-duration counts, which never enter the model.",
+          "last_revision": "r12"
+        },
+        {
+          "id": "P3",
+          "name": "Measurement-aware uncertainty",
+          "contribution": "noise",
+          "summary": "Group noise scales with the sampling variance of a proportion and with a learned level per survey segment between breaks.",
+          "badge": "Uncertainty",
+          "color": "#d97706",
+          "details": "Group noise scales with the sampling variance of a proportion and with a learned level per survey segment between breaks.",
+          "last_revision": "r12"
+        },
+        {
+          "id": "P4",
+          "name": "Identify the observable cycle",
+          "contribution": "cycle_bounds",
+          "summary": "Bound the normalized residual triangle jointly over missing cells, origin-row intervals and an uncertain total, without assuming known destination margins.",
+          "badge": "P4",
+          "details": "Net bilateral cancellation distinguishes a directed triangle from a nonzero sum. All 73 Colombian stock scenarios allow both signs.",
+          "last_revision": "r15"
+        },
+        {
+          "id": "P5",
+          "name": "Keep the structural response stable",
+          "contribution": "response_map",
+          "summary": "Fix the historical encoder before the table under revision. Propagate the admissible cycle range through a skew-dependent midpoint step and separate the structural correction from the forecast anchor.",
+          "badge": "P5",
+          "details": "Freeze the structural coefficients before the revised table. A release can change the statistical anchor, but not that mapping.",
+          "last_revision": "r15"
+        },
+        {
+          "id": "P6",
+          "name": "Test stability at a predictive cost",
+          "contribution": "revision_audit",
+          "summary": "Count reversals and erasures after actual re-encoding, compare models at equal declaration counts, and measure forecast loss on every case, including abstentions.",
+          "badge": "P6",
+          "details": "Separate retractions from accounting violations. The monthly Colombian study and same-window linked check compare the free output, post-projection, seasonal baseline and dynamic regression with SARIMA errors. See the jury audit in Proposals.",
+          "last_revision": "r15"
+        },
+        {
+          "id": "P7",
+          "name": "Value the next disclosure",
+          "contribution": "disclosure_value",
+          "summary": "Before an agency releases more cells, rank each missing cell by how often its admissible values would resolve the identification state, using only released entries and the calibrated bounds.",
+          "badge": "P7",
+          "details": "Score each missing cell by the fraction of its feasible range (Ec. 10) whose midpoints resolve the three-state certificate (Ec. 9), and request it only above a declared price (Ec. 11). The score is a decision heuristic, not a calibrated probability.",
+          "last_revision": "r15"
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "H1",
+          "title": "Hamiltonian dynamics regularize beyond the readout",
+          "status": "Prospective: not tested under r12",
+          "evidence": "Primary contrast against a group-blocked, ultimately bounded neural ODE with a full learned linear part with the same weighted readout (control (b)); control (c) isolates the readout. Non-inferiority against every reconciled statistical comparator under (Ec. 12), with a margin per series, on the 84 Colombian origins of the stable v03 replay.",
+          "statement": "At 1, 3, 6, 9 and 12 months, the group-coupled network has lower aggregate and group MAE than a group-blocked neural ODE with the same weighted readout, and is non-inferior to every statistical comparator under (Ec. 12).",
+          "pillars": [
+            "P1"
+          ],
+          "experiments": [],
+          "last_revision": "r12"
+        },
+        {
+          "id": "H2",
+          "title": "Learned return rates track measured flows better than an unstructured control",
+          "status": "Prospective: not tested under r12",
+          "evidence": "Compute the forecast-implied return rates of (Ec. 11) for the proposed model and controls (b) and (c), and compare them with rates from published duration counts by sex and age in every ensemble member: cross-group order, within-group out-of-sample rank correlation, a permuted-label placebo, and a seed-paired comparison of the group-averaged correlation against control (b).",
+          "statement": "In every ensemble member, the order of the four time-averaged learned return rates matches the order of the measured rates, the within-group out-of-sample correlation is positive, both beat a permuted-label placebo, and the within-group correlation averaged over groups exceeds that of control (b) in the seed-paired member.",
+          "pillars": [
+            "P2"
+          ],
+          "experiments": [],
+          "last_revision": "r12"
+        },
+        {
+          "id": "H3",
+          "title": "Group intervals calibrated by measurement structure",
+          "status": "Prospective: not tested under r12",
+          "evidence": "Score group and aggregate 90% intervals for coverage in [85%, 95%] and interval score against a single-noise-level ablation, reporting youth groups and 2020-2022 origins separately.",
+          "statement": "Group 90% intervals cover between 85% and 95% and have a lower interval score than the same model with a single noise level, especially for youth groups and origins in 2020–2022.",
+          "pillars": [
+            "P3"
+          ],
+          "experiments": [],
+          "last_revision": "r12"
+        },
+        {
+          "id": "H4",
+          "statement": "Conditional on the stated release constraints, the normalized cycle bounds are sharp, never wider than independent edge bounds, and strictly tighter for some admissible releases.",
+          "pillars": [
+            "P4"
+          ],
+          "experiments": [],
+          "title": "Sharp normalized cycle range",
+          "status": "Conditional proof; development checks passed",
+          "evidence": "On 6,660 feasible masked releases in 2023–25, 1,913 ranges tightened versus independent edges. Both methods assigned identical signs. No claim of causal mobility.",
+          "last_revision": "r15"
+        },
+        {
+          "id": "H5",
+          "statement": "With fixed history and parameters, every strict joint declaration retains both signs under any nonempty nested disclosure, including full release when the table lies in the initial set.",
+          "pillars": [
+            "P5"
+          ],
+          "experiments": [],
+          "title": "Structural sign under nested releases",
+          "status": "Conditional proof; not a guarantee outside the box",
+          "evidence": "No expansion on 11,155 compatible refinements per fitted model. Thirty declarations per encoder became zero after full release on three Czech dates outside the assumed box.",
+          "last_revision": "r15"
+        },
+        {
+          "id": "H6",
+          "statement": "On new releases, v4 lowers retractions against v3 at matched declaration counts for both encoders, while the one-sided 95% upper MAE difference versus the observable regression stays below 0.020 percentage points.",
+          "pillars": [
+            "P6"
+          ],
+          "experiments": [],
+          "title": "Retractions and unemployment error",
+          "status": "Not supported jointly in 2023–25; prospective test pending",
+          "evidence": "At matched quotas: GRU 0 to 30 failures; attention 145 to 30. The one-sided exploratory MAE screen vs OLS passed for both. Five real partial tables led to no strict signed claims.",
+          "last_revision": "r15"
+        },
+        {
+          "id": "H7",
+          "statement": "On economies outside the training cohort, the frozen one-cell selector raises correct identifications per eligible release over a rule learned per mask on training windows, with a country-cluster 95% lower bound above zero.",
+          "pillars": [
+            "P7"
+          ],
+          "experiments": [],
+          "title": "One-cell disclosure value outside the cohort",
+          "status": "Supported retrospectively on a preregistered non-cohort panel; prospective test pending",
+          "evidence": "Twelve non-cohort economies, 7,154 eligible rows: selector minus training-window rule +1.90 pp correct identifications (country-cluster 95% interval 1.14 to 2.58). Wrong assignments 14 to 18; at one resolved state per request, no request is best.",
+          "last_revision": "r15"
+        }
+      ]
+    }
+  },
+  "conceptual_map": {
+    "layers": [
+      {
+        "name": "L1. Harmonized panel",
+        "color": "#94a3b8",
+        "tag": "Data",
+        "description": "ILOSTAT quarterly rates for 28 economies from 2000 where available; linked flows only for 22 European and Balkan economies, masked elsewhere.",
+        "nodes": [
+          {
+            "name": "Target",
+            "desc": "Change of the unemployment rate one to four quarters ahead (Ec. 1)."
+          },
+          {
+            "name": "Window",
+            "desc": "Eight quarters of standardized inputs with missing-value masks."
+          }
+        ]
+      },
+      {
+        "name": "L2. Pooled hybrid",
+        "color": "#38bdf8",
+        "tag": "P8",
+        "description": "LSTNet's autoregressive highway and convolutional-recurrent core with country and group embeddings and a seasonal term (Ec. 2, Ec. 3); the r16 attention-ridge hybrid is the architecture baseline.",
+        "nodes": [
+          {
+            "name": "Seasonal levels",
+            "desc": "Group pattern plus a shrunk country deviation, started from training residuals (Ec. 4)."
+          },
+          {
+            "name": "Loss",
+            "desc": "Squared error scaled by each country's seasonal-naive error, pandemic targets downweighted (Ec. 5, Ec. 6)."
+          }
+        ]
+      },
+      {
+        "name": "L3. Post-hoc lenses",
+        "color": "#a78bfa",
+        "tag": "P9",
+        "description": "Exact group Shapley values through the network's masks and damped phase-plane cycles of observable pairs (Ec. 7 to Ec. 9).",
+        "nodes": [
+          {
+            "name": "Attribution",
+            "desc": "Nine input groups, efficiency exact."
+          },
+          {
+            "name": "Cycles",
+            "desc": "Eigenvalues give decay and frequency; port-Hamiltonian reading only where R is positive semidefinite."
+          }
+        ]
+      },
+      {
+        "name": "L4. Uncertainty and evaluation",
+        "color": "#34d399",
+        "tag": "P10",
+        "description": "Group-conditional conformal intervals and paired contrasts with quarter and country bootstraps (Ec. 10, Ec. 11); a single test on targets from 2023 onward.",
+        "nodes": [
+          {
+            "name": "Conformal",
+            "desc": "Calibrated on earlier folds by horizon and group."
+          },
+          {
+            "name": "Contrasts",
+            "desc": "Non-inferiority margin 0.020 points; Holm over H8, H9 and H13."
+          }
+        ]
+      }
+    ]
+  }
+}

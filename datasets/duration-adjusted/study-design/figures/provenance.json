@@ -1,0 +1,22 @@
+{
+  "body_pt": 10,
+  "printed_width_fraction": 1,
+  "text_width_tex_pt": 345,
+  "matplotlib": "3.11.2",
+  "sources": {
+    "datasets/duration-adjusted/colombia/spaced-months-2024/clock-gap.csv": "da8603f84307e8005c529e3b6d3e801dd5b73cf64eb574a1806791049eae0840",
+    "datasets/duration-adjusted/study-design/CLAIM-EVIDENCE-MATRIX.md": "179fab4179bec0f9801ba37a9c9ac8371f97596b3f89461d60d459cc6a9001a3",
+    "datasets/duration-adjusted/decision-poc/public-results/colombia-scenarios.csv": "d0f042cdd19af7d4fdf1dc92232aa264c8361df14ef2eb6b1c4266c1562de4e9",
+    "datasets/duration-adjusted/decision-poc/interaction-results/joint-frontier.csv": "af86c8981ca121e591de277c8c20dca78dac0eba85ec0141899f657ee739444e",
+    "datasets/duration-adjusted/study-design/render_figures.py": "3a59337eab833034ff45b7ea00e498e4e008095c5504d387a81a01645c16c649",
+    "skills/experimental-implementation/assets/kit/ps_figures.py": "3baa8fa149e17a2dd835fc43e63bfa4490bc39a8bd243741e3f508a5e02ba4a3"
+  },
+  "rendered": {
+    "fig01-clock-and-boundary.pdf": "9af06279a4365a89198e00b1626d723f81454313ebdc1c75fecdfe618b063a02",
+    "fig01-clock-and-boundary.png": "179b618f978325b983713635801fc356922bbae6f889317a2f16d1b6d67babab",
+    "fig02-cutoff-compatibility.pdf": "454166ecec7b7e9d79ce5d5a72e266ddbb330827303fde124145c65d98fcdad3",
+    "fig02-cutoff-compatibility.png": "2ff1754adcc2af162e7027a09368ce01a8ddbb63499e342473f3b9148cd89347",
+    "fig03-retention-frontier.pdf": "09c1f69008549e4c1ce6e75a7b31c5ffbdb4de8c8cd2d8a040b6885e9e4ef6d8",
+    "fig03-retention-frontier.png": "5cf972303c00cd22b6af1845476011c52391a6b3b961a0c63824baa832ec9db5"
+  }
+}

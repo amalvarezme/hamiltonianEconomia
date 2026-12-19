@@ -1,0 +1,1295 @@
+{
+  "date": "2026-12-13",
+  "purpose": "E1 timing only; no forecast scores. Last Colombian origin per frequency. No campaign.",
+  "control_b": "Learned additive G, independent of the state; SNLinear drift width 57.",
+  "primary": {
+    "cached": {
+      "stamp": {
+        "source": {
+          "local_probe.py": "438a423961483ec30a282cef0a5f0d1fbf2dc38f7fe8b672df50e2ad6f5d619f",
+          "probe_e1.py": "14b54df4d9e5f5af23403f6e5cac1db049075778b88c946e585044ae29d506b2",
+          "models.py": "a3ed9c6dfc01dd53f8e9da3550ed7d7b86909af5ed9c6e4d5336d8d4ef38f3d2",
+          "enroll.py": "406f7f26fc6f96e883fcb6bb5a2cd9d84d619336d3ff9aa1b61f504e94325705",
+          "rebuild.py": "4fadd970c8ffd7e113b7f9dcd5d2501e735a5e919fcf5077d213e35f0cfe0333",
+          "audit_time.py": "7b46df5c67e932a46c53d75c1236309d8f3fa85f699699c81c95162da55fca95",
+          "manifest.json": "bc3a2436f15d09d76417fce5c10586a877f7f503389d0e43396331ab6884931c"
+        },
+        "host": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+        "python": "3.14.10",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.5",
+        "seed": 0,
+        "steps": 300,
+        "repeats": 1,
+        "cache_b": true,
+        "threads": 1,
+        "dtype": "float64",
+        "parameters": {
+          "ph": 1229,
+          "a": 1215,
+          "b": 1231
+        },
+        "widths": {
+          "ph": 16,
+          "a": 13,
+          "b": 57
+        },
+        "data": {
+          "monthly": {
+            "origin": "2020-12",
+            "series": "ilo:COL:COL.BA_358.AGE_10YRBANDS_TOTAL.SEX_T.M",
+            "start": "2010-02",
+            "cutoff": "2020-12",
+            "periods": 131,
+            "constant": [
+              false,
+              false,
+              false
+            ]
+          },
+          "quarterly": {
+            "origin": "2020-Q4",
+            "series": "ilo:COL:COL.BA_358.AGE_10YRBANDS_TOTAL.SEX_T.Q",
+            "start": "2013-Q1",
+            "cutoff": "2020-Q4",
+            "periods": 32,
+            "constant": [
+              false,
+              false,
+              false
+            ]
+          }
+        }
+      },
+      "units": {
+        "monthly-ph-0": {
+          "status": "ok",
+          "arm": "ph",
+          "width": 16,
+          "parameters": 1229,
+          "anchors": 120,
+          "train_seconds": 25.38049666400184,
+          "forecast_seconds": 0.03770566399907693,
+          "seconds_per_step": 0.0846016555466728,
+          "training": {
+            "substeps": {
+              "2": 3600,
+              "4": 0,
+              "8": 0,
+              "16": 0
+            },
+            "retries": 0,
+            "residual": 3.6838992599061075e-12,
+            "fallback": 0,
+            "iterations": 22,
+            "max_ratio": 0.4518973822838886,
+            "balance": 4.894085137152615e-12
+          },
+          "prediction": {
+            "substeps": {
+              "2": 12,
+              "4": 0,
+              "8": 0,
+              "16": 0
+            },
+            "retries": 0,
+            "residual": 2.8047318850228677e-13,
+            "fallback": 0,
+            "iterations": 11,
+            "max_ratio": 0.2463466274473031,
+            "balance": 1.963151863293433e-13
+          }
+        },
+        "monthly-a-0": {
+          "status": "ok",
+          "arm": "a",
+          "width": 13,
+          "parameters": 1215,
+          "anchors": 120,
+          "train_seconds": 3.2313983400235884,
+          "forecast_seconds": 0.0046472030226141214,
+          "seconds_per_step": 0.010771327800078627,
+          "training": {
+            "substeps": {
+              "2": 3600,
+              "4": 0,
+              "8": 0,
+              "16": 0
+            },
+            "retries": 0,
+            "residual": 2.0174623709801983e-14,
+            "fallback": 0,
+            "iterations": 8,
+            "max_ratio": 0.07479325910862156,
+            "balance": null
+          },
+          "prediction": {
+            "substeps": {
+              "2": 12,
+              "4": 0,
+              "8": 0,
+              "16": 0
+            },
+            "retries": 0,
+            "residual": 1.6011864169946884e-15,
+            "fallback": 0,
+            "iterations": 6,
+            "max_ratio": 0.057954699725078246,
+            "balance": null
+          }
+        },
+        "monthly-b-0": {
+          "status": "ok",
+          "arm": "b",
+          "width": 57,
+          "parameters": 1231,
+          "anchors": 120,
+          "train_seconds": 7.238491497002542,
+          "forecast_seconds": 0.010154254996450618,
+          "seconds_per_step": 0.024128304990008474,
+          "training": {
+            "substeps": {
+              "2": 3600,
+              "4": 0,
+              "8": 0,
+              "16": 0
+            },
+            "retries": 0,
+            "residual": 9.376792545088603e-12,
+            "fallback": 0,
+            "iterations": 30,
+            "max_ratio": 0.4571329299012653,
+            "balance": null
+          },
+          "prediction": {
+            "substeps": {
+              "2": 12,
+              "4": 0,
+              "8": 0,
+              "16": 0
+            },
+            "retries": 0,
+            "residual": 8.193630622853081e-12,
+            "fallback": 0,
+            "iterations": 27,
+            "max_ratio": 0.4066351925829399,
+            "balance": null
+          }
+        },
+        "quarterly-ph-0": {
+          "status": "ok",
+          "arm": "ph",
+          "width": 16,
+          "parameters": 1229,
+          "anchors": 25,
+          "train_seconds": 12.728330837999238,
+          "forecast_seconds": 0.022888305014930665,
+          "seconds_per_step": 0.04242776945999746,
+          "training": {
+            "substeps": {
+              "2": 1089,
+              "4": 111,
+              "8": 0,
+              "16": 0
+            },
+            "retries": 111,
+            "residual": 1.3861417071125614e-11,
+            "fallback": 0,
+            "iterations": 31,
+            "max_ratio": 0.49976628177497395,
+            "balance": 1.1257661469699087e-11
+          },
+          "prediction": {
+            "substeps": {
+              "2": 4,
+              "4": 0,
+              "8": 0,
+              "16": 0
+            },
+            "retries": 0,
+            "residual": 6.490520894906304e-12,
+            "fallback": 0,
+            "iterations": 30,
+            "max_ratio": 0.4612674688902574,
+            "balance": 9.175549209317069e-12
+          }
+        },
+        "quarterly-a-0": {
+          "status": "ok",
+          "arm": "a",
+          "width": 13,
+          "parameters": 1215,
+          "anchors": 25,
+          "train_seconds": 1.2583282029954717,
+          "forecast_seconds": 0.0018826769955921918,
+          "seconds_per_step": 0.004194427343318239,
+          "training": {
+            "substeps": {
+              "2": 1200,
+              "4": 0,
+              "8": 0,
+              "16": 0
+            },
+            "retries": 0,
+            "residual": 2.316750623754872e-13,
+            "fallback": 0,
+            "iterations": 11,
+            "max_ratio": 0.24869168552924129,
+            "balance": null
+          },
+          "prediction": {
+            "substeps": {
+              "2": 4,
+              "4": 0,
+              "8": 0,
+              "16": 0
+            },
+            "retries": 0,
+            "residual": 7.381104677948019e-15,
+            "fallback": 0,
+            "iterations": 9,
+            "max_ratio": 0.10179219982384784,
+            "balance": null
+          }
+        },
+        "quarterly-b-0": {
+          "status": "ok",
+          "arm": "b",
+          "width": 57,
+          "parameters": 1231,
+          "anchors": 25,
+          "train_seconds": 3.132726043026196,
+          "forecast_seconds": 0.004567346011754125,
+          "seconds_per_step": 0.010442420143420653,
+          "training": {
+            "substeps": {
+              "2": 1200,
+              "4": 0,
+              "8": 0,
+              "16": 0
+            },
+            "retries": 0,
+            "residual": 1.4438012682316306e-11,
+            "fallback": 0,
+            "iterations": 33,
+            "max_ratio": 0.4874797372549552,
+            "balance": null
+          },
+          "prediction": {
+            "substeps": {
+              "2": 4,
+              "4": 0,
+              "8": 0,
+              "16": 0
+            },
+            "retries": 0,
+            "residual": 1.3069910709062465e-11,
+            "fallback": 0,
+            "iterations": 27,
+            "max_ratio": 0.47609773371104813,
+            "balance": null
+          }
+        }
+      },
+      "elapsed_seconds": 54.046444676001556
+    },
+    "uncached": {
+      "stamp": {
+        "source": {
+          "local_probe.py": "438a423961483ec30a282cef0a5f0d1fbf2dc38f7fe8b672df50e2ad6f5d619f",
+          "probe_e1.py": "14b54df4d9e5f5af23403f6e5cac1db049075778b88c946e585044ae29d506b2",
+          "models.py": "a3ed9c6dfc01dd53f8e9da3550ed7d7b86909af5ed9c6e4d5336d8d4ef38f3d2",
+          "enroll.py": "406f7f26fc6f96e883fcb6bb5a2cd9d84d619336d3ff9aa1b61f504e94325705",
+          "rebuild.py": "4fadd970c8ffd7e113b7f9dcd5d2501e735a5e919fcf5077d213e35f0cfe0333",
+          "audit_time.py": "7b46df5c67e932a46c53d75c1236309d8f3fa85f699699c81c95162da55fca95",
+          "manifest.json": "bc3a2436f15d09d76417fce5c10586a877f7f503389d0e43396331ab6884931c"
+        },
+        "host": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+        "python": "3.14.10",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.5",
+        "seed": 0,
+        "steps": 300,
+        "repeats": 1,
+        "cache_b": false,
+        "threads": 1,
+        "dtype": "float64",
+        "parameters": {
+          "ph": 1229,
+          "a": 1215,
+          "b": 1231
+        },
+        "widths": {
+          "ph": 16,
+          "a": 13,
+          "b": 57
+        },
+        "data": {
+          "monthly": {
+            "origin": "2020-12",
+            "series": "ilo:COL:COL.BA_358.AGE_10YRBANDS_TOTAL.SEX_T.M",
+            "start": "2010-02",
+            "cutoff": "2020-12",
+            "periods": 131,
+            "constant": [
+              false,
+              false,
+              false
+            ]
+          },
+          "quarterly": {
+            "origin": "2020-Q4",
+            "series": "ilo:COL:COL.BA_358.AGE_10YRBANDS_TOTAL.SEX_T.Q",
+            "start": "2013-Q1",
+            "cutoff": "2020-Q4",
+            "periods": 32,
+            "constant": [
+              false,
+              false,
+              false
+            ]
+          }
+        }
+      },
+      "units": {
+        "monthly-ph-0": {
+          "status": "ok",
+          "arm": "ph",
+          "width": 16,
+          "parameters": 1229,
+          "anchors": 120,
+          "train_seconds": 25.572630476002814,
+          "forecast_seconds": 0.037773493997519836,
+          "seconds_per_step": 0.08524210158667604,
+          "training": {
+            "substeps": {
+              "2": 3600,
+              "4": 0,
+              "8": 0,
+              "16": 0
+            },
+            "retries": 0,
+            "residual": 3.6838992599061075e-12,
+            "fallback": 0,
+            "iterations": 22,
+            "max_ratio": 0.4518973822838886,
+            "balance": 4.894085137152615e-12
+          },
+          "prediction": {
+            "substeps": {
+              "2": 12,
+              "4": 0,
+              "8": 0,
+              "16": 0
+            },
+            "retries": 0,
+            "residual": 2.8047318850228677e-13,
+            "fallback": 0,
+            "iterations": 11,
+            "max_ratio": 0.2463466274473031,
+            "balance": 1.963151863293433e-13
+          }
+        },
+        "monthly-a-0": {
+          "status": "ok",
+          "arm": "a",
+          "width": 13,
+          "parameters": 1215,
+          "anchors": 120,
+          "train_seconds": 3.3714583620021585,
+          "forecast_seconds": 0.004591549979522824,
+          "seconds_per_step": 0.011238194540007195,
+          "training": {
+            "substeps": {
+              "2": 3600,
+              "4": 0,
+              "8": 0,
+              "16": 0
+            },
+            "retries": 0,
+            "residual": 2.0174623709801983e-14,
+            "fallback": 0,
+            "iterations": 8,
+            "max_ratio": 0.07479325910862156,
+            "balance": null
+          },
+          "prediction": {
+            "substeps": {
+              "2": 12,
+              "4": 0,
+              "8": 0,
+              "16": 0
+            },
+            "retries": 0,
+            "residual": 1.6011864169946884e-15,
+            "fallback": 0,
+            "iterations": 6,
+            "max_ratio": 0.057954699725078246,
+            "balance": null
+          }
+        },
+        "monthly-b-0": {
+          "status": "ok",
+          "arm": "b",
+          "width": 57,
+          "parameters": 1231,
+          "anchors": 120,
+          "train_seconds": 9.476184087980073,
+          "forecast_seconds": 0.016430485004093498,
+          "seconds_per_step": 0.03158728029326691,
+          "training": {
+            "substeps": {
+              "2": 3600,
+              "4": 0,
+              "8": 0,
+              "16": 0
+            },
+            "retries": 0,
+            "residual": 9.376792545088603e-12,
+            "fallback": 0,
+            "iterations": 30,
+            "max_ratio": 0.4571329299012653,
+            "balance": null
+          },
+          "prediction": {
+            "substeps": {
+              "2": 12,
+              "4": 0,
+              "8": 0,
+              "16": 0
+            },
+            "retries": 0,
+            "residual": 8.193630622853081e-12,
+            "fallback": 0,
+            "iterations": 27,
+            "max_ratio": 0.4066351925829399,
+            "balance": null
+          }
+        },
+        "quarterly-ph-0": {
+          "status": "ok",
+          "arm": "ph",
+          "width": 16,
+          "parameters": 1229,
+          "anchors": 25,
+          "train_seconds": 12.75557376499637,
+          "forecast_seconds": 0.02273670199792832,
+          "seconds_per_step": 0.04251857921665457,
+          "training": {
+            "substeps": {
+              "2": 1089,
+              "4": 111,
+              "8": 0,
+              "16": 0
+            },
+            "retries": 111,
+            "residual": 1.3861417071125614e-11,
+            "fallback": 0,
+            "iterations": 31,
+            "max_ratio": 0.49976628177497395,
+            "balance": 1.1257661469699087e-11
+          },
+          "prediction": {
+            "substeps": {
+              "2": 4,
+              "4": 0,
+              "8": 0,
+              "16": 0
+            },
+            "retries": 0,
+            "residual": 6.490520894906304e-12,
+            "fallback": 0,
+            "iterations": 30,
+            "max_ratio": 0.4612674688902574,
+            "balance": 9.175549209317069e-12
+          }
+        },
+        "quarterly-a-0": {
+          "status": "ok",
+          "arm": "a",
+          "width": 13,
+          "parameters": 1215,
+          "anchors": 25,
+          "train_seconds": 1.2698935310181696,
+          "forecast_seconds": 0.0018974749837070704,
+          "seconds_per_step": 0.004232978436727232,
+          "training": {
+            "substeps": {
+              "2": 1200,
+              "4": 0,
+              "8": 0,
+              "16": 0
+            },
+            "retries": 0,
+            "residual": 2.316750623754872e-13,
+            "fallback": 0,
+            "iterations": 11,
+            "max_ratio": 0.24869168552924129,
+            "balance": null
+          },
+          "prediction": {
+            "substeps": {
+              "2": 4,
+              "4": 0,
+              "8": 0,
+              "16": 0
+            },
+            "retries": 0,
+            "residual": 7.381104677948019e-15,
+            "fallback": 0,
+            "iterations": 9,
+            "max_ratio": 0.10179219982384784,
+            "balance": null
+          }
+        },
+        "quarterly-b-0": {
+          "status": "ok",
+          "arm": "b",
+          "width": 57,
+          "parameters": 1231,
+          "anchors": 25,
+          "train_seconds": 4.10117613201146,
+          "forecast_seconds": 0.007890181994298473,
+          "seconds_per_step": 0.013670587106704867,
+          "training": {
+            "substeps": {
+              "2": 1200,
+              "4": 0,
+              "8": 0,
+              "16": 0
+            },
+            "retries": 0,
+            "residual": 1.4438012682316306e-11,
+            "fallback": 0,
+            "iterations": 33,
+            "max_ratio": 0.4874797372549552,
+            "balance": null
+          },
+          "prediction": {
+            "substeps": {
+              "2": 4,
+              "4": 0,
+              "8": 0,
+              "16": 0
+            },
+            "retries": 0,
+            "residual": 1.3069910709062465e-11,
+            "fallback": 0,
+            "iterations": 27,
+            "max_ratio": 0.47609773371104813,
+            "balance": null
+          }
+        }
+      },
+      "elapsed_seconds": 57.64286776201334
+    }
+  },
+  "cache_comparison": {
+    "monthly": {
+      "width": 57,
+      "completed_updates": 300,
+      "matching_substep_counts": true,
+      "same_stop": true,
+      "reference_failure": null,
+      "outputs_max_abs_diff": 0.0,
+      "gradients_max_abs_diff": 0.0,
+      "training_loss_max_abs_diff": 0.0
+    },
+    "quarterly": {
+      "width": 57,
+      "completed_updates": 300,
+      "matching_substep_counts": true,
+      "same_stop": true,
+      "reference_failure": null,
+      "outputs_max_abs_diff": 0.0,
+      "gradients_max_abs_diff": 0.0,
+      "training_loss_max_abs_diff": 0.0
+    }
+  },
+  "scaling": [
+    {
+      "workers": 8,
+      "steps": 10,
+      "units": 120,
+      "queue_seconds": 6.409776692977175,
+      "cli_seconds": 7.38
+    },
+    {
+      "workers": 12,
+      "steps": 10,
+      "units": 120,
+      "queue_seconds": 5.287492386007216,
+      "cli_seconds": 6.25
+    },
+    {
+      "workers": 20,
+      "steps": 10,
+      "units": 120,
+      "queue_seconds": 5.321643808012595,
+      "cli_seconds": 6.29
+    }
+  ],
+  "delays": {
+    "lag1": {
+      "monthly": {
+        "data": {
+          "origin": "2020-12",
+          "start": "2010-01",
+          "series": "ilo:COL:COL.BA_358.AGE_10YRBANDS_TOTAL.SEX_T.M",
+          "cutoff": "2020-11",
+          "periods": 131,
+          "leads": [
+            7,
+            10,
+            13
+          ],
+          "price_column": "inflation_yoy_pct",
+          "constant": [
+            false,
+            false,
+            false
+          ]
+        },
+        "units": {
+          "ph": {
+            "status": "ok",
+            "arm": "ph",
+            "width": 16,
+            "parameters": 1229,
+            "anchors": 119,
+            "train_seconds": 23.211889103986323,
+            "forecast_seconds": 0.034825056995032355,
+            "seconds_per_step": 0.07737296367995442,
+            "training": {
+              "substeps": {
+                "2": 3900,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 3.1764815612874227e-13,
+              "fallback": 0,
+              "iterations": 11,
+              "max_ratio": 0.12595364081801105,
+              "balance": 9.103828801926284e-14
+            },
+            "prediction": {
+              "substeps": {
+                "2": 13,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 3.2023728339893768e-15,
+              "fallback": 0,
+              "iterations": 7,
+              "max_ratio": 0.0435199532563465,
+              "balance": 8.326672684688674e-15
+            }
+          },
+          "a": {
+            "status": "ok",
+            "arm": "a",
+            "width": 13,
+            "parameters": 1215,
+            "anchors": 119,
+            "train_seconds": 3.3795675889996346,
+            "forecast_seconds": 0.0046663380053360015,
+            "seconds_per_step": 0.01126522529666545,
+            "training": {
+              "substeps": {
+                "2": 3900,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 7.297974859785581e-15,
+              "fallback": 0,
+              "iterations": 7,
+              "max_ratio": 0.05073446306667237,
+              "balance": null
+            },
+            "prediction": {
+              "substeps": {
+                "2": 13,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 4.965068306494546e-16,
+              "fallback": 0,
+              "iterations": 6,
+              "max_ratio": 0.026528550717295915,
+              "balance": null
+            }
+          },
+          "b": {
+            "status": "ok",
+            "arm": "b",
+            "width": 57,
+            "parameters": 1231,
+            "anchors": 119,
+            "train_seconds": 7.740010640991386,
+            "forecast_seconds": 0.011693345993990079,
+            "seconds_per_step": 0.025800035469971287,
+            "training": {
+              "substeps": {
+                "2": 3900,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 9.681484089609275e-12,
+              "fallback": 0,
+              "iterations": 30,
+              "max_ratio": 0.4508756374510625,
+              "balance": null
+            },
+            "prediction": {
+              "substeps": {
+                "2": 13,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 7.286823465730893e-12,
+              "fallback": 0,
+              "iterations": 27,
+              "max_ratio": 0.399153720574361,
+              "balance": null
+            }
+          }
+        }
+      },
+      "quarterly": {
+        "data": {
+          "origin": "2020-Q4",
+          "start": "2013-Q1",
+          "series": "ilo:COL:COL.BA_358.AGE_10YRBANDS_TOTAL.SEX_T.Q",
+          "cutoff": "2020-Q3",
+          "periods": 31,
+          "leads": [
+            3,
+            4,
+            5
+          ],
+          "price_column": "inflation_yoy_pct",
+          "constant": [
+            false,
+            false,
+            false
+          ]
+        },
+        "units": {
+          "ph": {
+            "status": "ok",
+            "arm": "ph",
+            "width": 16,
+            "parameters": 1229,
+            "anchors": 23,
+            "train_seconds": 32.42041239698301,
+            "forecast_seconds": 0.024419799010502174,
+            "seconds_per_step": 0.1080680413232767,
+            "training": {
+              "substeps": {
+                "2": 317,
+                "4": 1180,
+                "8": 3,
+                "16": 0
+              },
+              "retries": 1186,
+              "residual": 1.4465177689571178e-11,
+              "fallback": 0,
+              "iterations": 33,
+              "max_ratio": 0.4992818333505543,
+              "balance": 1.0394796134960416e-11
+            },
+            "prediction": {
+              "substeps": {
+                "2": 5,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 5.022990637397604e-12,
+              "fallback": 0,
+              "iterations": 27,
+              "max_ratio": 0.4092792952988004,
+              "balance": 5.986322548778844e-12
+            }
+          },
+          "a": {
+            "status": "ok",
+            "arm": "a",
+            "width": 13,
+            "parameters": 1215,
+            "anchors": 23,
+            "train_seconds": 1.5072883579996414,
+            "forecast_seconds": 0.0018394470098428428,
+            "seconds_per_step": 0.005024294526665471,
+            "training": {
+              "substeps": {
+                "2": 1500,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 1.007692729579918e-13,
+              "fallback": 0,
+              "iterations": 10,
+              "max_ratio": 0.09490467277397913,
+              "balance": null
+            },
+            "prediction": {
+              "substeps": {
+                "2": 5,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 0.0,
+              "fallback": 0,
+              "iterations": 6,
+              "max_ratio": 0.018453637688045678,
+              "balance": null
+            }
+          },
+          "b": {
+            "status": "ok",
+            "arm": "b",
+            "width": 57,
+            "parameters": 1231,
+            "anchors": 23,
+            "train_seconds": 3.7427189589943737,
+            "forecast_seconds": 0.005447250005090609,
+            "seconds_per_step": 0.01247572986331458,
+            "training": {
+              "substeps": {
+                "2": 1500,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 1.247660177868344e-11,
+              "fallback": 0,
+              "iterations": 30,
+              "max_ratio": 0.46123689370976073,
+              "balance": null
+            },
+            "prediction": {
+              "substeps": {
+                "2": 5,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 1.1263106974703853e-11,
+              "fallback": 0,
+              "iterations": 27,
+              "max_ratio": 0.4445624412974109,
+              "balance": null
+            }
+          }
+        }
+      }
+    },
+    "lag2": {
+      "monthly": {
+        "data": {
+          "origin": "2020-12",
+          "start": "2010-01",
+          "series": "ilo:COL:COL.BA_358.AGE_10YRBANDS_TOTAL.SEX_T.M",
+          "cutoff": "2020-10",
+          "periods": 130,
+          "leads": [
+            8,
+            11,
+            14
+          ],
+          "price_column": "inflation_yoy_pct",
+          "constant": [
+            false,
+            false,
+            false
+          ]
+        },
+        "units": {
+          "ph": {
+            "status": "ok",
+            "arm": "ph",
+            "width": 16,
+            "parameters": 1229,
+            "anchors": 117,
+            "train_seconds": 30.864157677977346,
+            "forecast_seconds": 0.04928064098930918,
+            "seconds_per_step": 0.10288052559325782,
+            "training": {
+              "substeps": {
+                "2": 4154,
+                "4": 46,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 46,
+              "residual": 3.266643589523674e-12,
+              "fallback": 0,
+              "iterations": 17,
+              "max_ratio": 0.499035955823044,
+              "balance": 7.464029394554927e-13
+            },
+            "prediction": {
+              "substeps": {
+                "2": 14,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 2.841481306790587e-13,
+              "fallback": 0,
+              "iterations": 11,
+              "max_ratio": 0.19333718283377316,
+              "balance": 1.3163081735712012e-13
+            }
+          },
+          "a": {
+            "status": "ok",
+            "arm": "a",
+            "width": 13,
+            "parameters": 1215,
+            "anchors": 117,
+            "train_seconds": 3.5468855270009954,
+            "forecast_seconds": 0.00488605399732478,
+            "seconds_per_step": 0.011822951756669985,
+            "training": {
+              "substeps": {
+                "2": 4200,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 3.927683650008203e-15,
+              "fallback": 0,
+              "iterations": 6,
+              "max_ratio": 0.034841911690794085,
+              "balance": null
+            },
+            "prediction": {
+              "substeps": {
+                "2": 14,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 0.0,
+              "fallback": 0,
+              "iterations": 5,
+              "max_ratio": 0.009565648967437244,
+              "balance": null
+            }
+          },
+          "b": {
+            "status": "ok",
+            "arm": "b",
+            "width": 57,
+            "parameters": 1231,
+            "anchors": 117,
+            "train_seconds": 8.313475934992312,
+            "forecast_seconds": 0.011775456019677222,
+            "seconds_per_step": 0.02771158644997437,
+            "training": {
+              "substeps": {
+                "2": 4200,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 1.0123612378298598e-11,
+              "fallback": 0,
+              "iterations": 31,
+              "max_ratio": 0.4644876056913886,
+              "balance": null
+            },
+            "prediction": {
+              "substeps": {
+                "2": 14,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 8.881627354409729e-12,
+              "fallback": 0,
+              "iterations": 28,
+              "max_ratio": 0.4225440962597422,
+              "balance": null
+            }
+          }
+        }
+      },
+      "quarterly": {
+        "data": {
+          "origin": "2020-Q4",
+          "start": "2013-Q1",
+          "series": "ilo:COL:COL.BA_358.AGE_10YRBANDS_TOTAL.SEX_T.Q",
+          "cutoff": "2020-Q2",
+          "periods": 30,
+          "leads": [
+            4,
+            5,
+            6
+          ],
+          "price_column": "inflation_yoy_pct",
+          "constant": [
+            false,
+            false,
+            false
+          ]
+        },
+        "units": {
+          "ph": {
+            "status": "ok",
+            "arm": "ph",
+            "width": 16,
+            "parameters": 1229,
+            "anchors": 21,
+            "train_seconds": 22.80744446499739,
+            "forecast_seconds": 0.033559086004970595,
+            "seconds_per_step": 0.07602481488332463,
+            "training": {
+              "substeps": {
+                "2": 1298,
+                "4": 502,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 502,
+              "residual": 1.2539063054420285e-11,
+              "fallback": 0,
+              "iterations": 33,
+              "max_ratio": 0.4999981272443806,
+              "balance": 3.3446856395613622e-12
+            },
+            "prediction": {
+              "substeps": {
+                "2": 6,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 3.8061818554442674e-12,
+              "fallback": 0,
+              "iterations": 22,
+              "max_ratio": 0.3431779176201373,
+              "balance": 1.2221335055073723e-11
+            }
+          },
+          "a": {
+            "status": "ok",
+            "arm": "a",
+            "width": 13,
+            "parameters": 1215,
+            "anchors": 21,
+            "train_seconds": 1.935175698978128,
+            "forecast_seconds": 0.0022079480113461614,
+            "seconds_per_step": 0.006450585663260427,
+            "training": {
+              "substeps": {
+                "2": 1800,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 3.4105155030911976e-13,
+              "fallback": 0,
+              "iterations": 12,
+              "max_ratio": 0.15173364703780517,
+              "balance": null
+            },
+            "prediction": {
+              "substeps": {
+                "2": 6,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 9.930136612989092e-16,
+              "fallback": 0,
+              "iterations": 8,
+              "max_ratio": 0.039006055024176534,
+              "balance": null
+            }
+          },
+          "b": {
+            "status": "ok",
+            "arm": "b",
+            "width": 57,
+            "parameters": 1231,
+            "anchors": 21,
+            "train_seconds": 4.333722070005024,
+            "forecast_seconds": 0.006215678993612528,
+            "seconds_per_step": 0.01444574023335008,
+            "training": {
+              "substeps": {
+                "2": 1800,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 1.1325009797146792e-11,
+              "fallback": 0,
+              "iterations": 29,
+              "max_ratio": 0.44578366494691607,
+              "balance": null
+            },
+            "prediction": {
+              "substeps": {
+                "2": 6,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 8.093168392452083e-12,
+              "fallback": 0,
+              "iterations": 27,
+              "max_ratio": 0.4235872829055573,
+              "balance": null
+            }
+          }
+        }
+      }
+    }
+  },
+  "estimation_method": "One thread per fit. Cached train + forecast times for each cutoff times country-origins and six seeds. Throughput extrapolated from end-to-end repetitions of the primary six fits. Excludes per-origin runner development, references, interval and attribution diagnostics, inference, E2 and E3.",
+  "projection": {
+    "primary": {
+      "monthly_origins": 84,
+      "quarterly_country_origins": 122,
+      "fits": 3708,
+      "cpu_seconds": 30647.92392363085
+    },
+    "lag1": {
+      "monthly_origins": 84,
+      "quarterly_country_origins": 112,
+      "fits": 3528,
+      "cpu_seconds": 42664.68545890739
+    },
+    "lag2": {
+      "monthly_origins": 83,
+      "quarterly_country_origins": 60,
+      "fits": 2574,
+      "cpu_seconds": 31792.246703823097
+    }
+  },
+  "col_m_primary_cpu_seconds": 18095.05838601524,
+  "e1_total_cpu_seconds": 105104.85608636134,
+  "throughput": [
+    {
+      "processes": 8,
+      "repeat": "8 simultaneous independent one-worker CLI calls, each repeats the six primary seed-0 fits, not independent evidence",
+      "successful_fits": 48,
+      "identical_phase_diagnostics": true,
+      "serial_fit_seconds": 53.05161703508929,
+      "queue_seconds": [
+        62.22542766999686,
+        71.54123832701589,
+        63.209146392997354,
+        81.80858585602255,
+        79.54801618400961,
+        74.66165435998118,
+        69.33142742500058,
+        72.99316077501862
+      ],
+      "wall_seconds": 82.99869328699424,
+      "effective_workers_including_launch": 5.113489375226335,
+      "projected_minutes": {
+        "col_m_primary": 58.98,
+        "primary": 99.89,
+        "all_e1_neural": 342.57
+      }
+    },
+    {
+      "processes": 12,
+      "repeat": "12 simultaneous independent one-worker CLI calls, each repeats the six primary seed-0 fits, not independent evidence",
+      "successful_fits": 72,
+      "identical_phase_diagnostics": true,
+      "serial_fit_seconds": 53.05161703508929,
+      "queue_seconds": [
+        83.39920454198727,
+        68.82395236400771,
+        75.12839470998733,
+        89.34280838101404,
+        88.01045624099788,
+        85.55396579700755,
+        85.09864244499477,
+        70.04779364200658,
+        86.45801363498322,
+        75.22798304402386,
+        87.83478394401027,
+        67.83489164698403
+      ],
+      "wall_seconds": 91.11347003100673,
+      "effective_workers_including_launch": 6.987105245848109,
+      "projected_minutes": {
+        "col_m_primary": 43.16,
+        "primary": 73.11,
+        "all_e1_neural": 250.71
+      }
+    },
+    {
+      "processes": 20,
+      "repeat": "20 simultaneous independent one-worker CLI calls, each repeats the six primary seed-0 fits, not independent evidence",
+      "successful_fits": 120,
+      "identical_phase_diagnostics": true,
+      "serial_fit_seconds": 53.05161703508929,
+      "queue_seconds": [
+        72.38150270900223,
+        125.57374981199973,
+        141.51694119701278,
+        143.22978790299385,
+        135.82122497199452,
+        136.61366927999188,
+        134.10241639398737,
+        132.5447852750076,
+        132.3076962410123,
+        135.6416220550018,
+        107.2404845529818,
+        137.02792099199723,
+        112.13505942100892,
+        137.99434312299127,
+        96.6558316469891,
+        134.24679101500078,
+        109.84257337800227,
+        146.01232881000033,
+        132.88295436499175,
+        126.31844230400748
+      ],
+      "wall_seconds": 147.83067823201418,
+      "effective_workers_including_launch": 7.177348797903363,
+      "projected_minutes": {
+        "col_m_primary": 42.02,
+        "primary": 71.17,
+        "all_e1_neural": 244.07
+      }
+    }
+  ]
+}

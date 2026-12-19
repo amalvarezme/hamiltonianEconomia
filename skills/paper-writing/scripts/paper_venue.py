@@ -395,8 +395,13 @@ def validate_requirements(data) -> dict:
         if not isinstance(item.get("required"), bool):
             raise _invalid(f"{owner}.required must be true or false")
         order = _int_value(item.get("order"), f"{owner}.order")
+        level = item.get("level")
+        if level is not None and level not in SECTION_LEVELS:
+            raise _invalid(f"{owner}.level must be one of {', '.join(SECTION_LEVELS)}")
         entry = {"id": section_id, "title": title.strip(), "required": item["required"], "order": order,
                  "quote": item.get("quote"), "url": item.get("url")}
+        if level is not None:
+            entry["level"] = level
         _sourced(entry, owner, unsourced)
         sections.append(entry)
 
@@ -794,6 +799,27 @@ def _collapse(text: str) -> str:
 _SIZE_COMMAND_RE = re.compile(r"^\\(?:Large|large|LARGE|huge|Huge|normalsize|bfseries|bf)\b\s*")
 
 
+#: `.bst` styles that print no author name for natbib's textual commands:
+#: `\\citet{key}` under them prints `(author?) [12]`. Closed on purpose: a
+#: style missing here is never judged.
+AUTHORLESS_STYLES = frozenset("""abbrv acm alpha elsarticle-num ieeetr IEEEtran plain siam splncs03 splncs04 spmpsci
+    spphys unsrt vancouver""".split())
+_NOT_TYPESET_RE = re.compile(r"\\begin\{(verbatim|lstlisting|minted)\*?\}.*?\\end\{\1\*?\}|\\verb\*?([^\sA-Za-z]).*?\2"
+                             r"|\\iffalse(?![A-Za-z]).*?\\fi(?![A-Za-z])", re.DOTALL)
+_AUTHOR_CITE_RE = re.compile(r"\\((?:[cC]ite(?:t|alt|author|year|yearpar))\*?)\s*(?:\[[^\]]*\]\s*)*\{([^}]*)\}")
+
+
+def author_citations(tex: str, bst: str | None) -> list:
+    """`[{command, keys}]` for every textual citation command in `tex` the
+    reference style `bst` cannot print. A command the document defines itself
+    is its own business."""
+    if (bst or "").strip().removesuffix(".bst") not in AUTHORLESS_STYLES:
+        return []
+    tex = _NOT_TYPESET_RE.sub(" ", strip_comments(tex))
+    return [{"command": "\\" + m.group(1), "keys": _collapse(m.group(2))} for m in _AUTHOR_CITE_RE.finditer(tex)
+            if not re.search(r"\\(?:(?:re)?newcommand|DeclareRobustCommand|[egx]?def|let)\*?\s*\{?\\" + re.escape(m.group(1).rstrip("*")) + r"(?![A-Za-z])", tex)]
+
+
 def read_title(tex: str) -> str | None:
     """The `\\title{...}` argument with size commands and one outer
     `\\textbf{...}` unwrapped."""
@@ -1103,6 +1129,10 @@ def parse_documentclass(tex: str) -> tuple:
 
 
 _BIBSTYLE_RE = re.compile(r"^[ \t]*\\bibliographystyle\{(?P<name>[^}]+)\}", re.MULTILINE)
+#: A venue section's heading level: `subsection` nests a canonical section
+#: under the one listed before it (Results and Discussion joined under one
+#: heading); absent keeps the canonical heading's own level.
+SECTION_LEVELS = ("section", "subsection")
 _SECTION_COMMAND_RE = re.compile(r"^[ \t]*\\section\*?\{")
 #: Every sectioning line `build` carries over from the canonical file:
 #: `\section`, `\subsection`, `\subsubsection`, starred or not.
@@ -1709,11 +1739,12 @@ def _audit_stale(paper_dir: Path, directory: Path, audit: dict) -> bool:
 # =====================================================================
 # build
 # =====================================================================
-_FAMILIES = {"elsarticle": "elsarticle", "ieeetran": "ieeetran", "llncs": "llncs"}
+_FAMILIES = {"elsarticle": "elsarticle", "ieeetran": "ieeetran", "llncs": "llncs", "sn-jnl": "springer"}
 _SKIPPED_PACKAGES = {
     "elsarticle": ("geometry", "cite", "natbib"),
     "ieeetran": ("geometry",),
     "llncs": ("geometry",),
+    "springer": (),
     "generic": (),
 }
 _KEPT_COMMANDS = (
@@ -1763,6 +1794,28 @@ def _preamble_statements(preamble: str) -> list:
     return statements
 
 
+_OPTIONED_LOAD_RE = re.compile(r"^\\(?:usepackage|RequirePackage)(\[[^\]]*\])\{([^}]*)\}\s*$", re.DOTALL)
+
+
+def defer_optioned_loads(lines: list) -> tuple:
+    """`(lines, deferred package names)`: under a publisher class each package
+    the canonical preamble loads with options is loaded only if the class has
+    not loaded it already, since the class may load it with options of its own
+    (natbib, geometry, hyperref) and the second load would be an option clash."""
+    out, deferred = [], []
+    for text in lines:
+        match = _OPTIONED_LOAD_RE.match(text.strip())
+        if not match:
+            out.append(text)
+            continue
+        options = match.group(1)
+        names = [name.strip() for name in match.group(2).split(",") if name.strip()]
+        out.append("\\makeatletter\n" + "\n".join(
+            f"\\@ifpackageloaded{{{name}}}{{}}{{\\usepackage{options}{{{name}}}}}" for name in names) + "\n\\makeatother")
+        deferred.extend(names)
+    return out, sorted(set(deferred))
+
+
 def build_preamble(manuscript: Manuscript, family: str) -> tuple:
     """`(kept lines, skipped package names, dropped statements)`: the canonical
     preamble minus the class line, the packages the venue class owns or
@@ -1804,22 +1857,28 @@ def _document_class_line(name: str, options: list) -> str:
     return f"\\documentclass[{','.join(options)}]{{{name}}}" if options else f"\\documentclass{{{name}}}"
 
 
-def _retitle_heading(heading: str | None, title: str | None, section_id: str) -> str:
+def _retitle_heading(heading: str | None, title: str | None, section_id: str, level: str | None = None) -> str:
     """The heading lines for one emitted section: the canonical lines with
     their labels kept, the first line's title replaced by the venue's when it
     names one. A `\\section` is emitted only when the canonical file carries
-    no heading line for the section."""
+    no heading line for the section. `level` (`SECTION_LEVELS`) sets the
+    first line's command, so a `subsection` venue section nests under the one
+    before it."""
     if heading is None:
-        return f"\\section{{{title or section_id.replace('-', ' ').title()}}}"
-    if not title:
-        return heading
-    match = re.match(r"^(\s*\\(?:sub)*section\*?)\{", heading)
+        command = "\\subsection" if level == "subsection" else "\\section"
+        return f"{command}{{{title or section_id.replace('-', ' ').title()}}}"
+    match = re.match(r"^(\s*)\\((?:sub)*section)(\*?)\{", heading)
     if not match:
+        return heading
+    if level is not None and match.group(2) != level:
+        heading = f"{match.group(1)}\\{level}{match.group(3)}{{" + heading[match.end():]
+        match = re.match(r"^(\s*)\\((?:sub)*section)(\*?)\{", heading)
+    if not title:
         return heading
     _content, end = _balanced_group(heading, match.end() - 1)
     if end <= match.end() - 1:
         return heading
-    return f"{match.group(1)}{{{title}}}{heading[end:]}"
+    return f"{heading[:match.end() - 1]}{{{title}}}{heading[end:]}"
 
 
 def _join_names(names: list) -> str:
@@ -1918,6 +1977,29 @@ def _llncs_authors(parsed: dict) -> str:
     if institutes:
         text += "\\institute{" + " \\and\n".join(institutes) + "}\n"
     return text
+
+
+def _springer_authors(parsed: dict) -> str:
+    """sn-jnl authors: `\\author*[1,2]{Name}` (the star marks the
+    corresponding author), `\\email{}` after the author it belongs to, then one
+    `\\affil[n]{...}` per affiliation, starred when it is the corresponding
+    author's first."""
+    position = {entry["index"]: str(number)
+                for number, entry in enumerate(parsed["affiliations"], start=1) if entry["index"]}
+    corresponding_affils = {i for a in parsed["authors"] if a["corresponding"] for i in a["affiliations"][:1]}
+    lines = []
+    for author in parsed["authors"]:
+        star = "*" if author["corresponding"] else ""
+        indices = ",".join(position[i] for i in author["affiliations"] if i in position)
+        line = f"\\author{star}" + (f"[{indices}]" if indices else "") + f"{{{author['name']}}}"
+        if author["email"]:
+            line += f"\\email{{{author['email']}}}"
+        lines.append(line)
+    for entry in parsed["affiliations"]:
+        star = "*" if entry["index"] in corresponding_affils else ""
+        number = position.get(entry["index"])
+        lines.append(f"\\affil{star}" + (f"[{number}]" if number else "") + f"{{{entry['text']}}}")
+    return "\n".join(lines) + "\n" if lines else ""
 
 
 #: Classes whose own environment typesets the highlights inside the front
@@ -2019,6 +2101,21 @@ def _front_matter(family: str, manuscript: Manuscript, report: dict) -> tuple:
         parts.append(abstract_env)
         if keywords:
             parts.append("\\begin{IEEEkeywords}\n" + ", ".join(keywords) + "\n\\end{IEEEkeywords}\n")
+    elif family == "springer":
+        # sn-jnl takes the abstract and keywords as arguments read before
+        # \maketitle; `\begin{abstract}` would hand the first letter of the
+        # abstract to `\abstract` as its argument.
+        if title:
+            parts.append(f"\\title{{{title}}}\n")
+        if parsed:
+            parts.append(_springer_authors(parsed))
+        if abstract_region:
+            # sn-jnl sets the abstract under \boldmath: without \unboldmath
+            # every inline number in math mode prints bold.
+            parts.append(f"\\abstract{{\\unboldmath%\n{abstract_region.rstrip(chr(10))}\n}}\n")
+        if keywords:
+            parts.append("\\keywords{" + ", ".join(keywords) + "}\n")
+        parts.append("\\maketitle\n")
     else:  # llncs
         if title:
             parts.append(f"\\title{{{title}}}\n")
@@ -2037,6 +2134,8 @@ APPENDIX_BLOCKS = frozenset({f"{BACK_SECTION}.bm-appendices"})
 AI_USE_BLOCK = f"{BACK_SECTION}.bm-ai-use-declaration"
 #: `build`'s own ordering token for the appendices, emitted after the references.
 APPENDICES_ITEM = "back-matter:appendices"
+#: Marks a content section with no written block: its pairs travel, its heading does not.
+RETIRED_ITEM = {"retired": True}
 _REFERENCES_LINE_RE = re.compile(
     r"^[ \t]*\\(?:bibliography\{|begin\{thebibliography\}|printbibliography\b)", re.MULTILINE
 )
@@ -2129,6 +2228,9 @@ def build(paper_dir: Path, slug: str, clock=_clock) -> dict:
                      "check them against the journal's author format before submitting")
 
     preamble_lines, skipped, dropped = build_preamble(manuscript, family)
+    deferred: list = []
+    if family in ("generic", "springer") and class_name.lower() not in ("article", "report", "book"):
+        preamble_lines, deferred = defer_optioned_loads(preamble_lines)
     front_report: dict = {"family": family}
     pre_front, front = _front_matter(family, manuscript, front_report)
 
@@ -2177,6 +2279,12 @@ def build(paper_dir: Path, slug: str, clock=_clock) -> dict:
     moved = frozenset([HIGHLIGHTS_BLOCK]) if moved_highlights(family, manuscript) else frozenset()
     back_written = any(b["written"] for b in manuscript.section_blocks(BACK_SECTION) if b["id"] not in moved)
     declarations_text, appendices_text = _back_matter_parts(manuscript, moved) if back_written else ("", "")
+    # a content section whose blocks are all empty was folded into another one
+    # by the operator: it prints no heading, but its empty block pairs still
+    # travel byte for byte, so the venue file keeps every canonical block once
+    retired = [s for s in manuscript.sections
+               if s not in FRONT_SECTIONS and s != BACK_SECTION and s not in manuscript.written_sections()]
+    ordered += [(s, RETIRED_ITEM) for s in retired]
     if declarations_text:
         ordered.append(back_entry)
     ordered.append(references_entry)
@@ -2193,8 +2301,12 @@ def build(paper_dir: Path, slug: str, clock=_clock) -> dict:
         if sid == APPENDICES_ITEM:
             chunks.append(appendices_text + "\n")
             continue
+        if section is RETIRED_ITEM:
+            chunks.append(manuscript.region(sid).decode("utf-8") + "\n")
+            continue
         title = section["title"] if section else None
-        heading = _retitle_heading(manuscript.headings.get(sid), title, sid)
+        level = section.get("level") if section else None
+        heading = _retitle_heading(manuscript.headings.get(sid), title, sid, level)
         region = declarations_text if sid == BACK_SECTION else manuscript.region(sid).decode("utf-8")
         chunks.append(heading + "\n" + region + "\n")
 
@@ -2213,6 +2325,14 @@ def build(paper_dir: Path, slug: str, clock=_clock) -> dict:
         "\\end{document}\n",
     ]
     output = "".join(document)
+    unprintable = author_citations(output, bst)
+    if unprintable:
+        named = ", ".join(dict.fromkeys(f"{c['command']}{{{c['keys']}}}" for c in unprintable))
+        raise Refused(
+            "CITATION_COMMAND_UNPRINTABLE",
+            f"the reference style {bst!r} prints no author names, so {named} would print as `(author?)`; write the "
+            "name in the sentence and cite with \\cite, or ask for a style that carries names",
+        )
     encoded = output.encode("utf-8")
 
     # the venue file must parse and carry every canonical block byte for byte,
@@ -2240,7 +2360,7 @@ def build(paper_dir: Path, slug: str, clock=_clock) -> dict:
         "sections": {"order": [s for s, _ in ordered if s not in ("references", APPENDICES_ITEM)],
                      "extra_kept": extra_kept, "missing": missing,
                      "appendices_after_references": bool(appendices_text)},
-        "preamble": {"skipped": skipped, "dropped": dropped},
+        "preamble": {"skipped": skipped, "dropped": dropped, "deferred": deferred},
         "front_matter": front_report, "bibliography_style": bst, "notes": notes,
         "figure_print": figure_print,
     }

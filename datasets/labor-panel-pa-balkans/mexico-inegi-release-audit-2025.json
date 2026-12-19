@@ -1,0 +1,328 @@
+{
+  "audit_date": "2026-12-10",
+  "country": "MX",
+  "proposal": "r02",
+  "scope": "Release provenance and aggregate variable availability only. No numerical series or microdata staged.",
+  "source": "https://www.inegi.org.mx/programas/enoe/",
+  "terms_reference": "https://www.inegi.org.mx/inegi/terminos.html",
+  "release_method": "Reference month and national publication date verified on the first page of each official monthly bulletin. SHA-256 identifies the consulted PDF. Text markers indicate terms found in the PDF, not parsed measurements.",
+  "2025_summary": {
+    "bulletins": 12,
+    "release_lag_days_min": 24,
+    "release_lag_days_median": 28.0,
+    "release_lag_days_max": 30,
+    "common_text_markers": [
+      "rate_unemployment",
+      "rate_participation",
+      "employment",
+      "subemployment",
+      "labor_informality",
+      "seasonal_adjustment_mentioned"
+    ]
+  },
+  "national_midmonth_origins_2025": [
+    {
+      "origin_date": "2025-01-15",
+      "last_released_reference_month": "2024-11",
+      "bulletin_date": "2025-01-03"
+    },
+    {
+      "origin_date": "2025-02-15",
+      "last_released_reference_month": "2024-12",
+      "bulletin_date": "2025-01-29"
+    },
+    {
+      "origin_date": "2025-03-15",
+      "last_released_reference_month": "2025-01",
+      "bulletin_date": "2025-02-27"
+    },
+    {
+      "origin_date": "2025-04-15",
+      "last_released_reference_month": "2025-02",
+      "bulletin_date": "2025-03-28"
+    },
+    {
+      "origin_date": "2025-05-15",
+      "last_released_reference_month": "2025-03",
+      "bulletin_date": "2025-04-28"
+    },
+    {
+      "origin_date": "2025-06-15",
+      "last_released_reference_month": "2025-04",
+      "bulletin_date": "2025-05-30"
+    },
+    {
+      "origin_date": "2025-07-15",
+      "last_released_reference_month": "2025-05",
+      "bulletin_date": "2025-06-27"
+    },
+    {
+      "origin_date": "2025-08-15",
+      "last_released_reference_month": "2025-06",
+      "bulletin_date": "2025-07-28"
+    },
+    {
+      "origin_date": "2025-09-15",
+      "last_released_reference_month": "2025-07",
+      "bulletin_date": "2025-08-28"
+    },
+    {
+      "origin_date": "2025-10-15",
+      "last_released_reference_month": "2025-08",
+      "bulletin_date": "2025-09-29"
+    },
+    {
+      "origin_date": "2025-11-15",
+      "last_released_reference_month": "2025-09",
+      "bulletin_date": "2025-10-28"
+    },
+    {
+      "origin_date": "2025-12-15",
+      "last_released_reference_month": "2025-10",
+      "bulletin_date": "2025-11-28"
+    }
+  ],
+  "release_records": [
+    {
+      "reference_month": "2024-11",
+      "publication_date": "2025-01-03",
+      "calendar_days_after_month_end": 34,
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/iooe/IOE2025_01.pdf",
+      "sha256": "b8605a567fdef2cb7185581481ab27a7afed9d9fcbbb0462ccbf1ba79292c973",
+      "text_markers": {
+        "rate_unemployment": true,
+        "rate_participation": true,
+        "employment": true,
+        "subemployment": true,
+        "labor_informality": true,
+        "seasonal_adjustment_mentioned": true,
+        "vacancy_term": false
+      }
+    },
+    {
+      "reference_month": "2024-12",
+      "publication_date": "2025-01-29",
+      "calendar_days_after_month_end": 29,
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/iooe/ioe2025_01_29.pdf",
+      "sha256": "ffc6a561ccd837d44356862c9072be6b3b4c1941f330d67a3c69043dc48ce570",
+      "text_markers": {
+        "rate_unemployment": true,
+        "rate_participation": true,
+        "employment": true,
+        "subemployment": true,
+        "labor_informality": true,
+        "seasonal_adjustment_mentioned": true,
+        "vacancy_term": false
+      }
+    },
+    {
+      "reference_month": "2025-01",
+      "publication_date": "2025-02-27",
+      "calendar_days_after_month_end": 27,
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/iooe/IOE2025_02.pdf",
+      "sha256": "acf922b29fb3a5f4877565a7b4d7b4600198cadee1547f5b2e1613085b5b2dc7",
+      "text_markers": {
+        "rate_unemployment": true,
+        "rate_participation": true,
+        "employment": true,
+        "subemployment": true,
+        "labor_informality": true,
+        "seasonal_adjustment_mentioned": true,
+        "vacancy_term": false
+      }
+    },
+    {
+      "reference_month": "2025-02",
+      "publication_date": "2025-03-28",
+      "calendar_days_after_month_end": 28,
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/iooe/IOE2025_03.pdf",
+      "sha256": "62986163a8b1b0ab7510ede306b243754f987d04e2f23bba3aa5fefd233309a1",
+      "text_markers": {
+        "rate_unemployment": true,
+        "rate_participation": true,
+        "employment": true,
+        "subemployment": true,
+        "labor_informality": true,
+        "seasonal_adjustment_mentioned": true,
+        "vacancy_term": false
+      }
+    },
+    {
+      "reference_month": "2025-03",
+      "publication_date": "2025-04-28",
+      "calendar_days_after_month_end": 28,
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/iooe/IOE2025_04.pdf",
+      "sha256": "4deb6403f5c409d3f4d068cbe62db6ebbc21224f88451b2fd8451111abe51da8",
+      "text_markers": {
+        "rate_unemployment": true,
+        "rate_participation": true,
+        "employment": true,
+        "subemployment": true,
+        "labor_informality": true,
+        "seasonal_adjustment_mentioned": true,
+        "vacancy_term": false
+      }
+    },
+    {
+      "reference_month": "2025-04",
+      "publication_date": "2025-05-30",
+      "calendar_days_after_month_end": 30,
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/iooe/IOE2025_05.pdf",
+      "sha256": "af8cd4040a789e3ee1067c544a84092da3f141da46984daf55041ba40667fc8f",
+      "text_markers": {
+        "rate_unemployment": true,
+        "rate_participation": true,
+        "employment": true,
+        "subemployment": true,
+        "labor_informality": true,
+        "seasonal_adjustment_mentioned": true,
+        "vacancy_term": false
+      }
+    },
+    {
+      "reference_month": "2025-05",
+      "publication_date": "2025-06-27",
+      "calendar_days_after_month_end": 27,
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/iooe/IOE2025_06.pdf",
+      "sha256": "d8c1eb63a75bbcaf9ad5c01c5c6adf6ccee33bfc5747f0963fe30bf6bcf0f7d9",
+      "text_markers": {
+        "rate_unemployment": true,
+        "rate_participation": true,
+        "employment": true,
+        "subemployment": true,
+        "labor_informality": true,
+        "seasonal_adjustment_mentioned": true,
+        "vacancy_term": false
+      }
+    },
+    {
+      "reference_month": "2025-06",
+      "publication_date": "2025-07-28",
+      "calendar_days_after_month_end": 28,
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/iooe/IOE2025_07.pdf",
+      "sha256": "5590c68fef34f6f694ee734d8b1c5a181536d2dcc5ad431aefa26d3cd3c24c50",
+      "text_markers": {
+        "rate_unemployment": true,
+        "rate_participation": true,
+        "employment": true,
+        "subemployment": true,
+        "labor_informality": true,
+        "seasonal_adjustment_mentioned": true,
+        "vacancy_term": false
+      }
+    },
+    {
+      "reference_month": "2025-07",
+      "publication_date": "2025-08-28",
+      "calendar_days_after_month_end": 28,
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/iooe/IOE2025_08.pdf",
+      "sha256": "3bc437c92aec33b2ef2c948b5a4cebf0fb31b1ece353c1641bfcd10508ddc5d4",
+      "text_markers": {
+        "rate_unemployment": true,
+        "rate_participation": true,
+        "employment": true,
+        "subemployment": true,
+        "labor_informality": true,
+        "seasonal_adjustment_mentioned": true,
+        "vacancy_term": false
+      }
+    },
+    {
+      "reference_month": "2025-08",
+      "publication_date": "2025-09-29",
+      "calendar_days_after_month_end": 29,
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/iooe/IOE2025_09.pdf",
+      "sha256": "71b8eaba25fbd3f2355d258f5260e6f613a6b016b173027fc656eeb0a27e49fa",
+      "text_markers": {
+        "rate_unemployment": true,
+        "rate_participation": true,
+        "employment": true,
+        "subemployment": true,
+        "labor_informality": true,
+        "seasonal_adjustment_mentioned": true,
+        "vacancy_term": false
+      }
+    },
+    {
+      "reference_month": "2025-09",
+      "publication_date": "2025-10-28",
+      "calendar_days_after_month_end": 28,
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/iooe/IOE2025_10.pdf",
+      "sha256": "ef11b25c57501188b9407478a11f30325ae171c29180b2cf0d5f73c555f0364e",
+      "text_markers": {
+        "rate_unemployment": true,
+        "rate_participation": true,
+        "employment": true,
+        "subemployment": true,
+        "labor_informality": true,
+        "seasonal_adjustment_mentioned": true,
+        "vacancy_term": false
+      }
+    },
+    {
+      "reference_month": "2025-10",
+      "publication_date": "2025-11-28",
+      "calendar_days_after_month_end": 28,
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/iooe/IOE2025_11.pdf",
+      "sha256": "ac50827850de67eff2d4f02820f7c5c80e48b6ca68848350818b65e864843596",
+      "text_markers": {
+        "rate_unemployment": true,
+        "rate_participation": true,
+        "employment": true,
+        "subemployment": true,
+        "labor_informality": true,
+        "seasonal_adjustment_mentioned": true,
+        "vacancy_term": false
+      }
+    },
+    {
+      "reference_month": "2025-11",
+      "publication_date": "2025-12-24",
+      "calendar_days_after_month_end": 24,
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/iooe/IOE2025_12.pdf",
+      "sha256": "94f40cf62bf1cfe9cf989e7bcac5ae9ad6fb86db58a86e5a5448ec5e5a70cb5e",
+      "text_markers": {
+        "rate_unemployment": true,
+        "rate_participation": true,
+        "employment": true,
+        "subemployment": true,
+        "labor_informality": true,
+        "seasonal_adjustment_mentioned": true,
+        "vacancy_term": false
+      }
+    },
+    {
+      "reference_month": "2025-12",
+      "publication_date": "2026-01-26",
+      "calendar_days_after_month_end": 26,
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/iooe/IOE2026_01.pdf",
+      "sha256": "9e962fb9561c3f88941714f79141f322f24919d0b40d6a4022f4ada79c90b0df",
+      "text_markers": {
+        "rate_unemployment": true,
+        "rate_participation": true,
+        "employment": true,
+        "subemployment": true,
+        "labor_informality": true,
+        "seasonal_adjustment_mentioned": true,
+        "vacancy_term": false
+      }
+    }
+  ],
+  "additional_predictors": [
+    {
+      "name": "STPS/SNE postings",
+      "status": "exclude from primary real-time test pending dated historical snapshots",
+      "reason": "Administrative postings are a coverage-limited proxy, not the stock of all national vacancies or a direct observation of vacancy effort. A current historical file or a retrospective index does not prove monthly availability.",
+      "retrospective_comparison": "https://www.banxico.org.mx/TablasWeb/reportes-economias-regionales/enero-marzo-2024/3A1D9FD1-CBD3-43B8-A0B5-C89D64431F19.html",
+      "catalog": "https://www.datos.gob.mx/dataset/servicios_vinculacion_laboral"
+    },
+    {
+      "name": "IGAE (economic activity)",
+      "example_reference_month": "2025-01",
+      "example_publication_date": "2025-03-24",
+      "status": "one dated original release verified; remaining window unverified",
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/igae/igae2025_03.pdf"
+    }
+  ],
+  "readiness": "INEGI input lag is verified for this window. The national vacancy control, complete vintage panel, and empirical H2 protocol are not ready."
+}

@@ -1,0 +1,942 @@
+{
+  "schema": 1,
+  "ideas": {
+    "experiment:E1": [
+      {
+        "id": "10.1016/j.jcp.2023.112738",
+        "why": "A structured versus unstructured dynamics comparison motivates matched neural controls; this does not establish an unemployment forecast gain.",
+        "quote": "We demonstrate numerically the superior performance of PHNN compared to a baseline model that models the full dynamics by a single neural network"
+      },
+      {
+        "id": "10.1002/jae.2910",
+        "why": "Motivates nonlinear macroeconomic forecasting and a separate comparison against conventional forecasts.",
+        "quote": "nonlinearity is the true game changer for macroeconomic prediction"
+      },
+      {
+        "id": "10.1002/for.3276",
+        "quote": "indicators sampled at different frequencies",
+        "why": "Motivates treating different measurement frequencies explicitly rather than duplicating quarterly observations."
+      },
+      {
+        "id": "10.1111/obes.12677",
+        "why": "Motivates restricting the interpretation of a fixed-edition backtest when real-time vintages are unavailable.",
+        "quote": "We evaluate the impact of real‐time macroeconomic data and data revisions on the forecasting performance of DSGE models"
+      }
+    ],
+    "experiment:E2": [
+      {
+        "id": "1705.07874",
+        "why": "Feature attribution supplies the common fixed-history comparison for forecast and internal channels.",
+        "quote": "SHAP assigns each feature an importance value for a particular prediction"
+      },
+      {
+        "id": "10.1016/j.physd.2023.133673",
+        "quote": "the pseudo-Hamiltonian structure that facilitates the separation of internal and external forces",
+        "why": "Separating the internal field from external inputs motivates testing the combined internal sign."
+      },
+      {
+        "id": "10.1016/j.jcp.2023.112738",
+        "why": "Motivates examining mechanism contributions individually and testing when an aggregate is more defensible.",
+        "quote": "these can be studied separately to gain insight into the system"
+      }
+    ],
+    "experiment:E3": [
+      {
+        "id": "2302.08160",
+        "why": "Counterexamples to feature-importance rankings motivate using an independent signed oracle and a null input.",
+        "quote": "will incorrectly assign more importance to features that are provably irrelevant for the prediction"
+      },
+      {
+        "id": "10.1109/TPAMI.2023.3272339",
+        "quote": "We establish explicit bounds on the conditional and marginal coverage gaps of estimated prediction intervals",
+        "why": "The distinction between conditional and marginal performance motivates prespecified groups. No prediction-interval guarantee transfers to selective signs."
+      },
+      {
+        "id": "10.1111/iere.12619",
+        "quote": "We evaluate density and tail forecast performance for a set of U.S. macroeconomic and financial indicators",
+        "why": "Separate performance diagnostics motivate showing subgroup failures alongside averages. The proposed reporting rule must be tested independently."
+      }
+    ],
+    "experiment:E4": [
+      {
+        "id": "2106.00170",
+        "quote": "We develop methods for forming prediction sets in an online setting",
+        "why": "Motivates calibrating forecast intervals sequentially as outcomes become available. Coverage of an outcome does not establish reliability of its explanation."
+      },
+      {
+        "id": "2202.07282",
+        "quote": "We theoretically analyse the impact of the learning rate on its efficiency",
+        "why": "Motivates fixing the adaptive update rate in advance and tracking interval width as well as coverage under temporal dependence."
+      },
+      {
+        "id": "1705.07874",
+        "quote": "SHAP assigns each feature an importance value for a particular prediction.",
+        "why": "Provides the per-prediction attribution whose dispersion is measured across fitted members and dropout masks, not a guarantee that its sign is correct."
+      },
+      {
+        "id": "2302.08160",
+        "quote": "the relative importance of features determined by the Shapley values will incorrectly assign more importance to features that are provably irrelevant for the prediction",
+        "why": "Counterexamples in classification motivate testing attribution reliability against a known simulator, rather than treating stable importance as economic truth."
+      }
+    ],
+    "problem:central": [
+      {
+        "id": "10.1002/jae.3030",
+        "why": "Unemployment forecasting must handle switching and structural breaks, the break-prone series the central problem names.",
+        "quote": "nesting many popular nonlinearities (threshold/switching, smooth transition, and structural breaks/change)"
+      },
+      {
+        "id": "10.3390/computation13050116",
+        "why": "Shows that unemployment-rate prediction faces non-stationary, non-linear data, which degrades accuracy.",
+        "quote": "effective unemployment rate prediction requires addressing the non-stationary and non-linear characteristics of labor data"
+      },
+      {
+        "id": "10.1186/s12651-023-00342-x",
+        "why": "Compares Latin American labour markets hit by the pandemic, a region the problem places beside Europe.",
+        "quote": "analyses, from a dynamic and comparative perspective, labour transitions triggered by the pandemic in six Latin American countries"
+      }
+    ],
+    "cause:DC1": [
+      {
+        "id": "10.1002/for.3276",
+        "why": "Unemployment forecasts must cope with missing observations and parameter instability, as short broken series do.",
+        "quote": "well‐suited to estimate missing monthly observations in an environment that is subject to parameter instability"
+      },
+      {
+        "id": "10.1002/jae.3030",
+        "why": "Structural breaks change the parameters a per-country model can learn from a short history.",
+        "quote": "structural breaks/change"
+      },
+      {
+        "id": "10.1186/s12651-023-00342-x",
+        "why": "The pandemic broke previous labour-market patterns, adding a break to already short series.",
+        "quote": "Unlike previous crises, the fall in informal occupations deepened the overall contraction in employment"
+      }
+    ],
+    "cause:DC2": [
+      {
+        "id": "10.1002/for.3125",
+        "why": "Whether pooling national with regional data helps local forecasts is an open empirical question, as pooled seasonality is here.",
+        "quote": "whether these regional nowcasts are more accurate by only using the regional data or by combining the national and regional data"
+      },
+      {
+        "id": "2301.12967",
+        "why": "Shared learning across levels does not help automatically, motivating a structured start for the pooled seasonal levels.",
+        "quote": "results displayed disparate performances, demonstrating the value of hierarchical-coherent learning in only one setting"
+      }
+    ],
+    "cause:DC3": [
+      {
+        "id": "10.1002/jae.3030",
+        "why": "Most ML forecasters are not interpretable in economic terms, so their forecasts carry only approximate attributions, as DC3 states.",
+        "quote": "Unlike most ML‐based methods, MRF is directly interpretable—via its GTVPs"
+      },
+      {
+        "id": "10.1002/jae.2944",
+        "why": "Standard density forecasts ignore a source of uncertainty, so their spread is not calibrated.",
+        "quote": "the usual way of generating real-time density forecasts from BVAR models makes no allowance for this form of data uncertainty"
+      },
+      {
+        "id": "2202.04146",
+        "why": "Neural forecasts can be read through economic latent states, which black-box attributions do not provide.",
+        "quote": "forecasts are economically interpretable"
+      }
+    ],
+    "pillar:P4": [
+      {
+        "id": "10.1007/s13209-025-00306-z",
+        "why": "A worker-flow representation makes direction an economic object. This is a sectoral precedent, not the proof of sharp bounds.",
+        "quote": "investigate the dynamics of worker flows across sectors in the Spanish economy"
+      },
+      {
+        "id": "10.1002/jae.2944",
+        "why": "Later vintages motivate allowing uncertainty about totals rather than assuming they are observed exactly.",
+        "quote": "Macroeconomic data are subject to data revisions as later vintages are released"
+      },
+      {
+        "id": "10.1186/s12651-023-00342-x",
+        "why": "Empirical study of labour transitions motivates retaining separate directional movements.",
+        "quote": "This study reveals the relevance of dynamic analysis to clearly identify labour transitions"
+      }
+    ],
+    "pillar:P5": [
+      {
+        "id": "10.1016/j.physd.2023.133673",
+        "why": "Motivates a structural path distinguished from external input effects.",
+        "quote": "the pseudo-Hamiltonian structure that facilitates the separation of internal and external forces"
+      },
+      {
+        "id": "10.1016/j.jcp.2023.112738",
+        "why": "Separately inspectable components motivate an isolated response channel; the revision guarantee is derived in the proposal.",
+        "quote": "these can be studied separately to gain insight into the system"
+      }
+    ],
+    "pillar:P6": [
+      {
+        "id": "10.1002/for.3276",
+        "why": "Real-time comparisons motivate holding dates and information sets fixed when scoring alternative forecasts.",
+        "quote": "real‐time forecast accuracy of a wide range of vector autoregressive models"
+      },
+      {
+        "id": "10.1111/obes.12677",
+        "why": "The revision literature motivates checking outcomes before and after new information arrives.",
+        "quote": "the impact of real‐time macroeconomic data and data revisions on the forecasting performance"
+      },
+      {
+        "id": "10.3390/computation13050116",
+        "why": "An unemployment application motivates treating interpretability separately from prediction accuracy.",
+        "quote": "the preservation of interpretability in both samples and features"
+      }
+    ],
+    "hypothesis:H4": [
+      {
+        "id": "10.1007/s13209-025-00306-z",
+        "why": "Defines a worker-flow measurement setting, not the subset identity. The proof of H4 rests on the ordered support argument.",
+        "quote": "investigate the dynamics of worker flows across sectors in the Spanish economy"
+      },
+      {
+        "id": "10.1002/jae.2944",
+        "why": "The uncertain vintage motivates the joint range comparison. This citation does not establish sharpness.",
+        "quote": "Macroeconomic data are subject to data revisions as later vintages are released"
+      }
+    ],
+    "hypothesis:H5": [
+      {
+        "id": "10.1016/j.physd.2023.133673",
+        "why": "Separating model components motivates a frozen structural map, whose invariance must be proved independently.",
+        "quote": "the pseudo-Hamiltonian structure that facilitates the separation of internal and external forces"
+      },
+      {
+        "id": "10.1016/j.jcp.2023.112738",
+        "why": "Supports testing one structured component under changing inputs rather than claiming stability from architecture alone.",
+        "quote": "these can be studied separately to gain insight into the system"
+      }
+    ],
+    "hypothesis:H6": [
+      {
+        "id": "10.1002/for.3276",
+        "why": "Motivates comparing forecast accuracy under the same information schedule. The proposed margin is study-specific.",
+        "quote": "real‐time forecast accuracy of a wide range of vector autoregressive models"
+      },
+      {
+        "id": "10.1111/obes.12677",
+        "why": "Motivates a matched revision evaluation, not a claim of lower retractions.",
+        "quote": "the impact of real‐time macroeconomic data and data revisions on the forecasting performance"
+      },
+      {
+        "id": "10.3390/computation13050116",
+        "why": "Supports requiring an interpretable unemployment forecast and comparing it against statistical methods.",
+        "quote": "the preservation of interpretability in both samples and features"
+      }
+    ],
+    "layer:L1. Published evidence": [
+      {
+        "id": "10.1007/s13209-025-00306-z",
+        "why": "Observed flow tables are the empirical input.",
+        "quote": "investigate the dynamics of worker flows across sectors in the Spanish economy"
+      },
+      {
+        "id": "10.1002/jae.2944",
+        "why": "The vintage problem motivates uncertainty sets rather than a fictitious fully observed table.",
+        "quote": "Macroeconomic data are subject to data revisions as later vintages are released"
+      },
+      {
+        "id": "10.1186/s12651-023-00342-x",
+        "why": "Labour transitions in Latin America motivate a separate external context.",
+        "quote": "This study reveals the relevance of dynamic analysis to clearly identify labour transitions"
+      }
+    ],
+    "layer:L2. Net-cycle bounds": [
+      {
+        "id": "10.1016/j.labeco.2022.102304",
+        "why": "Flow accounting motivates keeping distinct movements instead of a single stock.",
+        "quote": "This paper quantifies the contribution of these two channels using the flows approach to the labour market"
+      },
+      {
+        "id": "10.1007/s13209-025-00306-z",
+        "why": "Directional labour information motivates an explicit cycle statistic, not inferred individual trajectories.",
+        "quote": "investigate the dynamics of worker flows across sectors in the Spanish economy"
+      }
+    ],
+    "layer:L3. Neural response": [
+      {
+        "id": "10.1016/j.physd.2023.133673",
+        "why": "Motivates distinct internal and input responses.",
+        "quote": "the pseudo-Hamiltonian structure that facilitates the separation of internal and external forces"
+      },
+      {
+        "id": "2502.02480",
+        "why": "Establishes neural dissipation as an architectural precedent.",
+        "quote": "a machine learning architecture that incorporates physical biases of energy conservation and dissipation"
+      },
+      {
+        "id": "2408.08185",
+        "why": "Provides a latent-state precedent; the model in this work is not identified with the economy.",
+        "quote": "defining a linear pH system in the latent space"
+      }
+    ],
+    "layer:L4. Release and evaluation": [
+      {
+        "id": "10.1111/obes.12677",
+        "why": "Motivates scoring actual revisions as distinct from point accuracy.",
+        "quote": "the impact of real‐time macroeconomic data and data revisions on the forecasting performance"
+      },
+      {
+        "id": "10.3390/computation13050116",
+        "why": "Grounds the interpretability criterion in unemployment forecasting.",
+        "quote": "the preservation of interpretability in both samples and features"
+      },
+      {
+        "id": "2301.12967",
+        "why": "Motivates checking algebraic coherence separately from stability.",
+        "quote": "accurate and coherent predictions must be made across varying aggregation levels and horizons"
+      }
+    ],
+    "equation:1": [
+      {
+        "id": "10.1002/for.2824",
+        "why": "Forecasting the euro-area unemployment rate is the task Ec. 1 sets for each economy.",
+        "quote": "This study aims to directionally forecast the euro‐area unemployment rate"
+      },
+      {
+        "id": "10.15388/omee.2025.16.4",
+        "why": "Structural breaks in unemployment series justify dropping targets that span a break.",
+        "quote": "Structural breaks occurred mainly between 2001 and 2003 before EU accession"
+      }
+    ],
+    "equation:2": [
+      {
+        "id": "10.1002/jae.2910",
+        "why": "Nonlinearity matters for macro prediction, the role of the encoder term in Ec. 2.",
+        "quote": "nonlinearity is the true game changer for macroeconomic prediction"
+      },
+      {
+        "id": "10.1002/jae.3030",
+        "why": "A linear macro equation with machine-learned variation is the skip plus network of Ec. 2.",
+        "quote": "to flexibly model evolving parameters in a linear macro equation"
+      },
+      {
+        "id": "2202.04146",
+        "why": "A final layer of interpretable additive components matches the additive terms of Ec. 2.",
+        "quote": "a final layer where components can be interpreted as latent states"
+      },
+      {
+        "id": "2507.01979",
+        "why": "LSTNet applied to labour-market series is the core and highway that Ec. 2 adopts.",
+        "quote": "leverages a Long- and Short-Term Time-series Network (LSTNet) to process multivariate time series data"
+      }
+    ],
+    "equation:3": [
+      {
+        "id": "10.17016/IFDP.2024.1396",
+        "why": "Country-specific parameters matter in Latin American labour markets, the deviation D of Ec. 3.",
+        "quote": "We highlight the importance of using country-specific parameters when simulating labor market and aggregate outcomes"
+      },
+      {
+        "id": "2405.18693",
+        "why": "Pooling knowledge across hierarchy levels is the group pattern G that Ec. 3 shares.",
+        "quote": "pooling and leveraging knowledge from all hierarchy levels"
+      }
+    ],
+    "equation:4": [
+      {
+        "id": "2301.12967",
+        "why": "Structure-informed regressors precede starting the seasonal levels from training structure.",
+        "quote": "structurally-informed machine-learning regressors"
+      },
+      {
+        "id": "2502.02480",
+        "why": "Strong structural biases help learning from sparse data, the purpose of the start in Ec. 4.",
+        "quote": "these strong inductive biases facilitate robust learning of stable dynamics from sparse data"
+      }
+    ],
+    "equation:5": [
+      {
+        "id": "10.1002/jae.2910",
+        "why": "The squared loss is preferred in-sample for macro forecasting, as Ec. 5 uses.",
+        "quote": "the L2 is preferred to the e-insensitive in-sample loss"
+      },
+      {
+        "id": "2405.18693",
+        "why": "Forecastability varies across series, why Ec. 5 scales each economy's loss.",
+        "quote": "A critical insight in hierarchical time series is the variance in forecastability across levels"
+      },
+      {
+        "id": "2307.09797",
+        "why": "Differentiable objectives aligned with the forecasting goal support the weighted loss.",
+        "quote": "allowing optimization on arbitrary differentiable learning objectives that align with the forecasting system's goals"
+      }
+    ],
+    "equation:6": [
+      {
+        "id": "10.1016/j.ijforecast.2022.10.005",
+        "why": "Models deteriorate during the pandemic, which the reduced weight of Ec. 6 addresses.",
+        "quote": "During the COVID-19 pandemic, economists have struggled to obtain reliable economic predictions"
+      },
+      {
+        "id": "2208.08401",
+        "why": "Forecasting under COVID-19 shifts needs procedures robust to them, the goal of Ec. 6.",
+        "quote": "predicting stock market volatility and COVID-19 case counts and find that they are robust and adaptive to real-world distribution shifts"
+      }
+    ],
+    "equation:7": [
+      {
+        "id": "1705.07874",
+        "why": "Ec. 7 is the Shapley value of a group, the unique additive attribution with these properties.",
+        "quote": "theoretical results showing there is a unique solution in this class with a set of desirable properties"
+      },
+      {
+        "id": "2302.08160",
+        "why": "Shapley values can assign importance to irrelevant features, a caveat Ec. 7 carries.",
+        "quote": "will incorrectly assign more importance to features that are provably irrelevant for the prediction"
+      }
+    ],
+    "equation:8": [
+      {
+        "id": "2602.17998",
+        "why": "The skew and symmetric split of Ec. 8 is the conservative-dissipative split of port-Hamiltonian models.",
+        "quote": "The port-Hamiltonian framework makes the conservative-dissipative split explicit"
+      },
+      {
+        "id": "10.1103/PhysRevE.104.034312",
+        "why": "Port-Hamiltonian models recover a dissipative coefficient, read from R in Ec. 8.",
+        "quote": "accurately recover the underlying stationary Hamiltonian, time-dependent force, and dissipative coefficient"
+      },
+      {
+        "id": "10.1016/j.automatica.2018.11.013",
+        "why": "Port-Hamiltonian representations are not unique, why Ec. 8 reads only the identity energy.",
+        "quote": "Such representations are typically far from unique"
+      }
+    ],
+    "experiment:E5": [
+      {
+        "id": "10.1016/j.labeco.2022.102304",
+        "why": "Worker-flow decompositions motivate recovering flow components from linked stock tables; they do not establish sharp circulation bounds, which E5 checks against an independent oracle.",
+        "quote": "This paper quantifies the contribution of these two channels using the flows approach to the labour market"
+      },
+      {
+        "id": "10.1002/jae.2944",
+        "why": "Incomplete and revised vintages motivate reporting identified intervals rather than point flows when cells are masked.",
+        "quote": "Macroeconomic data are subject to data revisions as later vintages are released"
+      },
+      {
+        "id": "10.1007/s13209-025-00306-z",
+        "why": "Backing out flows with minimal structure motivates testing identification before any interpretation; the sharpness claim itself rests on E5's deterministic gates.",
+        "quote": "The method imposes a minimal amount of structure on the data"
+      }
+    ],
+    "experiment:E6": [
+      {
+        "id": "10.1016/j.physd.2023.133673",
+        "why": "Structural separation motivates holding the fitted map fixed while disclosure changes; E6 tests invariance and nesting rather than assuming them from the architecture.",
+        "quote": "it is the pseudo-Hamiltonian structure that facilitates the separation of internal and external forces"
+      },
+      {
+        "id": "10.1016/j.jcp.2023.112738",
+        "why": "Supports comparing a frozen structured component against re-encoding when inputs change, the contrast E6 measures.",
+        "quote": "the learned model is applicable also if external forces are removed or changed"
+      },
+      {
+        "id": "2302.08160",
+        "why": "Motivates replacing attribution scores with exact sign certificates whose retention under refinement can be checked deterministically.",
+        "quote": "will necessarily yield provably misleading information about the relative importance of features for predictions"
+      }
+    ],
+    "experiment:E7": [
+      {
+        "id": "10.1111/obes.12677",
+        "why": "Motivates scoring forecasts and explanations on the same release schedule; it does not establish lower retraction rates for any model.",
+        "quote": "Revisions significantly affect the predictive accuracy of the DSGE model"
+      },
+      {
+        "id": "10.1002/for.3276",
+        "why": "Real-time comparisons motivate the matched information sets and the observable regression as the non-inferiority reference.",
+        "quote": "This paper provides a detailed assessment of the real‐time forecast accuracy of a wide range of vector autoregressive models"
+      },
+      {
+        "id": "10.3390/computation13050116",
+        "why": "Grounds treating explanation stability as an estimand separate from unemployment accuracy, as E7 reports them.",
+        "quote": "Equally important is the preservation of interpretability in both samples and features to ensure that forecasts can meaningfully inform public decision-making"
+      }
+    ],
+    "experiment:E8": [
+      {
+        "id": "2302.05650",
+        "why": "Motivates the jury contrast between imposing the accounting identity during training and only projecting the free forecast afterwards.",
+        "quote": "hierarchical information is only integrated in the reconciliation step to maintain coherency, but not in forecasting step for accuracy improvement"
+      },
+      {
+        "id": "2301.12967",
+        "why": "Coherency-informed learning helped only in some settings, so E8 tests the training intervention against post-projection instead of assuming a gain.",
+        "quote": "results displayed disparate performances, demonstrating the value of hierarchical-coherent learning in only one setting"
+      },
+      {
+        "id": "2110.13179",
+        "why": "Coherence by construction motivates the exact-training arm; E8 measures its unemployment cost against the matched free network.",
+        "quote": "By construction, the model guarantees hierarchical coherence"
+      },
+      {
+        "id": "2006.00630",
+        "why": "Supports keeping reconciliation baselines beside any learned coherent method, as in the E8 control ladder.",
+        "quote": "the model is compared with the bottom-up method and the optimal reconciliation method"
+      }
+    ],
+    "experiment:E9": [
+      {
+        "id": "2508.12514",
+        "why": "Bounds E9 to the national monthly series, the only Colombian monthly target available without reconstruction.",
+        "quote": "Official labor statistics in Colombia are monthly only at the national level"
+      },
+      {
+        "id": "10.3390/computation13050116",
+        "why": "A Colombian unemployment study motivates naming the strongest statistical alternative beside the neural verdict.",
+        "quote": "we carried out a comparative analysis between traditional statistical techniques and modern machine learning methods"
+      },
+      {
+        "id": "10.1002/jae.2910",
+        "why": "Motivates isolating one feature, the accounting constraint, against standard macroeconometric benchmarks rather than comparing whole systems.",
+        "quote": "we study the usefulness of the underlying features driving ML gains over standard macroeconometric methods"
+      },
+      {
+        "id": "10.17016/IFDP.2024.1396",
+        "why": "Supports keeping Colombia as a separate, non-poolable stratum, never inferring monthly conclusions from linked quarterly results.",
+        "quote": "We highlight the importance of using country-specific parameters when simulating labor market and aggregate outcomes"
+      }
+    ],
+    "pillar:P7": [
+      {
+        "id": "10.1002/jae.2944",
+        "why": "Later data vintages change the information a forecaster holds, the premise behind ranking which missing labour cell would be most informative if released next.",
+        "quote": "Macroeconomic data are subject to data revisions as later vintages are released."
+      },
+      {
+        "id": "10.1111/obes.12677",
+        "why": "Revisions measurably change forecast accuracy, which motivates treating the content of the next release as a decision variable rather than a nuisance.",
+        "quote": "Revisions significantly affect the predictive accuracy of the DSGE model"
+      },
+      {
+        "id": "10.1002/for.3276",
+        "why": "Forecasting with missing observations is an established setting; P7 addresses it for cells withheld from linked labour transition tables.",
+        "quote": "estimate missing monthly observations in an environment that is subject to parameter instability"
+      }
+    ],
+    "equation:9": [
+      {
+        "id": "10.1016/j.labeco.2022.102304",
+        "why": "Flow fluctuations drive unemployment changes, the change Ec. 9 projects from the cycle.",
+        "quote": "fluctuations in layoffs and job finding conditional on separation are both important drivers of fluctuations in the ins of unemployment"
+      },
+      {
+        "id": "10.1111/iere.12773",
+        "why": "Lagged responses of job finding to shocks give the delayed change a cycle implies.",
+        "quote": "the job‐finding rate responds slower to identified macroeconomic shocks than the separation rate"
+      }
+    ],
+    "equation:10": [
+      {
+        "id": "10.1109/TPAMI.2023.3272339",
+        "why": "Ec. 10 is a distribution-free interval for time series built from past errors.",
+        "quote": "a general framework for constructing distribution-free prediction intervals for time series"
+      },
+      {
+        "id": "2106.00170",
+        "why": "Conformal wrappers around any point forecaster are what Ec. 10 applies to the hybrid.",
+        "quote": "a general wrapper that can be combined with any black box method that produces point predictions"
+      },
+      {
+        "id": "2202.07282",
+        "why": "Conformal prediction for dependent time series motivates calibrating on earlier folds.",
+        "quote": "Adaptive Conformal Inference (ACI, Gibbs and Cand{\\`e}s, 2021), developed for distribution-shift time series"
+      }
+    ],
+    "equation:11": [
+      {
+        "id": "10.1002/jae.2910",
+        "why": "Designed experiments that isolate a treatment effect are the paired contrasts of Ec. 11.",
+        "quote": "we design experiments that allow to identify the"
+      },
+      {
+        "id": "10.1002/for.3276",
+        "why": "Real-time accuracy compared across many models is the comparison Ec. 11 formalizes.",
+        "quote": "a detailed assessment of the real‐time forecast accuracy of a wide range of vector autoregressive models"
+      }
+    ],
+    "hypothesis:H7": [
+      {
+        "id": "10.3982/ECTA17787",
+        "why": "Costly, chosen information acquisition is the premise H7 tests empirically: whether choosing the next labour cell yields more correct identifications than a fixed rule.",
+        "quote": "the DM can choose any dynamic signal process as an information source, subject to a flow cost that depends on the informativeness of the signal"
+      },
+      {
+        "id": "10.1111/obes.12677",
+        "why": "Later releases measurably change forecasting outcomes, which motivates testing a release-choice rule on economies outside the training cohort rather than assuming its value.",
+        "quote": "Revisions significantly affect the predictive accuracy of the DSGE model"
+      }
+    ],
+    "pillar:P8": [
+      {
+        "id": "10.1002/jae.3030",
+        "why": "A machine-learning tool built around a linear macro equation is the template for the linear highway plus nonlinear core.",
+        "quote": "an algorithm adapting the canonical machine learning (ML) tool, to flexibly model evolving parameters in a linear macro equation"
+      },
+      {
+        "id": "10.1002/for.3125",
+        "why": "Combining national and regional data is the pooling choice the hybrid makes across economies.",
+        "quote": "combining the national and regional data"
+      },
+      {
+        "id": "2202.04146",
+        "why": "A network whose final layer holds interpretable components supports separate highway, core and seasonal terms.",
+        "quote": "a Hemisphere Neural Network (HNN) whose architecture yields a final layer where components can be interpreted as latent states"
+      }
+    ],
+    "pillar:P9": [
+      {
+        "id": "10.1016/j.physd.2023.133673",
+        "why": "Port-Hamiltonian-type structure separates internal dynamics from external forces, the reading the phase planes give.",
+        "quote": "pseudo-Hamiltonian neural network models can be used to learn external forces acting on a system"
+      },
+      {
+        "id": "10.1016/j.jcp.2023.112738",
+        "why": "Conservation, dissipation and external forcing are read as separate parts, as rotation and decay are here.",
+        "quote": "modelling terms representing conservation, dissipation and external forces"
+      },
+      {
+        "id": "10.1002/jae.3030",
+        "why": "Interpretability of an unemployment forecaster through its parameters supports post-hoc lenses on the hybrid.",
+        "quote": "MRF is directly interpretable—via its GTVPs"
+      }
+    ],
+    "pillar:P10": [
+      {
+        "id": "10.1002/jae.2944",
+        "why": "Accounting for data uncertainty improves density forecasts, the aim of calibrated intervals.",
+        "quote": "both these methods improve the accuracy of density forecasts"
+      },
+      {
+        "id": "10.1111/iere.12619",
+        "why": "Density and tail performance are evaluated beside point accuracy, as P10 asks.",
+        "quote": "We evaluate density and tail forecast performance"
+      },
+      {
+        "id": "10.1111/obes.12677",
+        "why": "Predictive accuracy depends on the data vintage, so evaluation must be honest about what was known.",
+        "quote": "Our findings highlight the central role of data revisions as a determinant of predictive accuracy"
+      }
+    ],
+    "hypothesis:H8": [
+      {
+        "id": "10.1002/for.3276",
+        "why": "A pooled multivariate model beats competitors on unemployment-rate forecasts, the comparison H8 makes.",
+        "quote": "the model delivers accurate now‐ and forecasts and, on average, outperforms its competitors. Particularly, inflation and unemployment rate forecasts are more precise"
+      },
+      {
+        "id": "10.1002/jae.3030",
+        "why": "A nonlinear forecaster gains over many alternatives for unemployment, the claim H8 tests against linear models.",
+        "quote": "The approach delivers clear forecasting gains over numerous alternatives, predicts the 2008 drastic rise in unemployment"
+      },
+      {
+        "id": "10.3390/computation13050116",
+        "why": "Compares statistical and machine-learning unemployment forecasters, as H8 does with paired contrasts.",
+        "quote": "we carried out a comparative analysis between traditional statistical techniques and modern machine learning methods"
+      }
+    ],
+    "hypothesis:H9": [
+      {
+        "id": "2301.12967",
+        "why": "Structurally informed regressors are the precedent for starting the seasonal levels from data structure.",
+        "quote": "structurally-informed machine-learning regressors"
+      },
+      {
+        "id": "10.1002/for.3125",
+        "why": "National data inform regional series, as the group level informs each economy's seasonal start.",
+        "quote": "the national data are the most frequently selected data"
+      }
+    ],
+    "hypothesis:H10": [
+      {
+        "id": "10.1016/j.physd.2023.133673",
+        "why": "Damped oscillators are the reference dynamics for the stable spirals H10 predicts.",
+        "quote": "Numerical results are provided for a forced and damped mass-spring system"
+      },
+      {
+        "id": "10.1016/j.jcp.2023.112738",
+        "why": "Separating conservation from dissipation is the rotation-decay split H10 reads from the eigenvalues.",
+        "quote": "modelling terms representing conservation, dissipation and external forces"
+      },
+      {
+        "id": "10.1016/j.labeco.2022.102304",
+        "why": "Separations and job finding drive unemployment fluctuations, the flows behind the long-term-share plane.",
+        "quote": "fluctuations in layoffs and job finding conditional on separation are both important drivers of fluctuations in the ins of unemployment"
+      },
+      {
+        "id": "10.1111/iere.12773",
+        "why": "Asymmetric speeds of job finding and separation produce lagged responses, consistent with rotation.",
+        "quote": "the job‐finding rate responds slower to identified macroeconomic shocks than the separation rate"
+      }
+    ],
+    "hypothesis:H11": [
+      {
+        "id": "10.1002/jae.3030",
+        "why": "Unemployment forecast success traced to cyclical forward-looking variables supports linking errors to cycles.",
+        "quote": "the successful unemployment forecast is due to the influence of forward‐looking variables"
+      },
+      {
+        "id": "2202.04146",
+        "why": "A forecast movement attributed to a cyclical gap is the kind of link H11 explores for the errors.",
+        "quote": "HNN captures the 2021 upswing in inflation and attributes it to a large positive output gap"
+      },
+      {
+        "id": "10.1016/j.labeco.2022.102304",
+        "why": "Cyclical flow fluctuations drive unemployment changes a forecaster may miss.",
+        "quote": "fluctuations in layoffs and job finding conditional on separation are both important drivers of fluctuations in the ins of unemployment"
+      }
+    ],
+    "hypothesis:H12": [
+      {
+        "id": "10.1186/s12651-023-00342-x",
+        "why": "Comparative country analysis of labour dynamics is the use H12 gives the seasonal profiles.",
+        "quote": "analyses, from a dynamic and comparative perspective, labour transitions triggered by the pandemic in six Latin American countries"
+      },
+      {
+        "id": "10.1007/s13209-025-00306-z",
+        "why": "Unit-specific parameters estimated from data are the analogue of country seasonal profiles.",
+        "quote": "assuming sector-specific matching functions"
+      },
+      {
+        "id": "10.1002/for.3125",
+        "why": "National and regional data play group and country roles, the levels whose profiles H12 compares.",
+        "quote": "whether these regional nowcasts are more accurate by only using the regional data or by combining the national and regional data"
+      }
+    ],
+    "hypothesis:H13": [
+      {
+        "id": "10.1002/jae.2944",
+        "why": "Density forecasts that account for uncertainty are more accurate, the calibration H13 measures.",
+        "quote": "both these methods improve the accuracy of density forecasts"
+      },
+      {
+        "id": "10.1111/iere.12619",
+        "why": "Tail forecast accuracy is scored separately, as coverage is for each group.",
+        "quote": "improve forecast accuracy both overall and in the tails"
+      },
+      {
+        "id": "2307.09797",
+        "why": "Probabilistic forecasts across a structured set of series are the target of group-conditional intervals.",
+        "quote": "Obtaining accurate probabilistic forecasts is an operational challenge in many applications"
+      },
+      {
+        "id": "10.1016/j.ijforecast.2022.10.005",
+        "why": "Forecast performance deteriorates in crises, why coverage is reported with and without the pandemic.",
+        "quote": "standard models becoming outdated and their forecasting performance deteriorating rapidly"
+      }
+    ],
+    "layer:L1. Harmonized panel": [
+      {
+        "id": "10.17016/IFDP.2024.1396",
+        "why": "Comparable cross-country labour statistics for Latin America are what the harmonized panel builds.",
+        "quote": "we construct comparable statistics on employment stocks and mobility patterns"
+      },
+      {
+        "id": "10.1016/j.labeco.2022.102304",
+        "why": "The flows approach supplies the linked-flow inputs available for European economies.",
+        "quote": "using the flows approach to the labour market"
+      },
+      {
+        "id": "10.1186/s12651-023-00342-x",
+        "why": "Latin American labour transitions and informality motivate the Latin American block of the panel.",
+        "quote": "Special attention is paid to transits around labour informality during this period"
+      }
+    ],
+    "layer:L2. Pooled hybrid": [
+      {
+        "id": "10.1002/jae.2910",
+        "why": "Nonlinearity drives machine-learning gains in macro forecasting, the reason for the deep term.",
+        "quote": "nonlinearity is the true game changer for macroeconomic prediction"
+      },
+      {
+        "id": "10.1002/jae.3030",
+        "why": "A machine-learning model around a linear macro equation is the template for the highway plus core.",
+        "quote": "to flexibly model evolving parameters in a linear macro equation"
+      },
+      {
+        "id": "2507.01979",
+        "why": "LSTNet forecasting labour-market series is the core and highway the hybrid adopts.",
+        "quote": "leverages a Long- and Short-Term Time-series Network (LSTNet) to process multivariate time series data"
+      }
+    ],
+    "layer:L3. Post-hoc lenses": [
+      {
+        "id": "1705.07874",
+        "why": "Shapley attributions are the basis of the exact group attribution.",
+        "quote": "SHAP assigns each feature an importance value for a particular prediction"
+      },
+      {
+        "id": "2302.08160",
+        "why": "Shapley values can mislead, so the lens is reported with that limitation.",
+        "quote": "the use of Shapley values in explainable AI (XAI) will necessarily yield provably misleading information"
+      },
+      {
+        "id": "10.1016/j.automatica.2018.11.013",
+        "why": "Port-Hamiltonian representations of passive systems underlie the condition on R.",
+        "quote": "focus in particular on the so-called port-Hamiltonian representations"
+      }
+    ],
+    "layer:L4. Uncertainty and evaluation": [
+      {
+        "id": "10.1109/TPAMI.2023.3272339",
+        "why": "Distribution-free intervals for time series are what the conformal layer builds.",
+        "quote": "a general framework for constructing distribution-free prediction intervals for time series"
+      },
+      {
+        "id": "2106.00170",
+        "why": "Conformal coverage under shift is the concern behind group-conditional calibration.",
+        "quote": "our adaptive approach provably achieves the desired coverage frequency over long-time intervals"
+      },
+      {
+        "id": "10.1111/obes.12677",
+        "why": "Accuracy depends on the information available, why the test set is frozen in advance.",
+        "quote": "Revisions significantly affect the predictive accuracy of the DSGE model"
+      }
+    ],
+    "hypothesis:H14": [
+      {
+        "id": "10.1016/j.labeco.2022.102304",
+        "why": "Shows that separations and job finding drive unemployment inflows with different weights, the flow channels whose transition chain H14 reads by its dissipation and circulation.",
+        "quote": "fluctuations in layoffs and job finding conditional on separation are both important drivers of fluctuations in the ins of unemployment"
+      },
+      {
+        "id": "10.1111/iere.12773",
+        "why": "Finds that job finding adjusts more slowly than separations, a difference in the speed of return of flow rates that the spectral gap of the transition chain summarizes.",
+        "quote": "In US data, the job‐finding rate responds slower to identified macroeconomic shocks than the separation rate"
+      },
+      {
+        "id": "10.1016/j.physd.2023.133673",
+        "why": "Separates the internal, conservative dynamics from dissipative and external forces, the split that H14 applies to the flow chain as circulation and dissipation.",
+        "quote": "it is the pseudo-Hamiltonian structure that facilitates the separation of internal and external forces"
+      }
+    ],
+    "experiment:E10": [
+      {
+        "id": "10.1002/for.3276",
+        "why": "Real-time accuracy compared across many unemployment models is the design of E10's paired held-out contrasts.",
+        "quote": "a detailed assessment of the real‐time forecast accuracy of a wide range of vector autoregressive models"
+      },
+      {
+        "id": "10.1002/jae.3030",
+        "why": "A nonlinear unemployment forecaster compared with many alternatives frames E10's contrasts against linear comparators.",
+        "quote": "The approach delivers clear forecasting gains over numerous alternatives, predicts the 2008 drastic rise in unemployment"
+      },
+      {
+        "id": "2507.01979",
+        "why": "LSTNet applied to labour-market series is the pooled LSTNet comparator that carries E10's novelty contrast at one quarter.",
+        "quote": "leverages a Long- and Short-Term Time-series Network (LSTNet) to process multivariate time series data, including employment levels, wages, turnover rates, and job openings"
+      },
+      {
+        "id": "10.3390/computation13050116",
+        "why": "Statistical and machine-learning unemployment forecasters compared side by side, as E10 does.",
+        "quote": "we carried out a comparative analysis between traditional statistical techniques and modern machine learning methods"
+      }
+    ],
+    "experiment:E11": [
+      {
+        "id": "10.1109/TPAMI.2023.3272339",
+        "why": "Distribution-free time-series intervals from past errors are the intervals whose held-out coverage E11 checks.",
+        "quote": "a general framework for constructing distribution-free prediction intervals for time series"
+      },
+      {
+        "id": "2106.00170",
+        "why": "A conformal wrapper around a point forecaster is how E11 builds the hybrid's intervals.",
+        "quote": "a general wrapper that can be combined with any black box method that produces point predictions"
+      },
+      {
+        "id": "2202.07282",
+        "why": "Conformal inference under dependence motivates E11's calibration on earlier folds only.",
+        "quote": "Adaptive Conformal Inference (ACI, Gibbs and Cand{\\`e}s, 2021), developed for distribution-shift time series"
+      },
+      {
+        "id": "10.1016/j.ijforecast.2022.10.005",
+        "why": "Forecast performance deteriorating in crises is why E11 keeps pandemic residuals in calibration.",
+        "quote": "standard models becoming outdated and their forecasting performance deteriorating rapidly"
+      }
+    ],
+    "experiment:E12": [
+      {
+        "id": "2301.12967",
+        "why": "Structure-informed regressors precede E12's data-driven start of the seasonal levels, tested against a zero start.",
+        "quote": "structurally-informed machine-learning regressors"
+      },
+      {
+        "id": "2502.02480",
+        "why": "Strong structural biases for learning from sparse data are what E12's zero-start ablation removes.",
+        "quote": "these strong inductive biases facilitate robust learning of stable dynamics from sparse data"
+      },
+      {
+        "id": "10.1002/for.3125",
+        "why": "National and regional data play the group and country roles whose learned profiles E12 compares.",
+        "quote": "whether these regional nowcasts are more accurate by only using the regional data or by combining the national and regional data"
+      }
+    ],
+    "experiment:E13": [
+      {
+        "id": "2602.17998",
+        "why": "The conservative-dissipative split is the J-R reading E13 applies to the fitted planes.",
+        "quote": "The port-Hamiltonian framework makes the conservative-dissipative split explicit"
+      },
+      {
+        "id": "10.1016/j.physd.2023.133673",
+        "why": "Damped oscillators are the reference dynamics for the stable spirals E13 tests.",
+        "quote": "Numerical results are provided for a forced and damped mass-spring system"
+      },
+      {
+        "id": "10.1016/j.jcp.2023.112738",
+        "why": "Separating conservation from dissipation is the rotation-decay split E13 reads from the eigenvalues.",
+        "quote": "modelling terms representing conservation, dissipation and external forces"
+      },
+      {
+        "id": "10.1016/j.automatica.2018.11.013",
+        "why": "Non-unique port-Hamiltonian representations are why E13 states the label only where R is semidefinite.",
+        "quote": "Such representations are typically far from unique"
+      }
+    ],
+    "experiment:E14": [
+      {
+        "id": "1705.07874",
+        "why": "The unique additive attribution is the group Shapley value E14 computes exactly on held-out forecasts.",
+        "quote": "theoretical results showing there is a unique solution in this class with a set of desirable properties"
+      },
+      {
+        "id": "2302.08160",
+        "why": "Shapley values can credit irrelevant inputs, the caveat E14 reports beside its shares.",
+        "quote": "will incorrectly assign more importance to features that are provably irrelevant for the prediction"
+      },
+      {
+        "id": "10.1002/jae.3030",
+        "why": "An interpretable unemployment forecaster is the precedent for E14's attribution of the hybrid.",
+        "quote": "MRF is directly interpretable—via its GTVPs"
+      }
+    ],
+    "experiment:E15": [
+      {
+        "id": "10.1016/j.labeco.2022.102304",
+        "why": "Separations and job finding driving unemployment are the flow channels whose chain E15 reads.",
+        "quote": "fluctuations in layoffs and job finding conditional on separation are both important drivers of fluctuations in the ins of unemployment"
+      },
+      {
+        "id": "10.1111/iere.12773",
+        "why": "Different speeds of job finding and separation motivate E15's relaxation-rate reading of the flow chain.",
+        "quote": "In US data, the job‐finding rate responds slower to identified macroeconomic shocks than the separation rate"
+      },
+      {
+        "id": "2202.04146",
+        "why": "A forecast movement attributed to a cyclical gap is the link E15 explores between cycles and errors.",
+        "quote": "HNN captures the 2021 upswing in inflation and attributes it to a large positive output gap"
+      },
+      {
+        "id": "10.1002/jae.3030",
+        "why": "Unemployment forecast success traced to cyclical variables supports E15's cycle-error correlation.",
+        "quote": "the successful unemployment forecast is due to the influence of forward‐looking variables"
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "url": "https://api.worldbank.org/v2/sources/15/indicators?format=json&per_page=500",
+  "retrieved_utc": "2026-12-13T04:12:27+00:00",
+  "status": 200,
+  "sha256": "e58dc30dea75befbde43ab4e057649ac7a78d6ea2ee261a2f30c7ea496d7e30a",
+  "bytes": 13207
+}

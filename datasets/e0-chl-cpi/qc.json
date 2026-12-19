@@ -1,0 +1,33 @@
+{
+  "rows": 180,
+  "columns": 5,
+  "missing": {},
+  "constant_columns": [
+    "iso"
+  ],
+  "duplicates": 0,
+  "ranges": {
+    "inflation_yoy_pct": {
+      "min": 0.9,
+      "max": 14.1
+    },
+    "index_2023_100": {
+      "min": 59.18,
+      "max": 109.47
+    },
+    "source_row": {
+      "min": 18.0,
+      "max": 197.0
+    }
+  },
+  "class_balance": null,
+  "groups": null,
+  "status": "warn",
+  "reasons": [
+    "constant columns ['iso']"
+  ],
+  "file": "datasets/e0-chl-cpi/observations.csv",
+  "sha256": "2e2fa913322fa61474f9442482fc440d6b6066160f35ffd0e77d642d7d76e230",
+  "checked": "2026-12-12",
+  "domain_checks": []
+}

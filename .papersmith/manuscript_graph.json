@@ -1,0 +1,2176 @@
+{
+  "edges": [
+    {
+      "from": "pillar:P8",
+      "rel": "predicts",
+      "to": "hypothesis:H8"
+    },
+    {
+      "from": "pillar:P8",
+      "rel": "predicts",
+      "to": "hypothesis:H9"
+    },
+    {
+      "from": "pillar:P9",
+      "rel": "predicts",
+      "to": "hypothesis:H10"
+    },
+    {
+      "from": "pillar:P9",
+      "rel": "predicts",
+      "to": "hypothesis:H11"
+    },
+    {
+      "from": "pillar:P9",
+      "rel": "predicts",
+      "to": "hypothesis:H12"
+    },
+    {
+      "from": "pillar:P10",
+      "rel": "predicts",
+      "to": "hypothesis:H13"
+    },
+    {
+      "from": "pillar:P9",
+      "rel": "predicts",
+      "to": "hypothesis:H14"
+    },
+    {
+      "from": "base_concept:eq:goal",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:split"
+    },
+    {
+      "from": "base_concept:eq:season",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:start"
+    },
+    {
+      "from": "base_concept:eq:lst",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:hybrid"
+    },
+    {
+      "from": "base_concept:eq:core",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:loss"
+    },
+    {
+      "from": "base_concept:eq:embed",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:loss"
+    },
+    {
+      "from": "base_concept:eq:goal",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:pandemic"
+    },
+    {
+      "from": "base_concept:eq:goal",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:objective"
+    },
+    {
+      "from": "base_concept:eq:shap",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:phconditions"
+    },
+    {
+      "from": "base_concept:eq:phase",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:phconditions"
+    },
+    {
+      "from": "base_concept:eq:ph",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:phconditions"
+    },
+    {
+      "from": "base_concept:eq:shap",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:gcp"
+    },
+    {
+      "from": "topic",
+      "rel": "frames",
+      "to": "problem"
+    },
+    {
+      "from": "problem",
+      "rel": "decomposes_into",
+      "to": "pillar:P8"
+    },
+    {
+      "from": "problem",
+      "rel": "decomposes_into",
+      "to": "pillar:P9"
+    },
+    {
+      "from": "problem",
+      "rel": "decomposes_into",
+      "to": "pillar:P10"
+    },
+    {
+      "from": "sota:jae_2910",
+      "rel": "extends",
+      "to": "pillar:P8"
+    },
+    {
+      "from": "sota:lstnet",
+      "rel": "about",
+      "to": "pillar:P8"
+    },
+    {
+      "from": "sota:shap",
+      "rel": "extends",
+      "to": "pillar:P9"
+    },
+    {
+      "from": "sota:shapley_inadequacy",
+      "rel": "about",
+      "to": "pillar:P9"
+    },
+    {
+      "from": "sota:robust_phrep",
+      "rel": "about",
+      "to": "pillar:P9"
+    },
+    {
+      "from": "sota:tpami_3272339",
+      "rel": "extends",
+      "to": "pillar:P10"
+    },
+    {
+      "from": "sota:aci",
+      "rel": "about",
+      "to": "pillar:P10"
+    },
+    {
+      "from": "sota:cite:levin2017markov",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:split"
+    },
+    {
+      "from": "sota:cite:levin2017markov",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:start"
+    },
+    {
+      "from": "sota:cite:levin2017markov",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:hybrid"
+    },
+    {
+      "from": "sota:cite:levin2017markov",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:loss"
+    },
+    {
+      "from": "sota:cite:levin2017markov",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:pandemic"
+    },
+    {
+      "from": "sota:cite:levin2017markov",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:objective"
+    },
+    {
+      "from": "sota:cite:levin2017markov",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:coalition"
+    },
+    {
+      "from": "sota:cite:levin2017markov",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:phconditions"
+    },
+    {
+      "from": "sota:cite:levin2017markov",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:implied"
+    },
+    {
+      "from": "sota:cite:levin2017markov",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:flow"
+    },
+    {
+      "from": "sota:cite:levin2017markov",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:gcp"
+    },
+    {
+      "from": "sota:cite:seifert2012stochastic",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:split"
+    },
+    {
+      "from": "sota:cite:seifert2012stochastic",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:start"
+    },
+    {
+      "from": "sota:cite:seifert2012stochastic",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:hybrid"
+    },
+    {
+      "from": "sota:cite:seifert2012stochastic",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:loss"
+    },
+    {
+      "from": "sota:cite:seifert2012stochastic",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:pandemic"
+    },
+    {
+      "from": "sota:cite:seifert2012stochastic",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:objective"
+    },
+    {
+      "from": "sota:cite:seifert2012stochastic",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:coalition"
+    },
+    {
+      "from": "sota:cite:seifert2012stochastic",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:phconditions"
+    },
+    {
+      "from": "sota:cite:seifert2012stochastic",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:implied"
+    },
+    {
+      "from": "sota:cite:seifert2012stochastic",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:flow"
+    },
+    {
+      "from": "sota:cite:seifert2012stochastic",
+      "rel": "cited_by",
+      "to": "novelty_concept:eq:gcp"
+    }
+  ],
+  "generated_from": {
+    ".papersmith/model_spec.json": "fe40e2c7677c37d3c859aabf1f9b03d4d6ab2ba52a44844dc4a1bb74b0c5859f",
+    "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v08.md": "042f914bd40031f74bf43e889f4aded75e663f045177e03b8ec1e500edfd03d9",
+    "implementations/unemployment-forecast/Unemployment-Forecast-Full/Results/discussion.json": "129ce70478edbed7f89951b7449a83c671e161d1d31184ed8c348bce6a36f484",
+    "implementations/unemployment-forecast/Unemployment-Forecast-Heldout/Results/discussion.json": "cc88221856f7ef96ba84ab036020cd7c0f01f152f0ebe9c2d6c48fad417d894b",
+    "implementations/unemployment-forecast/Unemployment-Forecast-R25-Dev/Results/discussion.json": "3dfea1994e717b1ee0dd8638ce3fe8ec4267e1eed3992850b28925c4b25a194d",
+    "implementations/unemployment-forecast/Unemployment-Forecast/Results/discussion.json": "2c58abdd06c060572ceaf83d3865910d64e9797db0e06f8e2a7094d5eac189c4",
+    "paper/.paper-writing/evidence": "f7f53a1f9f65c282b054c1a99c3546ba12f1ed9ded49c396bd556779c9da8738",
+    "paper/couplings.json": "f70d7feb05fa0f90cf2e66b56debffb0a200c387402873ee03d405bd44e516d8",
+    "paper/main.tex": "f5dd37657b890616f63da838cda9d8e4e319991662b6f920cf9bb12a57cbc036",
+    "paper/refs.bib": "f608224a6400fe5a29812eb593b2356379656331e4e57bb8321fea011e269e42",
+    "papersmith.yaml": "c0e496b04e3ba531f033439b0f37ff772f2d4570514f78c3441a10fb83f15b7a",
+    "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.md": "8ddae649255031aa2e14a3873a244e9dd693ea5524b278eec09c79919735d648",
+    "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.sky.json": "55bd6274ebea78916822038959e8a6e8e493e2e08989488f4f52b1332289939a",
+    "sota-pool/atlas.json": "7e3a4ae57895e2f3f133057df18ca184263f1ff1d7b134b345538db188620848",
+    "sota-pool/candidates.json": "b52db9b95fc438bee27c4ed09f34e86fa8c081a06f546f8f2c848addae041b8c"
+  },
+  "nodes": [
+    {
+      "detail": "Unemployment forecasting across Europe and Latin America; Pooled hybrid network with in-model seasonality",
+      "id": "topic",
+      "label": "Hamiltonian-informed neural networks for interpretable unemployment forecasting across Pacific Alliance and Balkan economies",
+      "paper_blocks": [],
+      "source": {
+        "locator": "topic",
+        "path": "papersmith.yaml"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "topic"
+    },
+    {
+      "detail": "Inaccurate and non-comparable one- to four-quarter unemployment forecasts across European and Latin American economies with short, seasonal and break-prone series.",
+      "id": "problem",
+      "label": "Inaccurate, non-comparable multi-horizon forecasts",
+      "paper_blocks": [],
+      "source": {
+        "locator": "planet problem (slot problem)",
+        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.sky.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "problem"
+    },
+    {
+      "contribution": "pooled_hybrid",
+      "detail": "One network for all economies, with LSTNet's autoregressive highway and convolutional-recurrent core, country and group embeddings, country seasonal profiles shrunk toward the group and started from the data, a loss scaled by each country's seasonal-naive error and downweighted pandemic targets.",
+      "id": "pillar:P8",
+      "label": "A pooled hybrid with in-model seasonality",
+      "paper_blocks": [],
+      "source": {
+        "locator": "pillars[0]",
+        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.sky.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "pillar"
+    },
+    {
+      "contribution": "posthoc_lenses",
+      "detail": "Exact group Shapley values over nine input groups, damped phase-plane cycles of observable pairs fitted outside the network, and a relaxation and circulation reading of the labour-market flows.",
+      "id": "pillar:P9",
+      "label": "Post-hoc economic lenses",
+      "paper_blocks": [],
+      "source": {
+        "locator": "pillars[1]",
+        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.sky.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "pillar"
+    },
+    {
+      "contribution": "calibrated_intervals",
+      "detail": "Group-conditional conformal intervals, rolling-origin development folds, group-out checks and a single held-out test.",
+      "id": "pillar:P10",
+      "label": "Calibrated uncertainty and honest evaluation",
+      "paper_blocks": [],
+      "source": {
+        "locator": "pillars[2]",
+        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.sky.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "pillar"
+    },
+    {
+      "detail": "On targets from 2023 onward, the upper 95% bound of the paired absolute-error difference is below zero against per-country local linear models and against both pooled ridge regressions at three and four quarters, and against a pooled LSTNet at one quarter.",
+      "id": "hypothesis:H8",
+      "label": "On targets from 2023 onward, the upper 95% bound of the paired absolute-error difference is below zero against per-country local linear models and against both pooled ridge regressions at three and four quarters, and against a pooled LSTNet at one quarter.",
+      "paper_blocks": [],
+      "pillar": "P8",
+      "source": {
+        "locator": "hypotheses[0]",
+        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.sky.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "title": "Pooled hybrid accuracy",
+      "type": "hypothesis"
+    },
+    {
+      "detail": "Against a zero start, starting the seasonal profiles from the training data keeps every fold's lowest seed-pair profile correlation at or above 0.9 and lowers the one-quarter absolute error, with an upper 95% bound below zero, in the five economies with the largest seasonal amplitude in fold 2022.",
+      "id": "hypothesis:H9",
+      "label": "Against a zero start, starting the seasonal profiles from the training data keeps every fold's lowest seed-pair profile correlation at or above 0.9 and lowers the one-quarter absolute error, with an upper 95% bound below zero, in the five economies with the largest seasonal amplitude in fold 2022.",
+      "paper_blocks": [],
+      "pillar": "P8",
+      "source": {
+        "locator": "hypotheses[1]",
+        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.sky.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "title": "Seasonal start: stable profiles, seasonal economies",
+      "type": "hypothesis"
+    },
+    {
+      "detail": "For the planes of unemployment against the long-term share, vacancies and informality, and of the employment rate against the wage share, the dynamics fitted through 2022 form a stable spiral, rotate one way in at least two thirds of the economies and decay with an interval excluding zero.",
+      "id": "hypothesis:H10",
+      "label": "For the planes of unemployment against the long-term share, vacancies and informality, and of the employment rate against the wage share, the dynamics fitted through 2022 form a stable spiral, rotate one way in at least two thirds of the economies and decay with an interval excluding zero.",
+      "paper_blocks": [],
+      "pillar": "P9",
+      "source": {
+        "locator": "hypotheses[2]",
+        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.sky.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "title": "Damped labour-market cycles",
+      "type": "hypothesis"
+    },
+    {
+      "detail": "In European economies, the four-quarter change of unemployment implied by the Goodwin and Beveridge cycles, fitted only on data before each evaluation year, correlates positively with the hybrid's four-quarter error.",
+      "id": "hypothesis:H11",
+      "label": "In European economies, the four-quarter change of unemployment implied by the Goodwin and Beveridge cycles, fitted only on data before each evaluation year, correlates positively with the hybrid's four-quarter error.",
+      "paper_blocks": [],
+      "pillar": "P9",
+      "source": {
+        "locator": "hypotheses[3]",
+        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.sky.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "title": "Cycles explain network errors",
+      "type": "hypothesis"
+    },
+    {
+      "detail": "The learned country seasonal profiles agree with a correlation of at least 0.9 across seeds and between the model trained through 2022 and the model trained through 2019.",
+      "id": "hypothesis:H12",
+      "label": "The learned country seasonal profiles agree with a correlation of at least 0.9 across seeds and between the model trained through 2022 and the model trained through 2019.",
+      "paper_blocks": [],
+      "pillar": "P9",
+      "source": {
+        "locator": "hypotheses[4]",
+        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.sky.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "title": "Comparable country seasonal profiles",
+      "type": "hypothesis"
+    },
+    {
+      "detail": "On targets from 2023 onward, 90% conformal intervals calibrated by horizon and group, with pandemic residuals kept in the calibration set, cover between 85% and 95% of outcomes in each of the four groups.",
+      "id": "hypothesis:H13",
+      "label": "On targets from 2023 onward, 90% conformal intervals calibrated by horizon and group, with pandemic residuals kept in the calibration set, cover between 85% and 95% of outcomes in each of the four groups.",
+      "paper_blocks": [],
+      "pillar": "P10",
+      "source": {
+        "locator": "hypotheses[5]",
+        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.sky.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "title": "Group-conditional coverage",
+      "type": "hypothesis"
+    },
+    {
+      "detail": "In European and Balkan economies, the flows' share of the network's one-quarter attribution falls with the relaxation rate of the employment, unemployment and inactivity transition chain across economies, and with the strength of its circulation within each economy.",
+      "id": "hypothesis:H14",
+      "label": "In European and Balkan economies, the flows' share of the network's one-quarter attribution falls with the relaxation rate of the employment, unemployment and inactivity transition chain across economies, and with the strength of its circulation within each economy.",
+      "paper_blocks": [],
+      "pillar": "P9",
+      "source": {
+        "locator": "hypotheses[6]",
+        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.sky.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "title": "Flow relaxation and circulation explain flows reliance",
+      "type": "hypothesis"
+    },
+    {
+      "cite_keys": [
+        "goulet2022phillips"
+      ],
+      "detail": "A Hemisphere Neural Network yields a final layer whose components can be interpreted as latent states within a Neural Phillips Curve.",
+      "id": "sota:nphillips",
+      "label": "A Neural Phillips Curve and a Deep Output Gap",
+      "paper_blocks": [
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[nphillips]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "nelsonarcher2025lstnet"
+      ],
+      "detail": "LSTNet handled multiple timescales for short-term US employment forecasting, beating the tested baselines in most sectors.; A long- and short-term time-series network (LSTNet) forecaster has been applied to labour-market data.; An LSTNet system forecasts short-term employment changes from US Bureau of Labor Statistics data and outperforms baseline models across most sectors, particularly in stable industries.; The LSTNet labour study discusses error patterns, sector-specific performance and future directions for improving interpretability and generalization.; The autoregressive component of the LSTNet architecture models short-term trends.; An LSTNet model for labour-market series can track the general trend well yet misalign in absolute terms because of seasonality or structural breaks.",
+      "id": "sota:lstnet",
+      "label": "Forecasting Labor Markets with LSTNet: A Multi-Scale Deep Learning Approach",
+      "paper_blocks": [
+        "introduction.block-3",
+        "introduction.block-4a",
+        "related-work.rw-problem-blocks",
+        "results-and-discussion.rd-general-task",
+        "results-and-discussion.rd-illustrative"
+      ],
+      "source": {
+        "locator": "systems[lstnet]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "lundberg2017shap"
+      ],
+      "detail": "Local accuracy of additive Shapley attribution requires the baseline plus the feature attributions to equal the model output.; Complex machine learning models often reach the highest accuracy while their workings stay hard to interpret.; Shapley additive explanations assign feature importance for an individual prediction.; Only one additive explanation model satisfies the three desirable properties, and its attribution carries the Shapley weights; SHAP represents a feature subset by keeping the features in the subset and giving missing values to the others; SHAP assigns each feature an importance value for a particular prediction.; SHAP identifies a new class of additive feature importance measures and shows there is a unique solution in this class with a set of desirable properties.",
+      "id": "sota:shap",
+      "label": "A Unified Approach to Interpreting Model Predictions",
+      "paper_blocks": [
+        "experimental-setup.es-assessment",
+        "introduction.block-2",
+        "introduction.block-3",
+        "materials-and-methods.mm-borrowed-machinery",
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[shap]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "simmons2022jobtransitions"
+      ],
+      "detail": "Worker flows into and out of unemployment shape its movements, and they differ across labour markets in the UK, the US and eight Latin American countries.; Increases in the inflows into unemployment during recessions result from increased separations and a fall in job finding, as quantified with the flows approach in the UK and the US.; Increases in the flows into unemployment during recessions result from increased separations or from a fall in job finding.",
+      "id": "sota:labeco_102304",
+      "label": "Job-to-job transitions, job finding and the ins of unemployment",
+      "paper_blocks": [
+        "introduction.block-1",
+        "related-work.rw-panorama",
+        "results-and-discussion.rd-contribution-blocks"
+      ],
+      "source": {
+        "locator": "systems[labeco_102304]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "heinrich2025mixedfrequency"
+      ],
+      "detail": "A mixed-frequency time-varying parameter VAR with stochastic volatility is well suited to estimate missing monthly observations in an environment subject to parameter instability.; In a real-time forecast exercise the mixed-frequency TVP-VAR delivers more precise inflation and unemployment rate forecasts.",
+      "id": "sota:for_3276",
+      "label": "Real‐Time Forecasting Using Mixed‐Frequency VARs With Time‐Varying Parameters",
+      "paper_blocks": [
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[for_3276]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "capek2025realtime"
+      ],
+      "detail": "Data revisions are a central determinant of the predictive accuracy of macroeconomic models.; Data revisions play a central role as a determinant of predictive accuracy in macroeconomic models, as shown for DSGE models in the US and the euro area.; Data revisions play a central role as a determinant of predictive accuracy in macroeconomic models, as shown for DSGE models in the US and the euro area.; Negative revisions are prevalent in the US data while the euro-area data tend to be dominated by positive revisions.; The biases in data revisions are most significant in consumption growth, output growth and hours worked.",
+      "id": "sota:obes_12677",
+      "label": "Real‐Time Data, Revisions and the Predictive Ability of DSGE Models",
+      "paper_blocks": [
+        "limitations.lim-validation-items",
+        "related-work.rw-panorama",
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[obes_12677]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "cariou2024regional"
+      ],
+      "detail": "For jobseekers of a French region, the best nowcasting performance came from dynamic factor models and from an elastic-net model with a prior screening step.",
+      "id": "sota:for_3125",
+      "label": "Are national or regional surveys useful for nowcasting regional jobseekers? The case of the French region of Pays‐de‐la‐Loire",
+      "paper_blocks": [
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[for_3125]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "goulet2022macroforecasting"
+      ],
+      "detail": "Machine learning methods can improve the accuracy of macroeconomic forecasts.; The forecasting gains of nonlinear techniques are associated with high macroeconomic uncertainty, financial stress and housing bubble bursts.",
+      "id": "sota:jae_2910",
+      "label": "How is Machine Learning Useful for Macroeconomic Forecasting? (Journal of Applied Econometrics)",
+      "paper_blocks": [
+        "introduction.block-2",
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[jae_2910]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "clements2022bvar"
+      ],
+      "detail": "One extension would evaluate the hybrid on unemployment series as first released and as revised, using a joint model of revisions to account for uncertainty in the reported rates.; Estimating a BVAR jointly with a model of data revisions generally improved density forecasts over conventional practice, especially for the United States.; Estimating a forecasting model on real-time vintages is a way to account for data revisions.; Estimating a BVAR jointly with a model of data revisions generally improved density forecasts over conventional practice, especially for the United States.; The improvement of the jointly estimated revision model over conventional practice was especially marked for the United States.",
+      "id": "sota:jae_2944",
+      "label": "Density Forecasting with BVAR Models under Macroeconomic Data Uncertainty",
+      "paper_blocks": [
+        "conclusions.concl-block-4",
+        "limitations.lim-closing",
+        "limitations.lim-validation-items",
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[jae_2944]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "goulet2024randomforest"
+      ],
+      "detail": "Macroeconomic forecast comparisons assess loss differences between forecasts with the Diebold-Mariano test.; Macroeconomic quarterly estimates can be smoothed with a one-year moving average to make their slow movement visible.; Resampling in blocks deals with the dependence inherent to time-series data.; Simple autoregressive, random-walk and historical-mean benchmarks often forecast better than Phillips-curve models of inflation.; The nonparametric pairs bootstrap resamples whole observations rather than residuals.; Macroeconomic quarterly estimates can be smoothed with a one-year moving average to make their slow movement visible.; The nonparametric pairs bootstrap resamples whole observations rather than residuals.; Complex machine learning models often reach the highest accuracy while their workings stay hard to interpret.; Machine learning methods can improve the accuracy of macroeconomic forecasts.; The Macroeconomic Random Forest predicts the 2008 drastic rise in unemployment.; Unlike most ML-based methods the Macroeconomic Random Forest is directly interpretable via its generalized time-varying parameters.",
+      "id": "sota:jae_3030",
+      "label": "The macroeconomy as a random forest (Journal of Applied Econometrics)",
+      "paper_blocks": [
+        "experimental-setup.es-assessment",
+        "experimental-setup.es-training-details",
+        "introduction.block-2",
+        "related-work.rw-panorama",
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[jae_3030]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "barbaglia2022nowcasting"
+      ],
+      "detail": "Standard models rapidly lost forecasting accuracy during the pandemic in work on GDP nowcasting.; During the COVID-19 pandemic standard models became outdated and their forecasting performance deteriorated rapidly.; The COVID-19 nowcasting study shows which variables are good predictors for nowcasting Gross Domestic Product.",
+      "id": "sota:ijf_2022_10_005",
+      "label": "Testing big data in a big crisis: Nowcasting under Covid-19",
+      "paper_blocks": [
+        "limitations.lim-proposal-items",
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[ijf_2022_10_005]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "eidnes2024pdes"
+      ],
+      "detail": "The pseudo-Hamiltonian model for partial differential equations comprises up to three neural networks modelling terms representing conservation, dissipation and external forces.",
+      "id": "sota:jcp_112738",
+      "label": "Pseudo-Hamiltonian neural networks for learning partial differential equations",
+      "paper_blocks": [
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[jcp_112738]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "eidnes2023external"
+      ],
+      "detail": "Pseudo-Hamiltonian neural networks can learn external forces as separate terms in the demonstrated systems.; Numerical results for the pseudo-Hamiltonian formulation are provided for a forced and damped mass–spring system and a tank system.; The pseudo-Hamiltonian structure facilitates the separation of internal and external forces when the external forces are state dependent.",
+      "id": "sota:physd_133673",
+      "label": "Pseudo-Hamiltonian neural networks with state-dependent external forces",
+      "paper_blocks": [
+        "introduction.block-3",
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[physd_133673]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "desai2021porthamiltonian"
+      ],
+      "detail": "The study learns nonautonomous systems by embedding the port-Hamiltonian formalism into neural networks, a framework that can capture energy dissipation and time-dependent control forces.",
+      "id": "sota:pre_034312",
+      "label": "Port-Hamiltonian Neural Networks for Learning Explicit Time-Dependent Dynamical Systems",
+      "paper_blocks": [
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[pre_034312]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "xu2023conformal"
+      ],
+      "detail": "Ensemble batch prediction intervals can attain approximately valid marginal coverage for time series with strongly mixing errors.; Conformal intervals can target conditional coverage within parts of the data, with separate intervals for each hour of the day.; Split, or inductive, conformal prediction is a widely adopted conformal prediction method.; EnbPI requires neither data-splitting nor training multiple ensemble estimators.; EnbPI wraps around any bootstrap ensemble estimator to construct sequential prediction intervals and is closely related to conformal prediction but does not require data exchangeability.; The EnbPI intervals attain approximately valid marginal coverage for time series with strongly mixing stochastic errors.; The EnbPI intervals attain finite-sample, approximately valid marginal coverage for broad classes of regression functions and time series with strongly mixing stochastic errors.; Conformal coverage is marginally exact only under exchangeability, an assumption that is hardly reasonable for time series.",
+      "id": "sota:tpami_3272339",
+      "label": "Conformal Prediction for Time Series",
+      "paper_blocks": [
+        "introduction.block-3",
+        "materials-and-methods.mm-borrowed-machinery",
+        "related-work.rw-problem-blocks",
+        "results-and-discussion.rd-contribution-blocks"
+      ],
+      "source": {
+        "locator": "systems[tpami_3272339]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "clark2023bart"
+      ],
+      "detail": "Multivariate time-series models with Bayesian additive regression trees improve forecast accuracy both overall and in the tails for a set of United States macroeconomic and financial indicators.",
+      "id": "sota:iere_12619",
+      "label": "Tail Forecasting with Multivariate Bayesian Additive Regression Trees",
+      "paper_blocks": [
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[iere_12619]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "gibbs2021adaptive"
+      ],
+      "detail": "A second would update conformal intervals as forecast errors arrive and compare coverage and interval width by horizon and group under sequential recalibration.; Adaptive conformal inference achieves a desired coverage frequency over long time intervals for shifting data.; Conformal calibration uses a calibration set that is different from the data used to fit the regression model.; In many real-world applications the marginal distribution of inputs and outcomes is not expected to be stationary.; Adaptive conformal inference models the shift as a single parameter whose value varies over time and must be continuously re-estimated.; Adaptive conformal inference was reported to give predictions that are robust to visible and significant distribution shifts.; A value y is accepted as a reasonable prediction when its score does not exceed the (1-alpha) empirical quantile of the calibration scores; Split conformal inference divides the observed data between a training set used to fit the regression model and a withheld calibration set; Conformal prediction sets have valid marginal coverage when the training and test data are exchangeable; Adaptive conformal inference is tested on two real-world datasets and its predictions are robust to visible and significant distribution shifts.; Adaptive conformal inference models the distribution shift as a learning problem in a single parameter whose optimal value varies over time and must be continuously re-estimated.; Adaptive conformal inference provably achieves the desired coverage frequency over long-time intervals irrespective of the true data generating process, while previous conformal methods rely on exchangeability.; Adaptive conformal inference provably achieves the desired coverage frequency over long-time intervals.",
+      "id": "sota:aci",
+      "label": "Adaptive Conformal Inference Under Distribution Shift",
+      "paper_blocks": [
+        "conclusions.concl-block-4",
+        "experimental-setup.es-assessment",
+        "experimental-setup.es-training-details",
+        "limitations.lim-validation-items",
+        "materials-and-methods.mm-borrowed-machinery",
+        "materials-and-methods.mm-proposal",
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[aci]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "zaffran2022adaptive"
+      ],
+      "detail": "The validity of split conformal prediction rests on exchangeable data, an assumption not met in time series forecasting; Conformal prediction is a general and theoretically sound answer to uncertainty quantification, yet it requires exchangeable data, excluding time series.; The impact of the learning rate on the efficiency of adaptive conformal inference is theoretically analysed in the exchangeable and auto-regressive case.; The proposed aggregation algorithm provides efficient prediction intervals for day-ahead electricity price forecasting.",
+      "id": "sota:agaci",
+      "label": "Adaptive Conformal Predictions for Time Series",
+      "paper_blocks": [
+        "materials-and-methods.mm-borrowed-machinery",
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[agaci]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "huang2023shapley"
+      ],
+      "detail": "Shapley values used for explainable AI can yield provably misleading information about the relative importance of features for predictions.; Shapley values can assign more importance to features that are irrelevant for a prediction than to relevant ones; Given recent complexity results the existence of efficient algorithms for the computation of rigorous feature attribution values for some restricted classes of classifiers should be deemed unlikely at best.; There exist classifiers and associated predictions for which the relative importance of features determined by Shapley values incorrectly assigns more importance to provably irrelevant features and less to provably relevant ones.; Shapley values used in explainable AI can yield provably misleading information about the relative importance of features for predictions.",
+      "id": "sota:shapley_inadequacy",
+      "label": "The Inadequacy of Shapley Values for Explainability",
+      "paper_blocks": [
+        "limitations.lim-validation-items",
+        "materials-and-methods.mm-proposal",
+        "related-work.rw-problem-blocks",
+        "results-and-discussion.rd-contribution-blocks"
+      ],
+      "source": {
+        "locator": "systems[shapley_inadequacy]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "roth2025stable"
+      ],
+      "detail": "In the port-Hamiltonian formulation, a symmetric positive semi-definite dissipation matrix describes the energy losses of the system.; In a port-Hamiltonian system a skew-symmetric structure matrix describes the conservative energy flux and a symmetric positive semi-definite dissipation matrix describes the energy losses; Stable port-Hamiltonian neural networks incorporate physical biases of energy conservation and dissipation while ensuring global Lyapunov stability of the learned dynamics.",
+      "id": "sota:sphnn",
+      "label": "Stable Port-Hamiltonian Neural Networks",
+      "paper_blocks": [
+        "experimental-setup.es-assessment",
+        "materials-and-methods.mm-borrowed-machinery",
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[sphnn]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "rettberg2024latent"
+      ],
+      "detail": "In the latent space of an autoencoder a linear port-Hamiltonian system that satisfies the port-Hamiltonian properties per construction is parameterized by the weights of a neural network.",
+      "id": "sota:latentph",
+      "label": "Data-driven identification of latent port-Hamiltonian systems",
+      "paper_blocks": [
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[latentph]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "perezrosero2025biplots"
+      ],
+      "detail": "A framework for Colombian unemployment rate prediction couples a Gaussian Processes regressor with kernel-based feature relevance analysis.; Effective unemployment rate prediction requires addressing the non-stationary and non-linear characteristics of labour data, and preserving interpretability in samples and features is equally important.; For Colombian unemployment rate prediction, the framework integrates a Local Biplot technique with a Gaussian Processes regressor to preserve interpretability in samples and features.",
+      "id": "sota:colbiplot_gp",
+      "label": "An Explainable Framework Integrating Local Biplots and Gaussian Processes for Unemployment Rate Prediction in Colombia",
+      "paper_blocks": [
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[colbiplot_gp]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "verajaramillo2025subnational"
+      ],
+      "detail": "A Colombian labour series reconstruction reconciles statistics published at different resolutions under accounting identities.; A transfer evaluation hides each anchored unit in turn and refits the models without it.; The ICML framework reconstructs monthly labour-market series for the Colombian territories and combines temporal disaggregation, supervised learning and hierarchical reconciliation under exact accounting identities.",
+      "id": "sota:icml_colombia",
+      "label": "Reconstructing Subnational Labor Indicators in Colombia: An Integrated Machine and Deep Learning Approach",
+      "paper_blocks": [
+        "introduction.block-3",
+        "limitations.lim-validation-items",
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[icml_colombia]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "aristizabal2024arepas"
+      ],
+      "detail": "Unemployment rates differ across Latin American countries and respond strongly to long-term structural change in the Baltic countries.; Worker flows into and out of unemployment shape its movements, and they differ across labour markets in the UK, the US and eight Latin American countries.; Labour markets across eight Latin American countries differ substantially in unemployment, informality and transition probabilities, and the authors highlight the importance of using country-specific parameters when simulating labour market and aggregate outcomes.; Transition probabilities and directional flows between labour-market states differ significantly across Latin American countries.",
+      "id": "sota:arepas_tacos",
+      "label": "Arepas are not tacos: On the labor markets of Latin America",
+      "paper_blocks": [
+        "introduction.block-1",
+        "related-work.rw-problem-blocks",
+        "results-and-discussion.rd-contribution-blocks"
+      ],
+      "source": {
+        "locator": "systems[arepas_tacos]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "maurizio2023informality"
+      ],
+      "detail": "The decline in informal work deepened pandemic employment losses in six Latin American countries.; Labour transitions in six Latin American countries after the COVID-19 pandemic show that the partial recovery in employment since mid-2020 was led by an increase in informal jobs.",
+      "id": "sota:latam_covid_transitions",
+      "label": "Short-term labour transitions and informality during the COVID-19 pandemic in Latin America",
+      "paper_blocks": [
+        "limitations.lim-validation-items",
+        "related-work.rw-panorama"
+      ],
+      "source": {
+        "locator": "systems[latam_covid_transitions]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "kose2025hysteresis"
+      ],
+      "detail": "Unemployment burdens public finances, carries sociopolitical implications and ranks among the most significant economic issues of many countries.; Unemployment rates differ across Latin American countries and respond strongly to long-term structural change in the Baltic countries.; The study examines hysteresis effects on unemployment rates in the Baltic countries with the RALS-LM unit root test.",
+      "id": "sota:baltic_hysteresis",
+      "label": "Hysteresis Effects on Unemployment Rates: A Comparative Study of the Baltic States Before and After EU Accession",
+      "paper_blocks": [
+        "introduction.block-1",
+        "related-work.rw-panorama"
+      ],
+      "source": {
+        "locator": "systems[baltic_hysteresis]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "olivares2023clover"
+      ],
+      "detail": "The factor model samples can be differentiated with respect to the model parameters, which allows optimization on arbitrary differentiable learning objectives.",
+      "id": "sota:clover",
+      "label": "CLOVER: Probabilistic Forecasting with Coherent Learning Objective Reparameterization",
+      "paper_blocks": [
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[clover]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "zhou2023sloth"
+      ],
+      "detail": "In previous works hierarchical information is only integrated in the reconciliation step to maintain coherency, not in the forecasting step for accuracy improvement.",
+      "id": "sota:sloth",
+      "label": "SLOTH: Structured Learning and Task-based Optimization for Time Series Forecasting on Hierarchies",
+      "paper_blocks": [
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[sloth]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "mancuso2020hierarchical"
+      ],
+      "detail": "Because MASE is scale-free, it can compare forecast accuracy across series.; A deep neural network is used to directly produce accurate and reconciled forecasts by imposing the reconciliation at training time through a customized loss function.",
+      "id": "sota:mlhts",
+      "label": "A machine learning approach for forecasting hierarchical time series",
+      "paper_blocks": [
+        "experimental-setup.es-assessment",
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[mlhts]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "olivares2021poisson"
+      ],
+      "detail": "By construction the model guarantees hierarchical coherence and provides simple rules for aggregation and disaggregation of the predictive distributions.; Hierarchical forecasting problems arise when time series have a natural group structure and predictions at multiple levels of aggregation and disaggregation are needed.; The Deep Poisson Mixture Network is evaluated on Australian domestic tourism data and the Favorita grocery sales dataset.; The method is capable of accurate and coherent probabilistic forecasts for time series when reliable hierarchical information is present.",
+      "id": "sota:dpmn",
+      "label": "Probabilistic Hierarchical Forecasting with Deep Poisson Mixtures",
+      "paper_blocks": [
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[dpmn]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "bhardwaj2026phast"
+      ],
+      "detail": "Identification of port-Hamiltonian parameters is fundamentally ill-posed without anchors, because of gauge freedom.; PHAST achieves the best long-horizon forecasting among competitive baselines across q-only benchmarks spanning mechanical, electrical, molecular, thermal, gravitational and ecological systems.",
+      "id": "sota:phast",
+      "label": "PHAST: Port-Hamiltonian Architecture for Structured Temporal Dynamics Forecasting",
+      "paper_blocks": [
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[phast]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "beattie2018robust"
+      ],
+      "detail": "Representations of stable and passive transfer functions in port-Hamiltonian form are typically far from unique, with degrees of freedom related to the solution set of a Kalman-Yakubovich-Popov linear matrix inequality.",
+      "id": "sota:robust_phrep",
+      "label": "Robust port-Hamiltonian representations of passive systems",
+      "paper_blocks": [
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[robust_phrep]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "gogas2021unemployment"
+      ],
+      "detail": "Unemployment burdens public finances, carries sociopolitical implications and ranks among the most significant economic issues of many countries.; A random forest led the evaluated set of models for predicting the direction of the euro-area unemployment rate.; Decision trees, random forests and support vector machines were fed the explanatory variables to forecast the euro-area unemployment rate.; The euro-area study aims to directionally forecast the unemployment rate of the euro area as a whole.; The optimal random forest model outperforms the other models in forecasting the euro-area unemployment rate.",
+      "id": "sota:for_2824",
+      "label": "Forecasting unemployment in the euro area with machine learning",
+      "paper_blocks": [
+        "introduction.block-1",
+        "introduction.block-3",
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[for_2824]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "gibbs2022distributionshift"
+      ],
+      "detail": "The new procedure tunes the step-size parameter of adaptive conformal inference over time and is adaptive to both the size and type of the distribution shift, unlike ACI which requires knowledge of the rate of change.; The tuned procedure is tested on two real-world datasets aimed at predicting stock market volatility and COVID-19 case counts.",
+      "id": "sota:aci_arbitrary_shift",
+      "label": "Conformal Inference for Online Prediction with Arbitrary Distribution Shifts",
+      "paper_blocks": [
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "systems[aci_arbitrary_shift]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "lancaster2018surrogate"
+      ],
+      "detail": "Surrogate data testing compares a statistic of the data with its distribution over constructed series that match the data but lack the property being tested.",
+      "id": "sota:lancaster_surrogate",
+      "label": "Surrogate data for hypothesis testing of physical systems",
+      "paper_blocks": [
+        "experimental-setup.es-training-details"
+      ],
+      "source": {
+        "locator": "systems[lancaster_surrogate]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "mehrer2020individual"
+      ],
+      "detail": "Varying only the random initialization before training leads to substantial differences in the intermediate and higher-level representations of a network.",
+      "id": "sota:mehrer_individual_differences",
+      "label": "Individual differences among deep neural network models",
+      "paper_blocks": [
+        "experimental-setup.es-training-details"
+      ],
+      "source": {
+        "locator": "systems[mehrer_individual_differences]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "madhyastha2019model"
+      ],
+      "detail": "Model stability can be quantified as a function of the random seed.",
+      "id": "sota:madhyastha_seed_stability",
+      "label": "On Model Stability as a Function of Random Seed",
+      "paper_blocks": [
+        "experimental-setup.es-training-details"
+      ],
+      "source": {
+        "locator": "systems[madhyastha_seed_stability]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "angelopoulos2023conformal"
+      ],
+      "detail": "Algorithms built on conformal prediction and control theory model conformal scores in an online setting and adapt to systematic errors due to seasonality, trends and general distribution shifts.",
+      "id": "sota:cite:angelopoulos2023conformal",
+      "label": "Conformal PID Control for Time Series Prediction",
+      "outside_pool": true,
+      "paper_blocks": [
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "angelopoulos2023conformal",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "barber2023conformal"
+      ],
+      "detail": "Distribution drift can break the exchangeability assumed by ordinary conformal coverage.; Weighted quantiles introduce robustness against distribution drift, with substantially less loss of coverage when exchangeability is violated.",
+      "id": "sota:cite:barber2023conformal",
+      "label": "Conformal prediction beyond exchangeability",
+      "outside_pool": true,
+      "paper_blocks": [
+        "experimental-setup.es-assessment",
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "barber2023conformal",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "benjamini1995fdr"
+      ],
+      "detail": "Benjamini and Hochberg’s procedure targets the expected proportion of false rejections among the rejected hypotheses.; Benjamini and Hochberg’s procedure targets the expected proportion of false rejections among the rejected hypotheses.",
+      "id": "sota:cite:benjamini1995fdr",
+      "label": "Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing",
+      "outside_pool": true,
+      "paper_blocks": [
+        "experimental-setup.es-assessment",
+        "experimental-setup.es-training-details"
+      ],
+      "source": {
+        "locator": "benjamini1995fdr",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "berger1982iut"
+      ],
+      "detail": "Testing each parameter individually and accepting only when every parameter passes its test attains exactly the prespecified risk, from tests of null hypotheses formed as unions of sets.; Testing each parameter individually and accepting only when every parameter passes its test attains exactly the prespecified risk, from tests of null hypotheses formed as unions of sets.",
+      "id": "sota:cite:berger1982iut",
+      "label": "Multiparameter Hypothesis Testing and Acceptance Sampling",
+      "outside_pool": true,
+      "paper_blocks": [
+        "experimental-setup.es-assessment",
+        "experimental-setup.es-training-details"
+      ],
+      "source": {
+        "locator": "berger1982iut",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "cameron2008bootstrap"
+      ],
+      "detail": "Cluster bootstrap procedures address inference with within-group dependence when the number of clusters is small.; Cluster bootstrap procedures address inference with within-group dependence when the number of clusters is small.; Standard asymptotic tests with clustered errors can over-reject when there are few clusters, from five to thirty.",
+      "id": "sota:cite:cameron2008bootstrap",
+      "label": "Bootstrap-Based Improvements for Inference with Clustered Errors",
+      "outside_pool": true,
+      "paper_blocks": [
+        "experimental-setup.es-assessment",
+        "experimental-setup.es-training-details"
+      ],
+      "source": {
+        "locator": "cameron2008bootstrap",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "carriero2024covid"
+      ],
+      "detail": "Macroeconomic forecast comparisons assess loss differences between forecasts with the Diebold-Mariano test.; Macroeconomic forecast comparisons assess out-of-sample forecast performance over an evaluation window of forecast origins.; Omitting the extreme pandemic observations from estimation discards the information of those periods, so that placing less weight on them is the alternative.",
+      "id": "sota:cite:carriero2024covid",
+      "label": "Addressing COVID-19 Outliers in BVARs with Stochastic Volatility",
+      "outside_pool": true,
+      "paper_blocks": [
+        "experimental-setup.es-assessment",
+        "experimental-setup.es-training-details"
+      ],
+      "source": {
+        "locator": "carriero2024covid",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "che2018recurrent"
+      ],
+      "detail": "Instead of imputing missing values, a recurrent network can be given the measurements together with a masking vector that indicates which variables are missing.",
+      "id": "sota:cite:che2018recurrent",
+      "label": "Recurrent Neural Networks for Multivariate Time Series with Missing Values",
+      "outside_pool": true,
+      "paper_blocks": [
+        "experimental-setup.es-training-details"
+      ],
+      "source": {
+        "locator": "che2018recurrent",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "hewamalage2021recurrent"
+      ],
+      "detail": "Forecasting experiments are run both with and without removing the seasonality.; MASE normalizes absolute forecast errors by the in-sample seasonal naive forecast error for seasonal data.; Recurrent forecasting studies normalize each time series by its mean before modelling.; Seasonal naive is one of the simple traditional univariate forecasting methods.; Training forecasting networks from several random seeds addresses their parameter uncertainty.; A deseasonalization step is recommended when the series of a dataset do not possess homogeneous seasonal patterns.; MASE normalizes absolute forecast errors by the in-sample seasonal naive forecast error for seasonal data.; Recurrent-network forecasting practice reserves the final part of each series for validation, used to find the optimal hyperparameter values, and trains on the rest.; Seasonal naive is one of the simple traditional univariate forecasting methods.; The inputs of recurrent networks should be normalized so that the cell outputs do not fall in the saturated range of the activation functions.; Whether off-the-shelf deep learning techniques outperform classical benchmarks is disputed in the forecasting community.",
+      "id": "sota:cite:hewamalage2021recurrent",
+      "label": "Recurrent Neural Networks for Time Series Forecasting: Current status and future directions",
+      "outside_pool": true,
+      "paper_blocks": [
+        "experimental-setup.es-assessment",
+        "experimental-setup.es-training-details",
+        "limitations.lim-validation-items"
+      ],
+      "source": {
+        "locator": "hewamalage2021recurrent",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "hyndman2008forecast"
+      ],
+      "detail": "Seasonal ARIMA is an established method for univariate forecasting.; Seasonal ARIMA is an established method for univariate forecasting.",
+      "id": "sota:cite:hyndman2008forecast",
+      "label": "Automatic Time Series Forecasting: The forecast Package for R",
+      "outside_pool": true,
+      "paper_blocks": [
+        "experimental-setup.es-assessment",
+        "experimental-setup.es-training-details"
+      ],
+      "source": {
+        "locator": "hyndman2008forecast",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "kunsch1989bootstrap"
+      ],
+      "detail": "The block bootstrap for stationary sequences builds replicates by drawing blocks of consecutive observations randomly with replacement.; The block bootstrap for stationary sequences builds replicates by drawing blocks of consecutive observations randomly with replacement.; Bootstrapping a stationary sequence resamples blocks of consecutive observations instead of reducing the observations to independent values.",
+      "id": "sota:cite:kunsch1989bootstrap",
+      "label": "The Jackknife and the Bootstrap for General Stationary Observations",
+      "outside_pool": true,
+      "paper_blocks": [
+        "experimental-setup.es-assessment",
+        "experimental-setup.es-training-details",
+        "limitations.lim-validation-items"
+      ],
+      "source": {
+        "locator": "kunsch1989bootstrap",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "lai2017lstnet"
+      ],
+      "detail": "A univariate autoregressive model serves as a baseline in time-series forecasting comparisons.; LSTNet decomposes its prediction into a linear autoregressive part for the local scale and a nonlinear part for recurring patterns.; Ridge-regularized vector autoregression is a popular linear baseline for multivariate time-series forecasting.; The LSTNet architecture combines a convolutional and recurrent network with an autoregressive component.; LSTNet reformulates the input at each time stamp as a window of the last q observations, with q a tunable window size, so that forecasting becomes a regression on feature-value pairs.; LSTNet's evaluation split each dataset into training, validation and test sets in chronological order.; A univariate autoregressive model serves as a baseline in time-series forecasting comparisons.; LSTNet applies dropout after each layer except the input and output ones, at a rate usually set to 0.1 or 0.2.; LSTNet reformulates the input at each time stamp as a window of the last q observations, with q a tunable window size, so that forecasting becomes a regression on feature-value pairs.; LSTNet's evaluation selected the tunable hyper-parameters by grid search on a held-out validation set.; LSTNet's evaluation split each dataset into training, validation and test sets in chronological order.; Ridge-regularized vector autoregression is a popular linear baseline for multivariate time-series forecasting.; In LSTNet the output of the convolutional layer feeds both a recurrent component and a recurrent-skip component; LSTNet decomposes its prediction into a linear autoregressive part, similar in spirit to a highway network, and a non-linear part containing recurring patterns; LSTNet opens with a convolutional layer, without pooling, that extracts short-term patterns along time and local dependencies between variables; The recurrent-skip component of LSTNet adds skip-links between the current hidden cell and hidden cells in the same phase of adjacen",
+      "id": "sota:cite:lai2017lstnet",
+      "label": "Modeling Long- and Short-Term Temporal Patterns with Deep Neural Networks",
+      "outside_pool": true,
+      "paper_blocks": [
+        "experimental-setup.es-assessment",
+        "experimental-setup.es-dataset",
+        "experimental-setup.es-training-details",
+        "materials-and-methods.mm-borrowed-machinery",
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "lai2017lstnet",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "levin2017markov"
+      ],
+      "detail": "The absolute spectral gap of a transition matrix is one minus the largest modulus among its eigenvalues other than one",
+      "id": "sota:cite:levin2017markov",
+      "label": "Markov Chains and Mixing Times",
+      "outside_pool": true,
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
+      "source": {
+        "locator": "levin2017markov",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "perezrosero2026papersmith"
+      ],
+      "detail": "",
+      "id": "sota:cite:perezrosero2026papersmith",
+      "label": "Papersmith: Agent Tutors and Workspace Orchestration for Researcher-Led Scientific Paper Production",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "perezrosero2026papersmith",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "seifert2012stochastic"
+      ],
+      "detail": "A steady state of a Markov network is a genuine equilibrium when detailed balance holds and otherwise carries non-vanishing probability currents",
+      "id": "sota:cite:seifert2012stochastic",
+      "label": "Stochastic thermodynamics, fluctuation theorems, and molecular machines",
+      "outside_pool": true,
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
+      "source": {
+        "locator": "seifert2012stochastic",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "strohsal2020revisions"
+      ],
+      "detail": "Revisions to German national accounts are biased, large, and predictable.",
+      "id": "sota:cite:strohsal2020revisions",
+      "label": "Data revisions to German national accounts: Are initial releases good nowcasts?",
+      "outside_pool": true,
+      "paper_blocks": [
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "strohsal2020revisions",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "y_{c,o,h}=u_{c,o+h}-u_{c,o},",
+      "id": "base_concept:eq:target",
+      "label": "eq:target",
+      "paper_blocks": [
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-borrowed-machinery equation 1",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "base_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\boldsymbol{\\theta}^{*}=\\arg\\min_{\\boldsymbol{\\theta}}\\ \\frac{1}{|\\mathcal{I}|}\\sum_{(c,o,h)\\in\\mathcal{I}}\\big(y_{c,o,h}-\\hat{y}_{c,o,h}\\big)^{2},\\qquad \\hat{y}_{c,o,h}=f_{\\boldsymbol{\\theta},h}\\big(\\tilde{\\mathbf{X}}_{c,o},c\\big),",
+      "id": "base_concept:eq:goal",
+      "label": "eq:goal",
+      "paper_blocks": [
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-borrowed-machinery equation 2",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "base_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\mathbf{W}_{c,o}=\\operatorname{ReLU}\\big(\\operatorname{Conv}_{K}(\\tilde{\\mathbf{X}}_{c,o})\\big),",
+      "id": "base_concept:eq:conv",
+      "label": "eq:conv",
+      "paper_blocks": [
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-borrowed-machinery equation 3",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "base_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\begin{aligned} \\mathbf{r}^{\\mathrm{R}}&=\\operatorname{GRU}(\\mathbf{w}_{1},\\dots,\\mathbf{w}_{T}),\\qquad \\mathbf{r}^{\\mathrm{S}}_{m}=\\operatorname{GRU}'(\\mathbf{w}_{m},\\mathbf{w}_{m+p},\\dots,\\mathbf{w}_{m+T-p}),\\quad m=1,\\dots,p,\\\\ \\operatorname{Core}(\\tilde{\\mathbf{X}}_{c,o})&=\\big[\\mathbf{r}^{\\mathrm{R}};\\,\\mathbf{r}^{\\mathrm{S}}_{1};\\,\\dots;\\,\\mathbf{r}^{\\mathrm{S}}_{p}\\big]\\in\\mathbb{R}^{(p+1)d_{\\mathrm{rc}}}, \\end{aligned}",
+      "id": "base_concept:eq:core",
+      "label": "eq:core",
+      "paper_blocks": [
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-borrowed-machinery equation 4",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "base_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\hat{y}^{\\mathrm{LST}}_{c,o,h}=\\mathbf{a}_{h}^{\\top}\\tilde{\\mathbf{u}}_{c,o}+\\mathbf{v}_{h}^{\\top}\\operatorname{Core}(\\tilde{\\mathbf{X}}_{c,o})+b_{h},",
+      "id": "base_concept:eq:lst",
+      "label": "eq:lst",
+      "paper_blocks": [
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-borrowed-machinery equation 5",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "base_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\mathbf{e}_{c}=(\\mathbf{E}^{\\mathrm{c}})^{\\top}\\mathbf{1}_{c},\\qquad \\boldsymbol{\\varepsilon}_{g}=(\\mathbf{E}^{\\mathrm{g}})^{\\top}\\mathbf{1}_{g},",
+      "id": "base_concept:eq:embed",
+      "label": "eq:embed",
+      "paper_blocks": [
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-borrowed-machinery equation 6",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "base_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "s_{c,o,h}=S_{c,\\operatorname{qtr}(o+h)}-S_{c,\\operatorname{qtr}(o)},",
+      "id": "base_concept:eq:season",
+      "label": "eq:season",
+      "paper_blocks": [
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-borrowed-machinery equation 7",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "base_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\varphi_{j}=\\sum_{\\mathcal{B}\\subseteq N\\setminus\\{j\\}}\\frac{|\\mathcal{B}|!\\,(|N|-|\\mathcal{B}|-1)!}{|N|!}\\Big(\\nu(\\mathcal{B}\\cup\\{j\\})-\\nu(\\mathcal{B})\\Big),\\qquad \\sum_{j\\in N}\\varphi_{j}=\\nu(N)-\\nu(\\emptyset),",
+      "id": "base_concept:eq:shap",
+      "label": "eq:shap",
+      "paper_blocks": [
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-borrowed-machinery equation 8",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "base_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\mathbf{z}_{c,k+1}-\\mathbf{z}_{c,k}=\\mathbf{A}\\,\\mathbf{z}_{c,k}+\\boldsymbol{\\eta}_{c,k},\\qquad \\lambda(\\mathbf{A})=-\\delta\\pm i\\,\\omega,",
+      "id": "base_concept:eq:phase",
+      "label": "eq:phase",
+      "paper_blocks": [
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-borrowed-machinery equation 9",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "base_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\mathbf{A}=\\mathbf{J}-\\mathbf{R},\\qquad \\mathbf{J}=\\tfrac{1}{2}\\big(\\mathbf{A}-\\mathbf{A}^{\\top}\\big),\\qquad \\mathbf{R}=-\\tfrac{1}{2}\\big(\\mathbf{A}+\\mathbf{A}^{\\top}\\big),",
+      "id": "base_concept:eq:ph",
+      "label": "eq:ph",
+      "paper_blocks": [
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-borrowed-machinery equation 10",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "base_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\Big[\\hat{y}-q,\\ \\hat{y}+q\\Big],\\qquad q=\\xi_{(\\lceil (n+1)(1-\\alpha)\\rceil)},",
+      "id": "base_concept:eq:cp",
+      "label": "eq:cp",
+      "paper_blocks": [
+        "materials-and-methods.mm-borrowed-machinery"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-borrowed-machinery equation 11",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "base_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\mathbf{S}_{c}=\\mathbf{S}^{\\mathrm{G}}_{g(c)}+\\mathbf{S}^{\\mathrm{D}}_{c},",
+      "id": "novelty_concept:eq:split",
+      "label": "eq:split",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-proposal equation 1",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\ell_{c,\\tau}=\\sum_{\\tau'=1}^{\\tau}\\tilde{\\zeta}_{c,\\tau'}-\\frac{1}{4}\\sum_{t=1}^{4}\\sum_{\\tau'=1}^{t}\\tilde{\\zeta}_{c,\\tau'},\\qquad \\mathbf{S}^{\\mathrm{G},(0)}_{g}=\\frac{1}{|\\mathcal{M}_{g}|}\\sum_{c\\in\\mathcal{M}_{g}}\\boldsymbol{\\ell}_{c},\\qquad \\mathbf{S}^{\\mathrm{D},(0)}_{c}=\\boldsymbol{\\ell}_{c}-\\mathbf{S}^{\\mathrm{G},(0)}_{g(c)},",
+      "id": "novelty_concept:eq:start",
+      "label": "eq:start",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-proposal equation 2",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\hat{y}_{c,o,h}=\\mathbf{a}_{h}^{\\top}\\tilde{\\mathbf{u}}_{c,o}+\\mathbf{v}'^{\\top}_{h}\\big[\\operatorname{Core}(\\tilde{\\mathbf{X}}_{c,o});\\,\\mathbf{e}_{c};\\,\\boldsymbol{\\varepsilon}_{g(c)}\\big]+b_{h}+s_{c,o,h},",
+      "id": "novelty_concept:eq:hybrid",
+      "label": "eq:hybrid",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-proposal equation 3",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\mathcal{L}(\\boldsymbol{\\theta})=\\frac{1}{n_{\\mathrm{tr}}}\\sum_{(c,o,h)\\in\\mathcal{I}_{\\mathrm{tr}}}\\tilde{\\sigma}_{c}^{-2}\\,\\rho_{c,o,h}\\big(y_{c,o,h}-\\hat{y}_{c,o,h}\\big)^{2}+\\beta_{\\mathrm{E}}\\,\\operatorname{msq}(\\mathbf{E}^{\\mathrm{c}})+\\beta_{\\mathrm{D}}\\,\\operatorname{msq}(\\mathbf{S}^{\\mathrm{D}})+\\beta_{\\mathrm{G}}\\,\\operatorname{msq}(\\mathbf{S}^{\\mathrm{G}}),",
+      "id": "novelty_concept:eq:loss",
+      "label": "eq:loss",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-proposal equation 4",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\rho_{c,o,h}=\\begin{cases}\\kappa^{-2}, & o+h\\in\\mathcal{P},\\\\ 1, & \\text{otherwise,}\\end{cases}\\qquad \\kappa^{2}=\\frac{\\operatorname{mean}_{\\mathcal{I}^{\\mathcal{P}}_{\\mathrm{tr}}}\\big(\\operatorname{err}^{\\mathrm{sn}}_{c,o,h}/\\sigma_{c}\\big)^{2}}{\\operatorname{mean}_{\\mathcal{I}_{\\mathrm{tr}}\\setminus\\mathcal{I}^{\\mathcal{P}}_{\\mathrm{tr}}}\\big(\\operatorname{err}^{\\mathrm{sn}}_{c,o,h}/\\sigma_{c}\\big)^{2}},",
+      "id": "novelty_concept:eq:pandemic",
+      "label": "eq:pandemic",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-proposal equation 5",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\min_{\\boldsymbol{\\theta}}\\ \\mathcal{L}(\\boldsymbol{\\theta}),",
+      "id": "novelty_concept:eq:objective",
+      "label": "eq:objective",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-proposal equation 6",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\nu_{c,o,h}(\\mathcal{B})=f_{\\hat{\\boldsymbol{\\theta}},h}\\big(\\tilde{\\mathbf{X}}^{\\mathcal{B}}_{c,o},\\,c^{\\mathcal{B}}\\big),",
+      "id": "novelty_concept:eq:coalition",
+      "label": "eq:coalition",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-proposal equation 7",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\max\\big\\{\\big|\\lambda_{1}(\\mathbf{I}+\\mathbf{A})\\big|,\\big|\\lambda_{2}(\\mathbf{I}+\\mathbf{A})\\big|\\big\\}<1,\\qquad \\mathbf{x}^{\\top}\\mathbf{R}\\,\\mathbf{x}\\geq 0\\quad\\text{for all }\\mathbf{x}\\in\\mathbb{R}^{2},",
+      "id": "novelty_concept:eq:phconditions",
+      "label": "eq:phconditions",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-proposal equation 8",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\Delta\\hat{u}^{(h)}_{c,o}=\\mu_{u}\\,\\boldsymbol{\\iota}^{\\top}\\big((\\mathbf{I}+\\mathbf{A})^{h}-\\mathbf{I}\\big)\\mathbf{z}_{c,o},",
+      "id": "novelty_concept:eq:implied",
+      "label": "eq:implied",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-proposal equation 9",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\chi=\\ln\\frac{P_{\\mathrm{EU}}\\,P_{\\mathrm{UI}}\\,P_{\\mathrm{IE}}}{P_{\\mathrm{EI}}\\,P_{\\mathrm{IU}}\\,P_{\\mathrm{UE}}},\\qquad \\gamma=1-\\big|\\lambda_{2}(\\mathbf{P}_{c,o})\\big|,",
+      "id": "novelty_concept:eq:flow",
+      "label": "eq:flow",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-proposal equation 10",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\hat{y}_{c,o,h}\\pm\\hat{q}_{h,g(c)},\\qquad \\hat{q}_{h,g}=\\begin{cases}\\xi^{h,g}_{(\\lceil (n_{h,g}+1)(1-\\alpha)\\rceil)}, & n_{h,g}\\geq n_{\\min},\\\\ \\xi^{h}_{(\\lceil (n_{h}+1)(1-\\alpha)\\rceil)}, & \\text{otherwise,}\\end{cases}",
+      "id": "novelty_concept:eq:gcp",
+      "label": "eq:gcp",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-proposal equation 11",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "contribution",
+      "detail": "",
+      "id": "novelty_concept:contribution:Data-driven seasonal levels",
+      "label": "Data-driven seasonal levels",
+      "paper_blocks": [],
+      "source": {
+        "locator": "facts.contributions",
+        "path": "paper/couplings.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "contribution",
+      "detail": "",
+      "id": "novelty_concept:contribution:Pooled hybrid forecaster",
+      "label": "Pooled hybrid forecaster",
+      "paper_blocks": [],
+      "source": {
+        "locator": "facts.contributions",
+        "path": "paper/couplings.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "contribution",
+      "detail": "",
+      "id": "novelty_concept:contribution:Post-hoc economic lenses",
+      "label": "Post-hoc economic lenses",
+      "paper_blocks": [],
+      "source": {
+        "locator": "facts.contributions",
+        "path": "paper/couplings.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "contribution",
+      "detail": "",
+      "id": "novelty_concept:contribution:Group-conditional conformal intervals",
+      "label": "Group-conditional conformal intervals",
+      "paper_blocks": [],
+      "source": {
+        "locator": "facts.contributions",
+        "path": "paper/couplings.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "detail": "Success criterion: Every one of the seven confirmatory contrasts has its upper 95% bound below zero under the quarter bootstrap and under the economy bootstrap.",
+      "id": "experiment:E10",
+      "label": "Held-out forecast contrasts (H8)",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E10]",
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v08.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "Success criterion: Coverage between 85% and 95% in each of the four groups.",
+      "id": "experiment:E11",
+      "label": "Held-out conformal coverage (H13)",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E11]",
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v08.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "Success criterion: H9: every held-out fold's lowest seed-pair correlation at or above 0.9 with the data start, and the h1 upper bound below zero under both bootstraps in the five economies. H12: every correlation at or above 0.9.",
+      "id": "experiment:E12",
+      "label": "Seasonal start and profile stability (H9, H12)",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E12]",
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v08.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "Success criterion: For each plane: a complex eigenvalue pair with negative real part, at least two thirds of the economies rotating with the pooled sign, and a decay interval excluding zero.",
+      "id": "experiment:E13",
+      "label": "Phase planes of observable cycles (H10)",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E13]",
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v08.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "Success criterion: Efficiency holds for every forecast within 1e-6 percentage points; no attribution claim is judged.",
+      "id": "experiment:E14",
+      "label": "Exact group attribution of the held-out forecasts (P9)",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E14]",
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v08.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "Success criterion: A country-bootstrap interval excluding zero with the predicted sign; H14 needs both its pooled relaxation correlation and its within-economy circulation correlation.",
+      "id": "experiment:E15",
+      "label": "Exploratory cycle and flow lenses (H11, H14)",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E15]",
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v08.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "",
+      "id": "finding:missing",
+      "label": "",
+      "paper_blocks": [],
+      "source": {
+        "locator": "",
+        "path": ""
+      },
+      "status": {
+        "phase": "proposal-implementation / experimental-implementation (Results/discussion.json)",
+        "reason": "no Results/discussion.json for the current protocol experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v08.md yet; 4 product(s) answer an older protocol",
+        "state": "missing"
+      },
+      "type": "finding"
+    },
+    {
+      "detail": "This work introduced a pooled seasonal autoregressive--neural hybrid forecaster for quarterly changes in unemployment. Data-driven seasonal levels started from each economy's training series. Pooled hybrid forecaster, the second component, combined a linear autoregressive highway with a neural core, economy and group embeddings, and a seasonal shift. Post-hoc economic lenses decomposed forecasts by input group and characterized observable labour-market cycles. Group-conditional conformal intervals took their widths from earlier forecast errors by horizon and group. The cycle analysis characterized labour-market dynamics without imposing Hamiltonian structure on the predictor.",
+      "id": "conclusion:conclusions.concl-block-1",
+      "label": "This work introduced a pooled seasonal autoregressive--neural hybrid forecaster for quarterly changes in unemployment.",
+      "paper_blocks": [
+        "conclusions.concl-block-1"
+      ],
+      "source": {
+        "locator": "conclusions.concl-block-1",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "conclusion"
+    },
+    {
+      "detail": "The pooled hybrid obtained the smallest mean absolute error at one to three quarters across the 28 economies on the held-out years 2023 to 2025, 0.320 pp at one quarter, and its margin over per-country SARIMA at one quarter was not distinguishable from zero. Its confirmatory hypothesis, that it beats local linear, pooled ridge and pooled LSTNet comparators at the stated horizons, was nevertheless inconclusive: all seven paired contrasts favoured the hybrid, and five of them excluded zero under two resampling schemes, yet the two pooled ridge contrasts at three quarters did not. Starting the seasonal profiles from the training data kept the learned country profiles stable across seeds and between training windows, and lowered the one-quarter error in the five most seasonal economies, so both descriptive seasonality hypotheses were supported. The post-hoc economic lenses gave mixed readings. Exact group Shapley attribution satisfied efficiency within its tolerance, so its shares could be read as descriptive attributions of each forecast. The fitted phase planes rotated beyond what smoothing alone produces, although their decay stayed below the decay that smoothing alone produced, and the informality plane rested on six economies, too few for the stability hypothesis to be confirmed, which left it inconclusive. Of the two exploratory readings, the one linking the flows' share of attribution to how fast labour-market transitions relax and circulate was supported on the development data, while the one linking cycle-implied unemployment changes to the four-quarter error was inconclusive because its intervals contained zero. The group-conditional conformal intervals did not meet the declared coverage range. Coverage exceeded the upper limit of the range in every group of economies, from 0.955 to 0.993, so the calibration hypothesis was not supported. The miss was over-coverage, not under-coverage, and the Balkans showed both the highest coverage and the widest intervals.",
+      "id": "conclusion:conclusions.concl-block-2",
+      "label": "The pooled hybrid obtained the smallest mean absolute error at one to three quarters across the 28 economies on the held-out years 2023 to 2025, 0.320 pp at one quarter, and its margin over per-country SARIMA at one quarter was not distinguishable from zero.",
+      "paper_blocks": [
+        "conclusions.concl-block-2"
+      ],
+      "source": {
+        "locator": "conclusions.concl-block-2",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "conclusion"
+    },
+    {
+      "detail": "Beyond the forecasts themselves, the consequence concerns those who must justify an unemployment projection to others. A forecast that decomposes exactly over its input groups can be split into the shares each input group contributes, and those shares change with the horizon. Which input groups carry a projection therefore depends on the horizon requested, and that dependence can be reported to whoever relies on it.",
+      "id": "conclusion:conclusions.concl-block-3",
+      "label": "Beyond the forecasts themselves, the consequence concerns those who must justify an unemployment projection to others.",
+      "paper_blocks": [
+        "conclusions.concl-block-3"
+      ],
+      "source": {
+        "locator": "conclusions.concl-block-3",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "conclusion"
+    },
+    {
+      "detail": "One extension would evaluate the hybrid on unemployment series as first released and as revised, using a joint model of revisions to account for uncertainty in the reported rates . A second would update conformal intervals as forecast errors arrive and compare coverage and interval width by horizon and group under sequential recalibration . These tests would clarify how to use the forecasts and their intervals in real time as data are released and revised.",
+      "id": "conclusion:conclusions.concl-block-4",
+      "label": "One extension would evaluate the hybrid on unemployment series as first released and as revised, using a joint model of revisions to account for uncertainty in the reported rates .",
+      "paper_blocks": [
+        "conclusions.concl-block-4"
+      ],
+      "source": {
+        "locator": "conclusions.concl-block-4",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "conclusion"
+    }
+  ],
+  "protocol": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v08.md",
+  "schema": "papersmith.manuscript-graph/v1",
+  "summary": {
+    "counts": {
+      "base_concept": 11,
+      "conclusion": 4,
+      "experiment": 6,
+      "finding": 0,
+      "hypothesis": 7,
+      "novelty_concept": 15,
+      "pillar": 3,
+      "problem": 1,
+      "sota": 52,
+      "topic": 1
+    },
+    "edges": 51,
+    "missing": [
+      "finding"
+    ]
+  },
+  "superseded": [
+    {
+      "name": "Unemployment-Forecast",
+      "product": "implementations/unemployment-forecast/Unemployment-Forecast",
+      "protocol": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v04.md",
+      "stage": "poc",
+      "status": "complete",
+      "version": 4
+    },
+    {
+      "name": "Unemployment-Forecast-Full",
+      "product": "implementations/unemployment-forecast/Unemployment-Forecast-Full",
+      "protocol": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v04.md",
+      "stage": "full",
+      "status": "complete",
+      "version": 4
+    },
+    {
+      "name": "Unemployment-Forecast-Heldout",
+      "product": "implementations/unemployment-forecast/Unemployment-Forecast-Heldout",
+      "protocol": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v05.md",
+      "stage": "full",
+      "status": "complete",
+      "version": 5
+    },
+    {
+      "name": "Unemployment-Forecast-R25-Dev",
+      "product": "implementations/unemployment-forecast/Unemployment-Forecast-R25-Dev",
+      "protocol": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v05.md",
+      "stage": "poc",
+      "status": "complete",
+      "version": 5
+    }
+  ]
+}

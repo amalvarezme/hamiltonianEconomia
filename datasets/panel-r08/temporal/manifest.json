@@ -1,0 +1,46 @@
+{
+  "series": {
+    "COL-M": {
+      "COL": "ilo:COL:COL.BA_358.AGE_10YRBANDS_TOTAL.SEX_T.M"
+    },
+    "four-Q": {
+      "CHL": "ine:CHL:ENE-AS",
+      "COL": "ilo:COL:COL.BA_358.AGE_10YRBANDS_TOTAL.SEX_T.Q",
+      "MKD": "ilo:MKD:MKD.BA_501.AGE_10YRBANDS_TOTAL.SEX_T.Q",
+      "PER": "ilo:PER:PER.BX_375.AGE_10YRBANDS_TOTAL.SEX_T.Q"
+    },
+    "six-Q": {
+      "ALB": "ilo:ALB:ALB.BA_480.AGE_10YRBANDS_TOTAL.SEX_T.Q",
+      "CHL": "ine:CHL:ENE-AS",
+      "COL": "ilo:COL:COL.BA_358.AGE_10YRBANDS_TOTAL.SEX_T.Q",
+      "MEX": "ilo:MEX:MEX.BA_463.AGE_10YRBANDS_TOTAL.SEX_T.Q",
+      "MKD": "ilo:MKD:MKD.BA_501.AGE_10YRBANDS_TOTAL.SEX_T.Q",
+      "PER": "ilo:PER:PER.BX_375.AGE_10YRBANDS_TOTAL.SEX_T.Q"
+    },
+    "five-Q": {
+      "CHL": "ine:CHL:ENE-AS",
+      "COL": "ilo:COL:COL.BA_358.AGE_10YRBANDS_TOTAL.SEX_T.Q",
+      "MKD": "ilo:MKD:MKD.BA_501.AGE_10YRBANDS_TOTAL.SEX_T.Q",
+      "PER": "ilo:PER:PER.BX_375.AGE_10YRBANDS_TOTAL.SEX_T.Q",
+      "ALB": "sotw:ALB:ILO.UNEMP.RT.Q"
+    }
+  },
+  "dated_origins": [],
+  "model_runs": 0,
+  "inputs": {
+    "panel.csv": "b1887bcbce0f800e22fa1118b0d1aa5e1d6f03c3265931c6965efbeaf3703889",
+    "expanded/early_sensitivity.csv": "fe0e80653eac319b660349e0416b3df95d6355f7cafcb990972573fa44083fb3",
+    "expanded/common_quarterly.csv": "22c92f26be7e4a541d7cc3210ffc3015c2c85f2311b8eba56b8c4f5cc00abb7e",
+    "expanded/additional_series.csv": "87af38754ae5aed61901443439e0a74356b1bcf3f13a21f39ce2a3232b54ce6e"
+  },
+  "outputs": {
+    "summary.csv": {
+      "rows": 20,
+      "sha256": "29224626a69b4a5b445e258783894e89157327136344d86be519136e1d4b5ebf"
+    },
+    "windows.csv": {
+      "rows": 3462,
+      "sha256": "f7d58a05a8300dd405898fb8dac6b8818ad28456f70fcb79b57fdbebcb7b2c61"
+    }
+  }
+}

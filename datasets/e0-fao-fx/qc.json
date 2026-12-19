@@ -1,0 +1,45 @@
+{
+  "rows": 2184,
+  "columns": 11,
+  "missing": {},
+  "constant_columns": [
+    "frequency",
+    "domain",
+    "element",
+    "obs_status"
+  ],
+  "duplicates": 0,
+  "ranges": {
+    "value": {
+      "min": 0.634127647,
+      "max": 4922.3
+    },
+    "area_code": {
+      "min": 3.0,
+      "max": 273.0
+    },
+    "area_m49": {
+      "min": 8.0,
+      "max": 807.0
+    },
+    "source_row": {
+      "min": 2.0,
+      "max": 2446.0
+    }
+  },
+  "class_balance": null,
+  "groups": {
+    "count": 9,
+    "min_size": 96,
+    "max_size": 264,
+    "single_class_groups": 0
+  },
+  "status": "warn",
+  "reasons": [
+    "constant columns ['frequency', 'domain', 'element', 'obs_status']"
+  ],
+  "file": "datasets/e0-fao-fx/observations.csv",
+  "sha256": "30ba3f5af9c4a11a147ef3fe95bfa9e49894347f1b886e46b3005a06e4383d07",
+  "checked": "2026-12-12",
+  "domain_checks": []
+}

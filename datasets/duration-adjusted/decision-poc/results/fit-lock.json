@@ -1,0 +1,15 @@
+{
+  "rate": [
+    26.61093924148031,
+    7.8213007509468415
+  ],
+  "widths": {
+    "rate_only": 8.747535964988085,
+    "survival": 5.363157250268255
+  },
+  "source": {
+    "decision.py": "f0d756179b8ea9e9bfc203cfba89491ae3d12db78283866a73b01c17b02eddbd",
+    "DESIGN.md": "f40dcddb0784ba0e9a6e27d845ca842a15c3120798c235179f261ba6745c2106",
+    "reach.py": "3f75af807ad3e413a8354e26c5ccdaa306f6d078ec468aeba60f84726df8bccb"
+  }
+}

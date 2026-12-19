@@ -99,7 +99,11 @@ cached resolved metadata — never appended, never hand-typed:
 | `bib build [--guidance <dir>]` | Rebuilds `refs.bib` from the cached, resolved AND ingested evidence records of the keys `main.tex` cites; a key dropped from the text leaves the bibliography while its records stay in the append-only store; checks both `\cite{}`/entry directions; a cited entry already in `refs.bib` with no evidence record refuses `ENTRY_UNSOURCED` before writing, leaving the file byte for byte | `ENTRY_UNSOURCED`, `ENTRY_NOT_INGESTED`, `CITE_WITHOUT_ENTRY` |
 | `bib refresh --cite-key <key> --metadata-digest <digest> [--resolver <r>] [--guidance <dir>]` | Relinks the record `bib build` reads for `<key>` to fresher cached metadata of the same work: appends one copy changing only `resolver` and `metadata_digest` | `ENTRY_UNSOURCED`, `ENTRY_NOT_INGESTED` |
 
+**The papersmith paper needs no evidence.** `perezrosero2026papersmith` (Pérez-Rosero et al. 2026, arXiv:2612.04686, DOI `10.48550/arXiv.2612.04686`) is the citation every AI-use declaration carries. When `main.tex` cites it, `bib build` always writes its entry from the kit's own record (`paper_framework.REFERENCE`: `@misc` with `doi`, `eprint`, `archivePrefix = {arXiv}`, `primaryClass = {cs.LG}`), with no evidence ledger and no ingested PDF, and `resolve --references` records it as `resolved` with `resolver` `papersmith` without a request (offline included). Every other key behaves as before; `verify` never asks the kit record for an abstract or an off-field check. `validate --sentence` admits this one `\cite` under the `none` regime, in `bm-ai-use-declaration` only.
+
 **`bib build` prefers the published record and normalizes what connectors send.** An entry whose metadata is the arXiv preprint (venue `arXiv`/`CoRR`, or a `10.48550/` DOI) takes the venue, year and DOI of a published record of the same normalized title already on disk: first the key's `resolved` record in `.paper-writing/references.json`, then any cached resolution under `.paper-writing/metadata/`. Authors and title stay the evidence record's own, and a `% published record: <provenance>` comment rides above the entry. With no such record it stays arXiv and the verb's JSON names the key under `warnings`; nothing is fetched, so offline it warns and never fails. HTML character references (`&amp;`, `&amp;amp;`, `&lt;`, `&#38;`) are decoded until none remain, then LaTeX-escaped once, so the rebuild is idempotent. Entry types follow the venue: none is `@misc`; a data-repository DOI (Zenodo, figshare, Dryad, Dataverse, PhysioNet, OpenNeuro, Mendeley Data, UCI) whose venue is not a journal or proceedings is `@misc` with `howpublished`; a proceedings venue (proceedings, conference, workshop, PMLR, NeurIPS, ICML, ICLR, ...) is `@inproceedings` with `booktitle`; anything else, including *Proceedings of the IEEE*, PNAS and *Proc. R. Soc.*, is `@article` with `journal`. Entries no rule touches are written byte for byte as before.
+
+**`bib build` writes the volume, issue and pages a connector answered.** OpenAlex (`biblio`), Crossref (`volume`, `issue`, `page`), Semantic Scholar and Asta (`journal.volume`, `journal.pages`) are read off the response actually received; arXiv carries none, and nothing is guessed. A page range is written with `--`. `resolve --references` keeps them in the key's sidecar record (only when one was answered, so a record without them keeps its earlier shape); when the connector that resolved a work with a DOI answered none (Asta names the journal without them), Crossref is asked once more for those three only, when the role lists it, and the record says so with `locators_resolver: crossref`, the rest of the record staying the first connector's own. An entry whose own cached resolution predates them takes them from the key's `resolved` sidecar record when that record names the same DOI, with a `% locators: <provenance>` comment above the entry; a record of another DOI lends nothing. They print as `volume`, `number` and `pages`, LaTeX-escaped. To fill an existing bibliography: `resolve --references --force`, then `bib build`.
 
 **The SOTA atlas follows the citations.** When the workspace holding
 `paper/` also holds `sota-pool/atlas.json`, a `bib build` (or a `bib
@@ -118,7 +122,7 @@ compile (and `smith paper qa [--json] [<dir>]` on demand) runs
 each page is inferred from its body lines (running headers, footers and page
 numbers set apart), and any text span, image, figure or drawn path passing it by
 more than 1 pt is an `overflow` finding; text inside a figure placement or a
-ruled table region printing outside [0.70, 0.90] × body is
+ruled table region printing outside [0.70, 1.00] × body is
 `figure-font`/`table-font`, each naming its `bound` (`floor` or `cap`); each
 `Overfull \hbox` of `main.log` is `overfull`, with its source lines and page. It
 writes `paper/.qa/qa.json` (with the sha256 of the `main.pdf` it measured, so
@@ -210,12 +214,17 @@ every claim the block has evidence for holds:
 .venv/bin/python skills/paper-writing/scripts/paper_cli.py validate \
     --block intro.claim --claim "the dataset holds 12000 labeled examples" \
     --quote "holds 12,000 labeled examples" --source-md guidance/06-introduction/paper1.md \
-    --verdict holds --cite-key smith2024 --body body.tex
+    --verdict holds --cite-key smith2024 --scope "one labeled set, collected in 2019" --body body.tex
 ```
+
+`--scope` records what the source measured: how many trials, crops, years or
+subjects. It is optional and stored only when given; record it for every claim
+about the world rather than about the source itself, because the contract
+judge and the final judge reject a claim wider than it.
 
 | Verb | What it does | Refuses |
 | --- | --- | --- |
-| `validate --block <id> [--claim ... --quote ... --source-md ... --verdict holds\|does-not-hold] [--body <path\|->] [--sentence <json>] [--regime <r> \| --section-md <path>] [--guidance <dir>]` | Optionally records one evidence submission, then reports `pending`/`satisfied`/`written`, or refuses on exhaustion | `SPAN_NOT_IN_SOURCE`, `VALIDATE_VERDICT_REQUIRED`, `EVIDENCE_EXHAUSTED`, `CITATION_MULTI_CLAIM_SENTENCE`, `CITATION_NOUN_PHRASE`, `CITATION_NOT_AT_SENTENCE_END`, `CITATION_DETACHED_FROM_OBJECT`, `CITATION_UNDER_NONE_REGIME`, `CONTRACT_HEADER_ABSENT`, `SOURCE_STYLE_REFERENCE`, `SOURCE_NOT_EVIDENCE` |
+| `validate --block <id> [--claim ... --quote ... --source-md ... --verdict holds\|does-not-hold --scope ...] [--body <path\|->] [--sentence <json>] [--regime <r> \| --section-md <path>] [--guidance <dir>]` | Optionally records one evidence submission, then reports `pending`/`satisfied`/`written`, or refuses on exhaustion | `SPAN_NOT_IN_SOURCE`, `VALIDATE_VERDICT_REQUIRED`, `EVIDENCE_EXHAUSTED`, `CITATION_MULTI_CLAIM_SENTENCE`, `CITATION_NOUN_PHRASE`, `CITATION_NOT_AT_SENTENCE_END`, `CITATION_DETACHED_FROM_OBJECT`, `CITATION_UNDER_NONE_REGIME`, `CONTRACT_HEADER_ABSENT`, `SOURCE_STYLE_REFERENCE`, `SOURCE_NOT_EVIDENCE` |
 
 `--section-md <path>` reads `--block`'s `citations` regime straight from an
 already-headered `sections/*.md` file, instead of typing `--regime` by

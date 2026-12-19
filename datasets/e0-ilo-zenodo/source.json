@@ -1,0 +1,122 @@
+{
+  "doi": "10.5281/zenodo.24486853",
+  "version": "2026-11-20",
+  "metadata": {
+    "url": "https://zenodo.org/api/records/24486853/files/datapackage.json/content",
+    "retrieved_utc": "2026-12-13T04:41:17+00:00",
+    "status": 200,
+    "sha256": "0ee18aa1b4abb159771f71c9056ff388f864e16e8f45bcd4c4f71d6812dd4421",
+    "bytes": 174415
+  },
+  "series": {
+    "ILO.UNEMP.RT.M": {
+      "series_id": "ILO.UNEMP.RT.M",
+      "label": "Unemployment Rate (Monthly)",
+      "category": "Labor",
+      "unit": "% of labour force",
+      "frequency": "M",
+      "source_name": "ILOSTAT (International Labour Organization)",
+      "source_url": "https://ilostat.ilo.org",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Source: ILOSTAT, International Labour Organization. Licensed CC BY 4.0."
+    },
+    "ILO.UNEMP.RT.Q": {
+      "series_id": "ILO.UNEMP.RT.Q",
+      "label": "Unemployment rate, both sexes, publisher 15+ classification (ICLS13) (quarterly, ILOSTAT)",
+      "category": "Labor",
+      "unit": "%",
+      "frequency": "Q",
+      "source_name": "ILOSTAT (International Labour Organization)",
+      "source_url": "https://ilostat.ilo.org/data/bulk/",
+      "licence": "CC-BY-4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Source: ILOSTAT, International Labour Organization (ILO), CC BY 4.0. SOTW selects exact dimensions and a reviewed national source per country; no endorsement by the ILO is implied."
+    }
+  },
+  "source_schema": [
+    {
+      "name": "series_id",
+      "type": "string",
+      "constraints": {
+        "required": true
+      },
+      "description": "Statistics of the World series code. Join it to the series list in datapackage.json for the series name, unit, publisher and credit line."
+    },
+    {
+      "name": "geo",
+      "type": "string",
+      "constraints": {
+        "required": true
+      },
+      "description": "Country or area: usually an ISO 3166-1 alpha-3 code; some series use an aggregate code such as EU27, EA20 or WLD, or the source's own area code."
+    },
+    {
+      "name": "freq",
+      "type": "string",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "A",
+          "Q",
+          "M",
+          "W",
+          "D"
+        ]
+      },
+      "description": "A annual, Q quarterly, M monthly, W weekly, D daily."
+    },
+    {
+      "name": "period",
+      "type": "string",
+      "constraints": {
+        "required": true
+      },
+      "description": "The period as published: YYYY, YYYY-Qn, YYYY-MM or YYYY-MM-DD."
+    },
+    {
+      "name": "period_start",
+      "type": "date",
+      "constraints": {
+        "required": true
+      },
+      "description": "First day of the period."
+    },
+    {
+      "name": "value",
+      "type": "number",
+      "description": "The reading, in the unit given in the series list. Empty when no value is held."
+    },
+    {
+      "name": "obs_status",
+      "type": "string",
+      "description": "Status flag, where one is recorded (P provisional, R revised, E estimated). Usually empty."
+    },
+    {
+      "name": "licence",
+      "type": "string",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "CC-BY-4.0",
+          "public-domain",
+          "Open Government Licence v3.0",
+          "EU-2011-833",
+          "OECD Data Terms",
+          "OGL-Canada-2.0"
+        ]
+      },
+      "description": "Licence of this reading's source. /open-data says what each one asks of you."
+    }
+  ],
+  "observations": {
+    "url": "https://zenodo.org/api/records/24486853/files/observations.csv/content",
+    "retrieved_utc": "2026-12-13T04:42:34+00:00",
+    "bytes": 102910363,
+    "lines_including_header": 1513075,
+    "sha256": "763220d01627fbb052277d36c87e25d21b52b44fe09692737a9ba120c767f0f3",
+    "md5": "b9dc8d7b5343b617dcc007ca665fc819"
+  },
+  "extract_sha256": "8f48c71919b9d17dc0e0ffe2dd89f50bdffe0a3695919d82a37d03b1ca4750c9",
+  "checksum_url": "https://zenodo.org/api/records/24486853/files/SHA256SUMS/content"
+}

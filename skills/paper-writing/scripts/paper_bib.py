@@ -69,6 +69,7 @@ from urllib.parse import quote
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import paper_block  # noqa: E402 -- the atomic write of the reference sidecar
 import paper_evidence  # noqa: E402
+import paper_framework  # noqa: E402
 import paper_guidance  # noqa: E402 -- no-citation-before-its-paper-is-ingested, item 2: the ingestion check
 import paper_resolve  # noqa: E402
 
@@ -385,6 +386,9 @@ def entry_from_record(paper_dir: Path, record: dict, *, guidance_dir: Path) -> d
         # stay absent when it did not -- never invented here.
         "authors": cached.get("authors") or [],
         "venue": cached.get("venue"),
+        "volume": cached.get("volume"),
+        "issue": cached.get("issue"),
+        "pages": cached.get("pages"),
         "resolver": resolver,
         "metadata_digest": digest,
     }
@@ -519,10 +523,19 @@ def _entry_text(entry: dict) -> str:
         lines.append(f"  title = {{{_latex_escape(_decode_entities(entry['title']))}}},")
     if venue_field:
         lines.append(f"  {venue_field} = {{{_latex_escape(_decode_entities(entry['venue']))}}},")
+    for field, bib_field in (("volume", "volume"), ("issue", "number"), ("pages", "pages")):
+        if entry.get(field):
+            lines.append(f"  {bib_field} = {{{_latex_escape(str(entry[field]))}}},")
     if entry.get("doi"):
         lines.append(f"  doi = {{{entry['doi']}}},")
     if entry.get("year") is not None:
         lines.append(f"  year = {{{entry['year']}}},")
+    # A preprint entry the kit ships (`framework_entry`): the arXiv identity.
+    if entry.get("eprint"):
+        lines.append(f"  eprint = {{{entry['eprint']}}},")
+        lines.append("  archivePrefix = {arXiv},")
+        if entry.get("primary_class"):
+            lines.append(f"  primaryClass = {{{entry['primary_class']}}},")
     lines.append("}")
     # Provenance rides ABOVE the entry as a BibTeX comment, never inside it as
     # a `note` field. A `note` PRINTS: the `plain` style rendered every
@@ -537,6 +550,8 @@ def _entry_text(entry: dict) -> str:
     comment = f"% resolver={entry['resolver']}; metadata_digest={entry['metadata_digest']}"
     if entry.get("published_from"):
         comment += f"\n% published record: {entry['published_from']}"
+    if entry.get("locators_from"):
+        comment += f"\n% locators: {entry['locators_from']}"
     return comment + "\n" + "\n".join(lines) + "\n"
 
 
@@ -571,6 +586,32 @@ def _published_candidates(paper_dir: Path, cite_key: str) -> list[tuple[dict, st
     return candidates
 
 
+_LOCATORS = ("volume", "issue", "pages")
+
+
+def _with_locators(paper_dir: Path, entry: dict) -> dict:
+    """An entry whose own resolution carries no volume, issue or pages takes
+    them from the `resolve --references` sidecar record of the same key, only
+    when that record names the same DOI. Offline; an unreadable sidecar, or a
+    record of another work, leaves the entry as it is."""
+    if any(entry.get(field) for field in _LOCATORS):
+        return entry
+    doi = _bare_doi(entry.get("doi")).lower()
+    if not doi.startswith("10."):
+        return entry
+    try:
+        record = read_references(paper_dir).get(entry["cite_key"])
+    except (OSError, ValueError):
+        return entry
+    if not record or record.get("status") != "resolved":
+        return entry
+    named = {_bare_doi(record.get("identifier")).lower(), _bare_doi(record.get("link")).lower()}
+    if doi not in named or not any(record.get(field) for field in _LOCATORS):
+        return entry
+    return {**entry, **{field: record.get(field) for field in _LOCATORS},
+            "locators_from": f"references.json ({record.get('locators_resolver') or record.get('resolver') or 'unknown'})"}
+
+
 def _prefer_published(paper_dir: Path, entry: dict) -> tuple[dict, str | None]:
     """`(entry, warning)`. An entry whose metadata names the arXiv preprint
     takes the venue, year and DOI of a published record of the same work
@@ -602,6 +643,42 @@ def _prefer_published(paper_dir: Path, entry: dict) -> tuple[dict, str | None]:
     )
 
 
+def framework_entry() -> dict:
+    """The `refs.bib` entry of the papersmith paper, from the kit's own record
+    (`paper_framework.REFERENCE`): no evidence ledger, no ingested PDF, no
+    network. It is an `@misc` preprint (no venue), carrying its arXiv identity,
+    so `_entry_text` prints it and `_prefer_published` leaves it alone."""
+    ref = paper_framework.reference()
+    return {
+        "cite_key": ref["cite_key"], "title": ref["title"], "authors": ref["authors"],
+        "year": ref["year"], "doi": ref["doi"], "venue": None, "eprint": ref["arxiv_id"],
+        "primary_class": ref["primary_class"], "resolver": paper_framework.FRAMEWORK_RESOLVER,
+        "metadata_digest": "kit-record",
+    }
+
+
+def framework_reference_record(retrieved: str) -> dict:
+    """The `.paper-writing/references.json` record of the papersmith paper,
+    shaped by `_reference_record`. `resolver` marks it as the kit's own, so
+    `verify` never asks it for an abstract or an off-field check."""
+    ref = paper_framework.reference()
+    return {
+        "status": "resolved", "resolver": paper_framework.FRAMEWORK_RESOLVER,
+        "identifier": ref["arxiv_id"], "title": ref["title"], "abstract": None,
+        "year": ref["year"], "venue": "arXiv", "link": ref["url"], "digest": None,
+        "retrieved": retrieved,
+    }
+
+
+def with_framework_reference(references: dict, main_tex_bytes: bytes) -> dict:
+    """`references` plus the papersmith paper's kit record when `main.tex`
+    cites it and the sidecar holds none (read-only: never writes the sidecar)."""
+    key = paper_framework.CITE_KEY
+    if key in references or key not in cited_keys(main_tex_bytes):
+        return references
+    return {**references, key: framework_reference_record("")}
+
+
 def build_refs_bib(paper_dir: Path, records: list[dict], *, guidance_dir: Path,
                    cited: set[str] = frozenset()) -> dict:
     """Rebuilds `paper/refs.bib` WHOLE, sorted by cite key -- never appended
@@ -618,12 +695,15 @@ def build_refs_bib(paper_dir: Path, records: list[dict], *, guidance_dir: Path,
     by_key: dict[str, dict] = {}
     for record in records:
         cite_key = record.get("cite_key")
-        if cite_key:
+        if cite_key and cite_key != paper_framework.CITE_KEY:
             by_key[cite_key] = record
+    # The papersmith paper is the kit's own reference: written whenever the
+    # manuscript cites it, from `framework_entry`, never from an evidence record.
+    framework = paper_framework.CITE_KEY in cited
     refs_path = paper_dir / "refs.bib"
     existing = refs_path.read_bytes() if refs_path.is_file() else b""
     held = set(parse_bib(existing.decode("utf-8", errors="replace")))
-    lost = sorted((set(cited) & held) - set(by_key))
+    lost = sorted((set(cited) & held) - set(by_key) - ({paper_framework.CITE_KEY} if framework else set()))
     if lost:
         raise Refused(
             "ENTRY_UNSOURCED",
@@ -631,7 +711,7 @@ def build_refs_bib(paper_dir: Path, records: list[dict], *, guidance_dir: Path,
             "have no evidence record -- `bib build` writes only what `validate` recorded, so validate "
             "each key against an ingested paper first",
         )
-    if held and not by_key:
+    if held and not by_key and not framework:
         raise Refused(
             "ENTRY_UNSOURCED",
             f"refs.bib was left untouched: no evidence record names a cited key, so rebuilding it "
@@ -644,10 +724,13 @@ def build_refs_bib(paper_dir: Path, records: list[dict], *, guidance_dir: Path,
     published: dict[str, str] = {}
     for index, entry in enumerate(entries):
         entries[index], warning = _prefer_published(paper_dir, entry)
+        entries[index] = _with_locators(paper_dir, entries[index])
         if warning:
             warnings.append(warning)
         if entries[index].get("published_from"):
             published[entry["cite_key"]] = entries[index]["venue"]
+    if framework:
+        entries = sorted(entries + [framework_entry()], key=lambda entry: entry["cite_key"])
     text = "".join(_entry_text(entry) for entry in entries)
     refs_path.write_text(text, encoding="utf-8")
     result = {"path": str(refs_path), "entries": [entry["cite_key"] for entry in entries]}
@@ -746,7 +829,8 @@ def refresh_metadata(
         )
     if (winner.get("verdict") not in ("holds", "does-not-hold") or not winner.get("source_md")
             or not winner.get("quote") or not winner.get("locator")
-            or set(winner) != set(paper_evidence.EvidenceRecord.__dataclass_fields__)):
+            # `scope` is optional on disk: written only when declared, absent from older records.
+            or set(winner) | {"scope"} != set(paper_evidence.EvidenceRecord.__dataclass_fields__)):
         raise Refused(
             "ENTRY_NOT_INGESTED",
             f"{cite_key!r}: its current evidence record carries no located, verdict-bearing span -- "
@@ -900,7 +984,31 @@ def _reference_record(status: str, retrieved: str, identifier: str | None, resul
         "link": _reference_link(found) if result else None,
         "digest": found.get("metadata_digest"),
         "retrieved": retrieved,
+        # The locators only when the connector answered one, so a record of a
+        # work without them keeps the sidecar's earlier shape.
+        **{field: found[field] for field in ("volume", "issue", "pages", "locators_resolver")
+           if found.get(field)},
     }
+
+
+def _crossref_locators(result: dict, *, connectors: list, role: str, config: dict, down: dict) -> dict:
+    """A resolved record with a DOI and no volume, issue or pages asks Crossref
+    once for those three only, when the role lists Crossref and it was not set
+    aside: some connectors (Asta) name the journal without them. The rest of
+    the record stays the first connector's own; what Crossref answered is
+    marked with `locators_resolver`. No answer leaves the record as it was."""
+    doi = _bare_doi(result.get("doi")) or _bare_doi(result.get("identifier"))
+    if (any(result.get(field) for field in _LOCATORS) or not doi.lower().startswith("10.")
+            or result.get("resolver") == "crossref" or "crossref" not in connectors
+            or ("crossref", "identifier") in down):
+        return result
+    answer, failure = _ask(lambda: paper_resolve.resolve_identifier(
+        doi, resolver="crossref", role=role, config=config))
+    if failure:
+        _set_aside(down, "crossref", "identifier", failure)
+    if not answer or not any(answer.get(field) for field in _LOCATORS):
+        return result
+    return {**result, **{field: answer.get(field) for field in _LOCATORS}, "locators_resolver": "crossref"}
 
 
 def _ask(call) -> tuple[object, str | None]:
@@ -1026,6 +1134,9 @@ def resolve_references(paper_dir: Path, main_tex_bytes: bytes, refs_bib_bytes: b
             records[key] = kept
             reused += 1
             continue
+        if key == paper_framework.CITE_KEY:
+            records[key] = framework_reference_record(retrieved)
+            continue
         entry = bib.get(key)
         named = bib_identifiers(identity_fields(entry)) if entry else []
         if entry is None:
@@ -1036,6 +1147,8 @@ def resolve_references(paper_dir: Path, main_tex_bytes: bytes, refs_bib_bytes: b
             status, result = _resolve_reference(entry, connectors=connectors, role=role, config=config,
                                                 down=down)
             streak = streak + 1 if status == "unreachable" else 0
+            if status == "resolved":
+                result = _crossref_locators(result, connectors=connectors, role=role, config=config, down=down)
         if status != "resolved" and kept is not None:
             records[key] = kept
             continue

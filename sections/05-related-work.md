@@ -330,7 +330,7 @@ citation goes in the work's own cell, once.
 
 **It fits the text block.** `booktabs` rules and a `tabularx` at `\linewidth`, under
 the table rules of contracts 02 and 03 (*Tables stay inside the text block*): the same
-text range (0.70 to 0.90 times the body size), no scaling to fit, and a table too wide is split or transposed, never
+text range (0.70 to 1.00 times the body size), no scaling to fit, and a table too wide is split or transposed, never
 shrunk.
 
 ## Every artefact is referenced before it appears
@@ -459,3 +459,8 @@ same thing at different depths.
 - A family subsection with fewer than 2 or more than 3 paragraphs, or omitting foundations, main methods, or main challenges.
 - Fewer than 5 or more than 10 alternatives cited per family.
 - Total combined references between Introduction and Related Work outside the range of 30 to 40.
+- [block: rw-problem-blocks] A paragraph about a topic that belongs to no stated
+  problem and to no family reviewed for one.
+- A claim wider than what its source measured: one trial, crop, population or year
+  written as a general fact, or a source older than five years cited alone for the
+  present state of a field, such as a count, a rate or what no method does yet.

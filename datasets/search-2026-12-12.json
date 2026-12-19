@@ -1,0 +1,63 @@
+{
+  "query": "unemployment inflation exchange rates",
+  "retrieved": "2026-12-12",
+  "hosts": {
+    "huggingface": {
+      "status": "ok",
+      "count": 0
+    },
+    "zenodo": {
+      "status": "ok",
+      "count": 5
+    }
+  },
+  "hits": [
+    {
+      "host": "zenodo",
+      "ref": "19431509",
+      "title": "DYNAMIC MACROECONOMIC INDICATORS AND THEIR IMPACT ON ECONOMIC GROWTH",
+      "url": "https://zenodo.org/records/19431509",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "host": "zenodo",
+      "ref": "16994214",
+      "title": "Hybrid modeling of the gross domestic product of Nigeria from 1970--2023",
+      "url": "https://zenodo.org/records/16994214",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "host": "zenodo",
+      "ref": "18898031",
+      "title": "THE IMPACT OF EXCHANGE RATE VOLATILITY AND MONETARY POLICY ON IMPORT PRICE DYNAMICS: AN ECONOMETRIC ANALYSIS",
+      "url": "https://zenodo.org/records/18898031",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "host": "zenodo",
+      "ref": "19144697",
+      "title": "THE IMPACT OF EXCHANGE RATE VOLATILITY AND MONETARY POLICY ON IMPORT PRICE DYNAMICS: AN ECONOMETRIC ANALYSIS",
+      "url": "https://zenodo.org/records/19144697",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "host": "zenodo",
+      "ref": "20503973",
+      "title": "ANALYSIS OF THE IMPACT OF MACROECONOMIC FACTORS ON THE STOCK MARKET OF THE REPUBLIC OF UZBEKISTAN",
+      "url": "https://zenodo.org/records/20503973",
+      "license": "cc-by-4.0",
+      "retrieved": "2026-12-12"
+    }
+  ],
+  "manual": [
+    {
+      "name": "Google Dataset Search",
+      "note": "no public API: open it by hand",
+      "url": "https://datasetsearch.research.google.com/search?query=unemployment%20inflation%20exchange%20rates"
+    }
+  ]
+}

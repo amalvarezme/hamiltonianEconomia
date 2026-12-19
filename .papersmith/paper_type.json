@@ -1,0 +1,162 @@
+{
+ "scores": [
+  {
+   "type": "applied-ai",
+   "status": "available",
+   "line": "experimental",
+   "score": 50,
+   "raw": 1.0,
+   "matched": [],
+   "pool_matched": [
+    "machine learning",
+    "deep learning",
+    "architecture",
+    "outperform",
+    "classifier",
+    "algorithm",
+    "baseline",
+    "network",
+    "neural",
+    "propos",
+    "model"
+   ],
+   "variant": null
+  },
+  {
+   "type": "review",
+   "status": "available",
+   "line": "review",
+   "score": 38,
+   "raw": 0.75,
+   "matched": [],
+   "pool_matched": [
+    "state of the art",
+    "literature",
+    "systematic"
+   ],
+   "variant": null
+  },
+  {
+   "type": "observational-measurement",
+   "status": "available",
+   "line": "observational-measurement",
+   "score": 100,
+   "raw": 2.0,
+   "matched": [
+    "survey"
+   ],
+   "pool_matched": [
+    "sensitivity",
+    "econometric",
+    "regression",
+    "validation",
+    "prediction",
+    "indicator",
+    "composite",
+    "weighting",
+    "accuracy",
+    "territor",
+    "ranking",
+    "policy",
+    "survey",
+    "index"
+   ],
+   "variant": "observational"
+  },
+  {
+   "type": "experiment-intervention",
+   "status": "available",
+   "line": "experiment-intervention",
+   "score": 25,
+   "raw": 0.5,
+   "matched": [],
+   "pool_matched": [
+    "intervention",
+    "treatment"
+   ],
+   "variant": "human-trial"
+  },
+  {
+   "type": "qualitative-participatory",
+   "status": "available",
+   "line": "qualitative-participatory",
+   "score": 25,
+   "raw": 0.5,
+   "matched": [],
+   "pool_matched": [
+    "case study",
+    "scenario"
+   ],
+   "variant": null
+  },
+  {
+   "type": "hardware",
+   "status": "available",
+   "line": "hardware",
+   "score": 50,
+   "raw": 1.0,
+   "matched": [],
+   "pool_matched": [
+    "instrument",
+    "embedded",
+    "hardware",
+    "device"
+   ],
+   "variant": null
+  },
+  {
+   "type": "lab-simulation",
+   "status": "available",
+   "line": "lab-simulation",
+   "score": 88,
+   "raw": 1.75,
+   "matched": [
+    "hamiltonian"
+   ],
+   "pool_matched": [
+    "hamiltonian",
+    "monte carlo",
+    "simulation"
+   ],
+   "variant": "modelling-simulation"
+  },
+  {
+   "type": "data-resource",
+   "status": "available",
+   "line": "data-resource",
+   "score": 50,
+   "raw": 1.0,
+   "matched": [],
+   "pool_matched": [
+    "recordings",
+    "challenge",
+    "benchmark",
+    "database",
+    "dataset"
+   ],
+   "variant": null
+  },
+  {
+   "type": "restructured-draft",
+   "status": "available",
+   "line": "restructure",
+   "score": 0,
+   "raw": 0.0,
+   "matched": [],
+   "pool_matched": [],
+   "variant": null
+  }
+ ],
+ "suggested": "observational-measurement",
+ "confidence": "medium",
+ "idea_sha256": "7831e8f4fcebb02529a6b83a915856b9ac2515be5e10775b209f890942fcb551",
+ "pool_sha256": "8261db3fc3f601b71b0e792d5e0ae42415ec7d082efac44e1cd201358cc1e452",
+ "computed_at": "2026-12-14T21:57:52Z",
+ "agreed": "applied-ai",
+ "agreed_variant": null,
+ "agreed_by": "operator",
+ "agreed_at": "2026-12-14T22:41:21Z",
+ "agreed_idea_sha256": "7831e8f4fcebb02529a6b83a915856b9ac2515be5e10775b209f890942fcb551",
+ "agreed_rationale": "The primary contribution is the coupled group port-Hamiltonian forecaster as a structural regularizer, which must stay competitive against baselines; explanation and calibration checks are properties of that method.",
+ "agreed_stale": false
+}

@@ -1,0 +1,200 @@
+{
+  "protocol": "experiments-retrospective-unemployment-forecasting-and-selective-shapley-v01",
+  "experiment": "E1",
+  "purpose": "timing probe only; no score computed or kept",
+  "seed": 0,
+  "threads": 1,
+  "dtype": "float64",
+  "machine": {
+    "cpu": "x86_64",
+    "python": "3.14.10",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.5.5"
+  },
+  "widths": {
+    "ph": 16,
+    "a": 13,
+    "b": 24
+  },
+  "parameters": {
+    "ph": 1229,
+    "a": 1215,
+    "b": 1234
+  },
+  "data": {
+    "monthly": {
+      "origin": "2020-12",
+      "series": "ilo:COL:COL.BA_358.AGE_10YRBANDS_TOTAL.SEX_T.M",
+      "start": "2010-02",
+      "cutoff": "2020-12",
+      "periods": 131,
+      "leads": [
+        6,
+        9,
+        12
+      ],
+      "track": "COL-M"
+    },
+    "quarterly": {
+      "origin": "2020-Q4",
+      "series": "ilo:COL:COL.BA_358.AGE_10YRBANDS_TOTAL.SEX_T.Q",
+      "start": "2013-Q1",
+      "cutoff": "2020-Q4",
+      "periods": 32,
+      "leads": [
+        2,
+        3,
+        4
+      ],
+      "track": "four-Q"
+    }
+  },
+  "fits": {
+    "monthly": [
+      {
+        "arm": "ph",
+        "width": 16,
+        "parameters": 1229,
+        "anchors": 120,
+        "train_seconds": 22.58,
+        "forecast_seconds": 0.0317,
+        "seconds_per_step": 0.0753,
+        "substeps": {
+          "2": 3600,
+          "4": 0,
+          "8": 0,
+          "16": 0
+        },
+        "mean_substeps": 2.0,
+        "unresolved_month": false,
+        "solver": {
+          "residual": 2.8047318850228677e-13,
+          "balance": 1.963151863293433e-13,
+          "fallback": 0,
+          "iterations": 11,
+          "balance_within_1e-8": true
+        }
+      },
+      {
+        "arm": "a",
+        "width": 13,
+        "parameters": 1215,
+        "anchors": 120,
+        "train_seconds": 2.98,
+        "forecast_seconds": 0.0041,
+        "seconds_per_step": 0.0099,
+        "substeps": {
+          "2": 3600,
+          "4": 0,
+          "8": 0,
+          "16": 0
+        },
+        "mean_substeps": 2.0,
+        "unresolved_month": false
+      },
+      {
+        "arm": "b",
+        "width": 24,
+        "parameters": 1234,
+        "anchors": 120,
+        "train_seconds": 128.64,
+        "forecast_seconds": 0.0226,
+        "seconds_per_step": 0.4288,
+        "substeps": {
+          "2": 206,
+          "4": 411,
+          "8": 1544,
+          "16": 1439
+        },
+        "mean_substeps": 10.398,
+        "unresolved_month": false
+      }
+    ],
+    "quarterly": [
+      {
+        "arm": "ph",
+        "width": 16,
+        "parameters": 1229,
+        "anchors": 25,
+        "train_seconds": 11.69,
+        "forecast_seconds": 0.0206,
+        "seconds_per_step": 0.039,
+        "substeps": {
+          "2": 1089,
+          "4": 111,
+          "8": 0,
+          "16": 0
+        },
+        "mean_substeps": 2.185,
+        "unresolved_month": false,
+        "solver": {
+          "residual": 6.490520894906304e-12,
+          "balance": 9.175549209317069e-12,
+          "fallback": 0,
+          "iterations": 30,
+          "balance_within_1e-8": true
+        }
+      },
+      {
+        "arm": "a",
+        "width": 13,
+        "parameters": 1215,
+        "anchors": 25,
+        "train_seconds": 1.17,
+        "forecast_seconds": 0.0017,
+        "seconds_per_step": 0.0039,
+        "substeps": {
+          "2": 1200,
+          "4": 0,
+          "8": 0,
+          "16": 0
+        },
+        "mean_substeps": 2.0,
+        "unresolved_month": false
+      },
+      {
+        "arm": "b",
+        "width": 24,
+        "parameters": 1234,
+        "anchors": 25,
+        "train_seconds": 25.82,
+        "forecast_seconds": 0.0105,
+        "seconds_per_step": 0.0861,
+        "substeps": {
+          "2": 27,
+          "4": 120,
+          "8": 1053,
+          "16": 0
+        },
+        "mean_substeps": 7.465,
+        "unresolved_month": false
+      }
+    ]
+  },
+  "projection": {
+    "primary": {
+      "country_origins": 206,
+      "neural_fits": 3708,
+      "cpu_hours": 29.47,
+      "wall_hours_20_processes": 1.47
+    },
+    "lag1": {
+      "country_origins": 196,
+      "neural_fits": 3528,
+      "cpu_hours": 28.82,
+      "wall_hours_20_processes": 1.44
+    },
+    "lag2": {
+      "country_origins": 143,
+      "neural_fits": 2574,
+      "cpu_hours": 25.21,
+      "wall_hours_20_processes": 1.26
+    }
+  },
+  "assumptions": [
+    "drivers over the forecast path carry the cutoff value forward in training and forecasting (no realized future path)",
+    "representative origin is the last origin of each track (longest history, includes 2020)",
+    "delayed audits are projected with the zero-delay per-fit time; their rollouts are one or two native steps longer",
+    "decoder residual bound 0.3 and control A width-by-width MLP follow the v4b.6 student; the protocol fixes neither number"
+  ]
+}

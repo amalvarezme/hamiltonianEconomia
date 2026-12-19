@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://api.db.nomics.world/v22/series/ILO/UNE_DEAP_SEX_AGE_RT/ALB+BIH+CHL+COL+MEX+MKD+MNE+PER+SRB..AGE_10YRBANDS_TOTAL.SEX_T.M+Q?limit=250&observations=1",
+    "retrieved_utc": "2026-12-13T04:24:30+00:00",
+    "status": 200,
+    "sha256": "32579eeac7f18722f13dc5dfa05c212662d69e58d6c2793feb1e9905659fb474",
+    "bytes": 81806,
+    "file": "raw/UNE_DEAP_SEX_AGE_RT.json"
+  },
+  {
+    "url": "https://api.db.nomics.world/v22/series/ILO/CPI_NCYR_COI_RT/ALB+BIH+CHL+COL+MEX+MKD+MNE+PER+SRB..COI_COICOP_CP01T12.M?limit=250&observations=1",
+    "retrieved_utc": "2026-12-13T04:24:32+00:00",
+    "status": 200,
+    "sha256": "3ea401fd5d53354d0c0b92790884c7e6f58a286e51859417b700d491bca2556a",
+    "bytes": 105606,
+    "file": "raw/CPI_NCYR_COI_RT.json"
+  }
+]

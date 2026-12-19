@@ -1,0 +1,14 @@
+{
+  "optimal": {
+    "unchanged": 0.7608030850377958,
+    "fixed": 0.6930886505684603,
+    "interval": 0.651426840536729,
+    "generator_cost_draw": 0.2844989703492886
+  },
+  "feedback": {
+    "unchanged": 0.60291658291745,
+    "fixed": 3.9561330129448318,
+    "interval": 3.062822027152278,
+    "generator_cost_draw": 4.266876423966861
+  }
+}

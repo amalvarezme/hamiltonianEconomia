@@ -1,0 +1,112 @@
+track,iso,check,status,evidence
+COL-M,*,locked_hashes,pass,panel.csv sha256 b1887bcbce0f800e22fa1118b0d1aa5e1d6f03c3265931c6965efbeaf3703889; temporal/windows.csv sha256 f7d58a05a8300dd405898fb8dac6b8818ad28456f70fcb79b57fdbebcb7b2c61
+COL-M,*,track_calendar,pass,"84 common origins 2014-01..2020-12; horizons (6, 9, 12) months for every country; first history start ['2010-02']; protocol expects 84 origins 2014-01..2020-12, start 2010-02"
+COL-M,*,target_period,not_applicable,latest target 2021-12; protocol requires all targets before 2020: False
+COL-M,CHL,chile_target_nonoverlap,not_applicable,Chile is not in this track
+COL-M,COL,series_identifier,pass,ilo:COL:COL.BA_358.AGE_10YRBANDS_TOTAL.SEX_T.M; temporal manifest ilo:COL:COL.BA_358.AGE_10YRBANDS_TOTAL.SEX_T.M; 143/143 rows 2010-02..2021-12 with frequency ['M']
+COL-M,COL,survey_window,pass,reference window equals the calendar month for 143/143 rows; mismatches []
+COL-M,COL,age_sex_scope,pass,"COL.BA_358.AGE_10YRBANDS_TOTAL.SEX_T.M: total age category, both sexes; no ages summed (e0-ilo-archive/README.md)"
+COL-M,COL,geographic_scope,limitation,"scope ['not_confirmed']; ILO scope is assigned only from explicit source qualifiers, so not_confirmed is not a national-coverage certification"
+COL-M,COL,adjustment_and_revision,limitation,edition ['2024-02-20']; restriction ['scope_and_adjustment_check']; archived OBSV_STATUS other than B/R in window: []
+COL-M,COL,cpi_definition,pass,column inflation_yoy_pct; windows use ['inflation_yoy_pct']; default inflation_source ['gem']
+COL-M,COL,country_terms,pass,"gem: CC-BY-4.0 (e0-wb-gem/observations.csv, qc warn); ilo: CC-BY-4.0 (e0-ilo-archive/observations.csv, qc pass)"
+COL-M,COL,nonmissing_inputs,pass,"unemployment, inflation_yoy_pct and gem_fx_lcu_usd finite over every input history, target finite; 0 gaps []"
+COL-M,COL,break_flags,pass,no break flag (panel flag or archived OBSV_STATUS B) after a window start; 0 origins affected []
+four-Q,*,locked_hashes,pass,panel.csv sha256 b1887bcbce0f800e22fa1118b0d1aa5e1d6f03c3265931c6965efbeaf3703889; temporal/windows.csv sha256 f7d58a05a8300dd405898fb8dac6b8818ad28456f70fcb79b57fdbebcb7b2c61
+four-Q,*,track_calendar,pass,"17 common origins 2016-Q4..2020-Q4; horizons (6, 9, 12) months for every country; first history start ['2013-Q1']; protocol expects 17 origins 2016-Q4..2020-Q4, start 2013-Q1"
+four-Q,*,target_period,not_applicable,latest target 2021-Q4; protocol requires all targets before 2020: False
+four-Q,CHL,series_identifier,pass,ine:CHL:ENE-AS; temporal manifest ine:CHL:ENE-AS; 36/36 rows 2013-Q1..2021-Q4 with frequency ['Q']
+four-Q,CHL,survey_window,pass,reference window equals the calendar quarter for 36/36 rows; mismatches []
+four-Q,CHL,age_sex_scope,limitation,"INE ENE sheet AS, national, both sexes (e0-chl-ene/README.md); the age bound of the labour force is not recorded in the extract"
+four-Q,CHL,geographic_scope,pass,scope ['national']
+four-Q,CHL,adjustment_and_revision,pass,"edition ['2026-11-27']; restriction ['revised_calendar_quarter']; ordinary headline series, not the seasonally adjusted product (e0-chl-ene/README.md)"
+four-Q,CHL,cpi_definition,pass,column inflation_yoy_pct; windows use ['inflation_yoy_pct']; default inflation_source ['ine']
+four-Q,CHL,country_terms,pass,"gem: CC-BY-4.0 (e0-wb-gem/observations.csv, qc warn); ine: CC-BY-SA-4.0 (e0-chl-ene/observations.csv, qc warn); ine_prices: CC-BY-SA-4.0 (e0-chl-cpi/observations.csv, qc warn)"
+four-Q,CHL,nonmissing_inputs,pass,"unemployment, inflation_yoy_pct and gem_fx_lcu_usd finite over every input history, target finite; 0 gaps []"
+four-Q,CHL,chile_target_nonoverlap,pass,"19 target quarters, reference windows pairwise disjoint calendar quarters: True"
+four-Q,CHL,break_flags,pass,no break flag (panel flag or archived OBSV_STATUS B) after a window start; 0 origins affected []
+four-Q,COL,series_identifier,pass,ilo:COL:COL.BA_358.AGE_10YRBANDS_TOTAL.SEX_T.Q; temporal manifest ilo:COL:COL.BA_358.AGE_10YRBANDS_TOTAL.SEX_T.Q; 36/36 rows 2013-Q1..2021-Q4 with frequency ['Q']
+four-Q,COL,survey_window,pass,reference window equals the calendar quarter for 36/36 rows; mismatches []
+four-Q,COL,age_sex_scope,pass,"COL.BA_358.AGE_10YRBANDS_TOTAL.SEX_T.Q: total age category, both sexes; no ages summed (e0-ilo-archive/README.md)"
+four-Q,COL,geographic_scope,limitation,"scope ['not_confirmed']; ILO scope is assigned only from explicit source qualifiers, so not_confirmed is not a national-coverage certification"
+four-Q,COL,adjustment_and_revision,limitation,edition ['2024-02-20']; restriction ['scope_and_adjustment_check']; archived OBSV_STATUS other than B/R in window: []
+four-Q,COL,cpi_definition,pass,column inflation_yoy_pct; windows use ['inflation_yoy_pct']; default inflation_source ['gem']
+four-Q,COL,country_terms,pass,"gem: CC-BY-4.0 (e0-wb-gem/observations.csv, qc warn); ilo: CC-BY-4.0 (e0-ilo-archive/observations.csv, qc pass)"
+four-Q,COL,nonmissing_inputs,pass,"unemployment, inflation_yoy_pct and gem_fx_lcu_usd finite over every input history, target finite; 0 gaps []"
+four-Q,COL,break_flags,pass,no break flag (panel flag or archived OBSV_STATUS B) after a window start; 0 origins affected []
+four-Q,MKD,series_identifier,pass,ilo:MKD:MKD.BA_501.AGE_10YRBANDS_TOTAL.SEX_T.Q; temporal manifest ilo:MKD:MKD.BA_501.AGE_10YRBANDS_TOTAL.SEX_T.Q; 36/36 rows 2013-Q1..2021-Q4 with frequency ['Q']
+four-Q,MKD,survey_window,pass,reference window equals the calendar quarter for 36/36 rows; mismatches []
+four-Q,MKD,age_sex_scope,pass,"MKD.BA_501.AGE_10YRBANDS_TOTAL.SEX_T.Q: total age category, both sexes; no ages summed (e0-ilo-archive/README.md)"
+four-Q,MKD,geographic_scope,limitation,"scope ['not_confirmed']; ILO scope is assigned only from explicit source qualifiers, so not_confirmed is not a national-coverage certification"
+four-Q,MKD,adjustment_and_revision,limitation,edition ['2024-02-20']; restriction ['scope_and_adjustment_check']; archived OBSV_STATUS other than B/R in window: []
+four-Q,MKD,cpi_definition,pass,column inflation_yoy_pct; windows use ['inflation_yoy_pct']; default inflation_source ['gem']
+four-Q,MKD,country_terms,pass,"gem: CC-BY-4.0 (e0-wb-gem/observations.csv, qc warn); ilo: CC-BY-4.0 (e0-ilo-archive/observations.csv, qc pass)"
+four-Q,MKD,nonmissing_inputs,pass,"unemployment, inflation_yoy_pct and gem_fx_lcu_usd finite over every input history, target finite; 0 gaps []"
+four-Q,MKD,break_flags,pass,no break flag (panel flag or archived OBSV_STATUS B) after a window start; 0 origins affected []
+four-Q,PER,series_identifier,pass,ilo:PER:PER.BX_375.AGE_10YRBANDS_TOTAL.SEX_T.Q; temporal manifest ilo:PER:PER.BX_375.AGE_10YRBANDS_TOTAL.SEX_T.Q; 36/36 rows 2013-Q1..2021-Q4 with frequency ['Q']
+four-Q,PER,survey_window,pass,reference window equals the calendar quarter for 36/36 rows; mismatches []
+four-Q,PER,age_sex_scope,pass,"PER.BX_375.AGE_10YRBANDS_TOTAL.SEX_T.Q: total age category, both sexes; no ages summed (e0-ilo-archive/README.md)"
+four-Q,PER,geographic_scope,limitation,"scope ['not_confirmed']; ILO scope is assigned only from explicit source qualifiers, so not_confirmed is not a national-coverage certification"
+four-Q,PER,adjustment_and_revision,limitation,edition ['2024-02-20']; restriction ['scope_and_adjustment_check']; archived OBSV_STATUS other than B/R in window: []
+four-Q,PER,cpi_definition,pass,"column ilo_inflation_yoy_pct; windows use ['ilo_inflation_yoy_pct']; default inflation_source ['gem']; PER.GA_2432.COI_COICOP_CP01T12.M year-on-year at quarter-end months from 2013-Q1 (protocol: not before 2013-Q1, not the metropolitan proxy); flagged []; breaks []"
+four-Q,PER,country_terms,pass,"gem: CC-BY-4.0 (e0-wb-gem/observations.csv, qc warn); ilo: CC-BY-4.0 (e0-ilo-archive/observations.csv, qc pass)"
+four-Q,PER,nonmissing_inputs,pass,"unemployment, ilo_inflation_yoy_pct and gem_fx_lcu_usd finite over every input history, target finite; 0 gaps []"
+four-Q,PER,break_flags,pass,no break flag (panel flag or archived OBSV_STATUS B) after a window start; 0 origins affected []
+six-Q,*,locked_hashes,pass,panel.csv sha256 b1887bcbce0f800e22fa1118b0d1aa5e1d6f03c3265931c6965efbeaf3703889; temporal/windows.csv sha256 f7d58a05a8300dd405898fb8dac6b8818ad28456f70fcb79b57fdbebcb7b2c61
+six-Q,*,track_calendar,pass,"9 common origins 2016-Q4..2018-Q4; horizons (6, 9, 12) months for every country; first history start ['2013-Q1']; protocol expects 9 origins 2016-Q4..2018-Q4, start 2013-Q1"
+six-Q,*,target_period,pass,latest target 2019-Q4; protocol requires all targets before 2020: True
+six-Q,ALB,series_identifier,pass,ilo:ALB:ALB.BA_480.AGE_10YRBANDS_TOTAL.SEX_T.Q; temporal manifest ilo:ALB:ALB.BA_480.AGE_10YRBANDS_TOTAL.SEX_T.Q; 28/28 rows 2013-Q1..2019-Q4 with frequency ['Q']
+six-Q,ALB,survey_window,pass,reference window equals the calendar quarter for 28/28 rows; mismatches []
+six-Q,ALB,age_sex_scope,pass,"ALB.BA_480.AGE_10YRBANDS_TOTAL.SEX_T.Q: total age category, both sexes; no ages summed (e0-ilo-archive/README.md)"
+six-Q,ALB,geographic_scope,limitation,"scope ['not_confirmed']; ILO scope is assigned only from explicit source qualifiers, so not_confirmed is not a national-coverage certification"
+six-Q,ALB,adjustment_and_revision,limitation,edition ['2024-02-20']; restriction ['scope_and_adjustment_check']; archived OBSV_STATUS other than B/R in window: []
+six-Q,ALB,cpi_definition,pass,column inflation_yoy_pct; windows use ['inflation_yoy_pct']; default inflation_source ['gem']
+six-Q,ALB,country_terms,pass,"gem: CC-BY-4.0 (e0-wb-gem/observations.csv, qc warn); ilo: CC-BY-4.0 (e0-ilo-archive/observations.csv, qc pass)"
+six-Q,ALB,nonmissing_inputs,pass,"unemployment, inflation_yoy_pct and gem_fx_lcu_usd finite over every input history, target finite; 0 gaps []"
+six-Q,ALB,break_flags,pass,no break flag (panel flag or archived OBSV_STATUS B) after a window start; 0 origins affected []
+six-Q,CHL,series_identifier,pass,ine:CHL:ENE-AS; temporal manifest ine:CHL:ENE-AS; 28/28 rows 2013-Q1..2019-Q4 with frequency ['Q']
+six-Q,CHL,survey_window,pass,reference window equals the calendar quarter for 28/28 rows; mismatches []
+six-Q,CHL,age_sex_scope,limitation,"INE ENE sheet AS, national, both sexes (e0-chl-ene/README.md); the age bound of the labour force is not recorded in the extract"
+six-Q,CHL,geographic_scope,pass,scope ['national']
+six-Q,CHL,adjustment_and_revision,pass,"edition ['2026-11-27']; restriction ['revised_calendar_quarter']; ordinary headline series, not the seasonally adjusted product (e0-chl-ene/README.md)"
+six-Q,CHL,cpi_definition,pass,column inflation_yoy_pct; windows use ['inflation_yoy_pct']; default inflation_source ['ine']
+six-Q,CHL,country_terms,pass,"gem: CC-BY-4.0 (e0-wb-gem/observations.csv, qc warn); ine: CC-BY-SA-4.0 (e0-chl-ene/observations.csv, qc warn); ine_prices: CC-BY-SA-4.0 (e0-chl-cpi/observations.csv, qc warn)"
+six-Q,CHL,nonmissing_inputs,pass,"unemployment, inflation_yoy_pct and gem_fx_lcu_usd finite over every input history, target finite; 0 gaps []"
+six-Q,CHL,chile_target_nonoverlap,pass,"11 target quarters, reference windows pairwise disjoint calendar quarters: True"
+six-Q,CHL,break_flags,pass,no break flag (panel flag or archived OBSV_STATUS B) after a window start; 0 origins affected []
+six-Q,COL,series_identifier,pass,ilo:COL:COL.BA_358.AGE_10YRBANDS_TOTAL.SEX_T.Q; temporal manifest ilo:COL:COL.BA_358.AGE_10YRBANDS_TOTAL.SEX_T.Q; 28/28 rows 2013-Q1..2019-Q4 with frequency ['Q']
+six-Q,COL,survey_window,pass,reference window equals the calendar quarter for 28/28 rows; mismatches []
+six-Q,COL,age_sex_scope,pass,"COL.BA_358.AGE_10YRBANDS_TOTAL.SEX_T.Q: total age category, both sexes; no ages summed (e0-ilo-archive/README.md)"
+six-Q,COL,geographic_scope,limitation,"scope ['not_confirmed']; ILO scope is assigned only from explicit source qualifiers, so not_confirmed is not a national-coverage certification"
+six-Q,COL,adjustment_and_revision,limitation,edition ['2024-02-20']; restriction ['scope_and_adjustment_check']; archived OBSV_STATUS other than B/R in window: []
+six-Q,COL,cpi_definition,pass,column inflation_yoy_pct; windows use ['inflation_yoy_pct']; default inflation_source ['gem']
+six-Q,COL,country_terms,pass,"gem: CC-BY-4.0 (e0-wb-gem/observations.csv, qc warn); ilo: CC-BY-4.0 (e0-ilo-archive/observations.csv, qc pass)"
+six-Q,COL,nonmissing_inputs,pass,"unemployment, inflation_yoy_pct and gem_fx_lcu_usd finite over every input history, target finite; 0 gaps []"
+six-Q,COL,break_flags,pass,no break flag (panel flag or archived OBSV_STATUS B) after a window start; 0 origins affected []
+six-Q,MEX,series_identifier,pass,ilo:MEX:MEX.BA_463.AGE_10YRBANDS_TOTAL.SEX_T.Q; temporal manifest ilo:MEX:MEX.BA_463.AGE_10YRBANDS_TOTAL.SEX_T.Q; 28/28 rows 2013-Q1..2019-Q4 with frequency ['Q']
+six-Q,MEX,survey_window,pass,reference window equals the calendar quarter for 28/28 rows; mismatches []
+six-Q,MEX,age_sex_scope,pass,"MEX.BA_463.AGE_10YRBANDS_TOTAL.SEX_T.Q: total age category, both sexes; no ages summed (e0-ilo-archive/README.md)"
+six-Q,MEX,geographic_scope,limitation,"scope ['not_confirmed']; ILO scope is assigned only from explicit source qualifiers, so not_confirmed is not a national-coverage certification"
+six-Q,MEX,adjustment_and_revision,limitation,edition ['2024-02-20']; restriction ['scope_and_adjustment_check']; archived OBSV_STATUS other than B/R in window: []
+six-Q,MEX,cpi_definition,pass,column inflation_yoy_pct; windows use ['inflation_yoy_pct']; default inflation_source ['gem']
+six-Q,MEX,country_terms,pass,"gem: CC-BY-4.0 (e0-wb-gem/observations.csv, qc warn); ilo: CC-BY-4.0 (e0-ilo-archive/observations.csv, qc pass)"
+six-Q,MEX,nonmissing_inputs,pass,"unemployment, inflation_yoy_pct and gem_fx_lcu_usd finite over every input history, target finite; 0 gaps []"
+six-Q,MEX,break_flags,pass,no break flag (panel flag or archived OBSV_STATUS B) after a window start; 0 origins affected []
+six-Q,MKD,series_identifier,pass,ilo:MKD:MKD.BA_501.AGE_10YRBANDS_TOTAL.SEX_T.Q; temporal manifest ilo:MKD:MKD.BA_501.AGE_10YRBANDS_TOTAL.SEX_T.Q; 28/28 rows 2013-Q1..2019-Q4 with frequency ['Q']
+six-Q,MKD,survey_window,pass,reference window equals the calendar quarter for 28/28 rows; mismatches []
+six-Q,MKD,age_sex_scope,pass,"MKD.BA_501.AGE_10YRBANDS_TOTAL.SEX_T.Q: total age category, both sexes; no ages summed (e0-ilo-archive/README.md)"
+six-Q,MKD,geographic_scope,limitation,"scope ['not_confirmed']; ILO scope is assigned only from explicit source qualifiers, so not_confirmed is not a national-coverage certification"
+six-Q,MKD,adjustment_and_revision,limitation,edition ['2024-02-20']; restriction ['scope_and_adjustment_check']; archived OBSV_STATUS other than B/R in window: []
+six-Q,MKD,cpi_definition,pass,column inflation_yoy_pct; windows use ['inflation_yoy_pct']; default inflation_source ['gem']
+six-Q,MKD,country_terms,pass,"gem: CC-BY-4.0 (e0-wb-gem/observations.csv, qc warn); ilo: CC-BY-4.0 (e0-ilo-archive/observations.csv, qc pass)"
+six-Q,MKD,nonmissing_inputs,pass,"unemployment, inflation_yoy_pct and gem_fx_lcu_usd finite over every input history, target finite; 0 gaps []"
+six-Q,MKD,break_flags,pass,no break flag (panel flag or archived OBSV_STATUS B) after a window start; 0 origins affected []
+six-Q,PER,series_identifier,pass,ilo:PER:PER.BX_375.AGE_10YRBANDS_TOTAL.SEX_T.Q; temporal manifest ilo:PER:PER.BX_375.AGE_10YRBANDS_TOTAL.SEX_T.Q; 28/28 rows 2013-Q1..2019-Q4 with frequency ['Q']
+six-Q,PER,survey_window,pass,reference window equals the calendar quarter for 28/28 rows; mismatches []
+six-Q,PER,age_sex_scope,pass,"PER.BX_375.AGE_10YRBANDS_TOTAL.SEX_T.Q: total age category, both sexes; no ages summed (e0-ilo-archive/README.md)"
+six-Q,PER,geographic_scope,limitation,"scope ['not_confirmed']; ILO scope is assigned only from explicit source qualifiers, so not_confirmed is not a national-coverage certification"
+six-Q,PER,adjustment_and_revision,limitation,edition ['2024-02-20']; restriction ['scope_and_adjustment_check']; archived OBSV_STATUS other than B/R in window: []
+six-Q,PER,cpi_definition,pass,"column ilo_inflation_yoy_pct; windows use ['ilo_inflation_yoy_pct']; default inflation_source ['gem']; PER.GA_2432.COI_COICOP_CP01T12.M year-on-year at quarter-end months from 2013-Q1 (protocol: not before 2013-Q1, not the metropolitan proxy); flagged []; breaks []"
+six-Q,PER,country_terms,pass,"gem: CC-BY-4.0 (e0-wb-gem/observations.csv, qc warn); ilo: CC-BY-4.0 (e0-ilo-archive/observations.csv, qc pass)"
+six-Q,PER,nonmissing_inputs,pass,"unemployment, ilo_inflation_yoy_pct and gem_fx_lcu_usd finite over every input history, target finite; 0 gaps []"
+six-Q,PER,break_flags,pass,no break flag (panel flag or archived OBSV_STATUS B) after a window start; 0 origins affected []

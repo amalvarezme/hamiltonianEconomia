@@ -1,0 +1,13 @@
+{
+  "n": 120,
+  "rank": 115,
+  "sha256": {
+    "COMPATIBILITY_DESIGN.md": "856ccf3a0548b23c412770000d27d09a078912b39a083f908adc84a5a437a35d",
+    "compatibility.py": "1f7e61d3b18636e9e2b60c6fb4b5d408f457b8d46bb71f246fb6784e9fcb718c",
+    "pilot.py": "8ca2ad8e4206602bcb3d1e66c937cb710c9b563655fbba22c04479e992a97180"
+  },
+  "thresholds": {
+    "hamiltonian": 0.022943573663432915,
+    "myopic": 0.055991068782516695
+  }
+}

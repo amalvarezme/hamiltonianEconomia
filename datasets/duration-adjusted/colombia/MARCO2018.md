@@ -1,0 +1,29 @@
+# GEIH 2024: moving from authorized CSVs to a Colombian two-clock check
+
+**Scope:** a local, descriptive measurement audit, not an observed estimate already in the project and not a forecast. Start with one officially labelled 2024 reference month. Do not pool other vintages by renaming columns or report a 2024 monthly figure from the annual OECD series.
+
+- [DANE 2024 No ocupados dictionary](https://microdatos.dane.gov.co/index.php/catalog/819/data-dictionary/F66): DSI=1 identifies unemployed people; FEX_C18 expands weights; P7250 measures search weeks; P7430=1 means prior work lasting at least two consecutive weeks. P7430=2 does not independently establish first-time search. P7440S1 and P7440S2 record months and weeks since last qualifying work. P7310/P7320 in the older example/normalized adapter are **not raw 2024 fields**.
+- [DANE characteristics dictionary](https://microdatos.dane.gov.co/index.php/catalog/819/data-dictionary/F63): use age P6040 and link by DIRECTORIO, SECUENCIA_P and ORDEN within the same package. Inspect the module headers and package year before use. MES verifies internal month consistency, not national coverage or first-publication timing.
+- [DANE 2024 field manual, section 5.11, question 9](https://microdatos.dane.gov.co/index.php/catalog/819/download/23312): read the month and week components together. The audit works with a declared **completed months plus residual weeks** interpretation; it does not infer an exact number of weeks. An outer envelope uses 365–366 days per block of 12 months, 28–31 per remaining month, and 0–6 residual days; 12 months + 0 weeks gives 52–53 completed weeks. This is working precision under those reporting assumptions, not a DANE conversion rule or correction for recall bias. A missing component is left unknown; blanks are not imputed as zeros. Verify the actual export's conventions before changing this rule.
+
+## Run on your machine
+Retrieve the modules through the [official DANE catalog](https://microdatos.dane.gov.co/index.php/catalog/819/get-microdata), following its access steps. Do not put source modules in Git or share individual records. Given a matched authorized local CSV pair, run from this folder:
+
+```sh
+python3 -B marco2018.py --period 2024-01 /private/characteristics.csv /private/no_ocupados.csv /private/clock-gap.csv
+```
+
+Options: `--delimiter semicolon` or `--encoding latin-1` if the source requires them. The output must not already exist. Identifiers are used in memory only. There are two rows per month: inclusive 52 completed weeks and strictly greater than 52 (equivalently, at least 53). No direct age/sex cells or person-level data are exported. The original fictional-fixture tests now include a nonresponse regression. The [January 2024 pilot](jan-2024-pilot/REPORT.md) also verified the native export: semicolon-delimited Latin-1 CSV. In that pilot, P7250 codes 998 and 999 are treated conservatively as unknown, following historical DANE guidance for this item, rather than interpreted literally as weeks.
+
+## Read and validate the result
+- Denominator: weighted unemployed, ages 15–74, with confirmed qualifying prior work. Excluded no-qualifying-work and unknown-history masses, all-ages DSI mass, and restricted DSI mass are separate. Compare the all-ages DSI mass with the matching official reference-month total after checking universe and release edition; stop on an unexplained discrepancy.
+- The gap between search-only and the minimum clock is the weighted share with search at or above threshold and last-job time below it. `lower_pp` counts certain crossings; `upper_pp` allows missing/ambiguous crossings. A below-threshold reported search cannot contribute even if last-work time is unknown. This is a logical measurement interval, not a statistical confidence interval; survey design and possible reporting errors are not included.
+- Multiple harmonized months are necessary for a Colombian trend. Even a successful month audit would not identify retention, entries, or a six-month forecast advantage. Do not reopen the failed neural-H comparison based on this preparation.
+
+### First real pilot: January 2024
+Use January as a single-month intake check, not a forecasting test. For the national file, reconcile `weighted_dsi_all_ages` (before the 15–74 and previous-employment filters) against **3,192,955.297314 persons** in the [January release annex](https://www.dane.gov.co/files/operaciones/GEIH/anex-GEIH-ene2024.xlsx), sheet `Total nacional`, cells `JR12:JR13` (2024/January) and `JR27` (3,192.9552973140198 thousands of persons). The [DANE presentation](https://www.dane.gov.co/files/operaciones/GEIH/pres-GEIH-ene2024.pdf#page=19) shows the same value rounded to 3,193 thousand. The annex snapshot read on 2026-12-10 had SHA-256 `ed521ae9b477dee2d9ea8d64e721a9e902e644a1900fcaf3a92aac3ed4554c61`.
+
+Record the observed discrepancy, and check population scope and edition before attributing any of it to the implementation. A successful reconciliation checks weighted national coverage, not the validity of the duration fields or partial-identification assumption. Do not compare this public total to `denominator`, which is a restricted subgroup. The January modules were supplied through an authorized local download. The [January results](jan-2024-pilot/REPORT.md) contain only national aggregates; raw survey records remain outside the repository.
+
+### Additional 2024 monthly ZIPs
+Use [geih_batch.py](geih_batch.py) for known 2024 monthly releases with the same codebook and Latin-1 semicolon CSV format. It handles direct CSVs or an explicit smaller `CSV.zip` inside the downloaded archive, verifies year and month, and writes only one aggregate file. See the [four-month audit](spaced-months-2024/REPORT.md) for results, reconciliation and the replay command.

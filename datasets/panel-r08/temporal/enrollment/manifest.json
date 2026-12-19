@@ -1,0 +1,32 @@
+{
+  "protocol": "experiments-retrospective-unemployment-forecasting-and-selective-shapley-v01",
+  "variant": "price_check",
+  "model_runs": 0,
+  "blocked_tracks": [],
+  "status_counts": {
+    "pass": 88,
+    "fail": 0,
+    "limitation": 20,
+    "not_applicable": 3
+  },
+  "inputs": {
+    "panel.csv": "b1887bcbce0f800e22fa1118b0d1aa5e1d6f03c3265931c6965efbeaf3703889",
+    "expanded/additional_series.csv": "87af38754ae5aed61901443439e0a74356b1bcf3f13a21f39ce2a3232b54ce6e",
+    "temporal/windows.csv": "f7d58a05a8300dd405898fb8dac6b8818ad28456f70fcb79b57fdbebcb7b2c61",
+    "temporal/manifest.json": "276129a334784f856024db2638dcccaea25df7845973326193ce54bf0cc7242d"
+  },
+  "outputs": {
+    "checks.csv": {
+      "rows": 111,
+      "sha256": "8c313d962a2c3a746ca7c669762135f825ae7011c18b8c10f2f55084642d6f16"
+    },
+    "keys.csv": {
+      "rows": 618,
+      "sha256": "86dd0300c732080ebdd6b6d8eac865f4bdb008f4ce9cb0bc38b5ea3a1058e0c8"
+    },
+    "exclusions.csv": {
+      "rows": 0,
+      "sha256": "119b32ae9c914612d46022c1474c071e9030f280db016ffb7c6344caf09cfe8b"
+    }
+  }
+}

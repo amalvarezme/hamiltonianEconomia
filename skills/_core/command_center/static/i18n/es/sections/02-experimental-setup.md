@@ -385,16 +385,16 @@ caja que aparece en ambos significa que uno de ellos está mal.
 
 Una tabla se imprime dentro de `\textwidth` a un tamaño legible, con la misma regla que
 una figura (etiquetas, marcas de eje, leyendas y anotaciones incluidas): **todo texto de
-una tabla o de una figura se imprime entre 0,70 y 0,90 veces el tamaño de la fuente del
-cuerpo** (de 7 a 9 pt en un documento de 10 pt): nunca más pequeño, y nunca al tamaño
-del cuerpo.
+una tabla o de una figura se imprime entre 0,70 y 1,00 veces el tamaño de la fuente del
+cuerpo** (de 7 a 10 pt en un documento de 10 pt): nunca más pequeño, y nunca más grande
+que el cuerpo.
 
 - **Las reglas son de `booktabs`** — `\toprule`, `\midrule`, `\bottomrule` — sin reglas
   verticales; una columna de prosa es una columna `X` de `tabularx`, de modo que la
   tabla toma el ancho del texto en lugar de excederlo.
 - **La tabla va por debajo del tamaño del cuerpo, dentro del rango.** `\footnotesize`
-  lo cumple a 10, 11 y 12 pt; `\small` solo con un cuerpo de 10 pt (supera 0,90 a 11 y
-  12 pt); nunca `\normalsize`, el tamaño por defecto cuando la tabla no declara ninguno;
+  lo cumple a 10, 11 y 12 pt; `\small` a cualquier tamaño de cuerpo; `\normalsize`, el tamaño por defecto cuando la tabla
+  no declara ninguno, queda justo en el tope y se admite, nunca `\large` ni mayores;
   `\scriptsize` y `\tiny` nunca cuando quedan por debajo del mínimo (`\scriptsize` lo
   alcanza solo a 10 pt).
 - **Una tabla nunca se escala para que quepa.** Ni `\resizebox`, ni `\scalebox`, ni
@@ -536,9 +536,22 @@ ablación — el resto los presenta en los resultados, lo que este contrato proh
 - La tabla completa de parámetros en el cuerpo cuando solo se razonó sobre algunos valores, o
   una tabla de apéndice que contradice el cuerpo.
 - Una tabla que excede `\textwidth`, o cuyo texto se imprime por debajo de 0,70 o por
-  encima de 0,90 veces el tamaño de la fuente del cuerpo (incluida una tabla dejada al
-  tamaño del cuerpo).
+  encima de 1,00 veces el tamaño de la fuente del cuerpo.
 - Una tabla escalada con `\resizebox`, `\scalebox` o `adjustbox` por debajo de 0,85, o
   escalada a `\textwidth`.
 - Una tabla con reglas verticales, o una tabla cuya leyenda queda debajo de ella.
 - Una configuración, ronda o revisión del protocolo piloto, preliminar o reemplazada: solo se describen los experimentos finales aprobados.
+- Un umbral, piso, margen, corte de clase o constante de la pérdida sin razón ni
+  origen. Una sola oración puede dar el origen de varios, y los ajustes del
+  optimizador o del presupuesto solo necesitan su valor.
+- Una corrupción, un aumento o una falla sintética usada en el entrenamiento sin decir
+  qué condiciones de prueba la repiten.
+- [block: es-dataset] Un conjunto de datos con varias vistas o grupos de entradas
+  cuyas variables no se nombran grupo por grupo (un conteo no basta), aquí o en una
+  tabla suplementaria a la que remite.
+- [block: es-dataset] Una variable de entrada derivada del objetivo, o tomada de la
+  misma medición que dio su valor al objetivo, sin una oración que diga por qué no es
+  una fuga de información.
+- [block: es-dataset] Una figura general de los datos cuyas vistas difieren, en nombre
+  o en número, de las de la tabla de conjuntos de datos, sin una palabra que diga que
+  muestra ejemplos.

@@ -1,0 +1,598 @@
+{
+  "purpose": "Local timing only, no accuracy scores or campaign. Seed 0. 2026-12-13.",
+  "full_runs": {
+    "cached": {
+      "stamp": {
+        "source": {
+          "local_probe.py": "438a423961483ec30a282cef0a5f0d1fbf2dc38f7fe8b672df50e2ad6f5d619f",
+          "probe_e1.py": "b8c6209c6d931067b206784a6924ae64e9de9495011b082feb7c6f830ddd5ff7",
+          "models.py": "a3ed9c6dfc01dd53f8e9da3550ed7d7b86909af5ed9c6e4d5336d8d4ef38f3d2",
+          "enroll.py": "406f7f26fc6f96e883fcb6bb5a2cd9d84d619336d3ff9aa1b61f504e94325705",
+          "rebuild.py": "4fadd970c8ffd7e113b7f9dcd5d2501e735a5e919fcf5077d213e35f0cfe0333",
+          "audit_time.py": "7b46df5c67e932a46c53d75c1236309d8f3fa85f699699c81c95162da55fca95",
+          "manifest.json": "bc3a2436f15d09d76417fce5c10586a877f7f503389d0e43396331ab6884931c"
+        },
+        "host": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+        "python": "3.14.10",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.5",
+        "seed": 0,
+        "steps": 300,
+        "repeats": 1,
+        "cache_b": true,
+        "threads": 1,
+        "dtype": "float64",
+        "parameters": {
+          "ph": 1229,
+          "a": 1215,
+          "b": 1234
+        },
+        "widths": {
+          "ph": 16,
+          "a": 13,
+          "b": 24
+        },
+        "data": {
+          "monthly": {
+            "origin": "2020-12",
+            "series": "ilo:COL:COL.BA_358.AGE_10YRBANDS_TOTAL.SEX_T.M",
+            "start": "2010-02",
+            "cutoff": "2020-12",
+            "periods": 131,
+            "constant": [
+              false,
+              false,
+              false
+            ]
+          },
+          "quarterly": {
+            "origin": "2020-Q4",
+            "series": "ilo:COL:COL.BA_358.AGE_10YRBANDS_TOTAL.SEX_T.Q",
+            "start": "2013-Q1",
+            "cutoff": "2020-Q4",
+            "periods": 32,
+            "constant": [
+              false,
+              false,
+              false
+            ]
+          }
+        }
+      },
+      "report": {
+        "purpose": "cost only; no scores",
+        "workers": 2,
+        "stamp": "30ecd4b9e4708bdd363aa0426565342acf4ce478fc258fec0a05f5a20f0595b3",
+        "elapsed_seconds": 57.69857381301699,
+        "new_units": 6,
+        "resumed": 0,
+        "failed": [
+          "monthly-b-0"
+        ],
+        "units": {
+          "monthly-ph-0": {
+            "status": "ok",
+            "arm": "ph",
+            "width": 16,
+            "parameters": 1229,
+            "anchors": 120,
+            "train_seconds": 33.621913081995444,
+            "forecast_seconds": 0.03936011201585643,
+            "seconds_per_step": 0.11207304360665148,
+            "training": {
+              "substeps": {
+                "2": 3600,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 3.6838992599061075e-12,
+              "fallback": 0,
+              "iterations": 22,
+              "max_ratio": 0.4518973822838886,
+              "balance": 4.894085137152615e-12
+            },
+            "prediction": {
+              "substeps": {
+                "2": 12,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 2.8047318850228677e-13,
+              "fallback": 0,
+              "iterations": 11,
+              "max_ratio": 0.2463466274473031,
+              "balance": 1.963151863293433e-13
+            }
+          },
+          "monthly-a-0": {
+            "status": "ok",
+            "arm": "a",
+            "width": 13,
+            "parameters": 1215,
+            "anchors": 120,
+            "train_seconds": 3.4658534479967784,
+            "forecast_seconds": 0.004774614004418254,
+            "seconds_per_step": 0.011552844826655927,
+            "training": {
+              "substeps": {
+                "2": 3600,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 2.0174623709801983e-14,
+              "fallback": 0,
+              "iterations": 8,
+              "max_ratio": 0.07479325910862156,
+              "balance": null
+            },
+            "prediction": {
+              "substeps": {
+                "2": 12,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 1.6011864169946884e-15,
+              "fallback": 0,
+              "iterations": 6,
+              "max_ratio": 0.057954699725078246,
+              "balance": null
+            }
+          },
+          "monthly-b-0": {
+            "status": "failed",
+            "error": "training step 147: unresolved solve at 16 substeps: ratio=0.531451936732424, residual=1.970865772075199e-12, converged=1.0",
+            "elapsed": 33.77668752599857
+          },
+          "quarterly-ph-0": {
+            "status": "ok",
+            "arm": "ph",
+            "width": 16,
+            "parameters": 1229,
+            "anchors": 25,
+            "train_seconds": 13.608735446992796,
+            "forecast_seconds": 0.024007861007703468,
+            "seconds_per_step": 0.04536245148997599,
+            "training": {
+              "substeps": {
+                "2": 1089,
+                "4": 111,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 111,
+              "residual": 1.3861417071125614e-11,
+              "fallback": 0,
+              "iterations": 31,
+              "max_ratio": 0.49976628177497395,
+              "balance": 1.1257661469699087e-11
+            },
+            "prediction": {
+              "substeps": {
+                "2": 4,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 6.490520894906304e-12,
+              "fallback": 0,
+              "iterations": 30,
+              "max_ratio": 0.4612674688902574,
+              "balance": 9.175549209317069e-12
+            }
+          },
+          "quarterly-a-0": {
+            "status": "ok",
+            "arm": "a",
+            "width": 13,
+            "parameters": 1215,
+            "anchors": 25,
+            "train_seconds": 1.9962872680043802,
+            "forecast_seconds": 0.0029407089750748128,
+            "seconds_per_step": 0.006654290893347934,
+            "training": {
+              "substeps": {
+                "2": 1200,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 2.316750623754872e-13,
+              "fallback": 0,
+              "iterations": 11,
+              "max_ratio": 0.24869168552924129,
+              "balance": null
+            },
+            "prediction": {
+              "substeps": {
+                "2": 4,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 7.381104677948019e-15,
+              "fallback": 0,
+              "iterations": 9,
+              "max_ratio": 0.10179219982384784,
+              "balance": null
+            }
+          },
+          "quarterly-b-0": {
+            "status": "ok",
+            "arm": "b",
+            "width": 24,
+            "parameters": 1234,
+            "anchors": 25,
+            "train_seconds": 17.242258008976933,
+            "forecast_seconds": 0.007404007978038862,
+            "seconds_per_step": 0.05747419336325644,
+            "training": {
+              "substeps": {
+                "2": 27,
+                "4": 120,
+                "8": 1053,
+                "16": 0
+              },
+              "retries": 2226,
+              "residual": 2.7870070760904855e-11,
+              "fallback": 0,
+              "iterations": 53,
+              "max_ratio": 0.49974414679689744,
+              "balance": null
+            },
+            "prediction": {
+              "substeps": {
+                "2": 3,
+                "4": 1,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 1,
+              "residual": 4.496081279009762e-12,
+              "fallback": 0,
+              "iterations": 21,
+              "max_ratio": 0.3780524177795328,
+              "balance": null
+            }
+          }
+        }
+      }
+    },
+    "reference": {
+      "stamp": {
+        "source": {
+          "local_probe.py": "438a423961483ec30a282cef0a5f0d1fbf2dc38f7fe8b672df50e2ad6f5d619f",
+          "probe_e1.py": "b8c6209c6d931067b206784a6924ae64e9de9495011b082feb7c6f830ddd5ff7",
+          "models.py": "a3ed9c6dfc01dd53f8e9da3550ed7d7b86909af5ed9c6e4d5336d8d4ef38f3d2",
+          "enroll.py": "406f7f26fc6f96e883fcb6bb5a2cd9d84d619336d3ff9aa1b61f504e94325705",
+          "rebuild.py": "4fadd970c8ffd7e113b7f9dcd5d2501e735a5e919fcf5077d213e35f0cfe0333",
+          "audit_time.py": "7b46df5c67e932a46c53d75c1236309d8f3fa85f699699c81c95162da55fca95",
+          "manifest.json": "bc3a2436f15d09d76417fce5c10586a877f7f503389d0e43396331ab6884931c"
+        },
+        "host": "Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+        "python": "3.14.10",
+        "torch": "2.15.0+cpu",
+        "numpy": "2.5.5",
+        "seed": 0,
+        "steps": 300,
+        "repeats": 1,
+        "cache_b": false,
+        "threads": 1,
+        "dtype": "float64",
+        "parameters": {
+          "ph": 1229,
+          "a": 1215,
+          "b": 1234
+        },
+        "widths": {
+          "ph": 16,
+          "a": 13,
+          "b": 24
+        },
+        "data": {
+          "monthly": {
+            "origin": "2020-12",
+            "series": "ilo:COL:COL.BA_358.AGE_10YRBANDS_TOTAL.SEX_T.M",
+            "start": "2010-02",
+            "cutoff": "2020-12",
+            "periods": 131,
+            "constant": [
+              false,
+              false,
+              false
+            ]
+          },
+          "quarterly": {
+            "origin": "2020-Q4",
+            "series": "ilo:COL:COL.BA_358.AGE_10YRBANDS_TOTAL.SEX_T.Q",
+            "start": "2013-Q1",
+            "cutoff": "2020-Q4",
+            "periods": 32,
+            "constant": [
+              false,
+              false,
+              false
+            ]
+          }
+        }
+      },
+      "report": {
+        "purpose": "cost only; no scores",
+        "workers": 2,
+        "stamp": "29eab4ee8e61af67f8366de5a24ac9e1a84c6896a281dd32b9e27e8f4d02f73e",
+        "elapsed_seconds": 63.460538605984766,
+        "new_units": 6,
+        "resumed": 0,
+        "failed": [
+          "monthly-b-0"
+        ],
+        "units": {
+          "monthly-ph-0": {
+            "status": "ok",
+            "arm": "ph",
+            "width": 16,
+            "parameters": 1229,
+            "anchors": 120,
+            "train_seconds": 27.920814025012078,
+            "forecast_seconds": 0.04015662200981751,
+            "seconds_per_step": 0.09306938008337359,
+            "training": {
+              "substeps": {
+                "2": 3600,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 3.6838992599061075e-12,
+              "fallback": 0,
+              "iterations": 22,
+              "max_ratio": 0.4518973822838886,
+              "balance": 4.894085137152615e-12
+            },
+            "prediction": {
+              "substeps": {
+                "2": 12,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 2.8047318850228677e-13,
+              "fallback": 0,
+              "iterations": 11,
+              "max_ratio": 0.2463466274473031,
+              "balance": 1.963151863293433e-13
+            }
+          },
+          "monthly-a-0": {
+            "status": "ok",
+            "arm": "a",
+            "width": 13,
+            "parameters": 1215,
+            "anchors": 120,
+            "train_seconds": 3.793238559999736,
+            "forecast_seconds": 0.00476813199929893,
+            "seconds_per_step": 0.012644128533332454,
+            "training": {
+              "substeps": {
+                "2": 3600,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 2.0174623709801983e-14,
+              "fallback": 0,
+              "iterations": 8,
+              "max_ratio": 0.07479325910862156,
+              "balance": null
+            },
+            "prediction": {
+              "substeps": {
+                "2": 12,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 1.6011864169946884e-15,
+              "fallback": 0,
+              "iterations": 6,
+              "max_ratio": 0.057954699725078246,
+              "balance": null
+            }
+          },
+          "monthly-b-0": {
+            "status": "failed",
+            "error": "training step 147: unresolved solve at 16 substeps: ratio=0.531451936732424, residual=1.970865772075199e-12, converged=1.0",
+            "elapsed": 38.252301885018824
+          },
+          "quarterly-ph-0": {
+            "status": "ok",
+            "arm": "ph",
+            "width": 16,
+            "parameters": 1229,
+            "anchors": 25,
+            "train_seconds": 13.680162655975437,
+            "forecast_seconds": 0.024152258003596216,
+            "seconds_per_step": 0.04560054218658479,
+            "training": {
+              "substeps": {
+                "2": 1089,
+                "4": 111,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 111,
+              "residual": 1.3861417071125614e-11,
+              "fallback": 0,
+              "iterations": 31,
+              "max_ratio": 0.49976628177497395,
+              "balance": 1.1257661469699087e-11
+            },
+            "prediction": {
+              "substeps": {
+                "2": 4,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 6.490520894906304e-12,
+              "fallback": 0,
+              "iterations": 30,
+              "max_ratio": 0.4612674688902574,
+              "balance": 9.175549209317069e-12
+            }
+          },
+          "quarterly-a-0": {
+            "status": "ok",
+            "arm": "a",
+            "width": 13,
+            "parameters": 1215,
+            "anchors": 25,
+            "train_seconds": 1.3276878350006882,
+            "forecast_seconds": 0.0020028779981657863,
+            "seconds_per_step": 0.00442562611666896,
+            "training": {
+              "substeps": {
+                "2": 1200,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 2.316750623754872e-13,
+              "fallback": 0,
+              "iterations": 11,
+              "max_ratio": 0.24869168552924129,
+              "balance": null
+            },
+            "prediction": {
+              "substeps": {
+                "2": 4,
+                "4": 0,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 0,
+              "residual": 7.381104677948019e-15,
+              "fallback": 0,
+              "iterations": 9,
+              "max_ratio": 0.10179219982384784,
+              "balance": null
+            }
+          },
+          "quarterly-b-0": {
+            "status": "ok",
+            "arm": "b",
+            "width": 24,
+            "parameters": 1234,
+            "anchors": 25,
+            "train_seconds": 20.271772703010356,
+            "forecast_seconds": 0.010516034002648667,
+            "seconds_per_step": 0.06757257567670119,
+            "training": {
+              "substeps": {
+                "2": 27,
+                "4": 120,
+                "8": 1053,
+                "16": 0
+              },
+              "retries": 2226,
+              "residual": 2.7870070760904855e-11,
+              "fallback": 0,
+              "iterations": 53,
+              "max_ratio": 0.49974414679689744,
+              "balance": null
+            },
+            "prediction": {
+              "substeps": {
+                "2": 3,
+                "4": 1,
+                "8": 0,
+                "16": 0
+              },
+              "retries": 1,
+              "residual": 4.496081279009762e-12,
+              "fallback": 0,
+              "iterations": 21,
+              "max_ratio": 0.3780524177795328,
+              "balance": null
+            }
+          }
+        }
+      }
+    }
+  },
+  "scaling": [
+    {
+      "workers": 8,
+      "steps": 10,
+      "units": 120,
+      "queue_seconds": 7.027511873020558,
+      "cli_seconds": 8.23
+    },
+    {
+      "workers": 12,
+      "steps": 10,
+      "units": 120,
+      "queue_seconds": 5.841385476000141,
+      "cli_seconds": 6.85
+    },
+    {
+      "workers": 20,
+      "steps": 10,
+      "units": 120,
+      "queue_seconds": 5.995341697998811,
+      "cli_seconds": 7.01
+    }
+  ],
+  "sequential_quarterly_b": [
+    {
+      "cached": false,
+      "train_seconds": 19.35829092998756
+    },
+    {
+      "cached": true,
+      "train_seconds": 15.314842721010791
+    },
+    {
+      "cached": true,
+      "train_seconds": 15.33073007100029
+    },
+    {
+      "cached": false,
+      "train_seconds": 19.295077212009346
+    }
+  ],
+  "trajectory_comparison": {
+    "monthly": {
+      "completed_updates": 146,
+      "matching_substep_counts": true,
+      "same_stop": true,
+      "outputs_max_abs_diff": 0.0,
+      "gradients_max_abs_diff": 0.0,
+      "training_loss_max_abs_diff": 0.0
+    },
+    "quarterly": {
+      "completed_updates": 300,
+      "matching_substep_counts": true,
+      "same_stop": true,
+      "outputs_max_abs_diff": 0.0,
+      "gradients_max_abs_diff": 0.0,
+      "training_loss_max_abs_diff": 0.0
+    }
+  }
+}

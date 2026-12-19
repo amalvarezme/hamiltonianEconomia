@@ -20,3 +20,16 @@ python3 -B toy/reach.py --output /tmp/new-duration-toy
 python3 -B toy/verify.py /tmp/new-duration-toy
 ```
 Use fresh directories; the toy requires the local `lp_solve` command for independent LP verification. Source refresh is optional and separate from offline replay. Calendar periods of different vintages are not release-time histories.
+
+## Current working problem and PoC
+[Problem tree, pillars, falsifiable hypotheses, synthetic-to-real sequence, and country gates](study-design/CONCEPT-AND-POC.md) · [Audited six-month candidate origins](study-design/country-support.csv). This design distinguishes the proposed two-head neural test from completed duration audits and the historical r02 vacancy-cost hypothesis.
+
+**Primary neural ablation:** [Colombia-style longitudinal synthetic PoC](neural-poc/REPORT.md). The tuned search-clock network selected no Hamiltonian penalty. This is a separate H-DUR2 test, not a new observed GEIH result.
+
+**Band-only follow-up:** [Colombia-style synthetic test with fixed median](band-poc/REPORT.md), separate from the median regularization ablation. The Hamiltonian did not narrow the primary calibrated interval relative to the matched no-penalty control.
+
+**Final transition-information screen:** [Observable and oracle six-month bands](transition-gate/REPORT.md). The calibrated observable H band was wider than the same-information statistical control; only ideal transition means improved the stable result, and a direct cohort calculation reproduced H endpoints.
+
+**Learned-transition follow-up:** [Fixed, pooled and latent dynamics with joint scenarios](latent-transition-poc/REPORT.md). Pooled learned rates plus structural propagation improved stable synthetic bands; the latent features did not improve on the pooled band, and no method passed the unseen-shift gate.
+
+**Public-only decision audit:** [Threshold utility, information sensitivity and retrospective GEIH scenarios](decision-poc/REPORT.md). Hamiltonian propagation settled more synthetic decisions than rate-only or loose accounting, but fewer than simple calibrated survival. Colombia's April-to-October scenario compatibility depends on the 52-week threshold; Mexico and Chile remain measurement comparisons only.

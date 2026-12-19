@@ -1,0 +1,7 @@
+{
+  "url": "https://api.worldbank.org/v2/sources/15/series/UNEMPSA_;CPTOTNSXN;DPANUSLCU;IPTOTNSKD/metadata?format=json&per_page=500",
+  "retrieved_utc": "2026-12-13T04:13:16+00:00",
+  "status": 200,
+  "sha256": "8d5ac2f3f4aac328c4c5fe4d2edfd80f310217c07a78a3a0bab6f3a3ada98447",
+  "bytes": 1295
+}

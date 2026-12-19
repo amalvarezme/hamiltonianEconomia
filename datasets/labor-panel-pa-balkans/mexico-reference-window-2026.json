@@ -1,0 +1,10 @@
+{
+  "as_of": "2026-12-10",
+  "purpose": "Forward extension of the two fixed 2025 reference rules, not a test of H2.",
+  "origin_dates": ["2026-01-15", "2026-02-15", "2026-03-15", "2026-04-15", "2026-05-15", "2026-06-15", "2026-07-15", "2026-08-15", "2026-09-15"],
+  "target": "First-published national non-seasonally-adjusted unemployment rate for the next calendar month.",
+  "cutoff_reason": "At the audit date INEGI's latest published reference month is October 2026. A November target is therefore excluded even if there is an October forecast origin.",
+  "release_calendar_source": "https://www.inegi.org.mx/programas/enoe/15ymas/",
+  "rules": ["persistence", "seasonal_naive"],
+  "score": "Paired mean absolute error in percentage points; no model selection, tuning, significance test or change to the 2025 files."
+}
