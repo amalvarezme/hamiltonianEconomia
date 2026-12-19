@@ -1,6 +1,6 @@
 # Hamiltonian-Informed Neural Forecasting of Unemployment — Antigravity Rules
 
-Generated from `.claude/` by `papersmith` 0.92.9.
+Generated from `.claude/` by `papersmith` 0.92.10.
 
 - Treat `papersmith.yaml` as the workspace configuration.
 - Treat `.claude/agents/` as the canonical agent definition tree. Antigravity
