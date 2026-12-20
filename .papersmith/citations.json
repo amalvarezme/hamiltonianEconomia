@@ -964,6 +964,23 @@
         "why": "TR2 contrasts a network issuing all horizons from one output layer with per-horizon regressions, the strategies this review compares.",
         "quote": "Multiple-Output strategies are the best performing approaches"
       }
+    ],
+    "experiment:E17": [
+      {
+        "id": "1705.07874",
+        "why": "Supplies the additive Shapley attribution whose unique properties E17 extends from each horizon to the level and shape of a whole forecast path.",
+        "quote": "SHAP assigns each feature an importance value for a particular prediction."
+      },
+      {
+        "id": "10.3390/computation13050116",
+        "why": "Defines the UMAP-based local biplot with affine alignment that E17 applies to the attribution vectors to read clusters of trajectories and their leading input groups.",
+        "quote": "we used a Local Biplot technique from the widely recognized Uniform Manifold Approximation and Projection (UMAP) method along with local affine transformations as an unsupervised representation of non-stationary and non-linear data patterns"
+      },
+      {
+        "id": "2302.08160",
+        "why": "Shows Shapley importance can misrank features, which is why E17 reads attributions descriptively and tests cluster agreement against relabellings rather than claiming importance.",
+        "quote": "the relative importance of features determined by the Shapley values will incorrectly assign more importance to features that are provably irrelevant for the prediction"
+      }
     ]
   }
 }

@@ -274,7 +274,19 @@
       "verdict": "supported"
     },
     {
+      "from": "experiment:E17",
+      "rel": "yields",
+      "to": "finding:H11",
+      "verdict": "supported"
+    },
+    {
       "from": "experiment:E12",
+      "rel": "yields",
+      "to": "finding:H12",
+      "verdict": "supported"
+    },
+    {
+      "from": "experiment:E17",
       "rel": "yields",
       "to": "finding:H12",
       "verdict": "supported"
@@ -355,9 +367,9 @@
   ],
   "generated_from": {
     ".papersmith/model_spec.json": "fe40e2c7677c37d3c859aabf1f9b03d4d6ab2ba52a44844dc4a1bb74b0c5859f",
-    "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v11.md": "df6045f0df80aa85227b6561b47d90ac7d74ea62d694b0bd5b9227728a8daad8",
+    "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v12.md": "c7253e3d6a3db182b1acfc67a785686c413e137c3d789ade2558bc2890116e27",
     "implementations/unemployment-forecast/Unemployment-Forecast-Full/Results/discussion.json": "129ce70478edbed7f89951b7449a83c671e161d1d31184ed8c348bce6a36f484",
-    "implementations/unemployment-forecast/Unemployment-Forecast-Heldout/Results/discussion.json": "e30939ce0b96d24dc6a4faeab8a2be869d604f25400ec244a2b88ca6986d1b9a",
+    "implementations/unemployment-forecast/Unemployment-Forecast-Heldout/Results/discussion.json": "22f56e4c223ad2abc516699d23af01f8a467a7b34678cf490c1a603a01353b3d",
     "implementations/unemployment-forecast/Unemployment-Forecast-R25-Dev/Results/discussion.json": "3dfea1994e717b1ee0dd8638ce3fe8ec4267e1eed3992850b28925c4b25a194d",
     "implementations/unemployment-forecast/Unemployment-Forecast/Results/discussion.json": "2c58abdd06c060572ceaf83d3865910d64e9797db0e06f8e2a7094d5eac189c4",
     "paper/.paper-writing/evidence": "f7f53a1f9f65c282b054c1a99c3546ba12f1ed9ded49c396bd556779c9da8738",
@@ -2058,7 +2070,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E10]",
-        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v11.md"
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v12.md"
       },
       "status": {
         "state": "present"
@@ -2072,7 +2084,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E11]",
-        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v11.md"
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v12.md"
       },
       "status": {
         "state": "present"
@@ -2086,7 +2098,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E12]",
-        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v11.md"
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v12.md"
       },
       "status": {
         "state": "present"
@@ -2100,7 +2112,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E13]",
-        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v11.md"
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v12.md"
       },
       "status": {
         "state": "present"
@@ -2114,7 +2126,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E14]",
-        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v11.md"
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v12.md"
       },
       "status": {
         "state": "present"
@@ -2128,7 +2140,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E15]",
-        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v11.md"
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v12.md"
       },
       "status": {
         "state": "present"
@@ -2142,7 +2154,21 @@
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E16]",
-        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v11.md"
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v12.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "Success criterion: TA1: a Benjamini–Hochberg adjusted p-value below 0.05 for at least one input group, with at least 10 paired economies. TA2: the one-sided relabelling p-value of the adjusted mutual information below 0.05 in at least four of the five UMAP seeds.",
+      "id": "experiment:E17",
+      "label": "Exploratory attribution of the forecast trajectories and its local biplot",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E17]",
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v12.md"
       },
       "status": {
         "state": "present"
@@ -2178,18 +2204,20 @@
       "verdict": "not_supported"
     },
     {
-      "detail": "H11: in European economies, the four-quarter change of unemployment implied by the Goodwin and Beveridge cycles, fitted only on data before each evaluation year, correlates positively with the hybrid's four-quarter error. H14: in European and Balkan economies, the flows' share of the network's one-quarter attribution falls with the relaxation rate of the flow chain across economies, and with the strength of its circulation within each economy.; Observed: H11 at h4, European economies: Beveridge +0.06 [-0.18, +0.34] (18 economies), Goodwin +0.07 [-0.21, +0.40] (19). H14 on development data: relaxation between economies -0.42 [-0.58, -0.18], circulation within economies -0.21 [-0.37, -0.04], BH-adjusted p 0.008 and 0.034.",
+      "detail": "H11: in European economies, the four-quarter change of unemployment implied by the Goodwin and Beveridge cycles, fitted only on data before each evaluation year, correlates positively with the hybrid's four-quarter error. H14: in European and Balkan economies, the flows' share of the network's one-quarter attribution falls with the relaxation rate of the flow chain across economies, and with the strength of its circulation within each economy.; E15: partially_supported; E17: inconclusive; Observed: H11 at h4, European economies: Beveridge +0.06 [-0.18, +0.34] (18 economies), Goodwin +0.07 [-0.21, +0.40] (19). H14 on development data: relaxation between economies -0.42 [-0.58, -0.18], circulation within economies -0.21 [-0.37, -0.04], BH-adjusted p 0.008 and 0.034.; Observed: 171 European trajectories, 27 missed by the per-horizon 90% intervals centred on the trajectory; 9 economies hold both kinds (CYP, FIN, GRC, ITA, LTU, ROU, SVN, SWE, TUR), so no test was run. Descriptive rank-biserial, missed minus covered, with its economy-bootstrap interval: own history +0.111 [-0.733, 0.733]; youth and prime-age -0.289 [-1.000, 0.422]; participation +0.156 [-0.600, 0.778]; long-term share -0.156 [-0.778, 0.644]; education composition -0.378 [-0.956, 0.333]; unemployment by education -0.378 [-0.956, 0.378]; flows -0.244 [-0.867, 0.511]; country identity +0.200 [-0.556, 0.956]; break and pandemic flags -0.467 [-1.000, 0.244]. Every interval spans zero.",
       "discussion_ids": [
-        "H6"
+        "H6",
+        "H11"
       ],
       "discussion_status": "complete",
       "experiment": "E15",
       "experiments": [
-        "E15"
+        "E15",
+        "E17"
       ],
       "id": "finding:H11",
       "label": "H11: partially_supported",
-      "observed": "H11 at h4, European economies: Beveridge +0.06 [-0.18, +0.34] (18 economies), Goodwin +0.07 [-0.21, +0.40] (19). H14 on development data: relaxation between economies -0.42 [-0.58, -0.18], circulation within economies -0.21 [-0.37, -0.04], BH-adjusted p 0.008 and 0.034.",
+      "observed": "H11 at h4, European economies: Beveridge +0.06 [-0.18, +0.34] (18 economies), Goodwin +0.07 [-0.21, +0.40] (19). H14 on development data: relaxation between economies -0.42 [-0.58, -0.18], circulation within economies -0.21 [-0.37, -0.04], BH-adjusted p 0.008 and 0.034. 171 European trajectories, 27 missed by the per-horizon 90% intervals centred on the trajectory; 9 economies hold both kinds (CYP, FIN, GRC, ITA, LTU, ROU, SVN, SWE, TUR), so no test was run. Descriptive rank-biserial, missed minus covered, with its economy-bootstrap interval: own history +0.111 [-0.733, 0.733]; youth and prime",
       "outcome": "supported",
       "paper_blocks": [],
       "source": {
@@ -2204,18 +2232,20 @@
       "verdict": "partially_supported"
     },
     {
-      "detail": "H9: against a zero start, starting the seasonal profiles from the training data keeps every fold's lowest seed-pair profile correlation at or above 0.9 and lowers the one-quarter absolute error, with an upper 95% bound below zero, in the five economies with the largest seasonal amplitude in fold 2022. H12: the learned country seasonal profiles agree with a correlation of at least 0.9 across seeds and between the model trained through 2022 and the model trained through 2019.; Observed: Lowest data-start seed-pair correlation: 0.963 (2023), 0.996 (2024), 0.993 (2025). Data minus zero start at h1 in the five economies: -0.159 pp, upper bounds -0.069 (quarters) and -0.099 (economies), 60 cells. H12 (operator reading: trained through 2022): 0.995 against the model trained through 2019; seed pairs 0.999, 0.965, 0.963.",
+      "detail": "H9: against a zero start, starting the seasonal profiles from the training data keeps every fold's lowest seed-pair profile correlation at or above 0.9 and lowers the one-quarter absolute error, with an upper 95% bound below zero, in the five economies with the largest seasonal amplitude in fold 2022. H12: the learned country seasonal profiles agree with a correlation of at least 0.9 across seeds and between the model trained through 2022 and the model trained through 2019.; E12: supported; E17: partially_supported; Observed: Lowest data-start seed-pair correlation: 0.963 (2023), 0.996 (2024), 0.993 (2025). Data minus zero start at h1 in the five economies: -0.159 pp, upper bounds -0.069 (quarters) and -0.099 (economies), 60 cells. H12 (operator reading: trained through 2022): 0.995 against the model trained through 2019; seed pairs 0.999, 0.965, 0.963.; Observed: 252 trajectories, 16 level and shape values each (country identity excluded). AMI and relabelling p by UMAP seed: 0.127 (p 0.0272), 0.100 (0.0455), 0.085 (0.1143), 0.042 (0.3105), 0.057 (0.2644); clusters 4, 4, 3, 3, 5; seed-0 relabelling median AMI 0.035; trustworthiness 0.958 to 0.967; adjusted Rand index 0.001 to 0.032. K-means on the 16 raw values without embedding: AMI 0.083, p 0.033.",
       "discussion_ids": [
-        "H3"
+        "H3",
+        "H12"
       ],
       "discussion_status": "complete",
       "experiment": "E12",
       "experiments": [
-        "E12"
+        "E12",
+        "E17"
       ],
       "id": "finding:H12",
-      "label": "H12: supported",
-      "observed": "Lowest data-start seed-pair correlation: 0.963 (2023), 0.996 (2024), 0.993 (2025). Data minus zero start at h1 in the five economies: -0.159 pp, upper bounds -0.069 (quarters) and -0.099 (economies), 60 cells. H12 (operator reading: trained through 2022): 0.995 against the model trained through 2019; seed pairs 0.999, 0.965, 0.963.",
+      "label": "H12: partially_supported",
+      "observed": "Lowest data-start seed-pair correlation: 0.963 (2023), 0.996 (2024), 0.993 (2025). Data minus zero start at h1 in the five economies: -0.159 pp, upper bounds -0.069 (quarters) and -0.099 (economies), 60 cells. H12 (operator reading: trained through 2022): 0.995 against the model trained through 2019; seed pairs 0.999, 0.965, 0.963. 252 trajectories, 16 level and shape values each (country identity excluded). AMI and relabelling p by UMAP seed: 0.127 (p 0.0272), 0.100 (0.0455), 0.085 (0.1143), 0.042 (0.3105), 0.057 (0.2644); clusters 4, 4, 3, 3, 5; seed-0 relabelling median AMI 0.035; trustwort",
       "outcome": "supported",
       "paper_blocks": [],
       "source": {
@@ -2227,7 +2257,7 @@
       },
       "type": "finding",
       "unmapped": false,
-      "verdict": "supported"
+      "verdict": "partially_supported"
     },
     {
       "detail": "On targets from 2023 onward, 90% conformal intervals calibrated by horizon and group, with pandemic residuals kept in the calibration set, cover between 85% and 95% of outcomes in each of the four groups.; Observed: Europe 0.955 (912 outcomes, mean width 2.42 pp), Balkans 0.993 (144, 5.31), Pacific Alliance 0.964 (192, 2.61), other Latin America 0.990 (96, 2.55).",
@@ -2474,13 +2504,13 @@
       "type": "conclusion"
     }
   ],
-  "protocol": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v11.md",
+  "protocol": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v12.md",
   "schema": "papersmith.manuscript-graph/v1",
   "summary": {
     "counts": {
       "base_concept": 11,
       "conclusion": 4,
-      "experiment": 7,
+      "experiment": 8,
       "finding": 10,
       "hypothesis": 7,
       "novelty_concept": 15,
@@ -2489,7 +2519,7 @@
       "sota": 52,
       "topic": 1
     },
-    "edges": 68,
+    "edges": 70,
     "missing": []
   },
   "superseded": [

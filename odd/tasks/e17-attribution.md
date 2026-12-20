@@ -1,0 +1,34 @@
+Objective: implement E17 of experiments v12 (exploratory attribution of the E16 forecast trajectories and its UMAP-based local biplot) in implementations/unemployment-forecast, run it, record the discussion under v12, then write E16 and E17 into the paper.
+Branch: target repo `feat/e17-attribution` (from `feat/e16-trajectory`, PR #1 unmerged); workspace docs on `main`. Delivery: ask-on-risk. Test runner: target `.venv/bin/python -m pytest`.
+
+## Specs
+
+- S1. Protocol: `experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v12.md`, block "## Experiment [exp:E17] — Exploratory attribution of the forecast trajectories and its local biplot" (read it whole; it is the specification of Part A, Part B, TA1, TA2, the expected report and the parameters table).
+- S2. Operator decision 2026-12-19: "atribuye la trayectoria pronosticada, nivel y forma" — level = mean of h1..h4 forecasts, shape = h4 minus h1.
+- S3. Operator approval 2026-12-19 of the object-to-module map ("sí, apruebo el mapa e instala umap y sklearn"): new `src/Unemployment_Forecast/attribution.py` (Part A, provenance experiments E17, equations 7) and `src/Unemployment_Forecast/ulbiplot.py` (Part B); tests `tests/test_attribution.py`, `tests/test_ulbiplot.py`; outputs under `Unemployment-Forecast-Heldout/Results/e17/`, `Results/illustrative/e17-*`, `Results/figures/e17-*`, `Results/significance-e17.json`; E17 items in `Unemployment-Forecast-Heldout/Experimental_AGREED.md`; optional extra `e17 = ["umap-learn==0.6.1", "scikit-learn==1.10.0"]` in `pyproject.toml`.
+- S4. Finding 2026-12-19 (parent, measured): the stored E14 attributions `Unemployment-Forecast-Heldout/Results/runs/<Y>/shapley.npz` hold, for every one of the 252 E16 trajectories, the trajectory's own fold model at all four horizons, seed-averaged; sum of phi + empty + origin level reproduces the E16 path within 1.5e-7 pp (origin level = `unrounded.npz` `__y__` minus `shapley.npz` `y`). Part A reads them; no recomputation.
+- S5. Results discussion recorded under v12 (E10–E17), contribution type re-judged.
+- S6. Paper: E16 and E17 written into the experimental setup and the results and discussion (deferred until S5).
+
+## Tasks
+
+| ID | Specs | Route | Status | Evidence |
+|---|---|---|---|---|
+| T1 | S1–S4 | delegated (skill: experiments-build) | done | target 863e8c9, 3e5521d, 082458a, 83751bb; RED (collection ImportError) then 21 green; suite 220 passed; verify v12 fidelity ok |
+| T2 | S1 | delegated (experiments-reviewer) | done (B1 awaits operator) | review: 1 protocol blocker, 5 should-fix, 11 notes; fixes 063b87d, report d73d87b; 27 E17 tests, suite 226 passed |
+| T3 | S1 | inline (run) | done | b07316e; 36.7 s local; TA1 inconclusive (9 < 10 pairs), TA2 partially supported (seeds 0, 1) |
+| T4 | S5 | inline + paper-reviewer | done | target 187346a; discussion check complete under v12; contribution type Use-Inspired (75) re-judged under v12; board 11/11, gates 6/6 |
+| T5 | S6 | paper-writing shuttle | in progress | |
+
+Route evidence: T1 is delegated because `experimental-implementation` assigns the build stretch to `experiments-build`.
+
+## Log
+
+- L1 2026-12-19 (operator, verbatim): "dale a, exploremos y actualicemos shapley sobre la trayectoria completa. revisa tambien, si vale la pena usar representacion umap o local biplot (mira paper base diego manrique desempleo colombia) para comoletar discusion cualitatvia de los shap, de los hamiltonianos y de los grupos de paises construidos"
+- L2 2026-12-19: v12 published with E17 (receipt v12, audits PASS); E17 SOTA citations 3 (1705.07874, 10.3390/computation13050116, 2302.08160); citations check clean; proposal atlas coverage clean.
+- L3 2026-12-19: umap-learn 0.6.1, scikit-learn 1.10.0, numba 0.68.1 installed in the target venv (wheels for Python 3.14). umap 0.6 warns that its default layout will change: pass `compatibility_layout=True` explicitly (the legacy 0.5.x pipeline, the release family the base paper used, umap-learn 0.5.7).
+- L4 2026-12-19: experiments-build returned 4 commits on feat/e17-attribution (863e8c9, 3e5521d, 082458a, 83751bb); tests first (RED: collection ImportError), 21 new tests green, suite 220 passed; parent re-ran the 21 tests (green) and verify --revision v12 (experiments ok, proposal r25 ok, no missing provenance or untested invariant). Scratch run (not recorded): efficiency level 3.9e-8, shape 9.2e-8 pp; 9 European economies paired, so TA1 inconclusive by the 10-economy rule; seed-0 4 clusters, AMI 0.127 p 0.027; p<0.05 in 2 of 5 seeds, so TA2 partially supported; trustworthiness 0.958-0.967; 21 trajectories lack a cycle phase (MKD, PER no E13 plane; 3 SWE origins). Readings where the protocol is silent: Eq. 6 as printed is solved by gamma=1, nu=0, so read as a least-squares 2x2 affine map from SVD scores to UMAP coordinates; Eq. 7 on unaligned loadings with sign convention; one relabelling set shared by seeds and B3; E14 reference all-economies only (E14 uses four groups). Run recording owed (T3).
+- L5 2026-12-19: experiments-reviewer: code faithful to v12; B1 (protocol): v12:440's reason for the 10-economy TA1 rule is wrong (smallest exact Wilcoxon p at n=9 is 0.0039, x9 = 0.035), and the run pairs exactly 9; operator decides keep-as-declared or v13. Orchestrator fixed S1-S5 and N1 test-first (RED 4 then 3 failures, GREEN 27): Eq. 7 and Eq. 6 now follow the authors' LocalBiplot (github.com/UN-GCPDS/Unemployment-Rate-Prediction, Unsupervised_Approach.ipynb: sign-free softmax relevance of |loading x explained variance|; affine map from min-max scaled PCA scores to UMAP); inputs stay unscaled pp as v12 declares. Scratch rerun: verdicts unchanged (TA1 inconclusive, TA2 partially supported, p<0.05 in seeds 0 and 1); per-horizon efficiency 8.1e-8. Commits 063b87d, d73d87b.
+- L6 2026-12-19 (operator, verbatim, on B1): "Keep it, disclose (Recommended)" — TA1 stays inconclusive under the declared ten-economy rule; the discussion and limitations disclose that the stated reason is wrong at nine and that the largest |rank-biserial| is 0.467.
+- L7 2026-12-19: recorded run b07316e (ladder items 13, 14 ticked). Discussion re-recorded under v12: H11 (TA1, inconclusive), H12 (TA2, partially supported), metrics, a qualitative entry for e17-ulbiplot (missed European paths: A 6/74, B 9/28, C 11/33, D 1/36; cycle phase concentrated near 205-233 degrees in every cluster), three limitations, summary trimmed to 1,980 characters; discussion_cli check: complete. v11 copy kept in scratch. Paper-reviewer re-judging the contribution type.
+- L8 2026-12-19: paper-reviewer (findings mode) re-judged the contribution type under v12: Use-Inspired 75, General 30, Concept & Feasibility 27, Negative Results 24, Theory 5; recorded verbatim with contribution_type_protocol v12; check complete; target commit 187346a; smith ui --refresh-only: all 11 phases, 6 of 6 gates.
