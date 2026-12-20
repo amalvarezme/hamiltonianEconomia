@@ -937,6 +937,33 @@
         "why": "Unemployment forecast success traced to cyclical variables supports E15's cycle-error correlation.",
         "quote": "the successful unemployment forecast is due to the influence of forward‐looking variables"
       }
+    ],
+    "experiment:E16": [
+      {
+        "id": "10.1080/07350015.2019.1620074",
+        "why": "TR1 compares the hybrid and each comparator over the whole h1 to h4 path with the average SPA quantity this paper defines.",
+        "quote": "Rather than comparing forecasts of different models at multiple horizons individually, we propose to jointly consider all horizons of a forecast path."
+      },
+      {
+        "id": "10.1080/07350015.2025.2569479",
+        "why": "E16 leaves out the uniform multi-horizon test; this paper studies that test's size across horizons.",
+        "quote": "We focus on the concept of uniform Superior Predictive Ability (uSPA) and investigate the asymptotic properties of the corresponding test statistic."
+      },
+      {
+        "id": "10.1111/jtsa.12099",
+        "why": "TR3 asks whether intervals built horizon by horizon contain the entire four-quarter path, the joint region this paper defines.",
+        "quote": "such a region is supposed to contain the entire future path with a prespecified probability"
+      },
+      {
+        "id": "2402.09623",
+        "why": "TR4 builds a conformal band meant to cover the whole forecast path at once, the simultaneous band this paper proposes.",
+        "quote": "a new conformal method for generating simultaneous forecasting bands guaranteed to cover the entire path of a new random trajectory"
+      },
+      {
+        "id": "1108.3259",
+        "why": "TR2 contrasts a network issuing all horizons from one output layer with per-horizon regressions, the strategies this review compares.",
+        "quote": "Multiple-Output strategies are the best performing approaches"
+      }
     ]
   }
 }
