@@ -377,10 +377,10 @@
     "implementations/unemployment-forecast/Unemployment-Forecast-Heldout/Results/discussion.json": "651cfb31168bd4a794ea7dcb9119af84680a02a7159d9d445ff29bbeb8086e5f",
     "implementations/unemployment-forecast/Unemployment-Forecast-R25-Dev/Results/discussion.json": "3dfea1994e717b1ee0dd8638ce3fe8ec4267e1eed3992850b28925c4b25a194d",
     "implementations/unemployment-forecast/Unemployment-Forecast/Results/discussion.json": "2c58abdd06c060572ceaf83d3865910d64e9797db0e06f8e2a7094d5eac189c4",
-    "paper/.paper-writing/evidence": "479be0a9a30e2ffd88374ec0426b41b109e31de3ebc866403b043c00c1e49acc",
+    "paper/.paper-writing/evidence": "78dec54de9897240989ab0c8ca71e6e81ba5aab6b0de89133147209ec23ed6cc",
     "paper/couplings.json": "f70d7feb05fa0f90cf2e66b56debffb0a200c387402873ee03d405bd44e516d8",
-    "paper/main.tex": "86ba3f4f7676a200320b78d820575cfc6ba249ec31c43a6e8a76d0466ea04d84",
-    "paper/refs.bib": "df8f56468a1f79f109f46454c1e739540bb640ac12970f76d3039b5f88679d71",
+    "paper/main.tex": "06a881a00f25c7869d9e7c7b9fc87d17e2d845b9a42ef9bfb53b86c9d6e5368c",
+    "paper/refs.bib": "3c25dd71957f20f822f39b6ef15b2c544fea66475d78066b6e246073b5f5166f",
     "papersmith.yaml": "c0e496b04e3ba531f033439b0f37ff772f2d4570514f78c3441a10fb83f15b7a",
     "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.md": "8ddae649255031aa2e14a3873a244e9dd693ea5524b278eec09c79919735d648",
     "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.sky.json": "55bd6274ebea78916822038959e8a6e8e493e2e08989488f4f52b1332289939a",
@@ -1721,6 +1721,26 @@
     },
     {
       "cite_keys": [
+        "vaswani2017attention"
+      ],
+      "detail": "The Transformer layer pairs a multi-head self-attention sub-layer with a position-wise fully connected feed-forward sub-layer.",
+      "id": "sota:cite:vaswani2017attention",
+      "label": "Attention Is All You Need",
+      "outside_pool": true,
+      "paper_blocks": [
+        "experimental-setup.es-training-details"
+      ],
+      "source": {
+        "locator": "vaswani2017attention",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
         "vinh2010information"
       ],
       "detail": "The permutation model corrects clustering-comparison measures for chance by generating random clusterings with a fixed number of clusters and a fixed number of points in each cluster.",
@@ -2626,7 +2646,7 @@
       "novelty_concept": 15,
       "pillar": 3,
       "problem": 1,
-      "sota": 57,
+      "sota": 58,
       "topic": 1
     },
     "edges": 71,
