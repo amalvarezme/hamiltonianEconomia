@@ -363,19 +363,24 @@
       "from": "finding:H9",
       "rel": "summarized_in",
       "to": "conclusion:conclusions.concl-block-2"
+    },
+    {
+      "from": "finding:novelty",
+      "rel": "summarized_in",
+      "to": "conclusion:conclusions.concl-block-2"
     }
   ],
   "generated_from": {
     ".papersmith/model_spec.json": "fe40e2c7677c37d3c859aabf1f9b03d4d6ab2ba52a44844dc4a1bb74b0c5859f",
-    "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v12.md": "c7253e3d6a3db182b1acfc67a785686c413e137c3d789ade2558bc2890116e27",
+    "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v13.md": "abf64742ada9a2e25ff6c57fd4f1a35c666e43da7c565088b01a8d7f8c9fdb6a",
     "implementations/unemployment-forecast/Unemployment-Forecast-Full/Results/discussion.json": "129ce70478edbed7f89951b7449a83c671e161d1d31184ed8c348bce6a36f484",
-    "implementations/unemployment-forecast/Unemployment-Forecast-Heldout/Results/discussion.json": "22f56e4c223ad2abc516699d23af01f8a467a7b34678cf490c1a603a01353b3d",
+    "implementations/unemployment-forecast/Unemployment-Forecast-Heldout/Results/discussion.json": "651cfb31168bd4a794ea7dcb9119af84680a02a7159d9d445ff29bbeb8086e5f",
     "implementations/unemployment-forecast/Unemployment-Forecast-R25-Dev/Results/discussion.json": "3dfea1994e717b1ee0dd8638ce3fe8ec4267e1eed3992850b28925c4b25a194d",
     "implementations/unemployment-forecast/Unemployment-Forecast/Results/discussion.json": "2c58abdd06c060572ceaf83d3865910d64e9797db0e06f8e2a7094d5eac189c4",
-    "paper/.paper-writing/evidence": "47c0cfd8fc6a36da266873a0f4ab85b0b8aaddab8385aa85fc01aa1c300a97d4",
+    "paper/.paper-writing/evidence": "479be0a9a30e2ffd88374ec0426b41b109e31de3ebc866403b043c00c1e49acc",
     "paper/couplings.json": "f70d7feb05fa0f90cf2e66b56debffb0a200c387402873ee03d405bd44e516d8",
-    "paper/main.tex": "23bb6faebf3c54ec124b546c9c046ccc5a0afc5f6757e62d3561604b3f698086",
-    "paper/refs.bib": "3f78a50194c03c0f18ffaad13a7d8d0d3ffdbfcf7b55bb045347951906f1861b",
+    "paper/main.tex": "24a9bf75c2a5577f6e1f06e97abbdf639572344e9e63f6e667499a2a07c3f04e",
+    "paper/refs.bib": "df8f56468a1f79f109f46454c1e739540bb640ac12970f76d3039b5f88679d71",
     "papersmith.yaml": "c0e496b04e3ba531f033439b0f37ff772f2d4570514f78c3441a10fb83f15b7a",
     "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.md": "8ddae649255031aa2e14a3873a244e9dd693ea5524b278eec09c79919735d648",
     "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.sky.json": "55bd6274ebea78916822038959e8a6e8e493e2e08989488f4f52b1332289939a",
@@ -636,6 +641,25 @@
     },
     {
       "cite_keys": [
+        "chen2025deeprl"
+      ],
+      "detail": "In United States data unemployment and vacancies are tightly negatively correlated, which is the Beveridge curve.",
+      "id": "sota:chen_dmp_rl",
+      "label": "Deep Reinforcement Learning in a Search-Matching Model of Labor Market Fluctuations",
+      "paper_blocks": [
+        "experimental-setup.es-dataset"
+      ],
+      "source": {
+        "locator": "systems[chen_dmp_rl]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
         "simmons2022jobtransitions"
       ],
       "detail": "Worker flows into and out of unemployment shape its movements, and they differ across labour markets in the UK, the US and eight Latin American countries.; Increases in the inflows into unemployment during recessions result from increased separations and a fall in job finding, as quantified with the flows approach in the UK and the US.; Increases in the flows into unemployment during recessions result from increased separations or from a fall in job finding.",
@@ -861,12 +885,15 @@
       "cite_keys": [
         "xu2023conformal"
       ],
-      "detail": "Ensemble batch prediction intervals can attain approximately valid marginal coverage for time series with strongly mixing errors.; Conformal intervals can target conditional coverage within parts of the data, with separate intervals for each hour of the day.; Split, or inductive, conformal prediction is a widely adopted conformal prediction method.; EnbPI requires neither data-splitting nor training multiple ensemble estimators.; EnbPI wraps around any bootstrap ensemble estimator to construct sequential prediction intervals and is closely related to conformal prediction but does not require data exchangeability.; The EnbPI intervals attain approximately valid marginal coverage for time series with strongly mixing stochastic errors.; The EnbPI intervals attain finite-sample, approximately valid marginal coverage for broad classes of regression functions and time series with strongly mixing stochastic errors.; Conformal coverage is marginally exact only under exchangeability, an assumption that is hardly reasonable for time series.",
+      "detail": "Conformal intervals can be built to attain valid conditional coverage separately within parts of the data, such as each hour of the day.; Ensemble batch prediction intervals can attain approximately valid marginal coverage for time series with strongly mixing errors.; Conformal intervals can be built to attain valid conditional coverage separately within parts of the data, such as each hour of the day.; Conformal intervals can target conditional coverage within parts of the data, with separate intervals for each hour of the day.; Split, or inductive, conformal prediction is a widely adopted conformal prediction method.; Conformal intervals can be built to attain valid conditional coverage separately within parts of the data, such as each hour of the day.; EnbPI requires neither data-splitting nor training multiple ensemble estimators.; EnbPI wraps around any bootstrap ensemble estimator to construct sequential prediction intervals and is closely related to conformal prediction but does not require data exchangeability.; The EnbPI intervals attain approximately valid marginal coverage for time series with strongly mixing stochastic errors.; The EnbPI intervals attain finite-sample, approximately valid marginal coverage for broad classes of regression functions and time series with strongly mixing stochastic errors.; Conformal coverage is marginally exact only under exchangeability, an assumption that is hardly reasonable for time series.",
       "id": "sota:tpami_3272339",
       "label": "Conformal Prediction for Time Series",
       "paper_blocks": [
+        "experimental-setup.es-training-details",
         "introduction.block-3",
+        "introduction.block-4b",
         "materials-and-methods.mm-borrowed-machinery",
+        "materials-and-methods.mm-proposal",
         "related-work.rw-problem-blocks",
         "results-and-discussion.rd-contribution-blocks"
       ],
@@ -1009,7 +1036,7 @@
       "cite_keys": [
         "perezrosero2025biplots"
       ],
-      "detail": "That study computes silhouette coefficients for clustering configurations that vary the number of clusters from three to six.; The UMAP-based local biplot of Pérez-Rosero et al. reduces the dimensionality to two with a minimum distance of 0.75.; The number of K-means clusters in that local biplot is fixed by a silhouette score-based analysis.; A framework for Colombian unemployment rate prediction couples a Gaussian Processes regressor with kernel-based feature relevance analysis.; Effective unemployment rate prediction requires addressing the non-stationary and non-linear characteristics of labour data, and preserving interpretability in samples and features is equally important.; For Colombian unemployment rate prediction, the framework integrates a Local Biplot technique with a Gaussian Processes regressor to preserve interpretability in samples and features.",
+      "detail": "That study computes silhouette coefficients for clustering configurations that vary the number of clusters from three to six.; The UMAP-based local biplot of Pérez-Rosero et al. reduces the dimensionality to two with a minimum distance of 0.75.; The UMAP-based local biplot study sets the number of neighbours to the rounded half square root of the number of points.; The number of K-means clusters in that local biplot is fixed by a silhouette score-based analysis.; A framework for Colombian unemployment rate prediction couples a Gaussian Processes regressor with kernel-based feature relevance analysis.; Effective unemployment rate prediction requires addressing the non-stationary and non-linear characteristics of labour data, and preserving interpretability in samples and features is equally important.; For Colombian unemployment rate prediction, the framework integrates a Local Biplot technique with a Gaussian Processes regressor to preserve interpretability in samples and features.",
       "id": "sota:colbiplot_gp",
       "label": "An Explainable Framework Integrating Local Biplots and Gaussian Processes for Unemployment Rate Prediction in Colombia",
       "paper_blocks": [
@@ -1322,6 +1349,25 @@
     },
     {
       "cite_keys": [
+        "zhou2024conformalized"
+      ],
+      "detail": "Conformal methods can produce simultaneous forecasting bands designed to cover the entire path of a new trajectory with high probability.",
+      "id": "sota:cafht",
+      "label": "Conformalized Adaptive Forecasting of Heterogeneous Trajectories",
+      "paper_blocks": [
+        "experimental-setup.es-training-details"
+      ],
+      "source": {
+        "locator": "systems[cafht]",
+        "path": "sota-pool/atlas.manuscript.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
         "angelopoulos2023conformal"
       ],
       "detail": "Algorithms built on conformal prediction and control theory model conformal scores in an online setting and adapt to systematic errors due to seasonality, trends and general distribution shifts.",
@@ -1502,6 +1548,26 @@
       ],
       "source": {
         "locator": "hyndman2008forecast",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "jorda2013empirical"
+      ],
+      "detail": "Simultaneous prediction regions for a path forecast can be built as approximate rectangular regions, one interval per horizon, that hold the whole path with a stated probability.",
+      "id": "sota:cite:jorda2013empirical",
+      "label": "Empirical simultaneous prediction regions for path-forecasts",
+      "outside_pool": true,
+      "paper_blocks": [
+        "experimental-setup.es-training-details"
+      ],
+      "source": {
+        "locator": "jorda2013empirical",
         "path": "paper/refs.bib"
       },
       "status": {
@@ -2114,7 +2180,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E10]",
-        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v12.md"
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v13.md"
       },
       "status": {
         "state": "present"
@@ -2128,7 +2194,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E11]",
-        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v12.md"
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v13.md"
       },
       "status": {
         "state": "present"
@@ -2142,7 +2208,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E12]",
-        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v12.md"
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v13.md"
       },
       "status": {
         "state": "present"
@@ -2156,7 +2222,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E13]",
-        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v12.md"
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v13.md"
       },
       "status": {
         "state": "present"
@@ -2170,7 +2236,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E14]",
-        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v12.md"
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v13.md"
       },
       "status": {
         "state": "present"
@@ -2184,7 +2250,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E15]",
-        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v12.md"
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v13.md"
       },
       "status": {
         "state": "present"
@@ -2198,7 +2264,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E16]",
-        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v12.md"
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v13.md"
       },
       "status": {
         "state": "present"
@@ -2212,7 +2278,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E17]",
-        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v12.md"
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v13.md"
       },
       "status": {
         "state": "present"
@@ -2220,7 +2286,7 @@
       "type": "experiment"
     },
     {
-      "detail": "For the planes of unemployment against the long-term share, vacancies and informality, and of the employment rate against the wage share, the dynamics fitted through 2022 form a stable spiral, rotate one way in at least two thirds of the economies and decay with an interval excluding zero.; E13: inconclusive; E16: not_supported; Observed: Moving-average planes on the v05 snapshot: LTU -0.042 +- 0.089i, 24/26, decay [0.032, 0.055]; Beveridge -0.022 +- 0.045i, 14/19, [0.009, 0.038]; Goodwin -0.023 +- 0.068i, 21/21, [0.016, 0.033]; informality -0.054 +- 0.075i, 6/6, [0.020, 0.098] with six economies. Slutsky-Yule surrogates reach the observed rotation in 0.000, 0.000, 0.000 and 0.026 of draws.; Observed: Simultaneous band joint coverage [economy-bootstrap 95% interval]: Europe 0.971 [0.942, 0.994]; Balkans 1.000 [1.000, 1.000]; Latin America 1.000 [1.000, 1.000]. Mean band width h1 / h4: Europe 2.29 / 5.68 pp, Balkans 5.86 / 9.05 pp, Latin America 10.27 / 12.28 pp. Group quantile of the max-normalized score: Europe 3.0 to 3.2, Balkans 2.3 to 2.9, Latin America 12.2 to 18.5 (calibration with pandemic quarters, as declared). Bonferroni band coverage 1.000 in every group.",
+      "detail": "For the planes of unemployment against the long-term share, vacancies and informality, and of the employment rate against the wage share, the dynamics fitted through 2022 form a stable spiral, rotate one way in at least two thirds of the economies and decay with an interval excluding zero.; E13: inconclusive; E16: not_supported; Observed: Moving-average planes on the v05 snapshot: LTU -0.042 +- 0.089i, 24/26, decay [0.032, 0.055]; Beveridge -0.022 +- 0.045i, 14/19, [0.009, 0.038]; Goodwin -0.023 +- 0.068i, 21/21, [0.016, 0.033]; informality -0.054 +- 0.075i, 6/6, [0.020, 0.098] with six economies. Slutsky-Yule surrogates reach the observed rotation in 0.000, 0.000, 0.000 and 0.026 of draws. v13 surrogate check (exploratory, post hoc, 500 surrogate draws, seed 0, reproducing the recorded surrogate rotation and decay): the surrogate R is positive semidefinite in every draw of every plane (share 1.000); the share of surrogates whose smallest eigenvalue of R is at least the observed one is 1.000 (long-term share), 1.000 (Beveridge), 0.878 (Goodwin) and 0.986 (informality), so under the declared rule (below 0.05) no plane's port-Hamiltonian reading is distinguished from smoothing.; Observed: Simultaneous band joint coverage [economy-bootstrap 95% interval]: Europe 0.971 [0.942, 0.994]; Balkans 1.000 [1.000, 1.000]; Latin America 1.000 [1.000, 1.000]. Mean band width h1 / h4: Europe 2.29 / 5.68 pp, Balkans 5.86 / 9.05 pp, Latin America 10.27 / 12.28 pp. Group quantile of the max-normalized score: Europe 3.0 to 3.2, Balkans 2.3 to 2.9, Latin America 12.2 to 18.5 (calibration with pandemic quarters, as declared). Bonferroni band coverage 1.000 in every group.",
       "discussion_ids": [
         "H4",
         "H10"
@@ -2233,7 +2299,7 @@
       ],
       "id": "finding:H10",
       "label": "H10: not_supported",
-      "observed": "Moving-average planes on the v05 snapshot: LTU -0.042 +- 0.089i, 24/26, decay [0.032, 0.055]; Beveridge -0.022 +- 0.045i, 14/19, [0.009, 0.038]; Goodwin -0.023 +- 0.068i, 21/21, [0.016, 0.033]; informality -0.054 +- 0.075i, 6/6, [0.020, 0.098] with six economies. Slutsky-Yule surrogates reach the observed rotation in 0.000, 0.000, 0.000 and 0.026 of draws. Simultaneous band joint coverage [economy-bootstrap 95% interval]: Europe 0.971 [0.942, 0.994]; Balkans 1.000 [1.000, 1.000]; Latin America 1.000 [1.000, 1.000]. Mean band width h1 / h4: Europe 2.29 / 5.68 pp, Balkans 5.86 / 9.05 pp, Latin A",
+      "observed": "Moving-average planes on the v05 snapshot: LTU -0.042 +- 0.089i, 24/26, decay [0.032, 0.055]; Beveridge -0.022 +- 0.045i, 14/19, [0.009, 0.038]; Goodwin -0.023 +- 0.068i, 21/21, [0.016, 0.033]; informality -0.054 +- 0.075i, 6/6, [0.020, 0.098] with six economies. Slutsky-Yule surrogates reach the observed rotation in 0.000, 0.000, 0.000 and 0.026 of draws. v13 surrogate check (exploratory, post hoc, 500 surrogate draws, seed 0, reproducing the recorded surrogate rotation and decay): the surrogate R is positive semidefinite in every draw of every plane (share 1.000); the share of surrogates who",
       "outcome": "refuted",
       "paper_blocks": [],
       "source": {
@@ -2484,9 +2550,9 @@
       "verdict": "partially_justified"
     },
     {
-      "detail": "This work introduced PSANH, a forecaster for quarterly changes in unemployment. Data-driven seasonal levels started from each economy's training series. Pooled hybrid forecaster, the second component, combined a linear autoregressive highway with a neural core, economy and group embeddings, and a seasonal shift. Post-hoc economic lenses decomposed forecasts by input group and characterized observable labour-market cycles. Group-conditional conformal intervals took their widths from earlier forecast errors by horizon and group. The cycle analysis characterized labour-market dynamics without imposing Hamiltonian structure on the predictor.",
+      "detail": "The paper introduced PSANH, a forecaster for quarterly changes in unemployment. Data-driven seasonal levels started from each economy's training series. Pooled hybrid forecaster, the second component, combined a linear autoregressive highway with a neural core, economy and group embeddings, and a seasonal shift. Post-hoc economic lenses decomposed forecasts by input group and characterized observable labour-market cycles. Group-conditional conformal intervals took their widths from earlier forecast errors by horizon and group. The cycle analysis characterized labour-market dynamics without imposing Hamiltonian structure on the predictor.",
       "id": "conclusion:conclusions.concl-block-1",
-      "label": "This work introduced PSANH, a forecaster for quarterly changes in unemployment.",
+      "label": "The paper introduced PSANH, a forecaster for quarterly changes in unemployment.",
       "paper_blocks": [
         "conclusions.concl-block-1"
       ],
@@ -2500,9 +2566,9 @@
       "type": "conclusion"
     },
     {
-      "detail": "Starting the seasonal profiles from the training data kept the learned country profiles stable across seeds and between training windows, and lowered the one-quarter error in the five most seasonal economies. PSANH obtained the smallest mean absolute error at one to three quarters across the 28 economies on the held-out years 2023 to 2025, 0.320 pp at one quarter, ahead of per-country local linear models, pooled ridges and pooled LSTNet, and level with per-country SARIMA at one quarter. All seven paired contrasts against the local linear, pooled ridge and pooled LSTNet comparators favoured PSANH, and five of them excluded zero when either quarters or economies were resampled, among them the one-quarter contrast against pooled LSTNet. Exact group Shapley attribution satisfied efficiency within its tolerance, so each forecast splits exactly into the shares of its input groups. The phase planes fitted to the observed labour-market cycles rotated beyond what smoothing alone produces in surrogate series, while their decay stayed below that of those surrogates. On the development data, the flows' share of attribution fell where labour-market transitions relaxed faster across economies and circulated more within them. The group-conditional conformal intervals covered from 0.955 to 0.993 of held-out outcomes across the groups of economies, above the declared range of 0.85 to 0.95, so they erred on the conservative side. The Balkans showed both the highest coverage and the widest intervals.",
+      "detail": "Starting the seasonal profiles from the training data lowered the one-quarter error by 0.159 pp in the five most seasonal economies, while the seasonal profiles that each economy learned across the three seeds correlated above the 0.9 threshold in every fold, whether the levels started from the training data or from zero. PSANH reached the smallest mean absolute error from one to three quarters across the 28 economies on the held-out years 2023 to 2025, 0.320 pp at one quarter, ahead of per-country local linear models, pooled ridges and pooled LSTNet, and level with per-country SARIMA at one quarter. All seven paired contrasts against the local linear, pooled ridge and pooled LSTNet comparators favoured PSANH, and five of them excluded zero when either quarters or economies were resampled, among them the one-quarter contrast against pooled LSTNet. Exact group Shapley attribution satisfied efficiency within its tolerance, so each forecast splits exactly into the shares of its input groups. The phase planes fitted to the observed labour-market cycles rotated beyond what smoothing alone produces in surrogate series, while their decay stayed below that of those surrogates; no plane qualified for a port-Hamiltonian reading, since the dissipation was indefinite in two planes and not distinguished from smoothing in the other two. On the development data, the flows' share of attribution fell where labour-market transitions relaxed faster across economies and circulated more within them. The group-conditional conformal intervals covered from 0.955 to 0.993 of held-out outcomes across the groups of economies, above the declared range of 0.85 to 0.95, so they erred on the conservative side. The Balkans showed both the highest coverage and the widest intervals.",
       "id": "conclusion:conclusions.concl-block-2",
-      "label": "Starting the seasonal profiles from the training data kept the learned country profiles stable across seeds and between training windows, and lowered the one-quarter error in the five most seasonal economies.",
+      "label": "Starting the seasonal profiles from the training data lowered the one-quarter error by 0.159 pp in the five most seasonal economies, while the seasonal profiles that each economy learned across the three seeds correlated above the 0.9 threshold in every fold, whether the levels started from the training data or from zero.",
       "paper_blocks": [
         "conclusions.concl-block-2"
       ],
@@ -2548,7 +2614,7 @@
       "type": "conclusion"
     }
   ],
-  "protocol": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v12.md",
+  "protocol": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v13.md",
   "schema": "papersmith.manuscript-graph/v1",
   "summary": {
     "counts": {
@@ -2560,10 +2626,10 @@
       "novelty_concept": 15,
       "pillar": 3,
       "problem": 1,
-      "sota": 54,
+      "sota": 57,
       "topic": 1
     },
-    "edges": 70,
+    "edges": 71,
     "missing": []
   },
   "superseded": [

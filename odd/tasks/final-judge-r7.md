@@ -1,0 +1,45 @@
+# Final judge and style iteration after E16/E17
+
+Objective: iterate the whole paper with the final judge (paper-reviewer) and the style and redundancy review, then report the scores, the PDF link and the refreshed GitHub Pages snapshot. Branch: workspace `main`. Delivery: commits on `main`, pushed (authorized). Runner: `paper_cli.py ai_audit --all`, `verify`, `latexmk`.
+
+## Specs
+
+- S1 "sí, borra las dos ramas" — delete `feat/e16-trajectory` and `feat/e17-attribution` locally and on the remote of the target repository.
+- S2 "lanza e itera con juez final y revision de estilo  redundancia" — run the style and redundancy review and the final judge, revise, and judge again.
+- S3 "despues de iterar pasame aca pubtajes, y link de pdf y smith ui actualizado en github pages" — after iterating, report the scores here, the PDF link, and publish the refreshed smith ui snapshot to GitHub Pages.
+
+## Tasks
+
+| ID | Specs | Route | Status | Evidence |
+|---|---|---|---|---|
+| T1 | S1 | inline | done | both branches deleted locally and remotely |
+| T2 | S2 | delegated writer (context backstop: parent context long; spans many blocks) | done | panel 23 -> 11; flow 0.402 -> 0.167 clear; redundancy 19 -> 2; 9 blocks humanized, all rechecked judged |
+| T3 | S2 | paper-reviewer agent (round 7) | done | round 7 recorded: overall 4, Q3 C3 S2 O2, confidence 4; 9 revisions |
+| T4 | S2 | delegated writer (context backstop) | done | 1, 2(c), 3(b)(c)(d), 4(c), 6(b)(c)(d)(e), 7, 8 done; 3(a), 4(e), 5, 9 partly |
+| T4b | S2 | inline (code) + experimental-publish agent + delegated writer for the paper | done | v13; target a59b48e, 39cfd68, d0f173e; title 'Phase-Plane Cycle Readings'; Table 5 surrogate column |
+| T5 | S2 | paper-reviewer agent (round 8) | done | round 8 recorded: overall 4, Q3 C3 S2 O2, confidence 4; 7 revisions |
+| T6 | S2 | delegated writer (context backstop) | done | R1, R2, R5 and R7 done; R3, R4 and R6 partly; panel 17; closing checks owed |
+| T6b | S2 | delegated writer (context backstop) | done | mm-proposal 0 unsupported (independent auditor); changed blocks rechecked by fresh contract-auditors; es-training-details fixed inline (PSANH naming) and judged with no fires; panel 2 |
+| T7 | S2 | paper-reviewer agent (round 9) | done | overall 4, Q3 C3 S2 O2, confidence 4; round-8 R1-R5 and R7 resolved, R6 partly; 6 minor revisions |
+| T8 | S3 | inline | done | Pages republished; live PDF md5 b8cbaf79 equals paper/main.pdf (48 pages) |
+
+## Log
+
+- L1 2026-12-20: "sí, borra las dos ramas, lanza e itera con juez final y revision de estilo  redundancia. despues de iterar pasame aca pubtajes, y link de pdf y smith ui actualizado en github pages"
+- L2 2026-12-20: T1 done. Baseline (`ai_audit --all`, panel formula of the dashboard, 0 clear to 100 needs revision): panel 23; style 0.05 (clear); flow 0.402 (uneven); 27 flow findings (17 repeated_phrase, 7 opening_repeat, 2 near_duplicate, 1 robotic_template); redundancy 19. Section panel scores 3-8; worst blocks: rd-contribution-blocks 10, mm-proposal 9. Previous judge round 6: overall 4, confidence 4. Plan: style pass (T2), judge round 7 (T3), revision (T4), judge round 8 (T5), publish (T6).
+- L3 2026-12-20: T2 done. Changed blocks: concl-block-1, concl-block-2, introduction block-2, block-4b and block-5, es-training-details, mm-proposal, rd-contribution-blocks, rd-illustrative. Recheck: all nine judged, none fired; mm-proposal fired twice on the naming bullet and was settled on the introduction's exact full name. Two repeated_phrase findings remain: the PSANH full name repeated in the abstract, introduction block-4a and mm-proposal (required by the naming rule). Disclosure: the writer recorded introduction block-2 with every bullet clear, although the auditor had marked the property-naming bullet undecidable (not fired); the round-8 recheck covers it. Compiled: 47 pages, 0 overfull, 0 undefined. paper/ is gitignored by design (published through Pages). T3 launched.
+- L4 2026-12-20: round 7 recorded (overall 4; Quality 3, Clarity 3, Significance 2, Originality 2; confidence 4). Round 6 items: 2 partly, 5 not resolved. Writer T4 launched on revisions 1, 2(c), 3, 4, 5, 6(b)-(e), 7, 8, 9. Kept out: 6(a), moving E17 to a supplement (the operator added it to complete the qualitative discussion), and revision 2, which went to the operator.
+- L5 2026-12-20: operator decision on revision 2 (AskUserQuestion), verbatim: "Medir PSD surrogada (Recomendado)". The option text: "Si es baja, la lectura queda protegida y el título se mantiene. Si es cercana a 0.98, cambian el título y el resumen." Protocol v13 published by the experimental-publish agent (E13 surrogate PSD check, exploratory and post hoc, with the rule: distinguished from smoothing only when the share of surrogates with smallest eigenvalue of R at least the observed one is below 0.05). Code a59b48e (surrogate_psd.py, 4 tests RED then GREEN; full suite 230 passed). Run: the draws reproduce the recorded surrogate rotation and decay. The surrogate PSD share is 1.000 in all four planes; at-least-observed shares are 1.000, 1.000, 0.878 (Goodwin) and 0.986, so no plane's reading is distinguished from smoothing. Per the accepted option, the title and the abstract change. Discussion re-recorded under v13 (check complete); contribution type is being re-judged. verify --revision v13: fidelity ok.
+- L6 2026-12-20: T4 done. Contribution type re-judged under v13: Use-Inspired 72 (was 75 under v12); target 39cfd68 holds the e13-psd results and the v13 discussion. T4 outcomes:
+  - Written with no fires: abstract.slot-6, introduction block-4b/5/6, es-dataset, es-training-details, rd-contribution-blocks, lim-validation-items, rw-problem-blocks.
+  - rd-cost emptied: Fig. 15 and the wall-time paragraph removed.
+  - Share rows became the heat map rd-trajshares; Fig. 10 axis renamed through paper_figures.py; TR2 rows added.
+  - Partly done: 3(a) (Wolf and Wunderli not ingestable: bot-blocked; Jorda cited from its FRBSF working paper version); 4(e) (the informal series sentence was refused by grounding in es-dataset, so it lives in lim); 5 (per-part conformal sits in es-training-details, not mm-proposal); 9 (the resolver keeps 'X. Nguyen' for Vinh; Romano year 2015).
+  - The writer's 0.778 nine-pair threshold was checked by the parent: exact two-sided p < 0.05 needs |r| >= 0.778 (p 0.039) at n = 9.
+  - verify: 2 fails (contract-currency, own-paragraph on back matter), pre-existing.
+  - Compile: 47 pages, 0 overfull, 0 undefined. Panel 11.
+  - T4b writer launched: title to 'Phase-Plane Cycle Readings', abstract, setup, 5.3/Table 5, limitations (also drops the cameron clause the judge flagged).
+- L7 2026-12-20: T4b done. Written with no fires: title (humanize + recheck), abstract.slot-6, es-training-details, rd-contribution-blocks (Table 5 'Surrogate dissipation' column), lim-validation-items (cameron clause removed; huang2023shapley added for the trajectory item), introduction block-4b. Parent spot check: panel 11 (flow 0.167 clear, redundancy 2); 48 pages, 0 overfull, 0 undefined. verify: 3 fails (contract-currency, figure-semantics on es-assessment, own-paragraph), not from these blocks. Judge round 8 launched.
+- L8 2026-12-20: round 8 recorded (overall 4; items: ranks 1, 3, 7 and 8 resolved; 2, 4, 5, 6 and 9 partly). New blocking item R1: the long-term share and Beveridge fits have an indefinite R, so their surrogate shares of 1.000 say nothing. The conclusion (no plane earns a port-Hamiltonian reading) still holds, but the reason for those two planes was wrong. Also: R7 history, the 0.05 rule in the code seconds before the protocol file was saved, so the paper must not say 'declared before the computation'. T6 writer launched with parent decisions per revision, using the adjusted nine-pair threshold (only r = 1 passes after BH over nine groups).
+- L9 2026-12-20: T6 done with gaps the parent will not accept. The writer judged 4 grounding subjects of mm-proposal itself and wrote 3 prose edits without a new audit. The panel rose to 17 (flow 0.287 uneven). Substance: R1 fixed (long-term share and Beveridge indefinite; Table 5 eigenvalue column); conclusions fixed; [11] credited after Eq. 22; data path datasets/colombia-contrast-panel/raw/ilostat; signed increment errors; nine pairs adjusted (only r = 1 passes); rule wording 'set together with the check, after the held-out results'. Bib: Romano year, Vinh initials and barber2023 year still wrong (the resolver refuses ENTRY_UNSOURCED). T6b launched to close the gaps independently.
+- L10 2026-12-20: round 9 recorded (overall 4; no blocking items; minor: bibliography through the resolver, the adjusted threshold holds for one group only, merge the PSD sentences, 'under both', pin the data link, one term for per-part). Final panel 2 (flow 0.0 clear, redundancy 0); compile 0 overfull, 0 undefined, 48 pages. Pages republished with AI history; live PDF verified byte-identical. Target branch feat/e13-surrogate-psd still unpushed, waiting on the operator.
