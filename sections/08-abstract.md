@@ -170,7 +170,7 @@
 ---
 # Abstract
 
-**Extent** 216–280 words · 7–14 sentences · **one paragraph**
+**Extent** 100–150 words · 7 sentences · **one paragraph**
 **Does not carry** citations, equations, figures, tables, or section references
 **Unit of composition** the sentence, not the paragraph
 
@@ -182,19 +182,21 @@ outside this work.
 
 ## Global structural rule
 
-Seven **functional slots**, in fixed order. Slot and sentence are not the same unit:
-five of the seven expand. The shortest form is one sentence per slot; the longest
-expands slots 1, 2, 4, 5, and 6 to reach fourteen.
+Seven **functional slots**, in fixed order, one sentence each. The target venue, the
+International Journal of Forecasting, requires "An abstract of 100-150 words" and
+asks authors to "not include references, jargon and mathematical notation" (its
+Guide for Authors, https://www.sciencedirect.com/journal/international-journal-of-forecasting/publish/guide-for-authors).
+At that extent no slot expands.
 
 | Slot | Function | Sentences | Words per sentence |
 |---|---|---|---|
-| 1 | Context | 1–2 | 9–31 |
-| 2 | Problem | 1–2 | 15–29 |
-| 3 | **The proposal, named** | **1, always** | 15–34 |
-| 4 | Announcement and components | 1 inline, or 1 + N | 49–85 inline |
-| 5 | Validation | 1–4 | 14–35 |
-| 6 | Result or secondary contribution | 1–2 | 16–31 |
-| 7 | **Verdict** | **1, always, and last** | 11–28 |
+| 1 | Context | 1 | 9–18 |
+| 2 | Problem | 1 | 12–22 |
+| 3 | **The proposal, named** | **1, always** | 15–28 |
+| 4 | Announcement and components | 1 inline | 25–40 |
+| 5 | Validation | 1 | 12–34 |
+| 6 | Result or secondary contribution | 1 | 14–28 |
+| 7 | **Verdict** | **1, always, and last** | 10–18 |
 
 Two slots never expand and never move: the proposal occupies exactly one sentence,
 and the verdict occupies exactly one sentence and is the last one in the abstract.
@@ -245,21 +247,20 @@ early. When the results change, this section is corrected to match them.
 
 ## Slot 1 — Context
 
-One or two sentences. State the field and the phenomenon that motivates the work, and
+One sentence. State the field and the phenomenon that motivates the work, and
 why failure there is costly.
 
 Anchor it in the condition, population, or process the dataset contains, not in the
 family of techniques employed — the same rule that governs the introduction's opening
-block. A single sentence suffices when the domain is common knowledge; a technical
-domain needs two, one to place the field and one to narrow to the specific scenario.
+block. The one sentence places the field and narrows to the specific scenario.
 
 ## Slot 2 — Problem
 
-One or two sentences. Open with an adversative — the gap is stated against the
+One sentence. Open with an adversative — the gap is stated against the
 context, not alongside it.
 
-Name the specific shortcoming, never "challenges remain". Two sentences are used when
-there are two distinct deficiencies, one per sentence. The state of the art is
+Name the specific shortcoming, never "challenges remain". Two distinct deficiencies
+share the sentence, joined by the word that carries their simultaneity. The state of the art is
 absorbed here as a single clause attributing the shortcoming to existing methods.
 
 When the problems must be satisfied together, say so in this slot: the word carrying
@@ -281,15 +282,12 @@ abstract. Everything before this sentence belongs to other people's work.
 **The number of items is the number of contributions the proposal has.** It is
 inherited, never a drafting target. Announce the count before enumerating it.
 
-Two forms are available. Choose one and hold it — never mix them.
+At this extent the inline form is the only one: the expanded form would add sentences
+the 150-word limit cannot hold.
 
 **Inline.** Announcement and list in a single sentence, ending the announcement in a
-colon, roman enumerators, semicolons between items. One sentence of 49 to 85 words.
+colon, roman enumerators, semicolons between items. One sentence of 25 to 40 words.
 Maximum compression.
-
-**Expanded.** The announcement becomes its own short sentence, ending in a period, and
-each component gets a sentence of its own opening with an ordinal. More legible, and
-it makes each component quotable on its own.
 
 Each item states what the component is and what function it performs. The clause
 claiming an achieved effect is the part that waits for the results.
@@ -298,18 +296,17 @@ Do not open an item with a first-person verb instead of the component's name.
 
 ## Slot 5 — Validation
 
-One to four sentences, in this order: scenario, data or tasks, methods compared
+One sentence, in this order: scenario, data or tasks, methods compared
 against, criteria or metrics, complementary analyses.
 
-Name everything by its proper name. When the slot expands, each of those elements
-takes its own sentence, in that order — the scenario is never stated after the
+Name everything by its proper name; the scenario is never stated after the
 result.
 
 Every property the proposal claims must have its instrument named here.
 
 ## Slot 6 — Result or secondary contribution
 
-One or two sentences. This is where the secondary contribution lands — the property
+One sentence. This is where the secondary contribution lands — the property
 that no component delivers and that an analysis answers instead, typically the one
 that is not about performance.
 
@@ -332,7 +329,7 @@ A figure quoted here is bound to the results section and must match it exactly.
 
 ## Slot 7 — Verdict
 
-**Exactly one sentence, the last one, and among the shortest.** 11 to 28 words.
+**Exactly one sentence, the last one, and among the shortest.** 10 to 18 words.
 
 It states the direction of the outcome and names the axes on which the work improves
 — the same axes stated as requirements in slot 2. It opens with a summative adverbial
@@ -376,7 +373,8 @@ comparative result; and a closing implication (*These results support …*).
 - More than one paragraph.
 - A citation, an equation, a figure, a table, or a section reference.
 - An unexpanded acronym.
-- Over 300 or under 200 words.
+- Over 150 or under 100 words.
+- Jargon or mathematical notation: a symbol, a formula, or a term of art the abstract does not say in plain words.
 - A missing slot. All seven are present even in the shortest form.
 - The proposal split across two sentences, or not carrying its full name, acronym,
   category, and mechanism.
