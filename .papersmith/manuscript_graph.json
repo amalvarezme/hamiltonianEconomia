@@ -372,10 +372,10 @@
     "implementations/unemployment-forecast/Unemployment-Forecast-Heldout/Results/discussion.json": "22f56e4c223ad2abc516699d23af01f8a467a7b34678cf490c1a603a01353b3d",
     "implementations/unemployment-forecast/Unemployment-Forecast-R25-Dev/Results/discussion.json": "3dfea1994e717b1ee0dd8638ce3fe8ec4267e1eed3992850b28925c4b25a194d",
     "implementations/unemployment-forecast/Unemployment-Forecast/Results/discussion.json": "2c58abdd06c060572ceaf83d3865910d64e9797db0e06f8e2a7094d5eac189c4",
-    "paper/.paper-writing/evidence": "f7f53a1f9f65c282b054c1a99c3546ba12f1ed9ded49c396bd556779c9da8738",
+    "paper/.paper-writing/evidence": "47c0cfd8fc6a36da266873a0f4ab85b0b8aaddab8385aa85fc01aa1c300a97d4",
     "paper/couplings.json": "f70d7feb05fa0f90cf2e66b56debffb0a200c387402873ee03d405bd44e516d8",
-    "paper/main.tex": "5158821f6e60e1cb2060df2266d945d1702dbb2997916a645628a1d689894a21",
-    "paper/refs.bib": "f608224a6400fe5a29812eb593b2356379656331e4e57bb8321fea011e269e42",
+    "paper/main.tex": "23bb6faebf3c54ec124b546c9c046ccc5a0afc5f6757e62d3561604b3f698086",
+    "paper/refs.bib": "3f78a50194c03c0f18ffaad13a7d8d0d3ffdbfcf7b55bb045347951906f1861b",
     "papersmith.yaml": "c0e496b04e3ba531f033439b0f37ff772f2d4570514f78c3441a10fb83f15b7a",
     "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.md": "8ddae649255031aa2e14a3873a244e9dd693ea5524b278eec09c79919735d648",
     "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.sky.json": "55bd6274ebea78916822038959e8a6e8e493e2e08989488f4f52b1332289939a",
@@ -614,11 +614,12 @@
       "cite_keys": [
         "lundberg2017shap"
       ],
-      "detail": "Local accuracy of additive Shapley attribution requires the baseline plus the feature attributions to equal the model output.; Complex machine learning models often reach the highest accuracy while their workings stay hard to interpret.; Shapley additive explanations assign feature importance for an individual prediction.; Only one additive explanation model satisfies the three desirable properties, and its attribution carries the Shapley weights; SHAP represents a feature subset by keeping the features in the subset and giving missing values to the others; SHAP assigns each feature an importance value for a particular prediction.; SHAP identifies a new class of additive feature importance measures and shows there is a unique solution in this class with a set of desirable properties.",
+      "detail": "Local accuracy of additive Shapley attribution requires the baseline plus the feature attributions to equal the model output.; Local accuracy requires the explanation model to match the output of the original model for the explained input.; Complex machine learning models often reach the highest accuracy while their workings stay hard to interpret.; Shapley additive explanations assign feature importance for an individual prediction.; Only one additive explanation model satisfies the three desirable properties, and its attribution carries the Shapley weights; SHAP represents a feature subset by keeping the features in the subset and giving missing values to the others; SHAP assigns each feature an importance value for a particular prediction.; SHAP identifies a new class of additive feature importance measures and shows there is a unique solution in this class with a set of desirable properties.",
       "id": "sota:shap",
       "label": "A Unified Approach to Interpreting Model Predictions",
       "paper_blocks": [
         "experimental-setup.es-assessment",
+        "experimental-setup.es-training-details",
         "introduction.block-2",
         "introduction.block-3",
         "materials-and-methods.mm-borrowed-machinery",
@@ -1008,10 +1009,11 @@
       "cite_keys": [
         "perezrosero2025biplots"
       ],
-      "detail": "A framework for Colombian unemployment rate prediction couples a Gaussian Processes regressor with kernel-based feature relevance analysis.; Effective unemployment rate prediction requires addressing the non-stationary and non-linear characteristics of labour data, and preserving interpretability in samples and features is equally important.; For Colombian unemployment rate prediction, the framework integrates a Local Biplot technique with a Gaussian Processes regressor to preserve interpretability in samples and features.",
+      "detail": "That study computes silhouette coefficients for clustering configurations that vary the number of clusters from three to six.; The UMAP-based local biplot of Pérez-Rosero et al. reduces the dimensionality to two with a minimum distance of 0.75.; The number of K-means clusters in that local biplot is fixed by a silhouette score-based analysis.; A framework for Colombian unemployment rate prediction couples a Gaussian Processes regressor with kernel-based feature relevance analysis.; Effective unemployment rate prediction requires addressing the non-stationary and non-linear characteristics of labour data, and preserving interpretability in samples and features is equally important.; For Colombian unemployment rate prediction, the framework integrates a Local Biplot technique with a Gaussian Processes regressor to preserve interpretability in samples and features.",
       "id": "sota:colbiplot_gp",
       "label": "An Explainable Framework Integrating Local Biplots and Gaussian Processes for Unemployment Rate Prediction in Colombia",
       "paper_blocks": [
+        "experimental-setup.es-training-details",
         "related-work.rw-problem-blocks"
       ],
       "source": {
@@ -1283,11 +1285,12 @@
       "cite_keys": [
         "mehrer2020individual"
       ],
-      "detail": "Varying only the random initialization before training leads to substantial differences in the intermediate and higher-level representations of a network.",
+      "detail": "Varying only the random initialization before training leads to substantial differences in the intermediate and higher-level representations of a network.; Varying only the random initialization before training leads to substantial differences in the representations of a network.",
       "id": "sota:mehrer_individual_differences",
       "label": "Individual differences among deep neural network models",
       "paper_blocks": [
-        "experimental-setup.es-training-details"
+        "experimental-setup.es-training-details",
+        "limitations.lim-validation-items"
       ],
       "source": {
         "locator": "systems[mehrer_individual_differences]",
@@ -1404,13 +1407,14 @@
       "cite_keys": [
         "cameron2008bootstrap"
       ],
-      "detail": "Cluster bootstrap procedures address inference with within-group dependence when the number of clusters is small.; Cluster bootstrap procedures address inference with within-group dependence when the number of clusters is small.; Standard asymptotic tests with clustered errors can over-reject when there are few clusters, from five to thirty.",
+      "detail": "Cluster bootstrap procedures address inference with within-group dependence when the number of clusters is small.; Cluster bootstrap procedures address inference with within-group dependence when the number of clusters is small.; Standard asymptotic tests with clustered errors can over-reject when there are few clusters, from five to thirty.; Standard asymptotic tests can over-reject when the number of clusters is small, from five to thirty.",
       "id": "sota:cite:cameron2008bootstrap",
       "label": "Bootstrap-Based Improvements for Inference with Clustered Errors",
       "outside_pool": true,
       "paper_blocks": [
         "experimental-setup.es-assessment",
-        "experimental-setup.es-training-details"
+        "experimental-setup.es-training-details",
+        "limitations.lim-validation-items"
       ],
       "source": {
         "locator": "cameron2008bootstrap",
@@ -1466,7 +1470,7 @@
       "cite_keys": [
         "hewamalage2021recurrent"
       ],
-      "detail": "Forecasting experiments are run both with and without removing the seasonality.; MASE normalizes absolute forecast errors by the in-sample seasonal naive forecast error for seasonal data.; Recurrent forecasting studies normalize each time series by its mean before modelling.; Seasonal naive is one of the simple traditional univariate forecasting methods.; Training forecasting networks from several random seeds addresses their parameter uncertainty.; A deseasonalization step is recommended when the series of a dataset do not possess homogeneous seasonal patterns.; MASE normalizes absolute forecast errors by the in-sample seasonal naive forecast error for seasonal data.; Recurrent-network forecasting practice reserves the final part of each series for validation, used to find the optimal hyperparameter values, and trains on the rest.; Seasonal naive is one of the simple traditional univariate forecasting methods.; The inputs of recurrent networks should be normalized so that the cell outputs do not fall in the saturated range of the activation functions.; Whether off-the-shelf deep learning techniques outperform classical benchmarks is disputed in the forecasting community.",
+      "detail": "Forecasting experiments are run both with and without removing the seasonality.; MASE normalizes absolute forecast errors by the in-sample seasonal naive forecast error for seasonal data.; Recurrent forecasting studies normalize each time series by its mean before modelling.; Seasonal naive is one of the simple traditional univariate forecasting methods.; Training forecasting networks from several random seeds addresses their parameter uncertainty.; A deseasonalization step is recommended when the series of a dataset do not possess homogeneous seasonal patterns.; Forecasting evaluations can use a non-parametric paired Wilcoxon signed-rank test to measure the statistical significance of the difference between two techniques.; MASE normalizes absolute forecast errors by the in-sample seasonal naive forecast error for seasonal data.; Recurrent-network forecasting practice reserves the final part of each series for validation, used to find the optimal hyperparameter values, and trains on the rest.; Seasonal naive is one of the simple traditional univariate forecasting methods.; The inputs of recurrent networks should be normalized so that the cell outputs do not fall in the saturated range of the activation functions.; Whether off-the-shelf deep learning techniques outperform classical benchmarks is disputed in the forecasting community.",
       "id": "sota:cite:hewamalage2021recurrent",
       "label": "Recurrent Neural Networks for Time Series Forecasting: Current status and future directions",
       "outside_pool": true,
@@ -1591,6 +1595,26 @@
     },
     {
       "cite_keys": [
+        "romano2016adjusting"
+      ],
+      "detail": "Adjusted mutual information should be used when the reference clustering is unbalanced and small clusters exist.",
+      "id": "sota:cite:romano2016adjusting",
+      "label": "Adjusting for Chance Clustering Comparison Measures",
+      "outside_pool": true,
+      "paper_blocks": [
+        "experimental-setup.es-training-details"
+      ],
+      "source": {
+        "locator": "romano2016adjusting",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
         "seifert2012stochastic"
       ],
       "detail": "A steady state of a Markov network is a genuine equilibrium when detailed balance holds and otherwise carries non-vanishing probability currents",
@@ -1622,6 +1646,26 @@
       ],
       "source": {
         "locator": "strohsal2020revisions",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "vinh2010information"
+      ],
+      "detail": "The permutation model corrects clustering-comparison measures for chance by generating random clusterings with a fixed number of clusters and a fixed number of points in each cluster.",
+      "id": "sota:cite:vinh2010information",
+      "label": "Information Theoretic Measures for Clusterings Comparison: Variants, Properties, Normalization and Correction for Chance",
+      "outside_pool": true,
+      "paper_blocks": [
+        "experimental-setup.es-training-details"
+      ],
+      "source": {
+        "locator": "vinh2010information",
         "path": "paper/refs.bib"
       },
       "status": {
@@ -2516,7 +2560,7 @@
       "novelty_concept": 15,
       "pillar": 3,
       "problem": 1,
-      "sota": 52,
+      "sota": 54,
       "topic": 1
     },
     "edges": 70,
