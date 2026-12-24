@@ -26,7 +26,7 @@
       }
     }
   },
-  "title": "Explainable Pooled Unemployment Forecasting with Shapley Attributions, Local Biplots and Phase-Plane Cycles",
+  "title": "Explainable Pooled Hybrid Forecasting of Unemployment with Shapley Attributions and Phase-Plane Cycles",
   "target_journal": "Unspecified",
   "authors": "Not assigned",
   "trl": "Phase 4: managed proposal r25 published 2026-12-18 (Pooled title kept; checks C6-C7 recorded; H13 deterministic); development re-runs R1-R8 done on the LSTNet-core hybrid with the data-driven seasonal start (datasets/mixed-panel/Results/final*); configuration frozen; held-out targets from 2023 onward not yet built.",
