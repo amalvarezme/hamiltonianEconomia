@@ -232,11 +232,6 @@
       "verdict": "refuted"
     },
     {
-      "from": "finding:H15",
-      "rel": "summarized_in",
-      "to": "conclusion:conclusions.concl-block-2"
-    },
-    {
       "from": "experiment:E24",
       "rel": "yields",
       "to": "finding:H16",
@@ -314,7 +309,7 @@
     "implementations/unemployment-forecast/Unemployment-Forecast/Results/discussion.json": "2c58abdd06c060572ceaf83d3865910d64e9797db0e06f8e2a7094d5eac189c4",
     "paper/.paper-writing/evidence": "8aff640c4fe89df506c97d9550b93b6114e6eb55b809eba22d299788a15d8e5a",
     "paper/couplings.json": "f70d7feb05fa0f90cf2e66b56debffb0a200c387402873ee03d405bd44e516d8",
-    "paper/main.tex": "e98b3886d48be54b57429ee437ed9bd71ab6c781ac4f6c4ff64d09789555fcc0",
+    "paper/main.tex": "1d31d9e61018fe42a9dab9ed4da11c7735afcfcd6fa0d6fe76f75734eb81dea4",
     "paper/refs.bib": "07c7b880a5aaa93ef7397479a8459924728ef6f17a024b01309eab89cc445d94",
     "papersmith.yaml": "c0e496b04e3ba531f033439b0f37ff772f2d4570514f78c3441a10fb83f15b7a",
     "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.md": "c060bddcb496598146a3bc18a0cce1ea57ac8625736d3489378cd0876372d27d",
@@ -2836,7 +2831,7 @@
       "verdict": "partially_justified"
     },
     {
-      "detail": "This work introduced PSANH, a forecaster for quarterly changes in unemployment. Data-driven seasonal levels started from each economy's training series. The pooled hybrid forecaster, the second component, combined a linear skip with a neural core, a group embedding and a seasonal shift, and averaged that network with a seasonal model of each economy. Post-hoc economic lenses decomposed forecasts by input group and characterized observable labour-market cycles. Group-conditional conformal intervals took their widths from earlier forecast errors by horizon and group, and a band covered the whole path. The cycle analysis characterized labour-market dynamics as rotation and damping beside the forecast, without imposing Hamiltonian structure on PSANH.",
+      "detail": "This work introduced PSANH, a forecaster for quarterly changes in unemployment. Data-driven seasonal levels started from each economy's training series. The pooled hybrid forecaster, the second component, combined a linear skip with a neural core, a group embedding and a seasonal shift, and averaged that network with a seasonal model of each economy. Post-hoc economic lenses decomposed forecasts by input group and characterized observable labour-market cycles as rotation and damping beside the forecast. Group-conditional conformal intervals took their widths from earlier forecast errors by horizon and group, and a band covered the whole path. The cycle reading imposed no Hamiltonian structure on PSANH.",
       "id": "conclusion:conclusions.concl-block-1",
       "label": "This work introduced PSANH, a forecaster for quarterly changes in unemployment.",
       "paper_blocks": [
@@ -2852,7 +2847,7 @@
       "type": "conclusion"
     },
     {
-      "detail": "The seasonal profiles learned by PSANH agreed across its three seeds, under either start, with a correlation of at least 0.981 in every held-out fold, above the 0.9 threshold. Starting those profiles from the training data lowered the path error on 2012 to 2022; on 2023 to 2025 the difference had the same sign and its intervals include zero. On 2023 to 2025, PSANH reached the smallest mean absolute error among eight forecasters, both at one quarter and over the whole path, where it was 0.399 pp. Over the path it was separated from pooled LSTNet, the ridge, the local linear model and the two simple references, and not from SARIMA or gradient boosting. Averaging the pooled network with a seasonal model of each economy gave a lower mean error than the network alone in both views, and the difference was separated at one quarter only. Exact group Shapley attribution splits each forecast into the shares of its input groups, and the group ranked first moved the forecast 7.29 times as much as another one at one quarter, the highest ratio of the four pooled forecasters. By economy that ratio was separated from those of pooled LSTNet and gradient boosting and not from the ridge's. With the first two or three groups masked together, the ratio stayed above one over 27 economies taken together, but over all 28 its interval included one, because two large contributions offset each other in North Macedonia. Read on the network alone and country identity aside, unemployment by education and worker flows lead in almost every economy, and a local biplot grouped the paths by those inputs, without an established agreement with the regions. The Hamiltonian-based phase planes describe the observed labour-market cycles beside the forecast: in surrogate series, smoothing alone did not reproduce the rotation of four-quarter averages, and no plane was found to correlate with what PSANH attributes or forecasts. The 90\\% intervals covered 97.6\\% of the outcomes over all horizons, and the band ",
+      "detail": "The seasonal profiles learned by PSANH agreed across its three seeds, under either start, with a correlation of at least 0.981 in every held-out fold, above the 0.9 threshold. Starting those profiles from the training data lowered the path error on 2012 to 2022; on 2023 to 2025 the difference had the same sign and its intervals include zero. On 2023 to 2025, PSANH reached the smallest mean absolute error among eight forecasters, both at one quarter and over the whole path, where it was 0.399 pp. Over the path it was separated from pooled LSTNet, the ridge, the local linear model and the two simple references, and not from SARIMA or gradient boosting. Averaging the pooled network with a seasonal model of each economy gave a lower mean error than the network alone in both views, and the difference was separated at one quarter only. Exact group Shapley attribution splits each forecast into a baseline and the contributions of its input groups, and the group ranked first moved the forecast 7.29 times as much as another one at one quarter. Without the average, PSANH's network had the highest ratio of the four pooled forecasters, separated by economy from pooled LSTNet and gradient boosting and not from the ridge; once all were averaged with the seasonal model, the ridge had the highest. With the first two or three groups masked together, the interval of PSANH's ratio over the 28 economies included one. Read on the network alone and country identity aside, unemployment by education and worker flows lead in almost every economy, and a local biplot grouped the paths by those inputs, without an established agreement with the regions. The Hamiltonian-based phase planes describe the observed labour-market cycles beside the forecast: in surrogate series, smoothing alone did not reproduce the rotation of four-quarter averages, a finding that rests on the European economies, and none of the three planes tested was found to correlate with what PSANH attributes or forecasts. The 90\\",
       "id": "conclusion:conclusions.concl-block-2",
       "label": "The seasonal profiles learned by PSANH agreed across its three seeds, under either start, with a correlation of at least 0.981 in every held-out fold, above the 0.9 threshold.",
       "paper_blocks": [
@@ -2868,7 +2863,7 @@
       "type": "conclusion"
     },
     {
-      "detail": "Beyond the forecasts themselves, the consequence concerns those who must justify an unemployment projection to others. Each forecast can be split exactly into the shares of its input groups, so the justification can state how much of the number is assigned to each input group. Those shares describe how a forecast divides among its input groups, not causes of unemployment, and the phase planes add the direction in which the observed labour-market series turn.",
+      "detail": "Beyond the forecasts themselves, the consequence concerns those who must justify an unemployment projection to others. The exact split of each forecast lets them state how much of the number is assigned to each input group and how much to a baseline that no group receives. Those shares describe the forecast, not causes of unemployment, and the phase planes add the direction in which the observed labour-market series turn.",
       "id": "conclusion:conclusions.concl-block-3",
       "label": "Beyond the forecasts themselves, the consequence concerns those who must justify an unemployment projection to others.",
       "paper_blocks": [
@@ -2915,7 +2910,7 @@
       "sota": 57,
       "topic": 1
     },
-    "edges": 57,
+    "edges": 56,
     "missing": []
   },
   "superseded": [
