@@ -1,0 +1,23 @@
+
+without nothing
+cells 4659; psanh: one quarter 0.463, four-horizon mean 0.641
+lstnet                     h1 0.495 (+0.031, econ [0.01, 0.053], qtr [0.006, 0.058], Wilcoxon 0.008 better 7/28) | mean 0.652 (+0.011, econ [-0.01, 0.033], qtr [-0.015, 0.035], Wilcoxon 0.295 better 12) | score +4.22%  by h [0.495, 0.649, 0.719, 0.743]
+lstnet+country             h1 0.517 (+0.054, econ [0.033, 0.076], qtr [0.027, 0.082], Wilcoxon 0.000 better 5/28) | mean 0.668 (+0.028, econ [0.01, 0.045], qtr [-0.004, 0.062], Wilcoxon 0.002 better 5) | score +7.97%  by h [0.517, 0.666, 0.729, 0.761]
+lstnet+country-live        h1 0.507 (+0.044, econ [0.025, 0.064], qtr [0.019, 0.069], Wilcoxon 0.000 better 6/28) | mean 0.664 (+0.023, econ [0.002, 0.048], qtr [-0.008, 0.055], Wilcoxon 0.063 better 11) | score +6.58%  by h [0.507, 0.664, 0.731, 0.755]
+lstnet+country+weight      h1 0.516 (+0.053, econ [0.033, 0.073], qtr [0.027, 0.079], Wilcoxon 0.000 better 4/28) | mean 0.667 (+0.026, econ [0.009, 0.043], qtr [-0.003, 0.055], Wilcoxon 0.004 better 5) | score +7.68%  by h [0.516, 0.669, 0.725, 0.756]
+psanh without weight       h1 0.464 (+0.001, econ [-0.002, 0.004], qtr [-0.002, 0.004], Wilcoxon 1.000 better 14/28) | mean 0.636 (-0.005, econ [-0.01, 0.001], qtr [-0.013, 0.002], Wilcoxon 0.144 better 19) | score -0.25%  by h [0.464, 0.635, 0.709, 0.736]
+
+without (2020, 2021)
+cells 3872; psanh: one quarter 0.412, four-horizon mean 0.554
+lstnet                     h1 0.429 (+0.017, econ [-0.006, 0.042], qtr [-0.006, 0.041], Wilcoxon 0.412 better 13/28) | mean 0.544 (-0.009, econ [-0.035, 0.018], qtr [-0.032, 0.012], Wilcoxon 0.630 better 14) | score +1.24%  by h [0.429, 0.544, 0.591, 0.613]
+lstnet+country             h1 0.452 (+0.040, econ [0.018, 0.065], qtr [0.017, 0.065], Wilcoxon 0.004 better 6/28) | mean 0.561 (+0.008, econ [-0.014, 0.03], qtr [-0.02, 0.033], Wilcoxon 0.305 better 11) | score +5.57%  by h [0.452, 0.559, 0.604, 0.63]
+lstnet+country-live        h1 0.447 (+0.036, econ [0.013, 0.06], qtr [0.013, 0.058], Wilcoxon 0.014 better 8/28) | mean 0.569 (+0.016, econ [-0.007, 0.043], qtr [-0.011, 0.038], Wilcoxon 0.327 better 13) | score +5.77%  by h [0.447, 0.569, 0.622, 0.639]
+lstnet+country+weight      h1 0.452 (+0.040, econ [0.018, 0.064], qtr [0.016, 0.064], Wilcoxon 0.002 better 7/28) | mean 0.561 (+0.007, econ [-0.015, 0.029], qtr [-0.019, 0.031], Wilcoxon 0.350 better 11) | score +5.51%  by h [0.452, 0.563, 0.604, 0.624]
+psanh without weight       h1 0.412 (+0.001, econ [-0.002, 0.004], qtr [-0.003, 0.004], Wilcoxon 0.902 better 13/28) | mean 0.549 (-0.005, econ [-0.012, 0.001], qtr [-0.014, 0.002], Wilcoxon 0.194 better 17) | score -0.35%  by h [0.412, 0.549, 0.609, 0.624]
+
+steps: the group embedding (file name lstnet+country), then the country embedding that trains
+cells 4659; lstnet: one quarter 0.495, four-horizon mean 0.652
+lstnet+country             h1 0.517 (+0.023, econ [0.012, 0.034], qtr [0.009, 0.035], Wilcoxon 0.001 better 7/28) | mean 0.668 (+0.017, econ [0.004, 0.03], qtr [-0.004, 0.036], Wilcoxon 0.025 better 9) | score +3.58%  by h [0.517, 0.666, 0.729, 0.761]
+lstnet+country-live        h1 0.507 (+0.013, econ [-0.002, 0.028], qtr [-0.004, 0.029], Wilcoxon 0.131 better 10/28) | mean 0.664 (+0.013, econ [-0.012, 0.038], qtr [-0.012, 0.035], Wilcoxon 0.339 better 11) | score +2.25%  by h [0.507, 0.664, 0.731, 0.755]
+cells 4659; lstnet+country: one quarter 0.517, four-horizon mean 0.668
+lstnet+country-live        h1 0.507 (-0.010, econ [-0.019, 0.0], qtr [-0.02, 0.001], Wilcoxon 0.026 better 20/28) | mean 0.664 (-0.004, econ [-0.025, 0.022], qtr [-0.019, 0.01], Wilcoxon 0.120 better 17) | score -1.27% CANDIDATE by h [0.507, 0.664, 0.731, 0.755]

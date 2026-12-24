@@ -161,7 +161,7 @@
       "label": "A pooled hybrid with in-model seasonality",
       "category": "Pillar",
       "badge": "P8",
-      "desc": "One network for all economies, with LSTNet's autoregressive highway and convolutional-recurrent core, country and group embeddings, country seasonal profiles shrunk toward the group and started from the data, a loss scaled by each country's seasonal-naive error and downweighted pandemic targets.",
+      "desc": "One network for all economies, with LSTNet's autoregressive highway and convolutional-recurrent core, a group embedding, country seasonal profiles shrunk toward the group and started from the data, a loss scaled by each country's seasonal-naive error and downweighted pandemic targets.",
       "rhetorical_question": "",
       "paragraph_text": "",
       "metrics": "",
@@ -176,7 +176,7 @@
       "label": "Post-hoc economic lenses",
       "category": "Pillar",
       "badge": "P9",
-      "desc": "Exact group Shapley values over nine input groups, damped phase-plane cycles of observable pairs fitted outside the network, and a relaxation and circulation reading of the labour-market flows.",
+      "desc": "Three checked layers: exact group Shapley values over nine input groups, a local biplot of the forecast paths placed by those values, and Hamiltonian-based phase planes, the damped cycles of observable pairs fitted outside the network, with a flow relaxation reading. None is causal.",
       "rhetorical_question": "",
       "paragraph_text": "",
       "metrics": "",
@@ -191,7 +191,7 @@
       "label": "Calibrated uncertainty and honest evaluation",
       "category": "Pillar",
       "badge": "P10",
-      "desc": "Group-conditional conformal intervals, rolling-origin development folds, group-out checks and a single held-out test.",
+      "desc": "Group-conditional conformal intervals, rolling-origin development folds, group-out checks, a single held-out test of the reported hybrid and a single test of its robustness version with GDP growth.",
       "rhetorical_question": "",
       "paragraph_text": "",
       "metrics": "",
@@ -304,6 +304,21 @@
       "thesis_ref": "proposal r25",
       "section_ref": "",
       "paper_blocks": []
+    },
+    {
+      "id": "H15",
+      "group": "novelty",
+      "label": "Fresh test with GDP growth",
+      "category": "Hypothesis",
+      "badge": "H15",
+      "desc": "On the one-quarter targets of 2026 Q1 to Q3, the paired absolute-error difference of the hybrid with GDP growth minus the pooled LSTNet with GDP growth has a one-sided upper 95% bound below zero.",
+      "rhetorical_question": "",
+      "paragraph_text": "",
+      "metrics": "",
+      "novelty_claim": "",
+      "thesis_ref": "proposal r26",
+      "section_ref": "",
+      "paper_blocks": []
     }
   ],
   "links": [
@@ -385,6 +400,11 @@
     {
       "source": "H14",
       "target": "P9",
+      "relation": "tests"
+    },
+    {
+      "source": "H15",
+      "target": "P8",
       "relation": "tests"
     }
   ]

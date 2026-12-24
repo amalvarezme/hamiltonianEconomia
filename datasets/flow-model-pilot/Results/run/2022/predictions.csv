@@ -1,0 +1,641 @@
+fold,model,seed,country,group,origin,h,y,pred
+2022,flow model,0,AUT,Europe,8084,4,5.522,
+2022,"flow model, linked inflow",0,AUT,Europe,8084,4,5.522,
+2022,flow model,0,AUT,Europe,8085,3,5.522,6.3307
+2022,"flow model, linked inflow",0,AUT,Europe,8085,3,5.522,4.8765
+2022,flow model,0,AUT,Europe,8085,4,4.578,5.894
+2022,"flow model, linked inflow",0,AUT,Europe,8085,4,4.578,4.1861
+2022,flow model,0,AUT,Europe,8086,2,5.522,5.1548
+2022,"flow model, linked inflow",0,AUT,Europe,8086,2,5.522,4.6917
+2022,flow model,0,AUT,Europe,8086,3,4.578,4.8687
+2022,"flow model, linked inflow",0,AUT,Europe,8086,3,4.578,3.9471
+2022,flow model,0,AUT,Europe,8086,4,4.904,5.0997
+2022,"flow model, linked inflow",0,AUT,Europe,8086,4,4.904,3.6246
+2022,flow model,0,AUT,Europe,8087,1,5.522,5.2849
+2022,"flow model, linked inflow",0,AUT,Europe,8087,1,5.522,5.0159
+2022,flow model,0,AUT,Europe,8087,2,4.578,4.9078
+2022,"flow model, linked inflow",0,AUT,Europe,8087,2,4.578,4.1165
+2022,flow model,0,AUT,Europe,8087,3,4.904,5.0604
+2022,"flow model, linked inflow",0,AUT,Europe,8087,3,4.904,3.7126
+2022,flow model,0,AUT,Europe,8087,4,4.968,4.9362
+2022,"flow model, linked inflow",0,AUT,Europe,8087,4,4.968,3.8551
+2022,flow model,0,AUT,Europe,8088,1,4.578,4.874
+2022,"flow model, linked inflow",0,AUT,Europe,8088,1,4.578,4.3494
+2022,flow model,0,AUT,Europe,8088,2,4.904,4.9651
+2022,"flow model, linked inflow",0,AUT,Europe,8088,2,4.904,3.8103
+2022,flow model,0,AUT,Europe,8088,3,4.968,4.8349
+2022,"flow model, linked inflow",0,AUT,Europe,8088,3,4.968,3.8824
+2022,flow model,0,AUT,Europe,8089,1,4.904,4.5591
+2022,"flow model, linked inflow",0,AUT,Europe,8089,1,4.904,3.6668
+2022,flow model,0,AUT,Europe,8089,2,4.968,4.418
+2022,"flow model, linked inflow",0,AUT,Europe,8089,2,4.968,3.6151
+2022,flow model,0,AUT,Europe,8090,1,4.968,4.5295
+2022,"flow model, linked inflow",0,AUT,Europe,8090,1,4.968,4.1197
+2022,flow model,0,BEL,Europe,8084,4,5.335,
+2022,"flow model, linked inflow",0,BEL,Europe,8084,4,5.335,
+2022,flow model,0,BEL,Europe,8085,3,5.335,5.537
+2022,"flow model, linked inflow",0,BEL,Europe,8085,3,5.335,4.695
+2022,flow model,0,BEL,Europe,8085,4,5.607,5.3076
+2022,"flow model, linked inflow",0,BEL,Europe,8085,4,5.607,4.5347
+2022,flow model,0,BEL,Europe,8086,2,5.335,5.5713
+2022,"flow model, linked inflow",0,BEL,Europe,8086,2,5.335,5.0972
+2022,flow model,0,BEL,Europe,8086,3,5.607,5.3965
+2022,"flow model, linked inflow",0,BEL,Europe,8086,3,5.607,4.755
+2022,flow model,0,BEL,Europe,8086,4,5.648,5.9508
+2022,"flow model, linked inflow",0,BEL,Europe,8086,4,5.648,4.5065
+2022,flow model,0,BEL,Europe,8087,1,5.335,5.5594
+2022,"flow model, linked inflow",0,BEL,Europe,8087,1,5.335,5.2149
+2022,flow model,0,BEL,Europe,8087,2,5.607,5.3941
+2022,"flow model, linked inflow",0,BEL,Europe,8087,2,5.607,4.9247
+2022,flow model,0,BEL,Europe,8087,3,5.648,5.9542
+2022,"flow model, linked inflow",0,BEL,Europe,8087,3,5.648,4.5434
+2022,flow model,0,BEL,Europe,8087,4,5.64,5.5252
+2022,"flow model, linked inflow",0,BEL,Europe,8087,4,5.64,4.4887
+2022,flow model,0,BEL,Europe,8088,1,5.607,5.3591
+2022,"flow model, linked inflow",0,BEL,Europe,8088,1,5.607,5.0653
+2022,flow model,0,BEL,Europe,8088,2,5.648,5.9696
+2022,"flow model, linked inflow",0,BEL,Europe,8088,2,5.648,4.6574
+2022,flow model,0,BEL,Europe,8088,3,5.64,5.5172
+2022,"flow model, linked inflow",0,BEL,Europe,8088,3,5.64,4.5638
+2022,flow model,0,BEL,Europe,8089,1,5.648,6.0265
+2022,"flow model, linked inflow",0,BEL,Europe,8089,1,5.648,5.0567
+2022,flow model,0,BEL,Europe,8089,2,5.64,5.5513
+2022,"flow model, linked inflow",0,BEL,Europe,8089,2,5.64,4.6466
+2022,flow model,0,BEL,Europe,8090,1,5.64,5.4572
+2022,"flow model, linked inflow",0,BEL,Europe,8090,1,5.64,5.0637
+2022,flow model,0,CHE,Europe,8084,4,4.501,
+2022,"flow model, linked inflow",0,CHE,Europe,8084,4,4.501,
+2022,flow model,0,CHE,Europe,8085,3,4.501,5.0487
+2022,"flow model, linked inflow",0,CHE,Europe,8085,3,4.501,4.0115
+2022,flow model,0,CHE,Europe,8085,4,3.975,4.4785
+2022,"flow model, linked inflow",0,CHE,Europe,8085,4,3.975,3.5325
+2022,flow model,0,CHE,Europe,8086,2,4.501,4.9384
+2022,"flow model, linked inflow",0,CHE,Europe,8086,2,4.501,4.1801
+2022,flow model,0,CHE,Europe,8086,3,3.975,4.4211
+2022,"flow model, linked inflow",0,CHE,Europe,8086,3,3.975,3.6327
+2022,flow model,0,CHE,Europe,8086,4,4.036,4.8758
+2022,"flow model, linked inflow",0,CHE,Europe,8086,4,4.036,3.7454
+2022,flow model,0,CHE,Europe,8087,1,4.501,4.7611
+2022,"flow model, linked inflow",0,CHE,Europe,8087,1,4.501,4.3485
+2022,flow model,0,CHE,Europe,8087,2,3.975,4.3406
+2022,"flow model, linked inflow",0,CHE,Europe,8087,2,3.975,3.7552
+2022,flow model,0,CHE,Europe,8087,3,4.036,4.8646
+2022,"flow model, linked inflow",0,CHE,Europe,8087,3,4.036,3.8356
+2022,flow model,0,CHE,Europe,8087,4,3.978,4.5067
+2022,"flow model, linked inflow",0,CHE,Europe,8087,4,3.978,3.3618
+2022,flow model,0,CHE,Europe,8088,1,3.975,4.051
+2022,"flow model, linked inflow",0,CHE,Europe,8088,1,3.975,3.635
+2022,flow model,0,CHE,Europe,8088,2,4.036,4.7022
+2022,"flow model, linked inflow",0,CHE,Europe,8088,2,4.036,3.7273
+2022,flow model,0,CHE,Europe,8088,3,3.978,4.4849
+2022,"flow model, linked inflow",0,CHE,Europe,8088,3,3.978,3.3359
+2022,flow model,0,CHE,Europe,8089,1,4.036,4.5886
+2022,"flow model, linked inflow",0,CHE,Europe,8089,1,4.036,3.9717
+2022,flow model,0,CHE,Europe,8089,2,3.978,4.4222
+2022,"flow model, linked inflow",0,CHE,Europe,8089,2,3.978,3.455
+2022,flow model,0,CHE,Europe,8090,1,3.978,3.8279
+2022,"flow model, linked inflow",0,CHE,Europe,8090,1,3.978,3.4549
+2022,flow model,0,CYP,Europe,8084,4,6.264,
+2022,"flow model, linked inflow",0,CYP,Europe,8084,4,6.264,
+2022,flow model,0,CYP,Europe,8085,3,6.264,10.5647
+2022,"flow model, linked inflow",0,CYP,Europe,8085,3,6.264,9.4891
+2022,flow model,0,CYP,Europe,8085,4,6.29,9.499
+2022,"flow model, linked inflow",0,CYP,Europe,8085,4,6.29,8.3438
+2022,flow model,0,CYP,Europe,8086,2,6.264,6.4965
+2022,"flow model, linked inflow",0,CYP,Europe,8086,2,6.264,5.5609
+2022,flow model,0,CYP,Europe,8086,3,6.29,5.4734
+2022,"flow model, linked inflow",0,CYP,Europe,8086,3,6.29,4.4365
+2022,flow model,0,CYP,Europe,8086,4,6.135,5.8656
+2022,"flow model, linked inflow",0,CYP,Europe,8086,4,6.135,4.603
+2022,flow model,0,CYP,Europe,8087,1,6.264,7.3588
+2022,"flow model, linked inflow",0,CYP,Europe,8087,1,6.264,6.8276
+2022,flow model,0,CYP,Europe,8087,2,6.29,6.3823
+2022,"flow model, linked inflow",0,CYP,Europe,8087,2,6.29,5.6479
+2022,flow model,0,CYP,Europe,8087,3,6.135,6.7902
+2022,"flow model, linked inflow",0,CYP,Europe,8087,3,6.135,5.8328
+2022,flow model,0,CYP,Europe,8087,4,6.406,6.7562
+2022,"flow model, linked inflow",0,CYP,Europe,8087,4,6.406,5.8207
+2022,flow model,0,CYP,Europe,8088,1,6.29,4.9073
+2022,"flow model, linked inflow",0,CYP,Europe,8088,1,6.29,4.6869
+2022,flow model,0,CYP,Europe,8088,2,6.135,5.0283
+2022,"flow model, linked inflow",0,CYP,Europe,8088,2,6.135,4.5966
+2022,flow model,0,CYP,Europe,8088,3,6.406,4.8488
+2022,"flow model, linked inflow",0,CYP,Europe,8088,3,6.406,4.4668
+2022,flow model,0,CYP,Europe,8089,1,6.135,7.1283
+2022,"flow model, linked inflow",0,CYP,Europe,8089,1,6.135,6.5911
+2022,flow model,0,CYP,Europe,8089,2,6.406,7.2582
+2022,"flow model, linked inflow",0,CYP,Europe,8089,2,6.406,6.4289
+2022,flow model,0,CYP,Europe,8090,1,6.406,6.0052
+2022,"flow model, linked inflow",0,CYP,Europe,8090,1,6.406,5.7561
+2022,flow model,0,CZE,Europe,8084,4,2.359,
+2022,"flow model, linked inflow",0,CZE,Europe,8084,4,2.359,
+2022,flow model,0,CZE,Europe,8085,3,2.359,3.1098
+2022,"flow model, linked inflow",0,CZE,Europe,8085,3,2.359,3.1033
+2022,flow model,0,CZE,Europe,8085,4,2.133,2.8557
+2022,"flow model, linked inflow",0,CZE,Europe,8085,4,2.133,2.817
+2022,flow model,0,CZE,Europe,8086,2,2.359,2.525
+2022,"flow model, linked inflow",0,CZE,Europe,8086,2,2.359,2.3197
+2022,flow model,0,CZE,Europe,8086,3,2.133,2.3005
+2022,"flow model, linked inflow",0,CZE,Europe,8086,3,2.133,2.0248
+2022,flow model,0,CZE,Europe,8086,4,1.811,2.4475
+2022,"flow model, linked inflow",0,CZE,Europe,8086,4,1.811,1.9505
+2022,flow model,0,CZE,Europe,8087,1,2.359,2.1449
+2022,"flow model, linked inflow",0,CZE,Europe,8087,1,2.359,2.2785
+2022,flow model,0,CZE,Europe,8087,2,2.133,1.8936
+2022,"flow model, linked inflow",0,CZE,Europe,8087,2,2.133,2.0392
+2022,flow model,0,CZE,Europe,8087,3,1.811,2.0172
+2022,"flow model, linked inflow",0,CZE,Europe,8087,3,1.811,2.0192
+2022,flow model,0,CZE,Europe,8087,4,2.598,1.914
+2022,"flow model, linked inflow",0,CZE,Europe,8087,4,2.598,2.014
+2022,flow model,0,CZE,Europe,8088,1,2.133,2.3095
+2022,"flow model, linked inflow",0,CZE,Europe,8088,1,2.133,2.3906
+2022,flow model,0,CZE,Europe,8088,2,1.811,2.5573
+2022,"flow model, linked inflow",0,CZE,Europe,8088,2,1.811,2.4638
+2022,flow model,0,CZE,Europe,8088,3,2.598,2.4491
+2022,"flow model, linked inflow",0,CZE,Europe,8088,3,2.598,2.4719
+2022,flow model,0,CZE,Europe,8089,1,1.811,2.2973
+2022,"flow model, linked inflow",0,CZE,Europe,8089,1,1.811,2.1421
+2022,flow model,0,CZE,Europe,8089,2,2.598,2.2156
+2022,"flow model, linked inflow",0,CZE,Europe,8089,2,2.598,2.1551
+2022,flow model,0,CZE,Europe,8090,1,2.598,1.5575
+2022,"flow model, linked inflow",0,CZE,Europe,8090,1,2.598,1.8455
+2022,flow model,0,FIN,Europe,8084,4,6.996,
+2022,"flow model, linked inflow",0,FIN,Europe,8084,4,6.996,
+2022,flow model,0,FIN,Europe,8085,3,6.996,8.3078
+2022,"flow model, linked inflow",0,FIN,Europe,8085,3,6.996,7.4278
+2022,flow model,0,FIN,Europe,8085,4,7.133,8.9269
+2022,"flow model, linked inflow",0,FIN,Europe,8085,4,7.133,6.4262
+2022,flow model,0,FIN,Europe,8086,2,6.996,8.2664
+2022,"flow model, linked inflow",0,FIN,Europe,8086,2,6.996,7.6177
+2022,flow model,0,FIN,Europe,8086,3,7.133,8.9213
+2022,"flow model, linked inflow",0,FIN,Europe,8086,3,7.133,6.5811
+2022,flow model,0,FIN,Europe,8086,4,6.619,7.0561
+2022,"flow model, linked inflow",0,FIN,Europe,8086,4,6.619,5.6164
+2022,flow model,0,FIN,Europe,8087,1,6.996,7.2077
+2022,"flow model, linked inflow",0,FIN,Europe,8087,1,6.996,6.631
+2022,flow model,0,FIN,Europe,8087,2,7.133,8.0225
+2022,"flow model, linked inflow",0,FIN,Europe,8087,2,7.133,5.6791
+2022,flow model,0,FIN,Europe,8087,3,6.619,6.4014
+2022,"flow model, linked inflow",0,FIN,Europe,8087,3,6.619,4.9266
+2022,flow model,0,FIN,Europe,8087,4,6.123,6.649
+2022,"flow model, linked inflow",0,FIN,Europe,8087,4,6.123,5.6398
+2022,flow model,0,FIN,Europe,8088,1,7.133,7.0459
+2022,"flow model, linked inflow",0,FIN,Europe,8088,1,7.133,5.5979
+2022,flow model,0,FIN,Europe,8088,2,6.619,5.3153
+2022,"flow model, linked inflow",0,FIN,Europe,8088,2,6.619,4.5618
+2022,flow model,0,FIN,Europe,8088,3,6.123,5.7128
+2022,"flow model, linked inflow",0,FIN,Europe,8088,3,6.123,5.2335
+2022,flow model,0,FIN,Europe,8089,1,6.619,6.1943
+2022,"flow model, linked inflow",0,FIN,Europe,8089,1,6.619,5.2985
+2022,flow model,0,FIN,Europe,8089,2,6.123,6.7191
+2022,"flow model, linked inflow",0,FIN,Europe,8089,2,6.123,5.7802
+2022,flow model,0,FIN,Europe,8090,1,6.123,7.4491
+2022,"flow model, linked inflow",0,FIN,Europe,8090,1,6.123,6.5706
+2022,flow model,0,GRC,Europe,8084,4,13.794,
+2022,"flow model, linked inflow",0,GRC,Europe,8084,4,13.794,
+2022,flow model,0,GRC,Europe,8085,3,13.794,15.2155
+2022,"flow model, linked inflow",0,GRC,Europe,8085,3,13.794,14.8805
+2022,flow model,0,GRC,Europe,8085,4,12.385,14.2715
+2022,"flow model, linked inflow",0,GRC,Europe,8085,4,12.385,14.113
+2022,flow model,0,GRC,Europe,8086,2,13.794,8.9912
+2022,"flow model, linked inflow",0,GRC,Europe,8086,2,13.794,5.2659
+2022,flow model,0,GRC,Europe,8086,3,12.385,6.3511
+2022,"flow model, linked inflow",0,GRC,Europe,8086,3,12.385,1.5299
+2022,flow model,0,GRC,Europe,8086,4,11.658,5.285
+2022,"flow model, linked inflow",0,GRC,Europe,8086,4,11.658,0.6838
+2022,flow model,0,GRC,Europe,8087,1,13.794,12.518
+2022,"flow model, linked inflow",0,GRC,Europe,8087,1,13.794,12.602
+2022,flow model,0,GRC,Europe,8087,2,12.385,10.5658
+2022,"flow model, linked inflow",0,GRC,Europe,8087,2,12.385,10.0763
+2022,flow model,0,GRC,Europe,8087,3,11.658,9.8083
+2022,"flow model, linked inflow",0,GRC,Europe,8087,3,11.658,8.9961
+2022,flow model,0,GRC,Europe,8087,4,11.882,10.4817
+2022,"flow model, linked inflow",0,GRC,Europe,8087,4,11.882,9.6843
+2022,flow model,0,GRC,Europe,8088,1,12.385,12.3674
+2022,"flow model, linked inflow",0,GRC,Europe,8088,1,12.385,12.3602
+2022,flow model,0,GRC,Europe,8088,2,11.658,11.9029
+2022,"flow model, linked inflow",0,GRC,Europe,8088,2,11.658,11.9516
+2022,flow model,0,GRC,Europe,8088,3,11.882,12.8509
+2022,"flow model, linked inflow",0,GRC,Europe,8088,3,11.882,13.086
+2022,flow model,0,GRC,Europe,8089,1,11.658,11.7059
+2022,"flow model, linked inflow",0,GRC,Europe,8089,1,11.658,11.5244
+2022,flow model,0,GRC,Europe,8089,2,11.882,12.6561
+2022,"flow model, linked inflow",0,GRC,Europe,8089,2,11.882,12.4931
+2022,flow model,0,GRC,Europe,8090,1,11.882,12.7602
+2022,"flow model, linked inflow",0,GRC,Europe,8090,1,11.882,12.5627
+2022,flow model,0,HUN,Europe,8084,4,3.686,
+2022,"flow model, linked inflow",0,HUN,Europe,8084,4,3.686,
+2022,flow model,0,HUN,Europe,8085,3,3.686,4.479
+2022,"flow model, linked inflow",0,HUN,Europe,8085,3,3.686,3.889
+2022,flow model,0,HUN,Europe,8085,4,3.184,4.2269
+2022,"flow model, linked inflow",0,HUN,Europe,8085,4,3.184,3.4459
+2022,flow model,0,HUN,Europe,8086,2,3.686,4.1411
+2022,"flow model, linked inflow",0,HUN,Europe,8086,2,3.686,3.8917
+2022,flow model,0,HUN,Europe,8086,3,3.184,3.8851
+2022,"flow model, linked inflow",0,HUN,Europe,8086,3,3.184,3.3891
+2022,flow model,0,HUN,Europe,8086,4,3.598,3.8312
+2022,"flow model, linked inflow",0,HUN,Europe,8086,4,3.598,3.1025
+2022,flow model,0,HUN,Europe,8087,1,3.686,4.0742
+2022,"flow model, linked inflow",0,HUN,Europe,8087,1,3.686,3.6971
+2022,flow model,0,HUN,Europe,8087,2,3.184,3.8162
+2022,"flow model, linked inflow",0,HUN,Europe,8087,2,3.184,3.0855
+2022,flow model,0,HUN,Europe,8087,3,3.598,3.7793
+2022,"flow model, linked inflow",0,HUN,Europe,8087,3,3.598,2.7616
+2022,flow model,0,HUN,Europe,8087,4,3.86,3.6646
+2022,"flow model, linked inflow",0,HUN,Europe,8087,4,3.86,2.7467
+2022,flow model,0,HUN,Europe,8088,1,3.184,3.4453
+2022,"flow model, linked inflow",0,HUN,Europe,8088,1,3.184,3.1635
+2022,flow model,0,HUN,Europe,8088,2,3.598,3.4335
+2022,"flow model, linked inflow",0,HUN,Europe,8088,2,3.598,2.8907
+2022,flow model,0,HUN,Europe,8088,3,3.86,3.3604
+2022,"flow model, linked inflow",0,HUN,Europe,8088,3,3.86,2.9116
+2022,flow model,0,HUN,Europe,8089,1,3.598,3.1775
+2022,"flow model, linked inflow",0,HUN,Europe,8089,1,3.598,3.059
+2022,flow model,0,HUN,Europe,8089,2,3.86,3.137
+2022,"flow model, linked inflow",0,HUN,Europe,8089,2,3.86,3.1851
+2022,flow model,0,HUN,Europe,8090,1,3.86,3.472
+2022,"flow model, linked inflow",0,HUN,Europe,8090,1,3.86,3.1874
+2022,flow model,0,ITA,Europe,8084,4,8.726,
+2022,"flow model, linked inflow",0,ITA,Europe,8084,4,8.726,
+2022,flow model,0,ITA,Europe,8085,3,8.726,10.8316
+2022,"flow model, linked inflow",0,ITA,Europe,8085,3,8.726,9.4236
+2022,flow model,0,ITA,Europe,8085,4,7.941,9.9013
+2022,"flow model, linked inflow",0,ITA,Europe,8085,4,7.941,8.4752
+2022,flow model,0,ITA,Europe,8086,2,8.726,10.5478
+2022,"flow model, linked inflow",0,ITA,Europe,8086,2,8.726,9.2312
+2022,flow model,0,ITA,Europe,8086,3,7.941,9.565
+2022,"flow model, linked inflow",0,ITA,Europe,8086,3,7.941,8.208
+2022,flow model,0,ITA,Europe,8086,4,7.689,9.2095
+2022,"flow model, linked inflow",0,ITA,Europe,8086,4,7.689,8.0731
+2022,flow model,0,ITA,Europe,8087,1,8.726,9.6721
+2022,"flow model, linked inflow",0,ITA,Europe,8087,1,8.726,9.3745
+2022,flow model,0,ITA,Europe,8087,2,7.941,8.7167
+2022,"flow model, linked inflow",0,ITA,Europe,8087,2,7.941,8.2392
+2022,flow model,0,ITA,Europe,8087,3,7.689,8.4736
+2022,"flow model, linked inflow",0,ITA,Europe,8087,3,7.689,8.0712
+2022,flow model,0,ITA,Europe,8087,4,7.925,9.6785
+2022,"flow model, linked inflow",0,ITA,Europe,8087,4,7.925,8.5807
+2022,flow model,0,ITA,Europe,8088,1,7.941,7.895
+2022,"flow model, linked inflow",0,ITA,Europe,8088,1,7.941,7.5899
+2022,flow model,0,ITA,Europe,8088,2,7.689,7.5701
+2022,"flow model, linked inflow",0,ITA,Europe,8088,2,7.689,7.4704
+2022,flow model,0,ITA,Europe,8088,3,7.925,8.6921
+2022,"flow model, linked inflow",0,ITA,Europe,8088,3,7.925,8.0347
+2022,flow model,0,ITA,Europe,8089,1,7.689,7.3353
+2022,"flow model, linked inflow",0,ITA,Europe,8089,1,7.689,7.097
+2022,flow model,0,ITA,Europe,8089,2,7.925,8.4294
+2022,"flow model, linked inflow",0,ITA,Europe,8089,2,7.925,7.3687
+2022,flow model,0,ITA,Europe,8090,1,7.925,8.8956
+2022,"flow model, linked inflow",0,ITA,Europe,8090,1,7.925,8.1061
+2022,flow model,0,LTU,Europe,8084,4,6.342,
+2022,"flow model, linked inflow",0,LTU,Europe,8084,4,6.342,
+2022,flow model,0,LTU,Europe,8085,3,6.342,6.744
+2022,"flow model, linked inflow",0,LTU,Europe,8085,3,6.342,6.3451
+2022,flow model,0,LTU,Europe,8085,4,5.241,5.6492
+2022,"flow model, linked inflow",0,LTU,Europe,8085,4,5.241,5.1901
+2022,flow model,0,LTU,Europe,8086,2,6.342,9.2064
+2022,"flow model, linked inflow",0,LTU,Europe,8086,2,6.342,6.7222
+2022,flow model,0,LTU,Europe,8086,3,5.241,8.8399
+2022,"flow model, linked inflow",0,LTU,Europe,8086,3,5.241,5.4705
+2022,flow model,0,LTU,Europe,8086,4,5.847,8.5961
+2022,"flow model, linked inflow",0,LTU,Europe,8086,4,5.847,4.7622
+2022,flow model,0,LTU,Europe,8087,1,6.342,6.911
+2022,"flow model, linked inflow",0,LTU,Europe,8087,1,6.342,6.4742
+2022,flow model,0,LTU,Europe,8087,2,5.241,4.8131
+2022,"flow model, linked inflow",0,LTU,Europe,8087,2,5.241,4.32
+2022,flow model,0,LTU,Europe,8087,3,5.847,3.7221
+2022,"flow model, linked inflow",0,LTU,Europe,8087,3,5.847,3.2538
+2022,flow model,0,LTU,Europe,8087,4,6.406,4.4206
+2022,"flow model, linked inflow",0,LTU,Europe,8087,4,6.406,4.0365
+2022,flow model,0,LTU,Europe,8088,1,5.241,5.5558
+2022,"flow model, linked inflow",0,LTU,Europe,8088,1,5.241,5.4289
+2022,flow model,0,LTU,Europe,8088,2,5.847,5.0137
+2022,"flow model, linked inflow",0,LTU,Europe,8088,2,5.847,4.9262
+2022,flow model,0,LTU,Europe,8088,3,6.406,5.832
+2022,"flow model, linked inflow",0,LTU,Europe,8088,3,6.406,5.8281
+2022,flow model,0,LTU,Europe,8089,1,5.847,4.9189
+2022,"flow model, linked inflow",0,LTU,Europe,8089,1,5.847,4.4053
+2022,flow model,0,LTU,Europe,8089,2,6.406,5.9382
+2022,"flow model, linked inflow",0,LTU,Europe,8089,2,6.406,5.2309
+2022,flow model,0,LTU,Europe,8090,1,6.406,4.8933
+2022,"flow model, linked inflow",0,LTU,Europe,8090,1,6.406,5.4541
+2022,flow model,0,MKD,Balkans,8084,4,14.97,
+2022,"flow model, linked inflow",0,MKD,Balkans,8084,4,14.97,
+2022,flow model,0,MKD,Balkans,8085,3,14.97,14.4677
+2022,"flow model, linked inflow",0,MKD,Balkans,8085,3,14.97,14.8176
+2022,flow model,0,MKD,Balkans,8085,4,14.5,14.1808
+2022,"flow model, linked inflow",0,MKD,Balkans,8085,4,14.5,14.5265
+2022,flow model,0,MKD,Balkans,8086,2,14.97,
+2022,"flow model, linked inflow",0,MKD,Balkans,8086,2,14.97,
+2022,flow model,0,MKD,Balkans,8086,3,14.5,
+2022,"flow model, linked inflow",0,MKD,Balkans,8086,3,14.5,
+2022,flow model,0,MKD,Balkans,8086,4,14.311,
+2022,"flow model, linked inflow",0,MKD,Balkans,8086,4,14.311,
+2022,flow model,0,MKD,Balkans,8087,1,14.97,
+2022,"flow model, linked inflow",0,MKD,Balkans,8087,1,14.97,
+2022,flow model,0,MKD,Balkans,8087,2,14.5,
+2022,"flow model, linked inflow",0,MKD,Balkans,8087,2,14.5,
+2022,flow model,0,MKD,Balkans,8087,3,14.311,
+2022,"flow model, linked inflow",0,MKD,Balkans,8087,3,14.311,
+2022,flow model,0,MKD,Balkans,8087,4,14.126,
+2022,"flow model, linked inflow",0,MKD,Balkans,8087,4,14.126,
+2022,flow model,0,MKD,Balkans,8088,1,14.5,14.5848
+2022,"flow model, linked inflow",0,MKD,Balkans,8088,1,14.5,14.5487
+2022,flow model,0,MKD,Balkans,8088,2,14.311,14.1502
+2022,"flow model, linked inflow",0,MKD,Balkans,8088,2,14.311,14.1909
+2022,flow model,0,MKD,Balkans,8088,3,14.126,13.9062
+2022,"flow model, linked inflow",0,MKD,Balkans,8088,3,14.126,13.7939
+2022,flow model,0,MKD,Balkans,8089,1,14.311,
+2022,"flow model, linked inflow",0,MKD,Balkans,8089,1,14.311,
+2022,flow model,0,MKD,Balkans,8089,2,14.126,
+2022,"flow model, linked inflow",0,MKD,Balkans,8089,2,14.126,
+2022,flow model,0,MKD,Balkans,8090,1,14.126,14.1286
+2022,"flow model, linked inflow",0,MKD,Balkans,8090,1,14.126,13.8639
+2022,flow model,0,NLD,Europe,8084,4,3.628,
+2022,"flow model, linked inflow",0,NLD,Europe,8084,4,3.628,
+2022,flow model,0,NLD,Europe,8085,3,3.628,5.2626
+2022,"flow model, linked inflow",0,NLD,Europe,8085,3,3.628,3.8033
+2022,flow model,0,NLD,Europe,8085,4,3.32,5.1124
+2022,"flow model, linked inflow",0,NLD,Europe,8085,4,3.32,3.4231
+2022,flow model,0,NLD,Europe,8086,2,3.628,4.8675
+2022,"flow model, linked inflow",0,NLD,Europe,8086,2,3.628,3.6526
+2022,flow model,0,NLD,Europe,8086,3,3.32,4.7935
+2022,"flow model, linked inflow",0,NLD,Europe,8086,3,3.32,3.2057
+2022,flow model,0,NLD,Europe,8086,4,3.671,4.8352
+2022,"flow model, linked inflow",0,NLD,Europe,8086,4,3.671,2.8658
+2022,flow model,0,NLD,Europe,8087,1,3.628,3.9969
+2022,"flow model, linked inflow",0,NLD,Europe,8087,1,3.628,3.4753
+2022,flow model,0,NLD,Europe,8087,2,3.32,3.7637
+2022,"flow model, linked inflow",0,NLD,Europe,8087,2,3.32,2.9439
+2022,flow model,0,NLD,Europe,8087,3,3.671,3.7549
+2022,"flow model, linked inflow",0,NLD,Europe,8087,3,3.671,2.592
+2022,flow model,0,NLD,Europe,8087,4,3.479,3.9082
+2022,"flow model, linked inflow",0,NLD,Europe,8087,4,3.479,2.5676
+2022,flow model,0,NLD,Europe,8088,1,3.32,3.1703
+2022,"flow model, linked inflow",0,NLD,Europe,8088,1,3.32,2.6216
+2022,flow model,0,NLD,Europe,8088,2,3.671,2.995
+2022,"flow model, linked inflow",0,NLD,Europe,8088,2,3.671,2.1254
+2022,flow model,0,NLD,Europe,8088,3,3.479,2.9992
+2022,"flow model, linked inflow",0,NLD,Europe,8088,3,3.479,2.0437
+2022,flow model,0,NLD,Europe,8089,1,3.671,3.2125
+2022,"flow model, linked inflow",0,NLD,Europe,8089,1,3.671,2.3384
+2022,flow model,0,NLD,Europe,8089,2,3.479,3.25
+2022,"flow model, linked inflow",0,NLD,Europe,8089,2,3.479,2.0764
+2022,flow model,0,NLD,Europe,8090,1,3.479,3.8764
+2022,"flow model, linked inflow",0,NLD,Europe,8090,1,3.479,3.0261
+2022,flow model,0,NOR,Europe,8084,4,3.292,
+2022,"flow model, linked inflow",0,NOR,Europe,8084,4,3.292,
+2022,flow model,0,NOR,Europe,8085,3,3.292,4.9229
+2022,"flow model, linked inflow",0,NOR,Europe,8085,3,3.292,3.265
+2022,flow model,0,NOR,Europe,8085,4,3.301,4.8998
+2022,"flow model, linked inflow",0,NOR,Europe,8085,4,3.301,2.8809
+2022,flow model,0,NOR,Europe,8086,2,3.292,4.13
+2022,"flow model, linked inflow",0,NOR,Europe,8086,2,3.292,3.3443
+2022,flow model,0,NOR,Europe,8086,3,3.301,4.1873
+2022,"flow model, linked inflow",0,NOR,Europe,8086,3,3.301,2.9172
+2022,flow model,0,NOR,Europe,8086,4,3.223,4.2015
+2022,"flow model, linked inflow",0,NOR,Europe,8086,4,3.223,2.7956
+2022,flow model,0,NOR,Europe,8087,1,3.292,3.6755
+2022,"flow model, linked inflow",0,NOR,Europe,8087,1,3.292,3.1935
+2022,flow model,0,NOR,Europe,8087,2,3.301,3.7776
+2022,"flow model, linked inflow",0,NOR,Europe,8087,2,3.301,2.7777
+2022,flow model,0,NOR,Europe,8087,3,3.223,3.8675
+2022,"flow model, linked inflow",0,NOR,Europe,8087,3,3.223,2.6818
+2022,flow model,0,NOR,Europe,8087,4,3.114,3.6062
+2022,"flow model, linked inflow",0,NOR,Europe,8087,4,3.114,2.7024
+2022,flow model,0,NOR,Europe,8088,1,3.301,3.2892
+2022,"flow model, linked inflow",0,NOR,Europe,8088,1,3.301,2.5776
+2022,flow model,0,NOR,Europe,8088,2,3.223,3.4557
+2022,"flow model, linked inflow",0,NOR,Europe,8088,2,3.223,2.4359
+2022,flow model,0,NOR,Europe,8088,3,3.114,3.3055
+2022,"flow model, linked inflow",0,NOR,Europe,8088,3,3.114,2.4874
+2022,flow model,0,NOR,Europe,8089,1,3.223,3.3636
+2022,"flow model, linked inflow",0,NOR,Europe,8089,1,3.223,2.6091
+2022,flow model,0,NOR,Europe,8089,2,3.114,3.1977
+2022,"flow model, linked inflow",0,NOR,Europe,8089,2,3.114,2.4774
+2022,flow model,0,NOR,Europe,8090,1,3.114,3.0338
+2022,"flow model, linked inflow",0,NOR,Europe,8090,1,3.114,2.6365
+2022,flow model,0,POL,Europe,8084,4,3.036,
+2022,"flow model, linked inflow",0,POL,Europe,8084,4,3.036,
+2022,flow model,0,POL,Europe,8085,3,3.036,4.0493
+2022,"flow model, linked inflow",0,POL,Europe,8085,3,3.036,3.964
+2022,flow model,0,POL,Europe,8085,4,2.585,3.6469
+2022,"flow model, linked inflow",0,POL,Europe,8085,4,2.585,3.3763
+2022,flow model,0,POL,Europe,8086,2,3.036,3.3491
+2022,"flow model, linked inflow",0,POL,Europe,8086,2,3.036,3.3583
+2022,flow model,0,POL,Europe,8086,3,2.585,2.9696
+2022,"flow model, linked inflow",0,POL,Europe,8086,3,2.585,2.7485
+2022,flow model,0,POL,Europe,8086,4,2.817,2.8921
+2022,"flow model, linked inflow",0,POL,Europe,8086,4,2.817,2.3846
+2022,flow model,0,POL,Europe,8087,1,3.036,3.0868
+2022,"flow model, linked inflow",0,POL,Europe,8087,1,3.036,3.1141
+2022,flow model,0,POL,Europe,8087,2,2.585,2.6584
+2022,"flow model, linked inflow",0,POL,Europe,8087,2,2.585,2.4651
+2022,flow model,0,POL,Europe,8087,3,2.817,2.5674
+2022,"flow model, linked inflow",0,POL,Europe,8087,3,2.817,2.1077
+2022,flow model,0,POL,Europe,8087,4,2.808,2.554
+2022,"flow model, linked inflow",0,POL,Europe,8087,4,2.808,2.3058
+2022,flow model,0,POL,Europe,8088,1,2.585,2.7711
+2022,"flow model, linked inflow",0,POL,Europe,8088,1,2.585,2.7285
+2022,flow model,0,POL,Europe,8088,2,2.817,2.7391
+2022,"flow model, linked inflow",0,POL,Europe,8088,2,2.817,2.4203
+2022,flow model,0,POL,Europe,8088,3,2.808,2.743
+2022,"flow model, linked inflow",0,POL,Europe,8088,3,2.808,2.6575
+2022,flow model,0,POL,Europe,8089,1,2.817,2.6795
+2022,"flow model, linked inflow",0,POL,Europe,8089,1,2.817,2.3448
+2022,flow model,0,POL,Europe,8089,2,2.808,2.8186
+2022,"flow model, linked inflow",0,POL,Europe,8089,2,2.808,2.6596
+2022,flow model,0,POL,Europe,8090,1,2.808,3.0292
+2022,"flow model, linked inflow",0,POL,Europe,8090,1,2.808,3.3908
+2022,flow model,0,PRT,Europe,8084,4,6.049,6.7036
+2022,"flow model, linked inflow",0,PRT,Europe,8084,4,6.049,6.0894
+2022,flow model,0,PRT,Europe,8085,3,6.049,8.1865
+2022,"flow model, linked inflow",0,PRT,Europe,8085,3,6.049,5.0436
+2022,flow model,0,PRT,Europe,8085,4,5.934,7.3576
+2022,"flow model, linked inflow",0,PRT,Europe,8085,4,5.934,4.2583
+2022,flow model,0,PRT,Europe,8086,2,6.049,6.6972
+2022,"flow model, linked inflow",0,PRT,Europe,8086,2,6.049,5.7311
+2022,flow model,0,PRT,Europe,8086,3,5.934,5.8629
+2022,"flow model, linked inflow",0,PRT,Europe,8086,3,5.934,4.9018
+2022,flow model,0,PRT,Europe,8086,4,5.911,5.9359
+2022,"flow model, linked inflow",0,PRT,Europe,8086,4,5.911,4.6107
+2022,flow model,0,PRT,Europe,8087,1,6.049,6.427
+2022,"flow model, linked inflow",0,PRT,Europe,8087,1,6.049,5.9711
+2022,flow model,0,PRT,Europe,8087,2,5.934,5.5982
+2022,"flow model, linked inflow",0,PRT,Europe,8087,2,5.934,5.0343
+2022,flow model,0,PRT,Europe,8087,3,5.911,5.6728
+2022,"flow model, linked inflow",0,PRT,Europe,8087,3,5.911,4.6718
+2022,flow model,0,PRT,Europe,8087,4,6.651,5.7903
+2022,"flow model, linked inflow",0,PRT,Europe,8087,4,6.651,4.6804
+2022,flow model,0,PRT,Europe,8088,1,5.934,5.1787
+2022,"flow model, linked inflow",0,PRT,Europe,8088,1,5.934,4.5837
+2022,flow model,0,PRT,Europe,8088,2,5.911,5.2202
+2022,"flow model, linked inflow",0,PRT,Europe,8088,2,5.911,4.1734
+2022,flow model,0,PRT,Europe,8088,3,6.651,5.3162
+2022,"flow model, linked inflow",0,PRT,Europe,8088,3,6.651,4.1196
+2022,flow model,0,PRT,Europe,8089,1,5.911,6.0093
+2022,"flow model, linked inflow",0,PRT,Europe,8089,1,5.911,5.4846
+2022,flow model,0,PRT,Europe,8089,2,6.651,6.3577
+2022,"flow model, linked inflow",0,PRT,Europe,8089,2,6.651,5.7746
+2022,flow model,0,PRT,Europe,8090,1,6.651,6.0981
+2022,"flow model, linked inflow",0,PRT,Europe,8090,1,6.651,5.3109
+2022,flow model,0,ROU,Europe,8084,4,5.999,
+2022,"flow model, linked inflow",0,ROU,Europe,8084,4,5.999,
+2022,flow model,0,ROU,Europe,8085,3,5.999,5.4321
+2022,"flow model, linked inflow",0,ROU,Europe,8085,3,5.999,6.2141
+2022,flow model,0,ROU,Europe,8085,4,5.28,5.1168
+2022,"flow model, linked inflow",0,ROU,Europe,8085,4,5.28,5.0372
+2022,flow model,0,ROU,Europe,8086,2,5.999,5.7736
+2022,"flow model, linked inflow",0,ROU,Europe,8086,2,5.999,6.8487
+2022,flow model,0,ROU,Europe,8086,3,5.28,5.4124
+2022,"flow model, linked inflow",0,ROU,Europe,8086,3,5.28,5.5132
+2022,flow model,0,ROU,Europe,8086,4,5.392,5.3063
+2022,"flow model, linked inflow",0,ROU,Europe,8086,4,5.392,5.2125
+2022,flow model,0,ROU,Europe,8087,1,5.999,6.116
+2022,"flow model, linked inflow",0,ROU,Europe,8087,1,5.999,5.9866
+2022,flow model,0,ROU,Europe,8087,2,5.28,5.7514
+2022,"flow model, linked inflow",0,ROU,Europe,8087,2,5.28,4.798
+2022,flow model,0,ROU,Europe,8087,3,5.392,5.6299
+2022,"flow model, linked inflow",0,ROU,Europe,8087,3,5.392,4.6061
+2022,flow model,0,ROU,Europe,8087,4,5.79,5.7805
+2022,"flow model, linked inflow",0,ROU,Europe,8087,4,5.79,5.623
+2022,flow model,0,ROU,Europe,8088,1,5.28,5.572
+2022,"flow model, linked inflow",0,ROU,Europe,8088,1,5.28,4.8719
+2022,flow model,0,ROU,Europe,8088,2,5.392,5.4285
+2022,"flow model, linked inflow",0,ROU,Europe,8088,2,5.392,4.6771
+2022,flow model,0,ROU,Europe,8088,3,5.79,5.568
+2022,"flow model, linked inflow",0,ROU,Europe,8088,3,5.79,5.6693
+2022,flow model,0,ROU,Europe,8089,1,5.392,5.1965
+2022,"flow model, linked inflow",0,ROU,Europe,8089,1,5.392,5.1501
+2022,flow model,0,ROU,Europe,8089,2,5.79,5.3852
+2022,"flow model, linked inflow",0,ROU,Europe,8089,2,5.79,6.159
+2022,flow model,0,ROU,Europe,8090,1,5.79,5.5319
+2022,"flow model, linked inflow",0,ROU,Europe,8090,1,5.79,6.3366
+2022,flow model,0,SRB,Balkans,8084,4,9.75,
+2022,"flow model, linked inflow",0,SRB,Balkans,8084,4,9.75,
+2022,flow model,0,SRB,Balkans,8085,3,9.75,10.9866
+2022,"flow model, linked inflow",0,SRB,Balkans,8085,3,9.75,11.7367
+2022,flow model,0,SRB,Balkans,8085,4,7.822,9.2002
+2022,"flow model, linked inflow",0,SRB,Balkans,8085,4,7.822,9.267
+2022,flow model,0,SRB,Balkans,8086,2,9.75,11.1977
+2022,"flow model, linked inflow",0,SRB,Balkans,8086,2,9.75,11.2933
+2022,flow model,0,SRB,Balkans,8086,3,7.822,9.3677
+2022,"flow model, linked inflow",0,SRB,Balkans,8086,3,7.822,8.9318
+2022,flow model,0,SRB,Balkans,8086,4,7.857,9.5002
+2022,"flow model, linked inflow",0,SRB,Balkans,8086,4,7.857,8.6177
+2022,flow model,0,SRB,Balkans,8087,1,9.75,9.9006
+2022,"flow model, linked inflow",0,SRB,Balkans,8087,1,9.75,9.899
+2022,flow model,0,SRB,Balkans,8087,2,7.822,8.2412
+2022,"flow model, linked inflow",0,SRB,Balkans,8087,2,7.822,7.8862
+2022,flow model,0,SRB,Balkans,8087,3,7.857,8.3721
+2022,"flow model, linked inflow",0,SRB,Balkans,8087,3,7.857,7.7964
+2022,flow model,0,SRB,Balkans,8087,4,8.343,9.028
+2022,"flow model, linked inflow",0,SRB,Balkans,8087,4,8.343,9.2608
+2022,flow model,0,SRB,Balkans,8088,1,7.822,8.0928
+2022,"flow model, linked inflow",0,SRB,Balkans,8088,1,7.822,7.7705
+2022,flow model,0,SRB,Balkans,8088,2,7.857,8.1923
+2022,"flow model, linked inflow",0,SRB,Balkans,8088,2,7.857,7.6692
+2022,flow model,0,SRB,Balkans,8088,3,8.343,8.8231
+2022,"flow model, linked inflow",0,SRB,Balkans,8088,3,8.343,9.1123
+2022,flow model,0,SRB,Balkans,8089,1,7.857,8.058
+2022,"flow model, linked inflow",0,SRB,Balkans,8089,1,7.857,7.6301
+2022,flow model,0,SRB,Balkans,8089,2,8.343,8.7324
+2022,"flow model, linked inflow",0,SRB,Balkans,8089,2,8.343,9.0469
+2022,flow model,0,SRB,Balkans,8090,1,8.343,8.5104
+2022,"flow model, linked inflow",0,SRB,Balkans,8090,1,8.343,9.3076
+2022,flow model,0,SVN,Europe,8084,4,4.31,
+2022,"flow model, linked inflow",0,SVN,Europe,8084,4,4.31,
+2022,flow model,0,SVN,Europe,8085,3,4.31,5.1656
+2022,"flow model, linked inflow",0,SVN,Europe,8085,3,4.31,3.4262
+2022,flow model,0,SVN,Europe,8085,4,4.234,4.7535
+2022,"flow model, linked inflow",0,SVN,Europe,8085,4,4.234,2.9707
+2022,flow model,0,SVN,Europe,8086,2,4.31,4.7251
+2022,"flow model, linked inflow",0,SVN,Europe,8086,2,4.31,4.1579
+2022,flow model,0,SVN,Europe,8086,3,4.234,4.2849
+2022,"flow model, linked inflow",0,SVN,Europe,8086,3,4.234,3.5911
+2022,flow model,0,SVN,Europe,8086,4,4.021,4.3031
+2022,"flow model, linked inflow",0,SVN,Europe,8086,4,4.021,3.6241
+2022,flow model,0,SVN,Europe,8087,1,4.31,4.8851
+2022,"flow model, linked inflow",0,SVN,Europe,8087,1,4.31,4.9562
+2022,flow model,0,SVN,Europe,8087,2,4.234,4.4472
+2022,"flow model, linked inflow",0,SVN,Europe,8087,2,4.234,4.4278
+2022,flow model,0,SVN,Europe,8087,3,4.021,4.4701
+2022,"flow model, linked inflow",0,SVN,Europe,8087,3,4.021,4.5024
+2022,flow model,0,SVN,Europe,8087,4,3.472,4.4241
+2022,"flow model, linked inflow",0,SVN,Europe,8087,4,3.472,4.7682
+2022,flow model,0,SVN,Europe,8088,1,4.234,3.8683
+2022,"flow model, linked inflow",0,SVN,Europe,8088,1,4.234,3.5356
+2022,flow model,0,SVN,Europe,8088,2,4.021,3.8733
+2022,"flow model, linked inflow",0,SVN,Europe,8088,2,4.021,3.5309
+2022,flow model,0,SVN,Europe,8088,3,3.472,3.821
+2022,"flow model, linked inflow",0,SVN,Europe,8088,3,3.472,3.788
+2022,flow model,0,SVN,Europe,8089,1,4.021,4.2354
+2022,"flow model, linked inflow",0,SVN,Europe,8089,1,4.021,3.8639
+2022,flow model,0,SVN,Europe,8089,2,3.472,4.2154
+2022,"flow model, linked inflow",0,SVN,Europe,8089,2,3.472,3.9823
+2022,flow model,0,SVN,Europe,8090,1,3.472,4.051
+2022,"flow model, linked inflow",0,SVN,Europe,8090,1,3.472,3.7979
+2022,flow model,0,SWE,Europe,8084,4,8.1,
+2022,"flow model, linked inflow",0,SWE,Europe,8084,4,8.1,
+2022,flow model,0,SWE,Europe,8085,3,8.1,8.8661
+2022,"flow model, linked inflow",0,SWE,Europe,8085,3,8.1,7.9154
+2022,flow model,0,SWE,Europe,8085,4,8.377,8.978
+2022,"flow model, linked inflow",0,SWE,Europe,8085,4,8.377,6.759
+2022,flow model,0,SWE,Europe,8086,2,8.1,8.8902
+2022,"flow model, linked inflow",0,SWE,Europe,8086,2,8.1,8.5886
+2022,flow model,0,SWE,Europe,8086,3,8.377,9.0065
+2022,"flow model, linked inflow",0,SWE,Europe,8086,3,8.377,7.331
+2022,flow model,0,SWE,Europe,8086,4,6.441,7.7289
+2022,"flow model, linked inflow",0,SWE,Europe,8086,4,6.441,6.2146
+2022,flow model,0,SWE,Europe,8087,1,8.1,8.3466
+2022,"flow model, linked inflow",0,SWE,Europe,8087,1,8.1,7.8902
+2022,flow model,0,SWE,Europe,8087,2,8.377,8.4102
+2022,"flow model, linked inflow",0,SWE,Europe,8087,2,8.377,6.7337
+2022,flow model,0,SWE,Europe,8087,3,6.441,7.1735
+2022,"flow model, linked inflow",0,SWE,Europe,8087,3,6.441,5.7444
+2022,flow model,0,SWE,Europe,8087,4,6.748,6.9701
+2022,"flow model, linked inflow",0,SWE,Europe,8087,4,6.748,6.2247
+2022,flow model,0,SWE,Europe,8088,1,8.377,7.8682
+2022,"flow model, linked inflow",0,SWE,Europe,8088,1,8.377,6.5449
+2022,flow model,0,SWE,Europe,8088,2,6.441,6.5316
+2022,"flow model, linked inflow",0,SWE,Europe,8088,2,6.441,5.4231
+2022,flow model,0,SWE,Europe,8088,3,6.748,6.3417
+2022,"flow model, linked inflow",0,SWE,Europe,8088,3,6.748,5.8665
+2022,flow model,0,SWE,Europe,8089,1,6.441,6.9005
+2022,"flow model, linked inflow",0,SWE,Europe,8089,1,6.441,6.3918
+2022,flow model,0,SWE,Europe,8089,2,6.748,6.651
+2022,"flow model, linked inflow",0,SWE,Europe,8089,2,6.748,6.4992
+2022,flow model,0,SWE,Europe,8090,1,6.748,6.2191
+2022,"flow model, linked inflow",0,SWE,Europe,8090,1,6.748,6.5445
+2022,flow model,0,TUR,Europe,8084,4,11.6,
+2022,"flow model, linked inflow",0,TUR,Europe,8084,4,11.6,
+2022,flow model,0,TUR,Europe,8085,3,11.6,13.9997
+2022,"flow model, linked inflow",0,TUR,Europe,8085,3,11.6,12.2023
+2022,flow model,0,TUR,Europe,8085,4,10.2,12.0669
+2022,"flow model, linked inflow",0,TUR,Europe,8085,4,10.2,9.9126
+2022,flow model,0,TUR,Europe,8086,2,11.6,12.2255
+2022,"flow model, linked inflow",0,TUR,Europe,8086,2,11.6,10.6886
+2022,flow model,0,TUR,Europe,8086,3,10.2,10.5138
+2022,"flow model, linked inflow",0,TUR,Europe,8086,3,10.2,8.4075
+2022,flow model,0,TUR,Europe,8086,4,10.1,11.2888
+2022,"flow model, linked inflow",0,TUR,Europe,8086,4,10.1,8.5731
+2022,flow model,0,TUR,Europe,8087,1,11.6,11.7095
+2022,"flow model, linked inflow",0,TUR,Europe,8087,1,11.6,11.071
+2022,flow model,0,TUR,Europe,8087,2,10.2,10.1644
+2022,"flow model, linked inflow",0,TUR,Europe,8087,2,10.2,8.7186
+2022,flow model,0,TUR,Europe,8087,3,10.1,11.0329
+2022,"flow model, linked inflow",0,TUR,Europe,8087,3,10.1,8.861
+2022,flow model,0,TUR,Europe,8087,4,10.1,11.1885
+2022,"flow model, linked inflow",0,TUR,Europe,8087,4,10.1,9.256
+2022,flow model,0,TUR,Europe,8088,1,10.2,10.4032
+2022,"flow model, linked inflow",0,TUR,Europe,8088,1,10.2,9.1875
+2022,flow model,0,TUR,Europe,8088,2,10.1,11.5159
+2022,"flow model, linked inflow",0,TUR,Europe,8088,2,10.1,9.2928
+2022,flow model,0,TUR,Europe,8088,3,10.1,11.7593
+2022,"flow model, linked inflow",0,TUR,Europe,8088,3,10.1,9.6388
+2022,flow model,0,TUR,Europe,8089,1,10.1,11.1664
+2022,"flow model, linked inflow",0,TUR,Europe,8089,1,10.1,9.0078
+2022,flow model,0,TUR,Europe,8089,2,10.1,11.3859
+2022,"flow model, linked inflow",0,TUR,Europe,8089,2,10.1,8.7866
+2022,flow model,0,TUR,Europe,8090,1,10.1,10.074
+2022,"flow model, linked inflow",0,TUR,Europe,8090,1,10.1,9.308

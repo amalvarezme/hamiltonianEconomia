@@ -1,0 +1,24 @@
+{
+ "final": {
+  "rows": 1344,
+  "stored": 1344,
+  "same_cells": true,
+  "max_abs_dy": 0.0,
+  "max_abs_dpred": 0.0
+ },
+ "ridge": {
+  "rows": 448,
+  "stored": 448,
+  "same_cells": true,
+  "max_abs_dy": 0.0,
+  "max_abs_dpred": 0.0
+ },
+ "local linear": {
+  "rows": 432,
+  "stored": 448,
+  "same_cells": false,
+  "max_abs_dy": 0.0,
+  "max_abs_dpred": 0.5507000000000026
+ },
+ "reproduces": false
+}

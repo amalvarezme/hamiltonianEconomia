@@ -1,0 +1,220 @@
+{
+ "sources": [
+  {
+   "file": "eurostat/AUT.json",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&na_item=B1GQ&geo=AT&s_adj=NSA&s_adj=SCA&s_adj=SA&unit=CLV_I10&unit=CLV10_MNAC&unit=CLV_I15&unit=CLV15_MNAC&unit=CLV_I20&unit=CLV20_MNAC&sinceTimePeriod=1997-Q1&untilTimePeriod=2022-Q4",
+   "timestamp": "2026-12-23T23:44:42+00:00",
+   "provider": "eurostat",
+   "license": "Eurostat reuse policy (Commission Decision 2011/833/EU): reuse authorised with source acknowledgement; https://ec.europa.eu/eurostat/help/copyright-notice",
+   "bytes": 24559,
+   "sha256": "013828f7107df0ce6760d467d0caee9a82befe572ae56f2725a946d9fff7a9af"
+  },
+  {
+   "file": "eurostat/BEL.json",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&na_item=B1GQ&geo=BE&s_adj=NSA&s_adj=SCA&s_adj=SA&unit=CLV_I10&unit=CLV10_MNAC&unit=CLV_I15&unit=CLV15_MNAC&unit=CLV_I20&unit=CLV20_MNAC&sinceTimePeriod=1997-Q1&untilTimePeriod=2022-Q4",
+   "timestamp": "2026-12-23T23:44:43+00:00",
+   "provider": "eurostat",
+   "license": "Eurostat reuse policy (Commission Decision 2011/833/EU): reuse authorised with source acknowledgement; https://ec.europa.eu/eurostat/help/copyright-notice",
+   "bytes": 24964,
+   "sha256": "1141ecbd06d3bddc66a94632cf8073536ad09fb33a653f83a855532ac29f173c"
+  },
+  {
+   "file": "eurostat/CHE.json",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&na_item=B1GQ&geo=CH&s_adj=NSA&s_adj=SCA&s_adj=SA&unit=CLV_I10&unit=CLV10_MNAC&unit=CLV_I15&unit=CLV15_MNAC&unit=CLV_I20&unit=CLV20_MNAC&sinceTimePeriod=1997-Q1&untilTimePeriod=2022-Q4",
+   "timestamp": "2026-12-23T23:44:44+00:00",
+   "provider": "eurostat",
+   "license": "Eurostat reuse policy (Commission Decision 2011/833/EU): reuse authorised with source acknowledgement; https://ec.europa.eu/eurostat/help/copyright-notice",
+   "bytes": 34286,
+   "sha256": "4ad273637426e68d472cb6c2c8c5f3cad612722db626f982afb068954e8f9fb5"
+  },
+  {
+   "file": "eurostat/CYP.json",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&na_item=B1GQ&geo=CY&s_adj=NSA&s_adj=SCA&s_adj=SA&unit=CLV_I10&unit=CLV10_MNAC&unit=CLV_I15&unit=CLV15_MNAC&unit=CLV_I20&unit=CLV20_MNAC&sinceTimePeriod=1997-Q1&untilTimePeriod=2022-Q4",
+   "timestamp": "2026-12-23T23:44:45+00:00",
+   "provider": "eurostat",
+   "license": "Eurostat reuse policy (Commission Decision 2011/833/EU): reuse authorised with source acknowledgement; https://ec.europa.eu/eurostat/help/copyright-notice",
+   "bytes": 23897,
+   "sha256": "529dc1cb53177952996ef945c5ad231fc9553e2762d46656b8c46c64803cbbb5"
+  },
+  {
+   "file": "eurostat/CZE.json",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&na_item=B1GQ&geo=CZ&s_adj=NSA&s_adj=SCA&s_adj=SA&unit=CLV_I10&unit=CLV10_MNAC&unit=CLV_I15&unit=CLV15_MNAC&unit=CLV_I20&unit=CLV20_MNAC&sinceTimePeriod=1997-Q1&untilTimePeriod=2022-Q4",
+   "timestamp": "2026-12-23T23:44:46+00:00",
+   "provider": "eurostat",
+   "license": "Eurostat reuse policy (Commission Decision 2011/833/EU): reuse authorised with source acknowledgement; https://ec.europa.eu/eurostat/help/copyright-notice",
+   "bytes": 25545,
+   "sha256": "59784f13da76a7e89f396b1caa404e70b1dc4bd9c6b5a95eb878d10f9472d02f"
+  },
+  {
+   "file": "eurostat/DEU.json",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&na_item=B1GQ&geo=DE&s_adj=NSA&s_adj=SCA&s_adj=SA&unit=CLV_I10&unit=CLV10_MNAC&unit=CLV_I15&unit=CLV15_MNAC&unit=CLV_I20&unit=CLV20_MNAC&sinceTimePeriod=1997-Q1&untilTimePeriod=2022-Q4",
+   "timestamp": "2026-12-23T23:44:48+00:00",
+   "provider": "eurostat",
+   "license": "Eurostat reuse policy (Commission Decision 2011/833/EU): reuse authorised with source acknowledgement; https://ec.europa.eu/eurostat/help/copyright-notice",
+   "bytes": 25163,
+   "sha256": "ada2b4ce2c300783b620922003884f1307cbda0eec3e36aeebb74acd023c260f"
+  },
+  {
+   "file": "eurostat/FIN.json",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&na_item=B1GQ&geo=FI&s_adj=NSA&s_adj=SCA&s_adj=SA&unit=CLV_I10&unit=CLV10_MNAC&unit=CLV_I15&unit=CLV15_MNAC&unit=CLV_I20&unit=CLV20_MNAC&sinceTimePeriod=1997-Q1&untilTimePeriod=2022-Q4",
+   "timestamp": "2026-12-23T23:44:49+00:00",
+   "provider": "eurostat",
+   "license": "Eurostat reuse policy (Commission Decision 2011/833/EU): reuse authorised with source acknowledgement; https://ec.europa.eu/eurostat/help/copyright-notice",
+   "bytes": 24565,
+   "sha256": "721b3a367a03b6253612e45f27182c8824f2f9e8a2549b6ce6627196b2d7eab0"
+  },
+  {
+   "file": "eurostat/GRC.json",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&na_item=B1GQ&geo=EL&s_adj=NSA&s_adj=SCA&s_adj=SA&unit=CLV_I10&unit=CLV10_MNAC&unit=CLV_I15&unit=CLV15_MNAC&unit=CLV_I20&unit=CLV20_MNAC&sinceTimePeriod=1997-Q1&untilTimePeriod=2022-Q4",
+   "timestamp": "2026-12-23T23:44:50+00:00",
+   "provider": "eurostat",
+   "license": "Eurostat reuse policy (Commission Decision 2011/833/EU): reuse authorised with source acknowledgement; https://ec.europa.eu/eurostat/help/copyright-notice",
+   "bytes": 24683,
+   "sha256": "5ddda3567dfcefb2539bf814e899a9fd66f1e54b61cda32fa93c70884fc3661f"
+  },
+  {
+   "file": "eurostat/HUN.json",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&na_item=B1GQ&geo=HU&s_adj=NSA&s_adj=SCA&s_adj=SA&unit=CLV_I10&unit=CLV10_MNAC&unit=CLV_I15&unit=CLV15_MNAC&unit=CLV_I20&unit=CLV20_MNAC&sinceTimePeriod=1997-Q1&untilTimePeriod=2022-Q4",
+   "timestamp": "2026-12-23T23:44:51+00:00",
+   "provider": "eurostat",
+   "license": "Eurostat reuse policy (Commission Decision 2011/833/EU): reuse authorised with source acknowledgement; https://ec.europa.eu/eurostat/help/copyright-notice",
+   "bytes": 25919,
+   "sha256": "05b9866051f2ce19561d54419248b7539208c7d252d81beda49aae1a63c8da04"
+  },
+  {
+   "file": "eurostat/ITA.json",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&na_item=B1GQ&geo=IT&s_adj=NSA&s_adj=SCA&s_adj=SA&unit=CLV_I10&unit=CLV10_MNAC&unit=CLV_I15&unit=CLV15_MNAC&unit=CLV_I20&unit=CLV20_MNAC&sinceTimePeriod=1997-Q1&untilTimePeriod=2022-Q4",
+   "timestamp": "2026-12-23T23:44:53+00:00",
+   "provider": "eurostat",
+   "license": "Eurostat reuse policy (Commission Decision 2011/833/EU): reuse authorised with source acknowledgement; https://ec.europa.eu/eurostat/help/copyright-notice",
+   "bytes": 25546,
+   "sha256": "dd9c13ec3216d50d5f3e406f7dbf3e2bc0d7b34e0e38becbb22d49d6b7926229"
+  },
+  {
+   "file": "eurostat/LTU.json",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&na_item=B1GQ&geo=LT&s_adj=NSA&s_adj=SCA&s_adj=SA&unit=CLV_I10&unit=CLV10_MNAC&unit=CLV_I15&unit=CLV15_MNAC&unit=CLV_I20&unit=CLV20_MNAC&sinceTimePeriod=1997-Q1&untilTimePeriod=2022-Q4",
+   "timestamp": "2026-12-23T23:44:54+00:00",
+   "provider": "eurostat",
+   "license": "Eurostat reuse policy (Commission Decision 2011/833/EU): reuse authorised with source acknowledgement; https://ec.europa.eu/eurostat/help/copyright-notice",
+   "bytes": 24066,
+   "sha256": "60db671ee1558251e45513a2a00c13e3c7155482b7e3cabcc680d9c14baa93a4"
+  },
+  {
+   "file": "eurostat/NLD.json",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&na_item=B1GQ&geo=NL&s_adj=NSA&s_adj=SCA&s_adj=SA&unit=CLV_I10&unit=CLV10_MNAC&unit=CLV_I15&unit=CLV15_MNAC&unit=CLV_I20&unit=CLV20_MNAC&sinceTimePeriod=1997-Q1&untilTimePeriod=2022-Q4",
+   "timestamp": "2026-12-23T23:44:55+00:00",
+   "provider": "eurostat",
+   "license": "Eurostat reuse policy (Commission Decision 2011/833/EU): reuse authorised with source acknowledgement; https://ec.europa.eu/eurostat/help/copyright-notice",
+   "bytes": 25150,
+   "sha256": "baa35895acc13c0d86b5352b2a5db496291e66b017f624e991feecd5ebfdc69d"
+  },
+  {
+   "file": "eurostat/NOR.json",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&na_item=B1GQ&geo=NO&s_adj=NSA&s_adj=SCA&s_adj=SA&unit=CLV_I10&unit=CLV10_MNAC&unit=CLV_I15&unit=CLV15_MNAC&unit=CLV_I20&unit=CLV20_MNAC&sinceTimePeriod=1997-Q1&untilTimePeriod=2022-Q4",
+   "timestamp": "2026-12-23T23:44:56+00:00",
+   "provider": "eurostat",
+   "license": "Eurostat reuse policy (Commission Decision 2011/833/EU): reuse authorised with source acknowledgement; https://ec.europa.eu/eurostat/help/copyright-notice",
+   "bytes": 25145,
+   "sha256": "56f05d5ec2ccac1c6e78f610c3e94d187a1ad7ac19851bde7ca3a56504db57f0"
+  },
+  {
+   "file": "eurostat/POL.json",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&na_item=B1GQ&geo=PL&s_adj=NSA&s_adj=SCA&s_adj=SA&unit=CLV_I10&unit=CLV10_MNAC&unit=CLV_I15&unit=CLV15_MNAC&unit=CLV_I20&unit=CLV20_MNAC&sinceTimePeriod=1997-Q1&untilTimePeriod=2022-Q4",
+   "timestamp": "2026-12-23T23:44:57+00:00",
+   "provider": "eurostat",
+   "license": "Eurostat reuse policy (Commission Decision 2011/833/EU): reuse authorised with source acknowledgement; https://ec.europa.eu/eurostat/help/copyright-notice",
+   "bytes": 25128,
+   "sha256": "1c9ea63ce09c8153416e2200cfe9cce7fb10ca81cb6adb422490e4f684a36938"
+  },
+  {
+   "file": "eurostat/PRT.json",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&na_item=B1GQ&geo=PT&s_adj=NSA&s_adj=SCA&s_adj=SA&unit=CLV_I10&unit=CLV10_MNAC&unit=CLV_I15&unit=CLV15_MNAC&unit=CLV_I20&unit=CLV20_MNAC&sinceTimePeriod=1997-Q1&untilTimePeriod=2022-Q4",
+   "timestamp": "2026-12-23T23:44:58+00:00",
+   "provider": "eurostat",
+   "license": "Eurostat reuse policy (Commission Decision 2011/833/EU): reuse authorised with source acknowledgement; https://ec.europa.eu/eurostat/help/copyright-notice",
+   "bytes": 24597,
+   "sha256": "811e96c3c73ba07ffd6a3dda7aff50510df00f368da6c8ebeb7d6225031ca29a"
+  },
+  {
+   "file": "eurostat/ROU.json",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&na_item=B1GQ&geo=RO&s_adj=NSA&s_adj=SCA&s_adj=SA&unit=CLV_I10&unit=CLV10_MNAC&unit=CLV_I15&unit=CLV15_MNAC&unit=CLV_I20&unit=CLV20_MNAC&sinceTimePeriod=1997-Q1&untilTimePeriod=2022-Q4",
+   "timestamp": "2026-12-23T23:44:59+00:00",
+   "provider": "eurostat",
+   "license": "Eurostat reuse policy (Commission Decision 2011/833/EU): reuse authorised with source acknowledgement; https://ec.europa.eu/eurostat/help/copyright-notice",
+   "bytes": 25091,
+   "sha256": "7918d7a024fc84eb5eac04d181c876034a67cdc8888c9b23d9242a49a4508b09"
+  },
+  {
+   "file": "eurostat/SVN.json",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&na_item=B1GQ&geo=SI&s_adj=NSA&s_adj=SCA&s_adj=SA&unit=CLV_I10&unit=CLV10_MNAC&unit=CLV_I15&unit=CLV15_MNAC&unit=CLV_I20&unit=CLV20_MNAC&sinceTimePeriod=1997-Q1&untilTimePeriod=2022-Q4",
+   "timestamp": "2026-12-23T23:45:00+00:00",
+   "provider": "eurostat",
+   "license": "Eurostat reuse policy (Commission Decision 2011/833/EU): reuse authorised with source acknowledgement; https://ec.europa.eu/eurostat/help/copyright-notice",
+   "bytes": 24114,
+   "sha256": "a312eb62a90081fb6e773188d46f835e7b252abbc33f6d072a017f2c9b3eb58e"
+  },
+  {
+   "file": "eurostat/SWE.json",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&na_item=B1GQ&geo=SE&s_adj=NSA&s_adj=SCA&s_adj=SA&unit=CLV_I10&unit=CLV10_MNAC&unit=CLV_I15&unit=CLV15_MNAC&unit=CLV_I20&unit=CLV20_MNAC&sinceTimePeriod=1997-Q1&untilTimePeriod=2022-Q4",
+   "timestamp": "2026-12-23T23:45:01+00:00",
+   "provider": "eurostat",
+   "license": "Eurostat reuse policy (Commission Decision 2011/833/EU): reuse authorised with source acknowledgement; https://ec.europa.eu/eurostat/help/copyright-notice",
+   "bytes": 25395,
+   "sha256": "bc765343a67a978438a36b10c94f797d2875526123e3b36b373950f18f607ad7"
+  },
+  {
+   "file": "eurostat/TUR.json",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&na_item=B1GQ&geo=TR&s_adj=NSA&s_adj=SCA&s_adj=SA&unit=CLV_I10&unit=CLV10_MNAC&unit=CLV_I15&unit=CLV15_MNAC&unit=CLV_I20&unit=CLV20_MNAC&sinceTimePeriod=1997-Q1&untilTimePeriod=2022-Q4",
+   "timestamp": "2026-12-23T23:45:02+00:00",
+   "provider": "eurostat",
+   "license": "Eurostat reuse policy (Commission Decision 2011/833/EU): reuse authorised with source acknowledgement; https://ec.europa.eu/eurostat/help/copyright-notice",
+   "bytes": 34376,
+   "sha256": "a7e75ad0e2ae1fc7c78a5159a64645478e175afe2dc798b9edc8751dc320ba24"
+  },
+  {
+   "file": "eurostat/SRB.json",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&na_item=B1GQ&geo=RS&s_adj=NSA&s_adj=SCA&s_adj=SA&unit=CLV_I10&unit=CLV10_MNAC&unit=CLV_I15&unit=CLV15_MNAC&unit=CLV_I20&unit=CLV20_MNAC&sinceTimePeriod=1997-Q1&untilTimePeriod=2022-Q4",
+   "timestamp": "2026-12-23T23:45:03+00:00",
+   "provider": "eurostat",
+   "license": "Eurostat reuse policy (Commission Decision 2011/833/EU): reuse authorised with source acknowledgement; https://ec.europa.eu/eurostat/help/copyright-notice",
+   "bytes": 34729,
+   "sha256": "c6c91a0d81dd27c3a405caa1df09494aec242aa99da35562f5c750f8f8f306dc"
+  },
+  {
+   "file": "eurostat/MNE.json",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&na_item=B1GQ&geo=ME&s_adj=NSA&s_adj=SCA&s_adj=SA&unit=CLV_I10&unit=CLV10_MNAC&unit=CLV_I15&unit=CLV15_MNAC&unit=CLV_I20&unit=CLV20_MNAC&sinceTimePeriod=1997-Q1&untilTimePeriod=2022-Q4",
+   "timestamp": "2026-12-23T23:45:05+00:00",
+   "provider": "eurostat",
+   "license": "Eurostat reuse policy (Commission Decision 2011/833/EU): reuse authorised with source acknowledgement; https://ec.europa.eu/eurostat/help/copyright-notice",
+   "bytes": 17962,
+   "sha256": "6b9cd3ac8773bd6035f661c22b976534a16816ee94e2929b5b5d18cbf25a0cd2"
+  },
+  {
+   "file": "eurostat/MKD.json",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&na_item=B1GQ&geo=MK&s_adj=NSA&s_adj=SCA&s_adj=SA&unit=CLV_I10&unit=CLV10_MNAC&unit=CLV_I15&unit=CLV15_MNAC&unit=CLV_I20&unit=CLV20_MNAC&sinceTimePeriod=1997-Q1&untilTimePeriod=2022-Q4",
+   "timestamp": "2026-12-23T23:45:06+00:00",
+   "provider": "eurostat",
+   "license": "Eurostat reuse policy (Commission Decision 2011/833/EU): reuse authorised with source acknowledgement; https://ec.europa.eu/eurostat/help/copyright-notice",
+   "bytes": 31055,
+   "sha256": "c929977536e7c57e346d5843d3b6b2897419140ff23f2110ace8cb5c479d3cf4"
+  },
+  {
+   "file": "worldbank/NYGDPMKTPSAKD.json",
+   "url": "https://api.worldbank.org/v2/country/COL;CHL;MEX;PER;URY;DOM/indicator/NYGDPMKTPSAKD?source=15&format=json&per_page=5000&date=1997Q1:2022Q4",
+   "timestamp": "2026-12-23T23:45:07+00:00",
+   "provider": "worldbank",
+   "license": "CC BY 4.0, Global Economic Monitor; https://datacatalog.worldbank.org/search/dataset/0037798",
+   "bytes": 140866,
+   "sha256": "02263a02bff0cdcf6091707f1a0ed80f8f925fa7e2764240b4f559214912fd06"
+  },
+  {
+   "file": "worldbank/NYGDPMKTPSAKN.json",
+   "url": "https://api.worldbank.org/v2/country/COL;CHL;MEX;PER;URY;DOM/indicator/NYGDPMKTPSAKN?source=15&format=json&per_page=5000&date=1997Q1:2022Q4",
+   "timestamp": "2026-12-23T23:45:12+00:00",
+   "provider": "worldbank",
+   "license": "CC BY 4.0, Global Economic Monitor; https://datacatalog.worldbank.org/search/dataset/0037798",
+   "bytes": 139996,
+   "sha256": "d97c80bddcada96db37b55c3993e02c6ac96a6cfd9e15ee93b7c45dd4b065c05"
+  }
+ ]
+}

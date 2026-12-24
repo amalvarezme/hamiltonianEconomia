@@ -1,0 +1,2195 @@
+fold,model,seed,country,origin,h,y,pred
+2018,Persistence,0,AUT,8071,1,5.342,5.354
+2018,Persistence,0,AUT,8071,2,4.726,5.354
+2018,Persistence,0,AUT,8071,3,4.978,5.354
+2018,Persistence,0,AUT,8071,4,4.692,5.354
+2018,Persistence,0,AUT,8072,1,4.726,5.342
+2018,Persistence,0,AUT,8072,2,4.978,5.342
+2018,Persistence,0,AUT,8072,3,4.692,5.342
+2018,Persistence,0,AUT,8072,4,4.956,5.342
+2018,Persistence,0,AUT,8073,1,4.978,4.726
+2018,Persistence,0,AUT,8073,2,4.692,4.726
+2018,Persistence,0,AUT,8073,3,4.956,4.726
+2018,Persistence,0,AUT,8073,4,4.503,4.726
+2018,Persistence,0,AUT,8074,1,4.692,4.978
+2018,Persistence,0,AUT,8074,2,4.956,4.978
+2018,Persistence,0,AUT,8074,3,4.503,4.978
+2018,Persistence,0,AUT,8074,4,4.546,4.978
+2018,Persistence,0,BEL,8071,1,6.137,6.372
+2018,Persistence,0,BEL,8071,2,6.079,6.372
+2018,Persistence,0,BEL,8071,3,5.892,6.372
+2018,Persistence,0,BEL,8071,4,5.691,6.372
+2018,Persistence,0,BEL,8072,1,6.079,6.137
+2018,Persistence,0,BEL,8072,2,5.892,6.137
+2018,Persistence,0,BEL,8072,3,5.691,6.137
+2018,Persistence,0,BEL,8072,4,5.626,6.137
+2018,Persistence,0,BEL,8073,1,5.892,6.079
+2018,Persistence,0,BEL,8073,2,5.691,6.079
+2018,Persistence,0,BEL,8073,3,5.626,6.079
+2018,Persistence,0,BEL,8073,4,5.301,6.079
+2018,Persistence,0,BEL,8074,1,5.691,5.892
+2018,Persistence,0,BEL,8074,2,5.626,5.892
+2018,Persistence,0,BEL,8074,3,5.301,5.892
+2018,Persistence,0,BEL,8074,4,5.332,5.892
+2018,Persistence,0,CHE,8071,1,5.225,4.543
+2018,Persistence,0,CHE,8071,2,4.619,4.543
+2018,Persistence,0,CHE,8071,3,4.416,4.543
+2018,Persistence,0,CHE,8071,4,4.596,4.543
+2018,Persistence,0,CHE,8072,1,4.619,5.225
+2018,Persistence,0,CHE,8072,2,4.416,5.225
+2018,Persistence,0,CHE,8072,3,4.596,5.225
+2018,Persistence,0,CHE,8072,4,4.936,5.225
+2018,Persistence,0,CHE,8073,1,4.416,4.619
+2018,Persistence,0,CHE,8073,2,4.596,4.619
+2018,Persistence,0,CHE,8073,3,4.936,4.619
+2018,Persistence,0,CHE,8073,4,4.168,4.619
+2018,Persistence,0,CHE,8074,1,4.596,4.416
+2018,Persistence,0,CHE,8074,2,4.936,4.416
+2018,Persistence,0,CHE,8074,3,4.168,4.416
+2018,Persistence,0,CHE,8074,4,4.572,4.416
+2018,Persistence,0,CHL,8071,1,7.787,6.817
+2018,Persistence,0,CHL,8071,2,7.763,6.817
+2018,Persistence,0,CHL,8071,3,7.766,6.817
+2018,Persistence,0,CHL,8071,4,7.381,6.817
+2018,Persistence,0,CHL,8072,1,7.763,7.787
+2018,Persistence,0,CHL,8072,2,7.766,7.787
+2018,Persistence,0,CHL,8072,3,7.381,7.787
+2018,Persistence,0,CHL,8072,4,7.656,7.787
+2018,Persistence,0,CHL,8073,1,7.766,7.763
+2018,Persistence,0,CHL,8073,2,7.381,7.763
+2018,Persistence,0,CHL,8073,3,7.656,7.763
+2018,Persistence,0,CHL,8073,4,7.531,7.763
+2018,Persistence,0,CHL,8074,1,7.381,7.766
+2018,Persistence,0,CHL,8074,2,7.656,7.766
+2018,Persistence,0,CHL,8074,3,7.531,7.766
+2018,Persistence,0,CHL,8074,4,7.62,7.766
+2018,Persistence,0,COL,8071,1,10.454,8.3
+2018,Persistence,0,COL,8071,2,9.011,8.3
+2018,Persistence,0,COL,8071,3,9.197,8.3
+2018,Persistence,0,COL,8071,4,8.803,8.3
+2018,Persistence,0,COL,8072,1,9.011,10.454
+2018,Persistence,0,COL,8072,2,9.197,10.454
+2018,Persistence,0,COL,8072,3,8.803,10.454
+2018,Persistence,0,COL,8072,4,11.53,10.454
+2018,Persistence,0,COL,8073,1,9.197,9.011
+2018,Persistence,0,COL,8073,2,8.803,9.011
+2018,Persistence,0,COL,8073,3,11.53,9.011
+2018,Persistence,0,COL,8073,4,9.852,9.011
+2018,Persistence,0,COL,8074,1,8.803,9.197
+2018,Persistence,0,COL,8074,2,11.53,9.197
+2018,Persistence,0,COL,8074,3,9.852,9.197
+2018,Persistence,0,COL,8074,4,10.508,9.197
+2018,Persistence,0,CYP,8071,1,10.79,10.2
+2018,Persistence,0,CYP,8071,2,7.525,10.2
+2018,Persistence,0,CYP,8071,3,8.116,10.2
+2018,Persistence,0,CYP,8071,4,7.617,10.2
+2018,Persistence,0,CYP,8072,1,7.525,10.79
+2018,Persistence,0,CYP,8072,2,8.116,10.79
+2018,Persistence,0,CYP,8072,3,7.617,10.79
+2018,Persistence,0,CYP,8072,4,8.777,10.79
+2018,Persistence,0,CYP,8073,1,8.116,7.525
+2018,Persistence,0,CYP,8073,2,7.617,7.525
+2018,Persistence,0,CYP,8073,3,8.777,7.525
+2018,Persistence,0,CYP,8073,4,6.838,7.525
+2018,Persistence,0,CYP,8074,1,7.617,8.116
+2018,Persistence,0,CYP,8074,2,8.777,8.116
+2018,Persistence,0,CYP,8074,3,6.838,8.116
+2018,Persistence,0,CYP,8074,4,6.989,8.116
+2018,Persistence,0,CZE,8071,1,2.408,2.387
+2018,Persistence,0,CZE,8071,2,2.186,2.387
+2018,Persistence,0,CZE,8071,3,2.348,2.387
+2018,Persistence,0,CZE,8071,4,2.042,2.387
+2018,Persistence,0,CZE,8072,1,2.186,2.408
+2018,Persistence,0,CZE,8072,2,2.348,2.408
+2018,Persistence,0,CZE,8072,3,2.042,2.408
+2018,Persistence,0,CZE,8072,4,2.026,2.408
+2018,Persistence,0,CZE,8073,1,2.348,2.186
+2018,Persistence,0,CZE,8073,2,2.042,2.186
+2018,Persistence,0,CZE,8073,3,2.026,2.186
+2018,Persistence,0,CZE,8073,4,1.897,2.186
+2018,Persistence,0,CZE,8074,1,2.042,2.348
+2018,Persistence,0,CZE,8074,2,2.026,2.348
+2018,Persistence,0,CZE,8074,3,1.897,2.348
+2018,Persistence,0,CZE,8074,4,2.119,2.348
+2018,Persistence,0,DEU,8071,1,3.653,3.545
+2018,Persistence,0,DEU,8071,2,3.456,3.545
+2018,Persistence,0,DEU,8071,3,3.324,3.545
+2018,Persistence,0,DEU,8071,4,3.106,3.545
+2018,Persistence,0,DEU,8072,1,3.456,3.653
+2018,Persistence,0,DEU,8072,2,3.324,3.653
+2018,Persistence,0,DEU,8072,3,3.106,3.653
+2018,Persistence,0,DEU,8072,4,3.354,3.653
+2018,Persistence,0,DEU,8073,1,3.324,3.456
+2018,Persistence,0,DEU,8073,2,3.106,3.456
+2018,Persistence,0,DEU,8073,3,3.354,3.456
+2018,Persistence,0,DEU,8073,4,3.109,3.456
+2018,Persistence,0,DEU,8074,1,3.106,3.324
+2018,Persistence,0,DEU,8074,2,3.354,3.324
+2018,Persistence,0,DEU,8074,3,3.109,3.324
+2018,Persistence,0,DEU,8074,4,3.112,3.324
+2018,Persistence,0,DOM,8071,1,5.474,5.388
+2018,Persistence,0,DOM,8071,2,6.065,5.388
+2018,Persistence,0,DOM,8071,3,5.834,5.388
+2018,Persistence,0,DOM,8071,4,6.065,5.388
+2018,Persistence,0,DOM,8072,1,6.065,5.474
+2018,Persistence,0,DOM,8072,2,5.834,5.474
+2018,Persistence,0,DOM,8072,3,6.065,5.474
+2018,Persistence,0,DOM,8072,4,6.034,5.474
+2018,Persistence,0,DOM,8073,1,5.834,6.065
+2018,Persistence,0,DOM,8073,2,6.065,6.065
+2018,Persistence,0,DOM,8073,3,6.034,6.065
+2018,Persistence,0,DOM,8073,4,6.649,6.065
+2018,Persistence,0,DOM,8074,1,6.065,5.834
+2018,Persistence,0,DOM,8074,2,6.034,5.834
+2018,Persistence,0,DOM,8074,3,6.649,5.834
+2018,Persistence,0,DOM,8074,4,6.734,5.834
+2018,Persistence,0,FIN,8071,1,8.759,7.61
+2018,Persistence,0,FIN,8071,2,8.172,7.61
+2018,Persistence,0,FIN,8071,3,6.521,7.61
+2018,Persistence,0,FIN,8071,4,5.978,7.61
+2018,Persistence,0,FIN,8072,1,8.172,8.759
+2018,Persistence,0,FIN,8072,2,6.521,8.759
+2018,Persistence,0,FIN,8072,3,5.978,8.759
+2018,Persistence,0,FIN,8072,4,7.062,8.759
+2018,Persistence,0,FIN,8073,1,6.521,8.172
+2018,Persistence,0,FIN,8073,2,5.978,8.172
+2018,Persistence,0,FIN,8073,3,7.062,8.172
+2018,Persistence,0,FIN,8073,4,7.651,8.172
+2018,Persistence,0,FIN,8074,1,5.978,6.521
+2018,Persistence,0,FIN,8074,2,7.062,6.521
+2018,Persistence,0,FIN,8074,3,7.651,6.521
+2018,Persistence,0,FIN,8074,4,6.015,6.521
+2018,Persistence,0,GRC,8071,1,21.068,21.274
+2018,Persistence,0,GRC,8071,2,18.939,21.274
+2018,Persistence,0,GRC,8071,3,17.881,21.274
+2018,Persistence,0,GRC,8071,4,18.617,21.274
+2018,Persistence,0,GRC,8072,1,18.939,21.068
+2018,Persistence,0,GRC,8072,2,17.881,21.068
+2018,Persistence,0,GRC,8072,3,18.617,21.068
+2018,Persistence,0,GRC,8072,4,18.632,21.068
+2018,Persistence,0,GRC,8073,1,17.881,18.939
+2018,Persistence,0,GRC,8073,2,18.617,18.939
+2018,Persistence,0,GRC,8073,3,18.632,18.939
+2018,Persistence,0,GRC,8073,4,16.851,18.939
+2018,Persistence,0,GRC,8074,1,18.617,17.881
+2018,Persistence,0,GRC,8074,2,18.632,17.881
+2018,Persistence,0,GRC,8074,3,16.851,17.881
+2018,Persistence,0,GRC,8074,4,16.215,17.881
+2018,Persistence,0,HUN,8071,1,3.795,3.79
+2018,Persistence,0,HUN,8071,2,3.515,3.79
+2018,Persistence,0,HUN,8071,3,3.767,3.79
+2018,Persistence,0,HUN,8071,4,3.591,3.79
+2018,Persistence,0,HUN,8072,1,3.515,3.795
+2018,Persistence,0,HUN,8072,2,3.767,3.795
+2018,Persistence,0,HUN,8072,3,3.591,3.795
+2018,Persistence,0,HUN,8072,4,3.537,3.795
+2018,Persistence,0,HUN,8073,1,3.767,3.515
+2018,Persistence,0,HUN,8073,2,3.591,3.515
+2018,Persistence,0,HUN,8073,3,3.537,3.515
+2018,Persistence,0,HUN,8073,4,3.35,3.515
+2018,Persistence,0,HUN,8074,1,3.591,3.767
+2018,Persistence,0,HUN,8074,2,3.537,3.767
+2018,Persistence,0,HUN,8074,3,3.35,3.767
+2018,Persistence,0,HUN,8074,4,3.48,3.767
+2018,Persistence,0,ITA,8071,1,11.521,11.205
+2018,Persistence,0,ITA,8071,2,10.614,11.205
+2018,Persistence,0,ITA,8071,3,9.269,11.205
+2018,Persistence,0,ITA,8071,4,10.739,11.205
+2018,Persistence,0,ITA,8072,1,10.614,11.521
+2018,Persistence,0,ITA,8072,2,9.269,11.521
+2018,Persistence,0,ITA,8072,3,10.739,11.521
+2018,Persistence,0,ITA,8072,4,10.997,11.521
+2018,Persistence,0,ITA,8073,1,9.269,10.614
+2018,Persistence,0,ITA,8073,2,10.739,10.614
+2018,Persistence,0,ITA,8073,3,10.997,10.614
+2018,Persistence,0,ITA,8073,4,9.669,10.614
+2018,Persistence,0,ITA,8074,1,10.739,9.269
+2018,Persistence,0,ITA,8074,2,10.997,9.269
+2018,Persistence,0,ITA,8074,3,9.669,9.269
+2018,Persistence,0,ITA,8074,4,9.03,9.269
+2018,Persistence,0,LTU,8071,1,7.163,6.699
+2018,Persistence,0,LTU,8071,2,5.9,6.699
+2018,Persistence,0,LTU,8071,3,5.57,6.699
+2018,Persistence,0,LTU,8071,4,5.972,6.699
+2018,Persistence,0,LTU,8072,1,5.9,7.163
+2018,Persistence,0,LTU,8072,2,5.57,7.163
+2018,Persistence,0,LTU,8072,3,5.972,7.163
+2018,Persistence,0,LTU,8072,4,6.474,7.163
+2018,Persistence,0,LTU,8073,1,5.57,5.9
+2018,Persistence,0,LTU,8073,2,5.972,5.9
+2018,Persistence,0,LTU,8073,3,6.474,5.9
+2018,Persistence,0,LTU,8073,4,6.129,5.9
+2018,Persistence,0,LTU,8074,1,5.972,5.57
+2018,Persistence,0,LTU,8074,2,6.474,5.57
+2018,Persistence,0,LTU,8074,3,6.129,5.57
+2018,Persistence,0,LTU,8074,4,6.058,5.57
+2018,Persistence,0,MEX,8071,1,3.108,3.334
+2018,Persistence,0,MEX,8071,2,3.315,3.334
+2018,Persistence,0,MEX,8071,3,3.425,3.334
+2018,Persistence,0,MEX,8071,4,3.246,3.334
+2018,Persistence,0,MEX,8072,1,3.315,3.108
+2018,Persistence,0,MEX,8072,2,3.425,3.108
+2018,Persistence,0,MEX,8072,3,3.246,3.108
+2018,Persistence,0,MEX,8072,4,3.327,3.108
+2018,Persistence,0,MEX,8073,1,3.425,3.315
+2018,Persistence,0,MEX,8073,2,3.246,3.315
+2018,Persistence,0,MEX,8073,3,3.327,3.315
+2018,Persistence,0,MEX,8073,4,3.507,3.315
+2018,Persistence,0,MEX,8074,1,3.246,3.425
+2018,Persistence,0,MEX,8074,2,3.327,3.425
+2018,Persistence,0,MEX,8074,3,3.507,3.425
+2018,Persistence,0,MEX,8074,4,3.712,3.425
+2018,Persistence,0,MKD,8071,1,22.346,22.317
+2018,Persistence,0,MKD,8071,2,21.513,22.317
+2018,Persistence,0,MKD,8071,3,21.024,22.317
+2018,Persistence,0,MKD,8071,4,19.962,22.317
+2018,Persistence,0,MKD,8072,1,21.513,22.346
+2018,Persistence,0,MKD,8072,2,21.024,22.346
+2018,Persistence,0,MKD,8072,3,19.962,22.346
+2018,Persistence,0,MKD,8072,4,18.051,22.346
+2018,Persistence,0,MKD,8073,1,21.024,21.513
+2018,Persistence,0,MKD,8073,2,19.962,21.513
+2018,Persistence,0,MKD,8073,3,18.051,21.513
+2018,Persistence,0,MKD,8073,4,17.553,21.513
+2018,Persistence,0,MKD,8074,1,19.962,21.024
+2018,Persistence,0,MKD,8074,2,18.051,21.024
+2018,Persistence,0,MKD,8074,3,17.553,21.024
+2018,Persistence,0,MKD,8074,4,17.142,21.024
+2018,Persistence,0,MNE,8071,1,16.161,17.055
+2018,Persistence,0,MNE,8071,2,14.474,17.055
+2018,Persistence,0,MNE,8071,3,14.118,17.055
+2018,Persistence,0,MNE,8071,4,16.071,17.055
+2018,Persistence,0,MNE,8072,1,14.474,16.161
+2018,Persistence,0,MNE,8072,2,14.118,16.161
+2018,Persistence,0,MNE,8072,3,16.071,16.161
+2018,Persistence,0,MNE,8072,4,15.033,16.161
+2018,Persistence,0,MNE,8073,1,14.118,14.474
+2018,Persistence,0,MNE,8073,2,16.071,14.474
+2018,Persistence,0,MNE,8073,3,15.033,14.474
+2018,Persistence,0,MNE,8073,4,14.346,14.474
+2018,Persistence,0,MNE,8074,1,16.071,14.118
+2018,Persistence,0,MNE,8074,2,15.033,14.118
+2018,Persistence,0,MNE,8074,3,14.346,14.118
+2018,Persistence,0,MNE,8074,4,15.233,14.118
+2018,Persistence,0,NLD,8071,1,4.368,4.309
+2018,Persistence,0,NLD,8071,2,3.876,4.309
+2018,Persistence,0,NLD,8071,3,3.58,4.309
+2018,Persistence,0,NLD,8071,4,3.507,4.309
+2018,Persistence,0,NLD,8072,1,3.876,4.368
+2018,Persistence,0,NLD,8072,2,3.58,4.368
+2018,Persistence,0,NLD,8072,3,3.507,4.368
+2018,Persistence,0,NLD,8072,4,3.714,4.368
+2018,Persistence,0,NLD,8073,1,3.58,3.876
+2018,Persistence,0,NLD,8073,2,3.507,3.876
+2018,Persistence,0,NLD,8073,3,3.714,3.876
+2018,Persistence,0,NLD,8073,4,3.29,3.876
+2018,Persistence,0,NLD,8074,1,3.507,3.58
+2018,Persistence,0,NLD,8074,2,3.714,3.58
+2018,Persistence,0,NLD,8074,3,3.29,3.58
+2018,Persistence,0,NLD,8074,4,3.228,3.58
+2018,Persistence,0,NOR,8071,1,3.899,3.729
+2018,Persistence,0,NOR,8071,2,3.825,3.729
+2018,Persistence,0,NOR,8071,3,3.991,3.729
+2018,Persistence,0,NOR,8071,4,3.484,3.729
+2018,Persistence,0,NOR,8072,1,3.825,3.899
+2018,Persistence,0,NOR,8072,2,3.991,3.899
+2018,Persistence,0,NOR,8072,3,3.484,3.899
+2018,Persistence,0,NOR,8072,4,3.781,3.899
+2018,Persistence,0,NOR,8073,1,3.991,3.825
+2018,Persistence,0,NOR,8073,2,3.484,3.825
+2018,Persistence,0,NOR,8073,3,3.781,3.825
+2018,Persistence,0,NOR,8073,4,3.429,3.825
+2018,Persistence,0,NOR,8074,1,3.484,3.991
+2018,Persistence,0,NOR,8074,2,3.781,3.991
+2018,Persistence,0,NOR,8074,3,3.429,3.991
+2018,Persistence,0,NOR,8074,4,3.79,3.991
+2018,Persistence,0,PER,8071,1,4.642,3.187
+2018,Persistence,0,PER,8071,2,3.51,3.187
+2018,Persistence,0,PER,8071,3,3.686,3.187
+2018,Persistence,0,PER,8071,4,2.951,3.187
+2018,Persistence,0,PER,8072,1,3.51,4.642
+2018,Persistence,0,PER,8072,2,3.686,4.642
+2018,Persistence,0,PER,8072,3,2.951,4.642
+2018,Persistence,0,PER,8072,4,4.493,4.642
+2018,Persistence,0,PER,8073,1,3.686,3.51
+2018,Persistence,0,PER,8073,2,2.951,3.51
+2018,Persistence,0,PER,8073,3,4.493,3.51
+2018,Persistence,0,PER,8073,4,3.274,3.51
+2018,Persistence,0,PER,8074,1,2.951,3.686
+2018,Persistence,0,PER,8074,2,4.493,3.686
+2018,Persistence,0,PER,8074,3,3.274,3.686
+2018,Persistence,0,PER,8074,4,3.578,3.686
+2018,Persistence,0,POL,8071,1,4.15,4.45
+2018,Persistence,0,POL,8071,2,3.594,4.45
+2018,Persistence,0,POL,8071,3,3.817,4.45
+2018,Persistence,0,POL,8071,4,3.779,4.45
+2018,Persistence,0,POL,8072,1,3.594,4.15
+2018,Persistence,0,POL,8072,2,3.817,4.15
+2018,Persistence,0,POL,8072,3,3.779,4.15
+2018,Persistence,0,POL,8072,4,3.926,4.15
+2018,Persistence,0,POL,8073,1,3.817,3.594
+2018,Persistence,0,POL,8073,2,3.779,3.594
+2018,Persistence,0,POL,8073,3,3.926,3.594
+2018,Persistence,0,POL,8073,4,3.187,3.594
+2018,Persistence,0,POL,8074,1,3.779,3.817
+2018,Persistence,0,POL,8074,2,3.926,3.817
+2018,Persistence,0,POL,8074,3,3.187,3.817
+2018,Persistence,0,POL,8074,4,3.089,3.817
+2018,Persistence,0,PRT,8071,1,7.846,8.068
+2018,Persistence,0,PRT,8071,2,6.733,8.068
+2018,Persistence,0,PRT,8071,3,6.704,8.068
+2018,Persistence,0,PRT,8071,4,6.587,8.068
+2018,Persistence,0,PRT,8072,1,6.733,7.846
+2018,Persistence,0,PRT,8072,2,6.704,7.846
+2018,Persistence,0,PRT,8072,3,6.587,7.846
+2018,Persistence,0,PRT,8072,4,6.733,7.846
+2018,Persistence,0,PRT,8073,1,6.704,6.733
+2018,Persistence,0,PRT,8073,2,6.587,6.733
+2018,Persistence,0,PRT,8073,3,6.733,6.733
+2018,Persistence,0,PRT,8073,4,6.197,6.733
+2018,Persistence,0,PRT,8074,1,6.587,6.704
+2018,Persistence,0,PRT,8074,2,6.733,6.704
+2018,Persistence,0,PRT,8074,3,6.197,6.704
+2018,Persistence,0,PRT,8074,4,6.082,6.704
+2018,Persistence,0,ROU,8071,1,4.654,4.738
+2018,Persistence,0,ROU,8071,2,4.122,4.738
+2018,Persistence,0,ROU,8071,3,3.872,4.738
+2018,Persistence,0,ROU,8071,4,4.114,4.738
+2018,Persistence,0,ROU,8072,1,4.122,4.654
+2018,Persistence,0,ROU,8072,2,3.872,4.654
+2018,Persistence,0,ROU,8072,3,4.114,4.654
+2018,Persistence,0,ROU,8072,4,4.111,4.654
+2018,Persistence,0,ROU,8073,1,3.872,4.122
+2018,Persistence,0,ROU,8073,2,4.114,4.122
+2018,Persistence,0,ROU,8073,3,4.111,4.122
+2018,Persistence,0,ROU,8073,4,3.764,4.122
+2018,Persistence,0,ROU,8074,1,4.114,3.872
+2018,Persistence,0,ROU,8074,2,4.111,3.872
+2018,Persistence,0,ROU,8074,3,3.764,3.872
+2018,Persistence,0,ROU,8074,4,3.844,3.872
+2018,Persistence,0,SRB,8071,1,14.852,14.689
+2018,Persistence,0,SRB,8071,2,11.977,14.689
+2018,Persistence,0,SRB,8071,3,11.267,14.689
+2018,Persistence,0,SRB,8071,4,12.929,14.689
+2018,Persistence,0,SRB,8072,1,11.977,14.852
+2018,Persistence,0,SRB,8072,2,11.267,14.852
+2018,Persistence,0,SRB,8072,3,12.929,14.852
+2018,Persistence,0,SRB,8072,4,12.136,14.852
+2018,Persistence,0,SRB,8073,1,11.267,11.977
+2018,Persistence,0,SRB,8073,2,12.929,11.977
+2018,Persistence,0,SRB,8073,3,12.136,11.977
+2018,Persistence,0,SRB,8073,4,10.305,11.977
+2018,Persistence,0,SRB,8074,1,12.929,11.267
+2018,Persistence,0,SRB,8074,2,12.136,11.267
+2018,Persistence,0,SRB,8074,3,10.305,11.267
+2018,Persistence,0,SRB,8074,4,9.503,11.267
+2018,Persistence,0,SVN,8071,1,5.933,5.768
+2018,Persistence,0,SVN,8071,2,5.19,5.768
+2018,Persistence,0,SVN,8071,3,4.979,5.768
+2018,Persistence,0,SVN,8071,4,4.335,5.768
+2018,Persistence,0,SVN,8072,1,5.19,5.933
+2018,Persistence,0,SVN,8072,2,4.979,5.933
+2018,Persistence,0,SVN,8072,3,4.335,5.933
+2018,Persistence,0,SVN,8072,4,4.819,5.933
+2018,Persistence,0,SVN,8073,1,4.979,5.19
+2018,Persistence,0,SVN,8073,2,4.335,5.19
+2018,Persistence,0,SVN,8073,3,4.819,5.19
+2018,Persistence,0,SVN,8073,4,4.203,5.19
+2018,Persistence,0,SVN,8074,1,4.335,4.979
+2018,Persistence,0,SVN,8074,2,4.819,4.979
+2018,Persistence,0,SVN,8074,3,4.203,4.979
+2018,Persistence,0,SVN,8074,4,4.768,4.979
+2018,Persistence,0,SWE,8071,1,6.665,6.096
+2018,Persistence,0,SWE,8071,2,6.871,6.096
+2018,Persistence,0,SWE,8071,3,6.028,6.096
+2018,Persistence,0,SWE,8071,4,5.894,6.096
+2018,Persistence,0,SWE,8072,1,6.871,6.665
+2018,Persistence,0,SWE,8072,2,6.028,6.665
+2018,Persistence,0,SWE,8072,3,5.894,6.665
+2018,Persistence,0,SWE,8072,4,7.331,6.665
+2018,Persistence,0,SWE,8073,1,6.028,6.871
+2018,Persistence,0,SWE,8073,2,5.894,6.871
+2018,Persistence,0,SWE,8073,3,7.331,6.871
+2018,Persistence,0,SWE,8073,4,7.099,6.871
+2018,Persistence,0,SWE,8074,1,5.894,6.028
+2018,Persistence,0,SWE,8074,2,7.331,6.028
+2018,Persistence,0,SWE,8074,3,7.099,6.028
+2018,Persistence,0,SWE,8074,4,6.586,6.028
+2018,Persistence,0,TUR,8071,1,10.6,10.3
+2018,Persistence,0,TUR,8071,2,9.7,10.3
+2018,Persistence,0,TUR,8071,3,11.1,10.3
+2018,Persistence,0,TUR,8071,4,12.3,10.3
+2018,Persistence,0,TUR,8072,1,9.7,10.6
+2018,Persistence,0,TUR,8072,2,11.1,10.6
+2018,Persistence,0,TUR,8072,3,12.3,10.6
+2018,Persistence,0,TUR,8072,4,14.7,10.6
+2018,Persistence,0,TUR,8073,1,11.1,9.7
+2018,Persistence,0,TUR,8073,2,12.3,9.7
+2018,Persistence,0,TUR,8073,3,14.7,9.7
+2018,Persistence,0,TUR,8073,4,12.8,9.7
+2018,Persistence,0,TUR,8074,1,12.3,11.1
+2018,Persistence,0,TUR,8074,2,14.7,11.1
+2018,Persistence,0,TUR,8074,3,12.8,11.1
+2018,Persistence,0,TUR,8074,4,14.0,11.1
+2018,Persistence,0,URY,8071,1,8.781,7.503
+2018,Persistence,0,URY,8071,2,8.049,7.503
+2018,Persistence,0,URY,8071,3,8.478,7.503
+2018,Persistence,0,URY,8071,4,8.149,7.503
+2018,Persistence,0,URY,8072,1,8.049,8.781
+2018,Persistence,0,URY,8072,2,8.478,8.781
+2018,Persistence,0,URY,8072,3,8.149,8.781
+2018,Persistence,0,URY,8073,1,8.478,8.049
+2018,Persistence,0,URY,8073,2,8.149,8.049
+2018,Persistence,0,URY,8074,1,8.149,8.478
+2018,Seasonal naive,0,AUT,8071,1,5.342,5.969
+2018,Seasonal naive,0,AUT,8071,2,4.726,5.426
+2018,Seasonal naive,0,AUT,8071,3,4.978,5.501
+2018,Seasonal naive,0,AUT,8071,4,4.692,5.354
+2018,Seasonal naive,0,AUT,8072,1,4.726,5.426
+2018,Seasonal naive,0,AUT,8072,2,4.978,5.501
+2018,Seasonal naive,0,AUT,8072,3,4.692,5.354
+2018,Seasonal naive,0,AUT,8072,4,4.956,5.342
+2018,Seasonal naive,0,AUT,8073,1,4.978,5.501
+2018,Seasonal naive,0,AUT,8073,2,4.692,5.354
+2018,Seasonal naive,0,AUT,8073,3,4.956,5.342
+2018,Seasonal naive,0,AUT,8073,4,4.503,4.726
+2018,Seasonal naive,0,AUT,8074,1,4.692,5.354
+2018,Seasonal naive,0,AUT,8074,2,4.956,5.342
+2018,Seasonal naive,0,AUT,8074,3,4.503,4.726
+2018,Seasonal naive,0,AUT,8074,4,4.546,4.978
+2018,Seasonal naive,0,BEL,8071,1,6.137,7.728
+2018,Seasonal naive,0,BEL,8071,2,6.079,7.02
+2018,Seasonal naive,0,BEL,8071,3,5.892,7.236
+2018,Seasonal naive,0,BEL,8071,4,5.691,6.372
+2018,Seasonal naive,0,BEL,8072,1,6.079,7.02
+2018,Seasonal naive,0,BEL,8072,2,5.892,7.236
+2018,Seasonal naive,0,BEL,8072,3,5.691,6.372
+2018,Seasonal naive,0,BEL,8072,4,5.626,6.137
+2018,Seasonal naive,0,BEL,8073,1,5.892,7.236
+2018,Seasonal naive,0,BEL,8073,2,5.691,6.372
+2018,Seasonal naive,0,BEL,8073,3,5.626,6.137
+2018,Seasonal naive,0,BEL,8073,4,5.301,6.079
+2018,Seasonal naive,0,BEL,8074,1,5.691,6.372
+2018,Seasonal naive,0,BEL,8074,2,5.626,6.137
+2018,Seasonal naive,0,BEL,8074,3,5.301,6.079
+2018,Seasonal naive,0,BEL,8074,4,5.332,5.892
+2018,Seasonal naive,0,CHE,8071,1,5.225,5.268
+2018,Seasonal naive,0,CHE,8071,2,4.619,4.395
+2018,Seasonal naive,0,CHE,8071,3,4.416,4.983
+2018,Seasonal naive,0,CHE,8071,4,4.596,4.543
+2018,Seasonal naive,0,CHE,8072,1,4.619,4.395
+2018,Seasonal naive,0,CHE,8072,2,4.416,4.983
+2018,Seasonal naive,0,CHE,8072,3,4.596,4.543
+2018,Seasonal naive,0,CHE,8072,4,4.936,5.225
+2018,Seasonal naive,0,CHE,8073,1,4.416,4.983
+2018,Seasonal naive,0,CHE,8073,2,4.596,4.543
+2018,Seasonal naive,0,CHE,8073,3,4.936,5.225
+2018,Seasonal naive,0,CHE,8073,4,4.168,4.619
+2018,Seasonal naive,0,CHE,8074,1,4.596,4.543
+2018,Seasonal naive,0,CHE,8074,2,4.936,5.225
+2018,Seasonal naive,0,CHE,8074,3,4.168,4.619
+2018,Seasonal naive,0,CHE,8074,4,4.572,4.416
+2018,Seasonal naive,0,CHL,8071,1,7.787,7.375
+2018,Seasonal naive,0,CHL,8071,2,7.763,7.61
+2018,Seasonal naive,0,CHL,8071,3,7.766,7.405
+2018,Seasonal naive,0,CHL,8071,4,7.381,6.817
+2018,Seasonal naive,0,CHL,8072,1,7.763,7.61
+2018,Seasonal naive,0,CHL,8072,2,7.766,7.405
+2018,Seasonal naive,0,CHL,8072,3,7.381,6.817
+2018,Seasonal naive,0,CHL,8072,4,7.656,7.787
+2018,Seasonal naive,0,CHL,8073,1,7.766,7.405
+2018,Seasonal naive,0,CHL,8073,2,7.381,6.817
+2018,Seasonal naive,0,CHL,8073,3,7.656,7.787
+2018,Seasonal naive,0,CHL,8073,4,7.531,7.763
+2018,Seasonal naive,0,CHL,8074,1,7.381,6.817
+2018,Seasonal naive,0,CHL,8074,2,7.656,7.787
+2018,Seasonal naive,0,CHL,8074,3,7.531,7.763
+2018,Seasonal naive,0,CHL,8074,4,7.62,7.766
+2018,Seasonal naive,0,COL,8071,1,10.454,10.274
+2018,Seasonal naive,0,COL,8071,2,9.011,8.773
+2018,Seasonal naive,0,COL,8071,3,9.197,9.022
+2018,Seasonal naive,0,COL,8071,4,8.803,8.3
+2018,Seasonal naive,0,COL,8072,1,9.011,8.773
+2018,Seasonal naive,0,COL,8072,2,9.197,9.022
+2018,Seasonal naive,0,COL,8072,3,8.803,8.3
+2018,Seasonal naive,0,COL,8072,4,11.53,10.454
+2018,Seasonal naive,0,COL,8073,1,9.197,9.022
+2018,Seasonal naive,0,COL,8073,2,8.803,8.3
+2018,Seasonal naive,0,COL,8073,3,11.53,10.454
+2018,Seasonal naive,0,COL,8073,4,9.852,9.011
+2018,Seasonal naive,0,COL,8074,1,8.803,8.3
+2018,Seasonal naive,0,COL,8074,2,11.53,10.454
+2018,Seasonal naive,0,COL,8074,3,9.852,9.011
+2018,Seasonal naive,0,COL,8074,4,10.508,9.197
+2018,Seasonal naive,0,CYP,8071,1,10.79,13.674
+2018,Seasonal naive,0,CYP,8071,2,7.525,10.72
+2018,Seasonal naive,0,CYP,8071,3,8.116,10.051
+2018,Seasonal naive,0,CYP,8071,4,7.617,10.2
+2018,Seasonal naive,0,CYP,8072,1,7.525,10.72
+2018,Seasonal naive,0,CYP,8072,2,8.116,10.051
+2018,Seasonal naive,0,CYP,8072,3,7.617,10.2
+2018,Seasonal naive,0,CYP,8072,4,8.777,10.79
+2018,Seasonal naive,0,CYP,8073,1,8.116,10.051
+2018,Seasonal naive,0,CYP,8073,2,7.617,10.2
+2018,Seasonal naive,0,CYP,8073,3,8.777,10.79
+2018,Seasonal naive,0,CYP,8073,4,6.838,7.525
+2018,Seasonal naive,0,CYP,8074,1,7.617,10.2
+2018,Seasonal naive,0,CYP,8074,2,8.777,10.79
+2018,Seasonal naive,0,CYP,8074,3,6.838,7.525
+2018,Seasonal naive,0,CYP,8074,4,6.989,8.116
+2018,Seasonal naive,0,CZE,8071,1,2.408,3.449
+2018,Seasonal naive,0,CZE,8071,2,2.186,2.964
+2018,Seasonal naive,0,CZE,8071,3,2.348,2.775
+2018,Seasonal naive,0,CZE,8071,4,2.042,2.387
+2018,Seasonal naive,0,CZE,8072,1,2.186,2.964
+2018,Seasonal naive,0,CZE,8072,2,2.348,2.775
+2018,Seasonal naive,0,CZE,8072,3,2.042,2.387
+2018,Seasonal naive,0,CZE,8072,4,2.026,2.408
+2018,Seasonal naive,0,CZE,8073,1,2.348,2.775
+2018,Seasonal naive,0,CZE,8073,2,2.042,2.387
+2018,Seasonal naive,0,CZE,8073,3,2.026,2.408
+2018,Seasonal naive,0,CZE,8073,4,1.897,2.186
+2018,Seasonal naive,0,CZE,8074,1,2.042,2.387
+2018,Seasonal naive,0,CZE,8074,2,2.026,2.408
+2018,Seasonal naive,0,CZE,8074,3,1.897,2.186
+2018,Seasonal naive,0,CZE,8074,4,2.119,2.348
+2018,Seasonal naive,0,DEU,8071,1,3.653,4.114
+2018,Seasonal naive,0,DEU,8071,2,3.456,3.769
+2018,Seasonal naive,0,DEU,8071,3,3.324,3.699
+2018,Seasonal naive,0,DEU,8071,4,3.106,3.545
+2018,Seasonal naive,0,DEU,8072,1,3.456,3.769
+2018,Seasonal naive,0,DEU,8072,2,3.324,3.699
+2018,Seasonal naive,0,DEU,8072,3,3.106,3.545
+2018,Seasonal naive,0,DEU,8072,4,3.354,3.653
+2018,Seasonal naive,0,DEU,8073,1,3.324,3.699
+2018,Seasonal naive,0,DEU,8073,2,3.106,3.545
+2018,Seasonal naive,0,DEU,8073,3,3.354,3.653
+2018,Seasonal naive,0,DEU,8073,4,3.109,3.456
+2018,Seasonal naive,0,DEU,8074,1,3.106,3.545
+2018,Seasonal naive,0,DEU,8074,2,3.354,3.653
+2018,Seasonal naive,0,DEU,8074,3,3.109,3.456
+2018,Seasonal naive,0,DEU,8074,4,3.112,3.324
+2018,Seasonal naive,0,DOM,8071,1,5.474,6.37
+2018,Seasonal naive,0,DOM,8071,2,6.065,5.649
+2018,Seasonal naive,0,DOM,8071,3,5.834,5.925
+2018,Seasonal naive,0,DOM,8071,4,6.065,5.388
+2018,Seasonal naive,0,DOM,8072,1,6.065,5.649
+2018,Seasonal naive,0,DOM,8072,2,5.834,5.925
+2018,Seasonal naive,0,DOM,8072,3,6.065,5.388
+2018,Seasonal naive,0,DOM,8072,4,6.034,5.474
+2018,Seasonal naive,0,DOM,8073,1,5.834,5.925
+2018,Seasonal naive,0,DOM,8073,2,6.065,5.388
+2018,Seasonal naive,0,DOM,8073,3,6.034,5.474
+2018,Seasonal naive,0,DOM,8073,4,6.649,6.065
+2018,Seasonal naive,0,DOM,8074,1,6.065,5.388
+2018,Seasonal naive,0,DOM,8074,2,6.034,5.474
+2018,Seasonal naive,0,DOM,8074,3,6.649,6.065
+2018,Seasonal naive,0,DOM,8074,4,6.734,5.834
+2018,Seasonal naive,0,FIN,8071,1,8.759,9.342
+2018,Seasonal naive,0,FIN,8071,2,8.172,9.932
+2018,Seasonal naive,0,FIN,8071,3,6.521,7.656
+2018,Seasonal naive,0,FIN,8071,4,5.978,7.61
+2018,Seasonal naive,0,FIN,8072,1,8.172,9.932
+2018,Seasonal naive,0,FIN,8072,2,6.521,7.656
+2018,Seasonal naive,0,FIN,8072,3,5.978,7.61
+2018,Seasonal naive,0,FIN,8072,4,7.062,8.759
+2018,Seasonal naive,0,FIN,8073,1,6.521,7.656
+2018,Seasonal naive,0,FIN,8073,2,5.978,7.61
+2018,Seasonal naive,0,FIN,8073,3,7.062,8.759
+2018,Seasonal naive,0,FIN,8073,4,7.651,8.172
+2018,Seasonal naive,0,FIN,8074,1,5.978,7.61
+2018,Seasonal naive,0,FIN,8074,2,7.062,8.759
+2018,Seasonal naive,0,FIN,8074,3,7.651,8.172
+2018,Seasonal naive,0,FIN,8074,4,6.015,6.521
+2018,Seasonal naive,0,GRC,8071,1,21.068,23.243
+2018,Seasonal naive,0,GRC,8071,2,18.939,21.008
+2018,Seasonal naive,0,GRC,8071,3,17.881,20.158
+2018,Seasonal naive,0,GRC,8071,4,18.617,21.274
+2018,Seasonal naive,0,GRC,8072,1,18.939,21.008
+2018,Seasonal naive,0,GRC,8072,2,17.881,20.158
+2018,Seasonal naive,0,GRC,8072,3,18.617,21.274
+2018,Seasonal naive,0,GRC,8072,4,18.632,21.068
+2018,Seasonal naive,0,GRC,8073,1,17.881,20.158
+2018,Seasonal naive,0,GRC,8073,2,18.617,21.274
+2018,Seasonal naive,0,GRC,8073,3,18.632,21.068
+2018,Seasonal naive,0,GRC,8073,4,16.851,18.939
+2018,Seasonal naive,0,GRC,8074,1,18.617,21.274
+2018,Seasonal naive,0,GRC,8074,2,18.632,21.068
+2018,Seasonal naive,0,GRC,8074,3,16.851,18.939
+2018,Seasonal naive,0,GRC,8074,4,16.215,17.881
+2018,Seasonal naive,0,HUN,8071,1,3.795,4.52
+2018,Seasonal naive,0,HUN,8071,2,3.515,4.254
+2018,Seasonal naive,0,HUN,8071,3,3.767,4.064
+2018,Seasonal naive,0,HUN,8071,4,3.591,3.79
+2018,Seasonal naive,0,HUN,8072,1,3.515,4.254
+2018,Seasonal naive,0,HUN,8072,2,3.767,4.064
+2018,Seasonal naive,0,HUN,8072,3,3.591,3.79
+2018,Seasonal naive,0,HUN,8072,4,3.537,3.795
+2018,Seasonal naive,0,HUN,8073,1,3.767,4.064
+2018,Seasonal naive,0,HUN,8073,2,3.591,3.79
+2018,Seasonal naive,0,HUN,8073,3,3.537,3.795
+2018,Seasonal naive,0,HUN,8073,4,3.35,3.515
+2018,Seasonal naive,0,HUN,8074,1,3.591,3.79
+2018,Seasonal naive,0,HUN,8074,2,3.537,3.795
+2018,Seasonal naive,0,HUN,8074,3,3.35,3.515
+2018,Seasonal naive,0,HUN,8074,4,3.48,3.767
+2018,Seasonal naive,0,ITA,8071,1,11.521,12.133
+2018,Seasonal naive,0,ITA,8071,2,10.614,10.949
+2018,Seasonal naive,0,ITA,8071,3,9.269,10.559
+2018,Seasonal naive,0,ITA,8071,4,10.739,11.205
+2018,Seasonal naive,0,ITA,8072,1,10.614,10.949
+2018,Seasonal naive,0,ITA,8072,2,9.269,10.559
+2018,Seasonal naive,0,ITA,8072,3,10.739,11.205
+2018,Seasonal naive,0,ITA,8072,4,10.997,11.521
+2018,Seasonal naive,0,ITA,8073,1,9.269,10.559
+2018,Seasonal naive,0,ITA,8073,2,10.739,11.205
+2018,Seasonal naive,0,ITA,8073,3,10.997,11.521
+2018,Seasonal naive,0,ITA,8073,4,9.669,10.614
+2018,Seasonal naive,0,ITA,8074,1,10.739,11.205
+2018,Seasonal naive,0,ITA,8074,2,10.997,11.521
+2018,Seasonal naive,0,ITA,8074,3,9.669,10.614
+2018,Seasonal naive,0,ITA,8074,4,9.03,9.269
+2018,Seasonal naive,0,LTU,8071,1,7.163,8.044
+2018,Seasonal naive,0,LTU,8071,2,5.9,6.976
+2018,Seasonal naive,0,LTU,8071,3,5.57,6.568
+2018,Seasonal naive,0,LTU,8071,4,5.972,6.699
+2018,Seasonal naive,0,LTU,8072,1,5.9,6.976
+2018,Seasonal naive,0,LTU,8072,2,5.57,6.568
+2018,Seasonal naive,0,LTU,8072,3,5.972,6.699
+2018,Seasonal naive,0,LTU,8072,4,6.474,7.163
+2018,Seasonal naive,0,LTU,8073,1,5.57,6.568
+2018,Seasonal naive,0,LTU,8073,2,5.972,6.699
+2018,Seasonal naive,0,LTU,8073,3,6.474,7.163
+2018,Seasonal naive,0,LTU,8073,4,6.129,5.9
+2018,Seasonal naive,0,LTU,8074,1,5.972,6.699
+2018,Seasonal naive,0,LTU,8074,2,6.474,7.163
+2018,Seasonal naive,0,LTU,8074,3,6.129,5.9
+2018,Seasonal naive,0,LTU,8074,4,6.058,5.57
+2018,Seasonal naive,0,MEX,8071,1,3.108,3.381
+2018,Seasonal naive,0,MEX,8071,2,3.315,3.438
+2018,Seasonal naive,0,MEX,8071,3,3.425,3.523
+2018,Seasonal naive,0,MEX,8071,4,3.246,3.334
+2018,Seasonal naive,0,MEX,8072,1,3.315,3.438
+2018,Seasonal naive,0,MEX,8072,2,3.425,3.523
+2018,Seasonal naive,0,MEX,8072,3,3.246,3.334
+2018,Seasonal naive,0,MEX,8072,4,3.327,3.108
+2018,Seasonal naive,0,MEX,8073,1,3.425,3.523
+2018,Seasonal naive,0,MEX,8073,2,3.246,3.334
+2018,Seasonal naive,0,MEX,8073,3,3.327,3.108
+2018,Seasonal naive,0,MEX,8073,4,3.507,3.315
+2018,Seasonal naive,0,MEX,8074,1,3.246,3.334
+2018,Seasonal naive,0,MEX,8074,2,3.327,3.108
+2018,Seasonal naive,0,MEX,8074,3,3.507,3.315
+2018,Seasonal naive,0,MEX,8074,4,3.712,3.425
+2018,Seasonal naive,0,MKD,8071,1,22.346,23.783
+2018,Seasonal naive,0,MKD,8071,2,21.513,22.931
+2018,Seasonal naive,0,MKD,8071,3,21.024,22.399
+2018,Seasonal naive,0,MKD,8071,4,19.962,22.317
+2018,Seasonal naive,0,MKD,8072,1,21.513,22.931
+2018,Seasonal naive,0,MKD,8072,2,21.024,22.399
+2018,Seasonal naive,0,MKD,8072,3,19.962,22.317
+2018,Seasonal naive,0,MKD,8072,4,18.051,22.346
+2018,Seasonal naive,0,MKD,8073,1,21.024,22.399
+2018,Seasonal naive,0,MKD,8073,2,19.962,22.317
+2018,Seasonal naive,0,MKD,8073,3,18.051,22.346
+2018,Seasonal naive,0,MKD,8073,4,17.553,21.513
+2018,Seasonal naive,0,MKD,8074,1,19.962,22.317
+2018,Seasonal naive,0,MKD,8074,2,18.051,22.346
+2018,Seasonal naive,0,MKD,8074,3,17.553,21.513
+2018,Seasonal naive,0,MKD,8074,4,17.142,21.024
+2018,Seasonal naive,0,MNE,8071,1,16.161,17.405
+2018,Seasonal naive,0,MNE,8071,2,14.474,15.082
+2018,Seasonal naive,0,MNE,8071,3,14.118,14.864
+2018,Seasonal naive,0,MNE,8071,4,16.071,17.055
+2018,Seasonal naive,0,MNE,8072,1,14.474,15.082
+2018,Seasonal naive,0,MNE,8072,2,14.118,14.864
+2018,Seasonal naive,0,MNE,8072,3,16.071,17.055
+2018,Seasonal naive,0,MNE,8072,4,15.033,16.161
+2018,Seasonal naive,0,MNE,8073,1,14.118,14.864
+2018,Seasonal naive,0,MNE,8073,2,16.071,17.055
+2018,Seasonal naive,0,MNE,8073,3,15.033,16.161
+2018,Seasonal naive,0,MNE,8073,4,14.346,14.474
+2018,Seasonal naive,0,MNE,8074,1,16.071,17.055
+2018,Seasonal naive,0,MNE,8074,2,15.033,16.161
+2018,Seasonal naive,0,MNE,8074,3,14.346,14.474
+2018,Seasonal naive,0,MNE,8074,4,15.233,14.118
+2018,Seasonal naive,0,NLD,8071,1,4.368,5.561
+2018,Seasonal naive,0,NLD,8071,2,3.876,4.991
+2018,Seasonal naive,0,NLD,8071,3,3.58,4.5
+2018,Seasonal naive,0,NLD,8071,4,3.507,4.309
+2018,Seasonal naive,0,NLD,8072,1,3.876,4.991
+2018,Seasonal naive,0,NLD,8072,2,3.58,4.5
+2018,Seasonal naive,0,NLD,8072,3,3.507,4.309
+2018,Seasonal naive,0,NLD,8072,4,3.714,4.368
+2018,Seasonal naive,0,NLD,8073,1,3.58,4.5
+2018,Seasonal naive,0,NLD,8073,2,3.507,4.309
+2018,Seasonal naive,0,NLD,8073,3,3.714,4.368
+2018,Seasonal naive,0,NLD,8073,4,3.29,3.876
+2018,Seasonal naive,0,NLD,8074,1,3.507,4.309
+2018,Seasonal naive,0,NLD,8074,2,3.714,4.368
+2018,Seasonal naive,0,NLD,8074,3,3.29,3.876
+2018,Seasonal naive,0,NLD,8074,4,3.228,3.58
+2018,Seasonal naive,0,NOR,8071,1,3.899,4.49
+2018,Seasonal naive,0,NOR,8071,2,3.825,4.375
+2018,Seasonal naive,0,NOR,8071,3,3.991,4.054
+2018,Seasonal naive,0,NOR,8071,4,3.484,3.729
+2018,Seasonal naive,0,NOR,8072,1,3.825,4.375
+2018,Seasonal naive,0,NOR,8072,2,3.991,4.054
+2018,Seasonal naive,0,NOR,8072,3,3.484,3.729
+2018,Seasonal naive,0,NOR,8072,4,3.781,3.899
+2018,Seasonal naive,0,NOR,8073,1,3.991,4.054
+2018,Seasonal naive,0,NOR,8073,2,3.484,3.729
+2018,Seasonal naive,0,NOR,8073,3,3.781,3.899
+2018,Seasonal naive,0,NOR,8073,4,3.429,3.825
+2018,Seasonal naive,0,NOR,8074,1,3.484,3.729
+2018,Seasonal naive,0,NOR,8074,2,3.781,3.899
+2018,Seasonal naive,0,NOR,8074,3,3.429,3.825
+2018,Seasonal naive,0,NOR,8074,4,3.79,3.991
+2018,Seasonal naive,0,PER,8071,1,4.642,4.893
+2018,Seasonal naive,0,PER,8071,2,3.51,4.053
+2018,Seasonal naive,0,PER,8071,3,3.686,3.558
+2018,Seasonal naive,0,PER,8071,4,2.951,3.187
+2018,Seasonal naive,0,PER,8072,1,3.51,4.053
+2018,Seasonal naive,0,PER,8072,2,3.686,3.558
+2018,Seasonal naive,0,PER,8072,3,2.951,3.187
+2018,Seasonal naive,0,PER,8072,4,4.493,4.642
+2018,Seasonal naive,0,PER,8073,1,3.686,3.558
+2018,Seasonal naive,0,PER,8073,2,2.951,3.187
+2018,Seasonal naive,0,PER,8073,3,4.493,4.642
+2018,Seasonal naive,0,PER,8073,4,3.274,3.51
+2018,Seasonal naive,0,PER,8074,1,2.951,3.187
+2018,Seasonal naive,0,PER,8074,2,4.493,4.642
+2018,Seasonal naive,0,PER,8074,3,3.274,3.51
+2018,Seasonal naive,0,PER,8074,4,3.578,3.686
+2018,Seasonal naive,0,POL,8071,1,4.15,5.368
+2018,Seasonal naive,0,POL,8071,2,3.594,4.959
+2018,Seasonal naive,0,POL,8071,3,3.817,4.689
+2018,Seasonal naive,0,POL,8071,4,3.779,4.45
+2018,Seasonal naive,0,POL,8072,1,3.594,4.959
+2018,Seasonal naive,0,POL,8072,2,3.817,4.689
+2018,Seasonal naive,0,POL,8072,3,3.779,4.45
+2018,Seasonal naive,0,POL,8072,4,3.926,4.15
+2018,Seasonal naive,0,POL,8073,1,3.817,4.689
+2018,Seasonal naive,0,POL,8073,2,3.779,4.45
+2018,Seasonal naive,0,POL,8073,3,3.926,4.15
+2018,Seasonal naive,0,POL,8073,4,3.187,3.594
+2018,Seasonal naive,0,POL,8074,1,3.779,4.45
+2018,Seasonal naive,0,POL,8074,2,3.926,4.15
+2018,Seasonal naive,0,POL,8074,3,3.187,3.594
+2018,Seasonal naive,0,POL,8074,4,3.089,3.817
+2018,Seasonal naive,0,PRT,8071,1,7.846,10.111
+2018,Seasonal naive,0,PRT,8071,2,6.733,8.823
+2018,Seasonal naive,0,PRT,8071,3,6.704,8.523
+2018,Seasonal naive,0,PRT,8071,4,6.587,8.068
+2018,Seasonal naive,0,PRT,8072,1,6.733,8.823
+2018,Seasonal naive,0,PRT,8072,2,6.704,8.523
+2018,Seasonal naive,0,PRT,8072,3,6.587,8.068
+2018,Seasonal naive,0,PRT,8072,4,6.733,7.846
+2018,Seasonal naive,0,PRT,8073,1,6.704,8.523
+2018,Seasonal naive,0,PRT,8073,2,6.587,8.068
+2018,Seasonal naive,0,PRT,8073,3,6.733,7.846
+2018,Seasonal naive,0,PRT,8073,4,6.197,6.733
+2018,Seasonal naive,0,PRT,8074,1,6.587,8.068
+2018,Seasonal naive,0,PRT,8074,2,6.733,7.846
+2018,Seasonal naive,0,PRT,8074,3,6.197,6.733
+2018,Seasonal naive,0,PRT,8074,4,6.082,6.704
+2018,Seasonal naive,0,ROU,8071,1,4.654,5.462
+2018,Seasonal naive,0,ROU,8071,2,4.122,4.79
+2018,Seasonal naive,0,ROU,8071,3,3.872,4.741
+2018,Seasonal naive,0,ROU,8071,4,4.114,4.738
+2018,Seasonal naive,0,ROU,8072,1,4.122,4.79
+2018,Seasonal naive,0,ROU,8072,2,3.872,4.741
+2018,Seasonal naive,0,ROU,8072,3,4.114,4.738
+2018,Seasonal naive,0,ROU,8072,4,4.111,4.654
+2018,Seasonal naive,0,ROU,8073,1,3.872,4.741
+2018,Seasonal naive,0,ROU,8073,2,4.114,4.738
+2018,Seasonal naive,0,ROU,8073,3,4.111,4.654
+2018,Seasonal naive,0,ROU,8073,4,3.764,4.122
+2018,Seasonal naive,0,ROU,8074,1,4.114,4.738
+2018,Seasonal naive,0,ROU,8074,2,4.111,4.654
+2018,Seasonal naive,0,ROU,8074,3,3.764,4.122
+2018,Seasonal naive,0,ROU,8074,4,3.844,3.872
+2018,Seasonal naive,0,SRB,8071,1,14.852,14.586
+2018,Seasonal naive,0,SRB,8071,2,11.977,11.769
+2018,Seasonal naive,0,SRB,8071,3,11.267,12.936
+2018,Seasonal naive,0,SRB,8071,4,12.929,14.689
+2018,Seasonal naive,0,SRB,8072,1,11.977,11.769
+2018,Seasonal naive,0,SRB,8072,2,11.267,12.936
+2018,Seasonal naive,0,SRB,8072,3,12.929,14.689
+2018,Seasonal naive,0,SRB,8072,4,12.136,14.852
+2018,Seasonal naive,0,SRB,8073,1,11.267,12.936
+2018,Seasonal naive,0,SRB,8073,2,12.929,14.689
+2018,Seasonal naive,0,SRB,8073,3,12.136,14.852
+2018,Seasonal naive,0,SRB,8073,4,10.305,11.977
+2018,Seasonal naive,0,SRB,8074,1,12.929,14.689
+2018,Seasonal naive,0,SRB,8074,2,12.136,14.852
+2018,Seasonal naive,0,SRB,8074,3,10.305,11.977
+2018,Seasonal naive,0,SRB,8074,4,9.503,11.267
+2018,Seasonal naive,0,SVN,8071,1,5.933,7.789
+2018,Seasonal naive,0,SVN,8071,2,5.19,6.425
+2018,Seasonal naive,0,SVN,8071,3,4.979,6.297
+2018,Seasonal naive,0,SVN,8071,4,4.335,5.768
+2018,Seasonal naive,0,SVN,8072,1,5.19,6.425
+2018,Seasonal naive,0,SVN,8072,2,4.979,6.297
+2018,Seasonal naive,0,SVN,8072,3,4.335,5.768
+2018,Seasonal naive,0,SVN,8072,4,4.819,5.933
+2018,Seasonal naive,0,SVN,8073,1,4.979,6.297
+2018,Seasonal naive,0,SVN,8073,2,4.335,5.768
+2018,Seasonal naive,0,SVN,8073,3,4.819,5.933
+2018,Seasonal naive,0,SVN,8073,4,4.203,5.19
+2018,Seasonal naive,0,SVN,8074,1,4.335,5.768
+2018,Seasonal naive,0,SVN,8074,2,4.819,5.933
+2018,Seasonal naive,0,SVN,8074,3,4.203,5.19
+2018,Seasonal naive,0,SVN,8074,4,4.768,4.979
+2018,Seasonal naive,0,SWE,8071,1,6.665,7.179
+2018,Seasonal naive,0,SWE,8071,2,6.871,7.304
+2018,Seasonal naive,0,SWE,8071,3,6.028,6.298
+2018,Seasonal naive,0,SWE,8071,4,5.894,6.096
+2018,Seasonal naive,0,SWE,8072,1,6.871,7.304
+2018,Seasonal naive,0,SWE,8072,2,6.028,6.298
+2018,Seasonal naive,0,SWE,8072,3,5.894,6.096
+2018,Seasonal naive,0,SWE,8072,4,7.331,6.665
+2018,Seasonal naive,0,SWE,8073,1,6.028,6.298
+2018,Seasonal naive,0,SWE,8073,2,5.894,6.096
+2018,Seasonal naive,0,SWE,8073,3,7.331,6.665
+2018,Seasonal naive,0,SWE,8073,4,7.099,6.871
+2018,Seasonal naive,0,SWE,8074,1,5.894,6.096
+2018,Seasonal naive,0,SWE,8074,2,7.331,6.665
+2018,Seasonal naive,0,SWE,8074,3,7.099,6.871
+2018,Seasonal naive,0,SWE,8074,4,6.586,6.028
+2018,Seasonal naive,0,TUR,8071,1,10.6,12.6
+2018,Seasonal naive,0,TUR,8071,2,9.7,10.1
+2018,Seasonal naive,0,TUR,8071,3,11.1,10.5
+2018,Seasonal naive,0,TUR,8071,4,12.3,10.3
+2018,Seasonal naive,0,TUR,8072,1,9.7,10.1
+2018,Seasonal naive,0,TUR,8072,2,11.1,10.5
+2018,Seasonal naive,0,TUR,8072,3,12.3,10.3
+2018,Seasonal naive,0,TUR,8072,4,14.7,10.6
+2018,Seasonal naive,0,TUR,8073,1,11.1,10.5
+2018,Seasonal naive,0,TUR,8073,2,12.3,10.3
+2018,Seasonal naive,0,TUR,8073,3,14.7,10.6
+2018,Seasonal naive,0,TUR,8073,4,12.8,9.7
+2018,Seasonal naive,0,TUR,8074,1,12.3,10.3
+2018,Seasonal naive,0,TUR,8074,2,14.7,10.6
+2018,Seasonal naive,0,TUR,8074,3,12.8,9.7
+2018,Seasonal naive,0,TUR,8074,4,14.0,11.1
+2018,Seasonal naive,0,URY,8071,1,8.781,8.505
+2018,Seasonal naive,0,URY,8071,2,8.049,8.134
+2018,Seasonal naive,0,URY,8071,3,8.478,7.673
+2018,Seasonal naive,0,URY,8071,4,8.149,7.503
+2018,Seasonal naive,0,URY,8072,1,8.049,8.134
+2018,Seasonal naive,0,URY,8072,2,8.478,7.673
+2018,Seasonal naive,0,URY,8072,3,8.149,7.503
+2018,Seasonal naive,0,URY,8073,1,8.478,7.673
+2018,Seasonal naive,0,URY,8073,2,8.149,7.503
+2018,Seasonal naive,0,URY,8074,1,8.149,7.503
+2018,Ridge,0,AUT,8071,1,5.342,5.8859
+2018,Ridge,0,AUT,8071,2,4.726,5.2642
+2018,Ridge,0,AUT,8071,3,4.978,5.3198
+2018,Ridge,0,AUT,8071,4,4.692,4.9308
+2018,Ridge,0,AUT,8072,1,4.726,4.6712
+2018,Ridge,0,AUT,8072,2,4.978,4.7077
+2018,Ridge,0,AUT,8072,3,4.692,4.3763
+2018,Ridge,0,AUT,8072,4,4.956,4.9415
+2018,Ridge,0,AUT,8073,1,4.978,4.9049
+2018,Ridge,0,AUT,8073,2,4.692,4.5815
+2018,Ridge,0,AUT,8073,3,4.956,5.2741
+2018,Ridge,0,AUT,8073,4,4.503,4.7692
+2018,Ridge,0,AUT,8074,1,4.692,4.6608
+2018,Ridge,0,AUT,8074,2,4.956,5.3266
+2018,Ridge,0,AUT,8074,3,4.503,4.855
+2018,Ridge,0,AUT,8074,4,4.546,5.0093
+2018,Ridge,0,BEL,8071,1,6.137,6.723
+2018,Ridge,0,BEL,8071,2,6.079,6.3861
+2018,Ridge,0,BEL,8071,3,5.892,6.6453
+2018,Ridge,0,BEL,8071,4,5.691,6.7323
+2018,Ridge,0,BEL,8072,1,6.079,5.7917
+2018,Ridge,0,BEL,8072,2,5.892,6.0904
+2018,Ridge,0,BEL,8072,3,5.691,6.0581
+2018,Ridge,0,BEL,8072,4,5.626,6.7032
+2018,Ridge,0,BEL,8073,1,5.892,6.4628
+2018,Ridge,0,BEL,8073,2,5.691,6.3604
+2018,Ridge,0,BEL,8073,3,5.626,7.0459
+2018,Ridge,0,BEL,8073,4,5.301,6.8583
+2018,Ridge,0,BEL,8074,1,5.691,5.7132
+2018,Ridge,0,BEL,8074,2,5.626,6.3704
+2018,Ridge,0,BEL,8074,3,5.301,6.1605
+2018,Ridge,0,BEL,8074,4,5.332,6.3219
+2018,Ridge,0,CHE,8071,1,5.225,5.1133
+2018,Ridge,0,CHE,8071,2,4.619,4.2489
+2018,Ridge,0,CHE,8071,3,4.416,4.7267
+2018,Ridge,0,CHE,8071,4,4.596,4.4348
+2018,Ridge,0,CHE,8072,1,4.619,4.1911
+2018,Ridge,0,CHE,8072,2,4.416,4.5346
+2018,Ridge,0,CHE,8072,3,4.596,4.1655
+2018,Ridge,0,CHE,8072,4,4.936,5.1591
+2018,Ridge,0,CHE,8073,1,4.416,5.0688
+2018,Ridge,0,CHE,8073,2,4.596,4.7553
+2018,Ridge,0,CHE,8073,3,4.936,5.6576
+2018,Ridge,0,CHE,8073,4,4.168,5.0091
+2018,Ridge,0,CHE,8074,1,4.596,4.1068
+2018,Ridge,0,CHE,8074,2,4.936,4.9441
+2018,Ridge,0,CHE,8074,3,4.168,4.2589
+2018,Ridge,0,CHE,8074,4,4.572,4.5973
+2018,Ridge,0,CHL,8071,1,7.787,7.3876
+2018,Ridge,0,CHL,8071,2,7.763,7.3994
+2018,Ridge,0,CHL,8071,3,7.766,7.0127
+2018,Ridge,0,CHL,8071,4,7.381,6.9927
+2018,Ridge,0,CHL,8072,1,7.763,7.6893
+2018,Ridge,0,CHL,8072,2,7.766,7.2904
+2018,Ridge,0,CHL,8072,3,7.381,7.1433
+2018,Ridge,0,CHL,8072,4,7.656,7.8673
+2018,Ridge,0,CHL,8073,1,7.766,7.5687
+2018,Ridge,0,CHL,8073,2,7.381,7.3643
+2018,Ridge,0,CHL,8073,3,7.656,8.0755
+2018,Ridge,0,CHL,8073,4,7.531,8.084
+2018,Ridge,0,CHL,8074,1,7.381,7.5669
+2018,Ridge,0,CHL,8074,2,7.656,8.3738
+2018,Ridge,0,CHL,8074,3,7.531,8.2901
+2018,Ridge,0,CHL,8074,4,7.62,7.8725
+2018,Ridge,0,COL,8071,1,10.454,9.4362
+2018,Ridge,0,COL,8071,2,9.011,8.8527
+2018,Ridge,0,COL,8071,3,9.197,8.6704
+2018,Ridge,0,COL,8071,4,8.803,8.5212
+2018,Ridge,0,COL,8072,1,9.011,9.7878
+2018,Ridge,0,COL,8072,2,9.197,9.5998
+2018,Ridge,0,COL,8072,3,8.803,9.3657
+2018,Ridge,0,COL,8072,4,11.53,10.47
+2018,Ridge,0,COL,8073,1,9.197,8.9771
+2018,Ridge,0,COL,8073,2,8.803,8.6667
+2018,Ridge,0,COL,8073,3,11.53,9.7622
+2018,Ridge,0,COL,8073,4,9.852,9.2011
+2018,Ridge,0,COL,8074,1,8.803,8.8584
+2018,Ridge,0,COL,8074,2,11.53,9.9886
+2018,Ridge,0,COL,8074,3,9.852,9.4023
+2018,Ridge,0,COL,8074,4,10.508,9.1819
+2018,Ridge,0,CYP,8071,1,10.79,10.7746
+2018,Ridge,0,CYP,8071,2,7.525,9.2225
+2018,Ridge,0,CYP,8071,3,8.116,9.7172
+2018,Ridge,0,CYP,8071,4,7.617,9.7894
+2018,Ridge,0,CYP,8072,1,7.525,9.3186
+2018,Ridge,0,CYP,8072,2,8.116,9.9161
+2018,Ridge,0,CYP,8072,3,7.617,10.2676
+2018,Ridge,0,CYP,8072,4,8.777,10.9386
+2018,Ridge,0,CYP,8073,1,8.116,8.0499
+2018,Ridge,0,CYP,8073,2,7.617,8.0303
+2018,Ridge,0,CYP,8073,3,8.777,8.725
+2018,Ridge,0,CYP,8073,4,6.838,6.7981
+2018,Ridge,0,CYP,8074,1,7.617,8.0032
+2018,Ridge,0,CYP,8074,2,8.777,8.8987
+2018,Ridge,0,CYP,8074,3,6.838,6.955
+2018,Ridge,0,CYP,8074,4,6.989,7.1741
+2018,Ridge,0,CZE,8071,1,2.408,2.7125
+2018,Ridge,0,CZE,8071,2,2.186,2.2199
+2018,Ridge,0,CZE,8071,3,2.348,2.3044
+2018,Ridge,0,CZE,8071,4,2.042,2.2771
+2018,Ridge,0,CZE,8072,1,2.186,1.7626
+2018,Ridge,0,CZE,8072,2,2.348,1.8482
+2018,Ridge,0,CZE,8072,3,2.042,1.9011
+2018,Ridge,0,CZE,8072,4,2.026,2.4331
+2018,Ridge,0,CZE,8073,1,2.348,2.1013
+2018,Ridge,0,CZE,8073,2,2.042,2.1349
+2018,Ridge,0,CZE,8073,3,2.026,2.73
+2018,Ridge,0,CZE,8073,4,1.897,2.6038
+2018,Ridge,0,CZE,8074,1,2.042,2.381
+2018,Ridge,0,CZE,8074,2,2.026,2.8905
+2018,Ridge,0,CZE,8074,3,1.897,2.7514
+2018,Ridge,0,CZE,8074,4,2.119,2.9559
+2018,Ridge,0,DEU,8071,1,3.653,4.1717
+2018,Ridge,0,DEU,8071,2,3.456,3.8141
+2018,Ridge,0,DEU,8071,3,3.324,3.7857
+2018,Ridge,0,DEU,8071,4,3.106,3.7294
+2018,Ridge,0,DEU,8072,1,3.456,3.2924
+2018,Ridge,0,DEU,8072,2,3.324,3.2488
+2018,Ridge,0,DEU,8072,3,3.106,3.1887
+2018,Ridge,0,DEU,8072,4,3.354,3.7845
+2018,Ridge,0,DEU,8073,1,3.324,3.4417
+2018,Ridge,0,DEU,8073,2,3.106,3.3359
+2018,Ridge,0,DEU,8073,3,3.354,3.9865
+2018,Ridge,0,DEU,8073,4,3.109,3.7384
+2018,Ridge,0,DEU,8074,1,3.106,3.2416
+2018,Ridge,0,DEU,8074,2,3.354,3.8969
+2018,Ridge,0,DEU,8074,3,3.109,3.6028
+2018,Ridge,0,DEU,8074,4,3.112,3.5409
+2018,Ridge,0,DOM,8071,1,5.474,5.8874
+2018,Ridge,0,DOM,8071,2,6.065,5.4504
+2018,Ridge,0,DOM,8071,3,5.834,5.067
+2018,Ridge,0,DOM,8071,4,6.065,4.5256
+2018,Ridge,0,DOM,8072,1,6.065,5.0855
+2018,Ridge,0,DOM,8072,2,5.834,4.7545
+2018,Ridge,0,DOM,8072,3,6.065,4.2659
+2018,Ridge,0,DOM,8072,4,6.034,4.5743
+2018,Ridge,0,DOM,8073,1,5.834,5.934
+2018,Ridge,0,DOM,8073,2,6.065,5.4732
+2018,Ridge,0,DOM,8073,3,6.034,5.7978
+2018,Ridge,0,DOM,8073,4,6.649,5.4156
+2018,Ridge,0,DOM,8074,1,6.065,5.5584
+2018,Ridge,0,DOM,8074,2,6.034,6.042
+2018,Ridge,0,DOM,8074,3,6.649,5.6652
+2018,Ridge,0,DOM,8074,4,6.734,5.4096
+2018,Ridge,0,FIN,8071,1,8.759,8.6185
+2018,Ridge,0,FIN,8071,2,8.172,8.7745
+2018,Ridge,0,FIN,8071,3,6.521,6.842
+2018,Ridge,0,FIN,8071,4,5.978,6.7001
+2018,Ridge,0,FIN,8072,1,8.172,8.9546
+2018,Ridge,0,FIN,8072,2,6.521,7.0143
+2018,Ridge,0,FIN,8072,3,5.978,6.9599
+2018,Ridge,0,FIN,8072,4,7.062,8.3911
+2018,Ridge,0,FIN,8073,1,6.521,6.3832
+2018,Ridge,0,FIN,8073,2,5.978,6.264
+2018,Ridge,0,FIN,8073,3,7.062,7.8148
+2018,Ridge,0,FIN,8073,4,7.651,7.6952
+2018,Ridge,0,FIN,8074,1,5.978,6.2472
+2018,Ridge,0,FIN,8074,2,7.062,7.6687
+2018,Ridge,0,FIN,8074,3,7.651,7.6669
+2018,Ridge,0,FIN,8074,4,6.015,5.9967
+2018,Ridge,0,GRC,8071,1,21.068,21.4707
+2018,Ridge,0,GRC,8071,2,18.939,20.0118
+2018,Ridge,0,GRC,8071,3,17.881,19.6207
+2018,Ridge,0,GRC,8071,4,18.617,20.0728
+2018,Ridge,0,GRC,8072,1,18.939,19.6581
+2018,Ridge,0,GRC,8072,2,17.881,19.1469
+2018,Ridge,0,GRC,8072,3,18.617,19.5854
+2018,Ridge,0,GRC,8072,4,18.632,19.9694
+2018,Ridge,0,GRC,8073,1,17.881,18.4732
+2018,Ridge,0,GRC,8073,2,18.617,18.8809
+2018,Ridge,0,GRC,8073,3,18.632,19.1509
+2018,Ridge,0,GRC,8073,4,16.851,17.753
+2018,Ridge,0,GRC,8074,1,18.617,18.305
+2018,Ridge,0,GRC,8074,2,18.632,18.5361
+2018,Ridge,0,GRC,8074,3,16.851,17.1066
+2018,Ridge,0,GRC,8074,4,16.215,16.6594
+2018,Ridge,0,HUN,8071,1,3.795,4.3768
+2018,Ridge,0,HUN,8071,2,3.515,4.0032
+2018,Ridge,0,HUN,8071,3,3.767,4.0903
+2018,Ridge,0,HUN,8071,4,3.591,4.0323
+2018,Ridge,0,HUN,8072,1,3.515,3.4428
+2018,Ridge,0,HUN,8072,2,3.767,3.2288
+2018,Ridge,0,HUN,8072,3,3.591,3.3557
+2018,Ridge,0,HUN,8072,4,3.537,3.7396
+2018,Ridge,0,HUN,8073,1,3.767,3.2145
+2018,Ridge,0,HUN,8073,2,3.591,3.5123
+2018,Ridge,0,HUN,8073,3,3.537,3.878
+2018,Ridge,0,HUN,8073,4,3.35,3.4274
+2018,Ridge,0,HUN,8074,1,3.591,3.9523
+2018,Ridge,0,HUN,8074,2,3.537,4.2371
+2018,Ridge,0,HUN,8074,3,3.35,3.7088
+2018,Ridge,0,HUN,8074,4,3.48,3.6461
+2018,Ridge,0,ITA,8071,1,11.521,11.464
+2018,Ridge,0,ITA,8071,2,10.614,10.3783
+2018,Ridge,0,ITA,8071,3,9.269,9.9333
+2018,Ridge,0,ITA,8071,4,10.739,10.3607
+2018,Ridge,0,ITA,8072,1,10.614,10.9082
+2018,Ridge,0,ITA,8072,2,9.269,10.8611
+2018,Ridge,0,ITA,8072,3,10.739,11.4946
+2018,Ridge,0,ITA,8072,4,10.997,11.5502
+2018,Ridge,0,ITA,8073,1,9.269,10.3876
+2018,Ridge,0,ITA,8073,2,10.739,10.857
+2018,Ridge,0,ITA,8073,3,10.997,10.8329
+2018,Ridge,0,ITA,8073,4,9.669,9.7954
+2018,Ridge,0,ITA,8074,1,10.739,9.7712
+2018,Ridge,0,ITA,8074,2,10.997,9.6176
+2018,Ridge,0,ITA,8074,3,9.669,8.5668
+2018,Ridge,0,ITA,8074,4,9.03,7.697
+2018,Ridge,0,LTU,8071,1,7.163,7.2164
+2018,Ridge,0,LTU,8071,2,5.9,6.1742
+2018,Ridge,0,LTU,8071,3,5.57,5.592
+2018,Ridge,0,LTU,8071,4,5.972,5.8479
+2018,Ridge,0,LTU,8072,1,5.9,5.8566
+2018,Ridge,0,LTU,8072,2,5.57,5.6387
+2018,Ridge,0,LTU,8072,3,5.972,6.2236
+2018,Ridge,0,LTU,8072,4,6.474,7.4562
+2018,Ridge,0,LTU,8073,1,5.57,5.6643
+2018,Ridge,0,LTU,8073,2,5.972,5.538
+2018,Ridge,0,LTU,8073,3,6.474,6.4402
+2018,Ridge,0,LTU,8073,4,6.129,5.1501
+2018,Ridge,0,LTU,8074,1,5.972,5.2656
+2018,Ridge,0,LTU,8074,2,6.474,6.091
+2018,Ridge,0,LTU,8074,3,6.129,4.9878
+2018,Ridge,0,LTU,8074,4,6.058,4.2055
+2018,Ridge,0,MEX,8071,1,3.108,3.849
+2018,Ridge,0,MEX,8071,2,3.315,3.6927
+2018,Ridge,0,MEX,8071,3,3.425,3.7125
+2018,Ridge,0,MEX,8071,4,3.246,3.6687
+2018,Ridge,0,MEX,8072,1,3.315,2.9577
+2018,Ridge,0,MEX,8072,2,3.425,2.9795
+2018,Ridge,0,MEX,8072,3,3.246,3.0142
+2018,Ridge,0,MEX,8072,4,3.327,3.4504
+2018,Ridge,0,MEX,8073,1,3.425,3.3714
+2018,Ridge,0,MEX,8073,2,3.246,3.3936
+2018,Ridge,0,MEX,8073,3,3.327,3.9056
+2018,Ridge,0,MEX,8073,4,3.507,3.8134
+2018,Ridge,0,MEX,8074,1,3.246,3.4764
+2018,Ridge,0,MEX,8074,2,3.327,4.0008
+2018,Ridge,0,MEX,8074,3,3.507,3.9218
+2018,Ridge,0,MEX,8074,4,3.712,4.0011
+2018,Ridge,0,MKD,8071,1,22.346,23.0197
+2018,Ridge,0,MKD,8071,2,21.513,22.9422
+2018,Ridge,0,MKD,8071,3,21.024,22.9205
+2018,Ridge,0,MKD,8071,4,19.962,22.8676
+2018,Ridge,0,MKD,8072,1,21.513,22.2081
+2018,Ridge,0,MKD,8072,2,21.024,22.3532
+2018,Ridge,0,MKD,8072,3,19.962,22.2404
+2018,Ridge,0,MKD,8072,4,18.051,23.0665
+2018,Ridge,0,MKD,8073,1,21.024,21.2463
+2018,Ridge,0,MKD,8073,2,19.962,20.6427
+2018,Ridge,0,MKD,8073,3,18.051,20.893
+2018,Ridge,0,MKD,8073,4,17.553,20.3526
+2018,Ridge,0,MKD,8074,1,19.962,20.7723
+2018,Ridge,0,MKD,8074,2,18.051,21.2207
+2018,Ridge,0,MKD,8074,3,17.553,20.3805
+2018,Ridge,0,MKD,8074,4,17.142,19.7179
+2018,Ridge,0,MNE,8071,1,16.161,17.0436
+2018,Ridge,0,MNE,8071,2,14.474,15.2577
+2018,Ridge,0,MNE,8071,3,14.118,14.4384
+2018,Ridge,0,MNE,8071,4,16.071,16.0172
+2018,Ridge,0,MNE,8072,1,14.474,14.4536
+2018,Ridge,0,MNE,8072,2,14.118,13.8073
+2018,Ridge,0,MNE,8072,3,16.071,14.998
+2018,Ridge,0,MNE,8072,4,15.033,15.0155
+2018,Ridge,0,MNE,8073,1,14.118,14.098
+2018,Ridge,0,MNE,8073,2,16.071,15.2134
+2018,Ridge,0,MNE,8073,3,15.033,15.3378
+2018,Ridge,0,MNE,8073,4,14.346,14.2348
+2018,Ridge,0,MNE,8074,1,16.071,15.3739
+2018,Ridge,0,MNE,8074,2,15.033,15.2996
+2018,Ridge,0,MNE,8074,3,14.346,14.1315
+2018,Ridge,0,MNE,8074,4,15.233,13.7274
+2018,Ridge,0,NLD,8071,1,4.368,4.7535
+2018,Ridge,0,NLD,8071,2,3.876,4.106
+2018,Ridge,0,NLD,8071,3,3.58,3.8359
+2018,Ridge,0,NLD,8071,4,3.507,3.7818
+2018,Ridge,0,NLD,8072,1,3.876,3.7501
+2018,Ridge,0,NLD,8072,2,3.58,3.4373
+2018,Ridge,0,NLD,8072,3,3.507,3.394
+2018,Ridge,0,NLD,8072,4,3.714,3.9658
+2018,Ridge,0,NLD,8073,1,3.58,3.6171
+2018,Ridge,0,NLD,8073,2,3.507,3.5587
+2018,Ridge,0,NLD,8073,3,3.714,4.1507
+2018,Ridge,0,NLD,8073,4,3.29,3.6524
+2018,Ridge,0,NLD,8074,1,3.507,3.5
+2018,Ridge,0,NLD,8074,2,3.714,4.0543
+2018,Ridge,0,NLD,8074,3,3.29,3.5483
+2018,Ridge,0,NLD,8074,4,3.228,3.5034
+2018,Ridge,0,NOR,8071,1,3.899,4.4642
+2018,Ridge,0,NOR,8071,2,3.825,4.3205
+2018,Ridge,0,NOR,8071,3,3.991,4.0894
+2018,Ridge,0,NOR,8071,4,3.484,3.7864
+2018,Ridge,0,NOR,8072,1,3.825,3.8545
+2018,Ridge,0,NOR,8072,2,3.991,3.6642
+2018,Ridge,0,NOR,8072,3,3.484,3.3864
+2018,Ridge,0,NOR,8072,4,3.781,4.1024
+2018,Ridge,0,NOR,8073,1,3.991,3.7609
+2018,Ridge,0,NOR,8073,2,3.484,3.544
+2018,Ridge,0,NOR,8073,3,3.781,4.2858
+2018,Ridge,0,NOR,8073,4,3.429,4.1198
+2018,Ridge,0,NOR,8074,1,3.484,3.7206
+2018,Ridge,0,NOR,8074,2,3.781,4.4673
+2018,Ridge,0,NOR,8074,3,3.429,4.2736
+2018,Ridge,0,NOR,8074,4,3.79,4.1454
+2018,Ridge,0,PER,8071,1,4.642,4.2503
+2018,Ridge,0,PER,8071,2,3.51,3.9153
+2018,Ridge,0,PER,8071,3,3.686,3.4042
+2018,Ridge,0,PER,8071,4,2.951,3.4849
+2018,Ridge,0,PER,8072,1,3.51,4.1954
+2018,Ridge,0,PER,8072,2,3.686,3.6624
+2018,Ridge,0,PER,8072,3,2.951,3.6415
+2018,Ridge,0,PER,8072,4,4.493,4.6342
+2018,Ridge,0,PER,8073,1,3.686,3.0482
+2018,Ridge,0,PER,8073,2,2.951,2.9599
+2018,Ridge,0,PER,8073,3,4.493,4.0555
+2018,Ridge,0,PER,8073,4,3.274,3.6445
+2018,Ridge,0,PER,8074,1,2.951,3.4866
+2018,Ridge,0,PER,8074,2,4.493,4.6142
+2018,Ridge,0,PER,8074,3,3.274,4.0845
+2018,Ridge,0,PER,8074,4,3.578,3.7844
+2018,Ridge,0,POL,8071,1,4.15,5.1638
+2018,Ridge,0,POL,8071,2,3.594,4.6949
+2018,Ridge,0,POL,8071,3,3.817,4.9171
+2018,Ridge,0,POL,8071,4,3.779,4.7739
+2018,Ridge,0,POL,8072,1,3.594,3.7569
+2018,Ridge,0,POL,8072,2,3.817,3.9351
+2018,Ridge,0,POL,8072,3,3.779,3.8285
+2018,Ridge,0,POL,8072,4,3.926,4.2865
+2018,Ridge,0,POL,8073,1,3.817,3.6912
+2018,Ridge,0,POL,8073,2,3.779,3.6743
+2018,Ridge,0,POL,8073,3,3.926,4.2544
+2018,Ridge,0,POL,8073,4,3.187,3.9874
+2018,Ridge,0,POL,8074,1,3.779,3.8881
+2018,Ridge,0,POL,8074,2,3.926,4.3552
+2018,Ridge,0,POL,8074,3,3.187,4.1015
+2018,Ridge,0,POL,8074,4,3.089,4.3437
+2018,Ridge,0,PRT,8071,1,7.846,8.4234
+2018,Ridge,0,PRT,8071,2,6.733,7.4316
+2018,Ridge,0,PRT,8071,3,6.704,7.4867
+2018,Ridge,0,PRT,8071,4,6.587,7.4572
+2018,Ridge,0,PRT,8072,1,6.733,7.0087
+2018,Ridge,0,PRT,8072,2,6.704,7.1041
+2018,Ridge,0,PRT,8072,3,6.587,7.1405
+2018,Ridge,0,PRT,8072,4,6.733,7.4098
+2018,Ridge,0,PRT,8073,1,6.704,6.8259
+2018,Ridge,0,PRT,8073,2,6.587,6.8185
+2018,Ridge,0,PRT,8073,3,6.733,7.0672
+2018,Ridge,0,PRT,8073,4,6.197,6.382
+2018,Ridge,0,PRT,8074,1,6.587,6.7159
+2018,Ridge,0,PRT,8074,2,6.733,6.9484
+2018,Ridge,0,PRT,8074,3,6.197,6.2419
+2018,Ridge,0,PRT,8074,4,6.082,6.5406
+2018,Ridge,0,ROU,8071,1,4.654,5.1774
+2018,Ridge,0,ROU,8071,2,4.122,4.2343
+2018,Ridge,0,ROU,8071,3,3.872,4.3017
+2018,Ridge,0,ROU,8071,4,4.114,4.2351
+2018,Ridge,0,ROU,8072,1,4.122,3.5576
+2018,Ridge,0,ROU,8072,2,3.872,3.6215
+2018,Ridge,0,ROU,8072,3,4.114,3.642
+2018,Ridge,0,ROU,8072,4,4.111,4.0819
+2018,Ridge,0,ROU,8073,1,3.872,4.2139
+2018,Ridge,0,ROU,8073,2,4.114,4.1217
+2018,Ridge,0,ROU,8073,3,4.111,4.4747
+2018,Ridge,0,ROU,8073,4,3.764,3.9783
+2018,Ridge,0,ROU,8074,1,4.114,3.9968
+2018,Ridge,0,ROU,8074,2,4.111,4.4019
+2018,Ridge,0,ROU,8074,3,3.764,3.8785
+2018,Ridge,0,ROU,8074,4,3.844,3.9987
+2018,Ridge,0,SRB,8071,1,14.852,16.2123
+2018,Ridge,0,SRB,8071,2,11.977,14.1871
+2018,Ridge,0,SRB,8071,3,11.267,14.0642
+2018,Ridge,0,SRB,8071,4,12.929,14.6871
+2018,Ridge,0,SRB,8072,1,11.977,13.239
+2018,Ridge,0,SRB,8072,2,11.267,13.1759
+2018,Ridge,0,SRB,8072,3,12.929,13.5895
+2018,Ridge,0,SRB,8072,4,12.136,14.5123
+2018,Ridge,0,SRB,8073,1,11.267,12.2233
+2018,Ridge,0,SRB,8073,2,12.929,12.7319
+2018,Ridge,0,SRB,8073,3,12.136,13.3023
+2018,Ridge,0,SRB,8073,4,10.305,11.4691
+2018,Ridge,0,SRB,8074,1,12.929,11.8302
+2018,Ridge,0,SRB,8074,2,12.136,12.3693
+2018,Ridge,0,SRB,8074,3,10.305,10.5434
+2018,Ridge,0,SRB,8074,4,9.503,10.4202
+2018,Ridge,0,SVN,8071,1,5.933,6.2188
+2018,Ridge,0,SVN,8071,2,5.19,5.364
+2018,Ridge,0,SVN,8071,3,4.979,5.2548
+2018,Ridge,0,SVN,8071,4,4.335,5.3668
+2018,Ridge,0,SVN,8072,1,5.19,5.1729
+2018,Ridge,0,SVN,8072,2,4.979,5.0445
+2018,Ridge,0,SVN,8072,3,4.335,5.3192
+2018,Ridge,0,SVN,8072,4,4.819,5.4717
+2018,Ridge,0,SVN,8073,1,4.979,5.0821
+2018,Ridge,0,SVN,8073,2,4.335,5.2676
+2018,Ridge,0,SVN,8073,3,4.819,5.6342
+2018,Ridge,0,SVN,8073,4,4.203,5.0025
+2018,Ridge,0,SVN,8074,1,4.335,5.0845
+2018,Ridge,0,SVN,8074,2,4.819,5.3997
+2018,Ridge,0,SVN,8074,3,4.203,4.8
+2018,Ridge,0,SVN,8074,4,4.768,4.9292
+2018,Ridge,0,SWE,8071,1,6.665,6.8984
+2018,Ridge,0,SWE,8071,2,6.871,6.8485
+2018,Ridge,0,SWE,8071,3,6.028,5.7522
+2018,Ridge,0,SWE,8071,4,5.894,5.5882
+2018,Ridge,0,SWE,8072,1,6.871,6.5929
+2018,Ridge,0,SWE,8072,2,6.028,5.4582
+2018,Ridge,0,SWE,8072,3,5.894,5.3859
+2018,Ridge,0,SWE,8072,4,7.331,6.2702
+2018,Ridge,0,SWE,8073,1,6.028,5.6931
+2018,Ridge,0,SWE,8073,2,5.894,5.5229
+2018,Ridge,0,SWE,8073,3,7.331,6.4086
+2018,Ridge,0,SWE,8073,4,7.099,6.2873
+2018,Ridge,0,SWE,8074,1,5.894,5.8138
+2018,Ridge,0,SWE,8074,2,7.331,6.6727
+2018,Ridge,0,SWE,8074,3,7.099,6.566
+2018,Ridge,0,SWE,8074,4,6.586,5.4926
+2018,Ridge,0,TUR,8071,1,10.6,10.6312
+2018,Ridge,0,TUR,8071,2,9.7,9.5152
+2018,Ridge,0,TUR,8071,3,11.1,9.8348
+2018,Ridge,0,TUR,8071,4,12.3,9.9048
+2018,Ridge,0,TUR,8072,1,9.7,9.3095
+2018,Ridge,0,TUR,8072,2,11.1,9.7282
+2018,Ridge,0,TUR,8072,3,12.3,9.8298
+2018,Ridge,0,TUR,8072,4,14.7,10.4609
+2018,Ridge,0,TUR,8073,1,11.1,9.8702
+2018,Ridge,0,TUR,8073,2,12.3,10.0768
+2018,Ridge,0,TUR,8073,3,14.7,10.5809
+2018,Ridge,0,TUR,8073,4,12.8,9.6924
+2018,Ridge,0,TUR,8074,1,12.3,10.9955
+2018,Ridge,0,TUR,8074,2,14.7,11.4871
+2018,Ridge,0,TUR,8074,3,12.8,10.5762
+2018,Ridge,0,TUR,8074,4,14.0,11.2272
+2018,Ridge,0,URY,8071,1,8.781,7.1746
+2018,Ridge,0,URY,8071,2,8.049,7.3469
+2018,Ridge,0,URY,8071,3,8.478,7.2975
+2018,Ridge,0,URY,8071,4,8.149,7.2816
+2018,Ridge,0,URY,8072,1,8.049,8.7775
+2018,Ridge,0,URY,8072,2,8.478,8.8698
+2018,Ridge,0,URY,8072,3,8.149,8.9183
+2018,Ridge,0,URY,8073,1,8.478,8.4477
+2018,Ridge,0,URY,8073,2,8.149,8.5828
+2018,Ridge,0,URY,8074,1,8.149,8.3315
+2018,Gradient boosting,0,AUT,8071,1,5.342,5.8946
+2018,Gradient boosting,0,AUT,8071,2,4.726,5.375
+2018,Gradient boosting,0,AUT,8071,3,4.978,5.3345
+2018,Gradient boosting,0,AUT,8071,4,4.692,5.1226
+2018,Gradient boosting,0,AUT,8072,1,4.726,4.8613
+2018,Gradient boosting,0,AUT,8072,2,4.978,4.9309
+2018,Gradient boosting,0,AUT,8072,3,4.692,4.7974
+2018,Gradient boosting,0,AUT,8072,4,4.956,5.0349
+2018,Gradient boosting,0,AUT,8073,1,4.978,4.6783
+2018,Gradient boosting,0,AUT,8073,2,4.692,4.5288
+2018,Gradient boosting,0,AUT,8073,3,4.956,5.0952
+2018,Gradient boosting,0,AUT,8073,4,4.503,4.4601
+2018,Gradient boosting,0,AUT,8074,1,4.692,4.662
+2018,Gradient boosting,0,AUT,8074,2,4.956,5.0964
+2018,Gradient boosting,0,AUT,8074,3,4.503,4.8077
+2018,Gradient boosting,0,AUT,8074,4,4.546,4.8436
+2018,Gradient boosting,0,BEL,8071,1,6.137,6.4302
+2018,Gradient boosting,0,BEL,8071,2,6.079,5.9577
+2018,Gradient boosting,0,BEL,8071,3,5.892,6.7481
+2018,Gradient boosting,0,BEL,8071,4,5.691,6.6181
+2018,Gradient boosting,0,BEL,8072,1,6.079,5.5791
+2018,Gradient boosting,0,BEL,8072,2,5.892,5.8307
+2018,Gradient boosting,0,BEL,8072,3,5.691,5.6335
+2018,Gradient boosting,0,BEL,8072,4,5.626,6.4369
+2018,Gradient boosting,0,BEL,8073,1,5.892,6.2953
+2018,Gradient boosting,0,BEL,8073,2,5.691,5.9468
+2018,Gradient boosting,0,BEL,8073,3,5.626,6.0687
+2018,Gradient boosting,0,BEL,8073,4,5.301,6.1963
+2018,Gradient boosting,0,BEL,8074,1,5.691,5.6385
+2018,Gradient boosting,0,BEL,8074,2,5.626,6.0105
+2018,Gradient boosting,0,BEL,8074,3,5.301,5.6939
+2018,Gradient boosting,0,BEL,8074,4,5.332,6.1793
+2018,Gradient boosting,0,CHE,8071,1,5.225,5.2133
+2018,Gradient boosting,0,CHE,8071,2,4.619,4.3843
+2018,Gradient boosting,0,CHE,8071,3,4.416,4.8293
+2018,Gradient boosting,0,CHE,8071,4,4.596,4.2648
+2018,Gradient boosting,0,CHE,8072,1,4.619,4.5806
+2018,Gradient boosting,0,CHE,8072,2,4.416,4.96
+2018,Gradient boosting,0,CHE,8072,3,4.596,4.579
+2018,Gradient boosting,0,CHE,8072,4,4.936,4.9237
+2018,Gradient boosting,0,CHE,8073,1,4.416,5.0105
+2018,Gradient boosting,0,CHE,8073,2,4.596,4.4441
+2018,Gradient boosting,0,CHE,8073,3,4.936,4.9434
+2018,Gradient boosting,0,CHE,8073,4,4.168,4.2194
+2018,Gradient boosting,0,CHE,8074,1,4.596,4.0011
+2018,Gradient boosting,0,CHE,8074,2,4.936,4.4368
+2018,Gradient boosting,0,CHE,8074,3,4.168,3.7842
+2018,Gradient boosting,0,CHE,8074,4,4.572,4.1443
+2018,Gradient boosting,0,CHL,8071,1,7.787,7.7132
+2018,Gradient boosting,0,CHL,8071,2,7.763,7.3058
+2018,Gradient boosting,0,CHL,8071,3,7.766,7.4891
+2018,Gradient boosting,0,CHL,8071,4,7.381,7.0851
+2018,Gradient boosting,0,CHL,8072,1,7.763,7.5276
+2018,Gradient boosting,0,CHL,8072,2,7.766,7.4519
+2018,Gradient boosting,0,CHL,8072,3,7.381,7.535
+2018,Gradient boosting,0,CHL,8072,4,7.656,8.2537
+2018,Gradient boosting,0,CHL,8073,1,7.766,7.5385
+2018,Gradient boosting,0,CHL,8073,2,7.381,7.1598
+2018,Gradient boosting,0,CHL,8073,3,7.656,8.2121
+2018,Gradient boosting,0,CHL,8073,4,7.531,7.9449
+2018,Gradient boosting,0,CHL,8074,1,7.381,7.3118
+2018,Gradient boosting,0,CHL,8074,2,7.656,8.3097
+2018,Gradient boosting,0,CHL,8074,3,7.531,8.6105
+2018,Gradient boosting,0,CHL,8074,4,7.62,8.1351
+2018,Gradient boosting,0,COL,8071,1,10.454,10.4807
+2018,Gradient boosting,0,COL,8071,2,9.011,9.2527
+2018,Gradient boosting,0,COL,8071,3,9.197,9.7967
+2018,Gradient boosting,0,COL,8071,4,8.803,8.4513
+2018,Gradient boosting,0,COL,8072,1,9.011,8.9962
+2018,Gradient boosting,0,COL,8072,2,9.197,9.2198
+2018,Gradient boosting,0,COL,8072,3,8.803,8.2369
+2018,Gradient boosting,0,COL,8072,4,11.53,10.4284
+2018,Gradient boosting,0,COL,8073,1,9.197,9.0341
+2018,Gradient boosting,0,COL,8073,2,8.803,8.1811
+2018,Gradient boosting,0,COL,8073,3,11.53,10.618
+2018,Gradient boosting,0,COL,8073,4,9.852,9.1092
+2018,Gradient boosting,0,COL,8074,1,8.803,8.4923
+2018,Gradient boosting,0,COL,8074,2,11.53,10.7025
+2018,Gradient boosting,0,COL,8074,3,9.852,9.2517
+2018,Gradient boosting,0,COL,8074,4,10.508,9.2148
+2018,Gradient boosting,0,CYP,8071,1,10.79,11.0251
+2018,Gradient boosting,0,CYP,8071,2,7.525,9.7753
+2018,Gradient boosting,0,CYP,8071,3,8.116,8.8943
+2018,Gradient boosting,0,CYP,8071,4,7.617,9.0249
+2018,Gradient boosting,0,CYP,8072,1,7.525,9.8394
+2018,Gradient boosting,0,CYP,8072,2,8.116,9.3175
+2018,Gradient boosting,0,CYP,8072,3,7.617,9.0975
+2018,Gradient boosting,0,CYP,8072,4,8.777,9.7594
+2018,Gradient boosting,0,CYP,8073,1,8.116,7.432
+2018,Gradient boosting,0,CYP,8073,2,7.617,7.3262
+2018,Gradient boosting,0,CYP,8073,3,8.777,6.8976
+2018,Gradient boosting,0,CYP,8073,4,6.838,6.4426
+2018,Gradient boosting,0,CYP,8074,1,7.617,8.0283
+2018,Gradient boosting,0,CYP,8074,2,8.777,9.1106
+2018,Gradient boosting,0,CYP,8074,3,6.838,7.7451
+2018,Gradient boosting,0,CYP,8074,4,6.989,7.3925
+2018,Gradient boosting,0,CZE,8071,1,2.408,2.5268
+2018,Gradient boosting,0,CZE,8071,2,2.186,2.0505
+2018,Gradient boosting,0,CZE,8071,3,2.348,2.1442
+2018,Gradient boosting,0,CZE,8071,4,2.042,2.5546
+2018,Gradient boosting,0,CZE,8072,1,2.186,1.8909
+2018,Gradient boosting,0,CZE,8072,2,2.348,1.8161
+2018,Gradient boosting,0,CZE,8072,3,2.042,1.5944
+2018,Gradient boosting,0,CZE,8072,4,2.026,2.5882
+2018,Gradient boosting,0,CZE,8073,1,2.348,2.0609
+2018,Gradient boosting,0,CZE,8073,2,2.042,1.8308
+2018,Gradient boosting,0,CZE,8073,3,2.026,2.151
+2018,Gradient boosting,0,CZE,8073,4,1.897,2.4443
+2018,Gradient boosting,0,CZE,8074,1,2.042,2.1305
+2018,Gradient boosting,0,CZE,8074,2,2.026,2.0636
+2018,Gradient boosting,0,CZE,8074,3,1.897,2.1914
+2018,Gradient boosting,0,CZE,8074,4,2.119,2.5961
+2018,Gradient boosting,0,DEU,8071,1,3.653,3.8968
+2018,Gradient boosting,0,DEU,8071,2,3.456,3.6827
+2018,Gradient boosting,0,DEU,8071,3,3.324,3.918
+2018,Gradient boosting,0,DEU,8071,4,3.106,4.0468
+2018,Gradient boosting,0,DEU,8072,1,3.456,3.2386
+2018,Gradient boosting,0,DEU,8072,2,3.324,3.2512
+2018,Gradient boosting,0,DEU,8072,3,3.106,3.0762
+2018,Gradient boosting,0,DEU,8072,4,3.354,3.7437
+2018,Gradient boosting,0,DEU,8073,1,3.324,3.5291
+2018,Gradient boosting,0,DEU,8073,2,3.106,3.5382
+2018,Gradient boosting,0,DEU,8073,3,3.354,4.0837
+2018,Gradient boosting,0,DEU,8073,4,3.109,3.9207
+2018,Gradient boosting,0,DEU,8074,1,3.106,3.2952
+2018,Gradient boosting,0,DEU,8074,2,3.354,3.4537
+2018,Gradient boosting,0,DEU,8074,3,3.109,3.5825
+2018,Gradient boosting,0,DEU,8074,4,3.112,3.8364
+2018,Gradient boosting,0,DOM,8071,1,5.474,6.0416
+2018,Gradient boosting,0,DOM,8071,2,6.065,5.6245
+2018,Gradient boosting,0,DOM,8071,3,5.834,5.6894
+2018,Gradient boosting,0,DOM,8071,4,6.065,5.2005
+2018,Gradient boosting,0,DOM,8072,1,6.065,5.3906
+2018,Gradient boosting,0,DOM,8072,2,5.834,5.6564
+2018,Gradient boosting,0,DOM,8072,3,6.065,5.1034
+2018,Gradient boosting,0,DOM,8072,4,6.034,5.372
+2018,Gradient boosting,0,DOM,8073,1,5.834,6.2501
+2018,Gradient boosting,0,DOM,8073,2,6.065,5.8794
+2018,Gradient boosting,0,DOM,8073,3,6.034,6.3777
+2018,Gradient boosting,0,DOM,8073,4,6.649,6.0197
+2018,Gradient boosting,0,DOM,8074,1,6.065,5.4878
+2018,Gradient boosting,0,DOM,8074,2,6.034,6.0469
+2018,Gradient boosting,0,DOM,8074,3,6.649,6.4163
+2018,Gradient boosting,0,DOM,8074,4,6.734,5.9956
+2018,Gradient boosting,0,FIN,8071,1,8.759,8.5192
+2018,Gradient boosting,0,FIN,8071,2,8.172,9.3988
+2018,Gradient boosting,0,FIN,8071,3,6.521,7.1389
+2018,Gradient boosting,0,FIN,8071,4,5.978,7.2106
+2018,Gradient boosting,0,FIN,8072,1,8.172,9.2791
+2018,Gradient boosting,0,FIN,8072,2,6.521,7.1382
+2018,Gradient boosting,0,FIN,8072,3,5.978,7.2572
+2018,Gradient boosting,0,FIN,8072,4,7.062,8.6266
+2018,Gradient boosting,0,FIN,8073,1,6.521,6.533
+2018,Gradient boosting,0,FIN,8073,2,5.978,6.1705
+2018,Gradient boosting,0,FIN,8073,3,7.062,7.5335
+2018,Gradient boosting,0,FIN,8073,4,7.651,7.8423
+2018,Gradient boosting,0,FIN,8074,1,5.978,6.4086
+2018,Gradient boosting,0,FIN,8074,2,7.062,7.8008
+2018,Gradient boosting,0,FIN,8074,3,7.651,7.2798
+2018,Gradient boosting,0,FIN,8074,4,6.015,5.7078
+2018,Gradient boosting,0,GRC,8071,1,21.068,21.5082
+2018,Gradient boosting,0,GRC,8071,2,18.939,20.0218
+2018,Gradient boosting,0,GRC,8071,3,17.881,18.968
+2018,Gradient boosting,0,GRC,8071,4,18.617,19.8287
+2018,Gradient boosting,0,GRC,8072,1,18.939,19.7741
+2018,Gradient boosting,0,GRC,8072,2,17.881,18.7104
+2018,Gradient boosting,0,GRC,8072,3,18.617,19.6766
+2018,Gradient boosting,0,GRC,8072,4,18.632,19.5407
+2018,Gradient boosting,0,GRC,8073,1,17.881,18.2074
+2018,Gradient boosting,0,GRC,8073,2,18.617,19.1612
+2018,Gradient boosting,0,GRC,8073,3,18.632,18.6442
+2018,Gradient boosting,0,GRC,8073,4,16.851,17.1414
+2018,Gradient boosting,0,GRC,8074,1,18.617,18.4694
+2018,Gradient boosting,0,GRC,8074,2,18.632,19.0336
+2018,Gradient boosting,0,GRC,8074,3,16.851,17.0578
+2018,Gradient boosting,0,GRC,8074,4,16.215,16.3327
+2018,Gradient boosting,0,HUN,8071,1,3.795,4.0307
+2018,Gradient boosting,0,HUN,8071,2,3.515,3.3438
+2018,Gradient boosting,0,HUN,8071,3,3.767,3.3412
+2018,Gradient boosting,0,HUN,8071,4,3.591,3.2281
+2018,Gradient boosting,0,HUN,8072,1,3.515,3.3911
+2018,Gradient boosting,0,HUN,8072,2,3.767,3.4015
+2018,Gradient boosting,0,HUN,8072,3,3.591,3.2878
+2018,Gradient boosting,0,HUN,8072,4,3.537,3.5185
+2018,Gradient boosting,0,HUN,8073,1,3.767,3.478
+2018,Gradient boosting,0,HUN,8073,2,3.591,3.1469
+2018,Gradient boosting,0,HUN,8073,3,3.537,3.4684
+2018,Gradient boosting,0,HUN,8073,4,3.35,3.0619
+2018,Gradient boosting,0,HUN,8074,1,3.591,3.5884
+2018,Gradient boosting,0,HUN,8074,2,3.537,3.7267
+2018,Gradient boosting,0,HUN,8074,3,3.35,3.5105
+2018,Gradient boosting,0,HUN,8074,4,3.48,3.6346
+2018,Gradient boosting,0,ITA,8071,1,11.521,11.5047
+2018,Gradient boosting,0,ITA,8071,2,10.614,10.5916
+2018,Gradient boosting,0,ITA,8071,3,9.269,10.3405
+2018,Gradient boosting,0,ITA,8071,4,10.739,11.0109
+2018,Gradient boosting,0,ITA,8072,1,10.614,10.6457
+2018,Gradient boosting,0,ITA,8072,2,9.269,10.1392
+2018,Gradient boosting,0,ITA,8072,3,10.739,10.6051
+2018,Gradient boosting,0,ITA,8072,4,10.997,11.2575
+2018,Gradient boosting,0,ITA,8073,1,9.269,10.2539
+2018,Gradient boosting,0,ITA,8073,2,10.739,10.8714
+2018,Gradient boosting,0,ITA,8073,3,10.997,11.2263
+2018,Gradient boosting,0,ITA,8073,4,9.669,10.2622
+2018,Gradient boosting,0,ITA,8074,1,10.739,9.9167
+2018,Gradient boosting,0,ITA,8074,2,10.997,10.4304
+2018,Gradient boosting,0,ITA,8074,3,9.669,9.6534
+2018,Gradient boosting,0,ITA,8074,4,9.03,8.729
+2018,Gradient boosting,0,LTU,8071,1,7.163,7.0022
+2018,Gradient boosting,0,LTU,8071,2,5.9,6.6821
+2018,Gradient boosting,0,LTU,8071,3,5.57,6.9602
+2018,Gradient boosting,0,LTU,8071,4,5.972,6.7813
+2018,Gradient boosting,0,LTU,8072,1,5.9,6.7293
+2018,Gradient boosting,0,LTU,8072,2,5.57,7.1227
+2018,Gradient boosting,0,LTU,8072,3,5.972,6.9611
+2018,Gradient boosting,0,LTU,8072,4,6.474,8.5729
+2018,Gradient boosting,0,LTU,8073,1,5.57,5.9116
+2018,Gradient boosting,0,LTU,8073,2,5.972,6.0582
+2018,Gradient boosting,0,LTU,8073,3,6.474,6.2047
+2018,Gradient boosting,0,LTU,8073,4,6.129,7.0669
+2018,Gradient boosting,0,LTU,8074,1,5.972,5.6506
+2018,Gradient boosting,0,LTU,8074,2,6.474,6.1457
+2018,Gradient boosting,0,LTU,8074,3,6.129,5.7947
+2018,Gradient boosting,0,LTU,8074,4,6.058,6.663
+2018,Gradient boosting,0,MEX,8071,1,3.108,3.4991
+2018,Gradient boosting,0,MEX,8071,2,3.315,3.4842
+2018,Gradient boosting,0,MEX,8071,3,3.425,4.0534
+2018,Gradient boosting,0,MEX,8071,4,3.246,3.6591
+2018,Gradient boosting,0,MEX,8072,1,3.315,3.1692
+2018,Gradient boosting,0,MEX,8072,2,3.425,3.4122
+2018,Gradient boosting,0,MEX,8072,3,3.246,3.2113
+2018,Gradient boosting,0,MEX,8072,4,3.327,3.8194
+2018,Gradient boosting,0,MEX,8073,1,3.425,3.8259
+2018,Gradient boosting,0,MEX,8073,2,3.246,3.5247
+2018,Gradient boosting,0,MEX,8073,3,3.327,3.8967
+2018,Gradient boosting,0,MEX,8073,4,3.507,4.2039
+2018,Gradient boosting,0,MEX,8074,1,3.246,3.1834
+2018,Gradient boosting,0,MEX,8074,2,3.327,3.187
+2018,Gradient boosting,0,MEX,8074,3,3.507,3.9472
+2018,Gradient boosting,0,MEX,8074,4,3.712,4.0819
+2018,Gradient boosting,0,MKD,8071,1,22.346,22.5827
+2018,Gradient boosting,0,MKD,8071,2,21.513,21.0837
+2018,Gradient boosting,0,MKD,8071,3,21.024,20.6179
+2018,Gradient boosting,0,MKD,8071,4,19.962,20.5873
+2018,Gradient boosting,0,MKD,8072,1,21.513,21.4959
+2018,Gradient boosting,0,MKD,8072,2,21.024,20.6008
+2018,Gradient boosting,0,MKD,8072,3,19.962,21.2845
+2018,Gradient boosting,0,MKD,8072,4,18.051,20.5487
+2018,Gradient boosting,0,MKD,8073,1,21.024,21.0126
+2018,Gradient boosting,0,MKD,8073,2,19.962,20.678
+2018,Gradient boosting,0,MKD,8073,3,18.051,20.6923
+2018,Gradient boosting,0,MKD,8073,4,17.553,19.8757
+2018,Gradient boosting,0,MKD,8074,1,19.962,21.2612
+2018,Gradient boosting,0,MKD,8074,2,18.051,20.8069
+2018,Gradient boosting,0,MKD,8074,3,17.553,19.5045
+2018,Gradient boosting,0,MKD,8074,4,17.142,18.9648
+2018,Gradient boosting,0,MNE,8071,1,16.161,17.5433
+2018,Gradient boosting,0,MNE,8071,2,14.474,15.703
+2018,Gradient boosting,0,MNE,8071,3,14.118,14.8696
+2018,Gradient boosting,0,MNE,8071,4,16.071,15.9963
+2018,Gradient boosting,0,MNE,8072,1,14.474,14.5885
+2018,Gradient boosting,0,MNE,8072,2,14.118,13.9672
+2018,Gradient boosting,0,MNE,8072,3,16.071,14.6328
+2018,Gradient boosting,0,MNE,8072,4,15.033,15.0199
+2018,Gradient boosting,0,MNE,8073,1,14.118,14.1416
+2018,Gradient boosting,0,MNE,8073,2,16.071,14.3298
+2018,Gradient boosting,0,MNE,8073,3,15.033,14.1935
+2018,Gradient boosting,0,MNE,8073,4,14.346,12.2688
+2018,Gradient boosting,0,MNE,8074,1,16.071,15.3301
+2018,Gradient boosting,0,MNE,8074,2,15.033,14.7046
+2018,Gradient boosting,0,MNE,8074,3,14.346,12.8845
+2018,Gradient boosting,0,MNE,8074,4,15.233,12.9029
+2018,Gradient boosting,0,NLD,8071,1,4.368,4.5924
+2018,Gradient boosting,0,NLD,8071,2,3.876,4.0522
+2018,Gradient boosting,0,NLD,8071,3,3.58,3.6921
+2018,Gradient boosting,0,NLD,8071,4,3.507,3.6502
+2018,Gradient boosting,0,NLD,8072,1,3.876,3.918
+2018,Gradient boosting,0,NLD,8072,2,3.58,3.8785
+2018,Gradient boosting,0,NLD,8072,3,3.507,3.5614
+2018,Gradient boosting,0,NLD,8072,4,3.714,4.1243
+2018,Gradient boosting,0,NLD,8073,1,3.58,3.8065
+2018,Gradient boosting,0,NLD,8073,2,3.507,3.8075
+2018,Gradient boosting,0,NLD,8073,3,3.714,4.0744
+2018,Gradient boosting,0,NLD,8073,4,3.29,3.6899
+2018,Gradient boosting,0,NLD,8074,1,3.507,3.4578
+2018,Gradient boosting,0,NLD,8074,2,3.714,4.0033
+2018,Gradient boosting,0,NLD,8074,3,3.29,3.6336
+2018,Gradient boosting,0,NLD,8074,4,3.228,3.7289
+2018,Gradient boosting,0,NOR,8071,1,3.899,4.1913
+2018,Gradient boosting,0,NOR,8071,2,3.825,3.9512
+2018,Gradient boosting,0,NOR,8071,3,3.991,4.1871
+2018,Gradient boosting,0,NOR,8071,4,3.484,3.8796
+2018,Gradient boosting,0,NOR,8072,1,3.825,3.8831
+2018,Gradient boosting,0,NOR,8072,2,3.991,3.9373
+2018,Gradient boosting,0,NOR,8072,3,3.484,3.5949
+2018,Gradient boosting,0,NOR,8072,4,3.781,4.0382
+2018,Gradient boosting,0,NOR,8073,1,3.991,3.7217
+2018,Gradient boosting,0,NOR,8073,2,3.484,3.6742
+2018,Gradient boosting,0,NOR,8073,3,3.781,3.9148
+2018,Gradient boosting,0,NOR,8073,4,3.429,4.0893
+2018,Gradient boosting,0,NOR,8074,1,3.484,3.7765
+2018,Gradient boosting,0,NOR,8074,2,3.781,4.3558
+2018,Gradient boosting,0,NOR,8074,3,3.429,4.1678
+2018,Gradient boosting,0,NOR,8074,4,3.79,4.3655
+2018,Gradient boosting,0,PER,8071,1,4.642,4.6671
+2018,Gradient boosting,0,PER,8071,2,3.51,3.8616
+2018,Gradient boosting,0,PER,8071,3,3.686,3.5756
+2018,Gradient boosting,0,PER,8071,4,2.951,3.189
+2018,Gradient boosting,0,PER,8072,1,3.51,3.6609
+2018,Gradient boosting,0,PER,8072,2,3.686,3.3355
+2018,Gradient boosting,0,PER,8072,3,2.951,2.919
+2018,Gradient boosting,0,PER,8072,4,4.493,4.6799
+2018,Gradient boosting,0,PER,8073,1,3.686,3.357
+2018,Gradient boosting,0,PER,8073,2,2.951,2.7731
+2018,Gradient boosting,0,PER,8073,3,4.493,4.6451
+2018,Gradient boosting,0,PER,8073,4,3.274,3.5098
+2018,Gradient boosting,0,PER,8074,1,2.951,3.0802
+2018,Gradient boosting,0,PER,8074,2,4.493,4.8671
+2018,Gradient boosting,0,PER,8074,3,3.274,4.0929
+2018,Gradient boosting,0,PER,8074,4,3.578,3.7475
+2018,Gradient boosting,0,POL,8071,1,4.15,4.5646
+2018,Gradient boosting,0,POL,8071,2,3.594,3.96
+2018,Gradient boosting,0,POL,8071,3,3.817,4.1688
+2018,Gradient boosting,0,POL,8071,4,3.779,4.1324
+2018,Gradient boosting,0,POL,8072,1,3.594,3.7969
+2018,Gradient boosting,0,POL,8072,2,3.817,3.7758
+2018,Gradient boosting,0,POL,8072,3,3.779,3.9812
+2018,Gradient boosting,0,POL,8072,4,3.926,3.7402
+2018,Gradient boosting,0,POL,8073,1,3.817,3.6358
+2018,Gradient boosting,0,POL,8073,2,3.779,3.4586
+2018,Gradient boosting,0,POL,8073,3,3.926,3.9425
+2018,Gradient boosting,0,POL,8073,4,3.187,2.8976
+2018,Gradient boosting,0,POL,8074,1,3.779,3.8502
+2018,Gradient boosting,0,POL,8074,2,3.926,4.1086
+2018,Gradient boosting,0,POL,8074,3,3.187,3.4604
+2018,Gradient boosting,0,POL,8074,4,3.089,3.2037
+2018,Gradient boosting,0,PRT,8071,1,7.846,8.1672
+2018,Gradient boosting,0,PRT,8071,2,6.733,7.2643
+2018,Gradient boosting,0,PRT,8071,3,6.704,6.8678
+2018,Gradient boosting,0,PRT,8071,4,6.587,7.1734
+2018,Gradient boosting,0,PRT,8072,1,6.733,6.9679
+2018,Gradient boosting,0,PRT,8072,2,6.704,6.5431
+2018,Gradient boosting,0,PRT,8072,3,6.587,6.4105
+2018,Gradient boosting,0,PRT,8072,4,6.733,7.2197
+2018,Gradient boosting,0,PRT,8073,1,6.704,6.513
+2018,Gradient boosting,0,PRT,8073,2,6.587,6.7582
+2018,Gradient boosting,0,PRT,8073,3,6.733,7.1999
+2018,Gradient boosting,0,PRT,8073,4,6.197,6.4307
+2018,Gradient boosting,0,PRT,8074,1,6.587,6.6405
+2018,Gradient boosting,0,PRT,8074,2,6.733,6.9682
+2018,Gradient boosting,0,PRT,8074,3,6.197,6.1376
+2018,Gradient boosting,0,PRT,8074,4,6.082,6.5545
+2018,Gradient boosting,0,ROU,8071,1,4.654,5.0786
+2018,Gradient boosting,0,ROU,8071,2,4.122,4.4201
+2018,Gradient boosting,0,ROU,8071,3,3.872,4.5744
+2018,Gradient boosting,0,ROU,8071,4,4.114,4.5128
+2018,Gradient boosting,0,ROU,8072,1,4.122,4.1733
+2018,Gradient boosting,0,ROU,8072,2,3.872,4.0807
+2018,Gradient boosting,0,ROU,8072,3,4.114,4.2201
+2018,Gradient boosting,0,ROU,8072,4,4.111,4.3186
+2018,Gradient boosting,0,ROU,8073,1,3.872,4.0915
+2018,Gradient boosting,0,ROU,8073,2,4.114,4.1272
+2018,Gradient boosting,0,ROU,8073,3,4.111,4.427
+2018,Gradient boosting,0,ROU,8073,4,3.764,3.6569
+2018,Gradient boosting,0,ROU,8074,1,4.114,4.1633
+2018,Gradient boosting,0,ROU,8074,2,4.111,4.2199
+2018,Gradient boosting,0,ROU,8074,3,3.764,3.8021
+2018,Gradient boosting,0,ROU,8074,4,3.844,4.1155
+2018,Gradient boosting,0,SRB,8071,1,14.852,15.0189
+2018,Gradient boosting,0,SRB,8071,2,11.977,13.1334
+2018,Gradient boosting,0,SRB,8071,3,11.267,13.1053
+2018,Gradient boosting,0,SRB,8071,4,12.929,12.8239
+2018,Gradient boosting,0,SRB,8072,1,11.977,13.5038
+2018,Gradient boosting,0,SRB,8072,2,11.267,13.0978
+2018,Gradient boosting,0,SRB,8072,3,12.929,13.5259
+2018,Gradient boosting,0,SRB,8072,4,12.136,13.9968
+2018,Gradient boosting,0,SRB,8073,1,11.267,11.9442
+2018,Gradient boosting,0,SRB,8073,2,12.929,12.9661
+2018,Gradient boosting,0,SRB,8073,3,12.136,12.041
+2018,Gradient boosting,0,SRB,8073,4,10.305,11.1493
+2018,Gradient boosting,0,SRB,8074,1,12.929,11.7182
+2018,Gradient boosting,0,SRB,8074,2,12.136,12.323
+2018,Gradient boosting,0,SRB,8074,3,10.305,10.4335
+2018,Gradient boosting,0,SRB,8074,4,9.503,9.8089
+2018,Gradient boosting,0,SVN,8071,1,5.933,6.178
+2018,Gradient boosting,0,SVN,8071,2,5.19,5.7377
+2018,Gradient boosting,0,SVN,8071,3,4.979,5.4521
+2018,Gradient boosting,0,SVN,8071,4,4.335,4.9729
+2018,Gradient boosting,0,SVN,8072,1,5.19,5.3476
+2018,Gradient boosting,0,SVN,8072,2,4.979,5.4901
+2018,Gradient boosting,0,SVN,8072,3,4.335,5.0504
+2018,Gradient boosting,0,SVN,8072,4,4.819,5.3125
+2018,Gradient boosting,0,SVN,8073,1,4.979,4.8709
+2018,Gradient boosting,0,SVN,8073,2,4.335,5.1312
+2018,Gradient boosting,0,SVN,8073,3,4.819,5.4572
+2018,Gradient boosting,0,SVN,8073,4,4.203,4.6459
+2018,Gradient boosting,0,SVN,8074,1,4.335,4.7682
+2018,Gradient boosting,0,SVN,8074,2,4.819,5.2395
+2018,Gradient boosting,0,SVN,8074,3,4.203,4.5596
+2018,Gradient boosting,0,SVN,8074,4,4.768,4.2251
+2018,Gradient boosting,0,SWE,8071,1,6.665,6.8698
+2018,Gradient boosting,0,SWE,8071,2,6.871,6.8573
+2018,Gradient boosting,0,SWE,8071,3,6.028,5.8449
+2018,Gradient boosting,0,SWE,8071,4,5.894,5.6789
+2018,Gradient boosting,0,SWE,8072,1,6.871,6.9061
+2018,Gradient boosting,0,SWE,8072,2,6.028,6.1647
+2018,Gradient boosting,0,SWE,8072,3,5.894,6.0964
+2018,Gradient boosting,0,SWE,8072,4,7.331,6.5028
+2018,Gradient boosting,0,SWE,8073,1,6.028,5.7913
+2018,Gradient boosting,0,SWE,8073,2,5.894,5.8922
+2018,Gradient boosting,0,SWE,8073,3,7.331,6.9642
+2018,Gradient boosting,0,SWE,8073,4,7.099,6.831
+2018,Gradient boosting,0,SWE,8074,1,5.894,5.7636
+2018,Gradient boosting,0,SWE,8074,2,7.331,6.4734
+2018,Gradient boosting,0,SWE,8074,3,7.099,6.9242
+2018,Gradient boosting,0,SWE,8074,4,6.586,5.7815
+2018,Gradient boosting,0,TUR,8071,1,10.6,10.8452
+2018,Gradient boosting,0,TUR,8071,2,9.7,9.1137
+2018,Gradient boosting,0,TUR,8071,3,11.1,10.3734
+2018,Gradient boosting,0,TUR,8071,4,12.3,10.382
+2018,Gradient boosting,0,TUR,8072,1,9.7,9.437
+2018,Gradient boosting,0,TUR,8072,2,11.1,9.8855
+2018,Gradient boosting,0,TUR,8072,3,12.3,9.7514
+2018,Gradient boosting,0,TUR,8072,4,14.7,10.4956
+2018,Gradient boosting,0,TUR,8073,1,11.1,10.085
+2018,Gradient boosting,0,TUR,8073,2,12.3,10.0976
+2018,Gradient boosting,0,TUR,8073,3,14.7,10.6318
+2018,Gradient boosting,0,TUR,8073,4,12.8,9.5809
+2018,Gradient boosting,0,TUR,8074,1,12.3,11.1409
+2018,Gradient boosting,0,TUR,8074,2,14.7,11.6773
+2018,Gradient boosting,0,TUR,8074,3,12.8,9.8086
+2018,Gradient boosting,0,TUR,8074,4,14.0,10.6975
+2018,Gradient boosting,0,URY,8071,1,8.781,8.0561
+2018,Gradient boosting,0,URY,8071,2,8.049,7.6836
+2018,Gradient boosting,0,URY,8071,3,8.478,7.5512
+2018,Gradient boosting,0,URY,8071,4,8.149,7.5385
+2018,Gradient boosting,0,URY,8072,1,8.049,8.4776
+2018,Gradient boosting,0,URY,8072,2,8.478,8.1563
+2018,Gradient boosting,0,URY,8072,3,8.149,8.239
+2018,Gradient boosting,0,URY,8073,1,8.478,7.7395
+2018,Gradient boosting,0,URY,8073,2,8.149,7.8674
+2018,Gradient boosting,0,URY,8074,1,8.149,8.103
+2018,SARIMA,0,AUT,8071,1,5.342,5.5378
+2018,SARIMA,0,AUT,8071,2,4.726,5.4271
+2018,SARIMA,0,AUT,8071,3,4.978,5.4878
+2018,SARIMA,0,AUT,8071,4,4.692,5.2747
+2018,SARIMA,0,AUT,8072,1,4.726,5.2932
+2018,SARIMA,0,AUT,8072,2,4.978,5.3931
+2018,SARIMA,0,AUT,8072,3,4.692,5.2087
+2018,SARIMA,0,AUT,8072,4,4.956,5.2892
+2018,SARIMA,0,AUT,8073,1,4.978,4.9813
+2018,SARIMA,0,AUT,8073,2,4.692,4.9213
+2018,SARIMA,0,AUT,8073,3,4.956,5.0892
+2018,SARIMA,0,AUT,8073,4,4.503,4.8755
+2018,SARIMA,0,AUT,8074,1,4.692,4.919
+2018,SARIMA,0,AUT,8074,2,4.956,5.0876
+2018,SARIMA,0,AUT,8074,3,4.503,4.8743
+2018,SARIMA,0,AUT,8074,4,4.546,5.0037
+2018,SARIMA,0,BEL,8071,1,6.137,6.8776
+2018,SARIMA,0,BEL,8071,2,6.079,6.5625
+2018,SARIMA,0,BEL,8071,3,5.892,6.7155
+2018,SARIMA,0,BEL,8071,4,5.691,6.2811
+2018,SARIMA,0,BEL,8072,1,6.079,5.8136
+2018,SARIMA,0,BEL,8072,2,5.892,5.9368
+2018,SARIMA,0,BEL,8072,3,5.691,5.5555
+2018,SARIMA,0,BEL,8072,4,5.626,5.5715
+2018,SARIMA,0,BEL,8073,1,5.892,6.1768
+2018,SARIMA,0,BEL,8073,2,5.691,5.7748
+2018,SARIMA,0,BEL,8073,3,5.626,5.7747
+2018,SARIMA,0,BEL,8073,4,5.301,5.7839
+2018,SARIMA,0,BEL,8074,1,5.691,5.5195
+2018,SARIMA,0,BEL,8074,2,5.626,5.5446
+2018,SARIMA,0,BEL,8074,3,5.301,5.5783
+2018,SARIMA,0,BEL,8074,4,5.332,5.4432
+2018,SARIMA,0,CHE,8071,1,5.225,5.0533
+2018,SARIMA,0,CHE,8071,2,4.619,4.4841
+2018,SARIMA,0,CHE,8071,3,4.416,4.9366
+2018,SARIMA,0,CHE,8071,4,4.596,4.5893
+2018,SARIMA,0,CHE,8072,1,4.619,4.5357
+2018,SARIMA,0,CHE,8072,2,4.416,5.0253
+2018,SARIMA,0,CHE,8072,3,4.596,4.683
+2018,SARIMA,0,CHE,8072,4,4.936,5.1769
+2018,SARIMA,0,CHE,8073,1,4.416,5.0647
+2018,SARIMA,0,CHE,8073,2,4.596,4.7082
+2018,SARIMA,0,CHE,8073,3,4.936,5.187
+2018,SARIMA,0,CHE,8073,4,4.168,4.7359
+2018,SARIMA,0,CHE,8074,1,4.596,4.4664
+2018,SARIMA,0,CHE,8074,2,4.936,5.0613
+2018,SARIMA,0,CHE,8074,3,4.168,4.6986
+2018,SARIMA,0,CHE,8074,4,4.572,4.47
+2018,SARIMA,0,COL,8071,1,10.454,10.555
+2018,SARIMA,0,COL,8071,2,9.011,8.9198
+2018,SARIMA,0,COL,8071,3,9.197,9.2201
+2018,SARIMA,0,COL,8071,4,8.803,8.2973
+2018,SARIMA,0,COL,8072,1,9.011,8.8535
+2018,SARIMA,0,COL,8072,2,9.197,9.1732
+2018,SARIMA,0,COL,8072,3,8.803,8.2669
+2018,SARIMA,0,COL,8072,4,11.53,10.4399
+2018,SARIMA,0,COL,8073,1,9.197,9.2836
+2018,SARIMA,0,COL,8073,2,8.803,8.3493
+2018,SARIMA,0,COL,8073,3,11.53,10.4933
+2018,SARIMA,0,COL,8073,4,9.852,9.0639
+2018,SARIMA,0,COL,8074,1,8.803,8.2889
+2018,SARIMA,0,COL,8074,2,11.53,10.4499
+2018,SARIMA,0,COL,8074,3,9.852,9.0322
+2018,SARIMA,0,COL,8074,4,10.508,9.2986
+2018,SARIMA,0,CYP,8071,1,10.79,10.4216
+2018,SARIMA,0,CYP,8071,2,7.525,8.9988
+2018,SARIMA,0,CYP,8071,3,8.116,8.4316
+2018,SARIMA,0,CYP,8071,4,7.617,8.8497
+2018,SARIMA,0,CYP,8072,1,7.525,9.3201
+2018,SARIMA,0,CYP,8072,2,8.116,8.7223
+2018,SARIMA,0,CYP,8072,3,7.617,9.1068
+2018,SARIMA,0,CYP,8072,4,8.777,9.1999
+2018,SARIMA,0,CYP,8073,1,8.116,7.0613
+2018,SARIMA,0,CYP,8073,2,7.617,7.5917
+2018,SARIMA,0,CYP,8073,3,8.777,7.8688
+2018,SARIMA,0,CYP,8073,4,6.838,5.5554
+2018,SARIMA,0,CYP,8074,1,7.617,8.5675
+2018,SARIMA,0,CYP,8074,2,8.777,9.0276
+2018,SARIMA,0,CYP,8074,3,6.838,6.2484
+2018,SARIMA,0,CYP,8074,4,6.989,6.4001
+2018,SARIMA,0,CZE,8071,1,2.408,2.5868
+2018,SARIMA,0,CZE,8071,2,2.186,2.3884
+2018,SARIMA,0,CZE,8071,3,2.348,2.2088
+2018,SARIMA,0,CZE,8071,4,2.042,2.1367
+2018,SARIMA,0,CZE,8072,1,2.186,2.2221
+2018,SARIMA,0,CZE,8072,2,2.348,2.0588
+2018,SARIMA,0,CZE,8072,3,2.042,1.995
+2018,SARIMA,0,CZE,8072,4,2.026,2.1723
+2018,SARIMA,0,CZE,8073,1,2.348,2.0242
+2018,SARIMA,0,CZE,8073,2,2.042,1.9621
+2018,SARIMA,0,CZE,8073,3,2.026,2.1415
+2018,SARIMA,0,CZE,8073,4,1.897,1.9753
+2018,SARIMA,0,CZE,8074,1,2.042,2.263
+2018,SARIMA,0,CZE,8074,2,2.026,2.4173
+2018,SARIMA,0,CZE,8074,3,1.897,2.2438
+2018,SARIMA,0,CZE,8074,4,2.119,2.2599
+2018,SARIMA,0,DEU,8071,1,3.653,3.8406
+2018,SARIMA,0,DEU,8071,2,3.456,3.6076
+2018,SARIMA,0,DEU,8071,3,3.324,3.3934
+2018,SARIMA,0,DEU,8071,4,3.106,3.2004
+2018,SARIMA,0,DEU,8072,1,3.456,3.4731
+2018,SARIMA,0,DEU,8072,2,3.324,3.2958
+2018,SARIMA,0,DEU,8072,3,3.106,3.1269
+2018,SARIMA,0,DEU,8072,4,3.354,3.422
+2018,SARIMA,0,DEU,8073,1,3.324,3.2836
+2018,SARIMA,0,DEU,8073,2,3.106,3.118
+2018,SARIMA,0,DEU,8073,3,3.354,3.415
+2018,SARIMA,0,DEU,8073,4,3.109,3.2406
+2018,SARIMA,0,DEU,8074,1,3.106,3.1486
+2018,SARIMA,0,DEU,8074,2,3.354,3.4357
+2018,SARIMA,0,DEU,8074,3,3.109,3.2564
+2018,SARIMA,0,DEU,8074,4,3.112,3.0918
+2018,SARIMA,0,DOM,8071,1,5.474,5.3796
+2018,SARIMA,0,DOM,8071,2,6.065,4.9909
+2018,SARIMA,0,DOM,8071,3,5.834,5.5159
+2018,SARIMA,0,DOM,8071,4,6.065,5.1859
+2018,SARIMA,0,DOM,8072,1,6.065,5.088
+2018,SARIMA,0,DOM,8072,2,5.834,5.5985
+2018,SARIMA,0,DOM,8072,3,6.065,5.2639
+2018,SARIMA,0,DOM,8072,4,6.034,5.1708
+2018,SARIMA,0,DOM,8073,1,5.834,6.1642
+2018,SARIMA,0,DOM,8073,2,6.065,6.2333
+2018,SARIMA,0,DOM,8073,3,6.034,6.3565
+2018,SARIMA,0,DOM,8073,4,6.649,6.4659
+2018,SARIMA,0,DOM,8074,1,6.065,5.9419
+2018,SARIMA,0,DOM,8074,2,6.034,6.1136
+2018,SARIMA,0,DOM,8074,3,6.649,6.196
+2018,SARIMA,0,DOM,8074,4,6.734,6.3188
+2018,SARIMA,0,FIN,8071,1,8.759,8.6313
+2018,SARIMA,0,FIN,8071,2,8.172,9.2311
+2018,SARIMA,0,FIN,8071,3,6.521,7.1343
+2018,SARIMA,0,FIN,8071,4,5.978,7.1761
+2018,SARIMA,0,FIN,8072,1,8.172,9.3467
+2018,SARIMA,0,FIN,8072,2,6.521,7.2366
+2018,SARIMA,0,FIN,8072,3,5.978,7.2692
+2018,SARIMA,0,FIN,8072,4,7.062,8.2806
+2018,SARIMA,0,FIN,8073,1,6.521,6.1837
+2018,SARIMA,0,FIN,8073,2,5.978,6.3259
+2018,SARIMA,0,FIN,8073,3,7.062,7.4242
+2018,SARIMA,0,FIN,8073,4,7.651,7.2598
+2018,SARIMA,0,FIN,8074,1,5.978,6.6327
+2018,SARIMA,0,FIN,8074,2,7.062,7.6966
+2018,SARIMA,0,FIN,8074,3,7.651,7.5102
+2018,SARIMA,0,FIN,8074,4,6.015,5.9473
+2018,SARIMA,0,GRC,8071,1,21.068,20.7866
+2018,SARIMA,0,GRC,8071,2,18.939,18.8697
+2018,SARIMA,0,GRC,8071,3,17.881,18.1024
+2018,SARIMA,0,GRC,8071,4,18.617,19.0236
+2018,SARIMA,0,GRC,8072,1,18.939,19.1217
+2018,SARIMA,0,GRC,8072,2,17.881,18.3303
+2018,SARIMA,0,GRC,8072,3,18.617,19.2318
+2018,SARIMA,0,GRC,8072,4,18.632,19.1069
+2018,SARIMA,0,GRC,8073,1,17.881,18.1651
+2018,SARIMA,0,GRC,8073,2,18.617,19.0876
+2018,SARIMA,0,GRC,8073,3,18.632,18.9811
+2018,SARIMA,0,GRC,8073,4,16.851,17.2219
+2018,SARIMA,0,GRC,8074,1,18.617,18.8313
+2018,SARIMA,0,GRC,8074,2,18.632,18.749
+2018,SARIMA,0,GRC,8074,3,16.851,17.0115
+2018,SARIMA,0,GRC,8074,4,16.215,16.0524
+2018,SARIMA,0,HUN,8071,1,3.795,3.9552
+2018,SARIMA,0,HUN,8071,2,3.515,3.8655
+2018,SARIMA,0,HUN,8071,3,3.767,3.8665
+2018,SARIMA,0,HUN,8071,4,3.591,3.78
+2018,SARIMA,0,HUN,8072,1,3.515,3.7228
+2018,SARIMA,0,HUN,8072,2,3.767,3.7386
+2018,SARIMA,0,HUN,8072,3,3.591,3.6651
+2018,SARIMA,0,HUN,8072,4,3.537,3.7989
+2018,SARIMA,0,HUN,8073,1,3.767,3.5484
+2018,SARIMA,0,HUN,8073,2,3.591,3.4929
+2018,SARIMA,0,HUN,8073,3,3.537,3.6348
+2018,SARIMA,0,HUN,8073,4,3.35,3.5698
+2018,SARIMA,0,HUN,8074,1,3.591,3.6905
+2018,SARIMA,0,HUN,8074,2,3.537,3.8179
+2018,SARIMA,0,HUN,8074,3,3.35,3.7359
+2018,SARIMA,0,HUN,8074,4,3.48,3.9405
+2018,SARIMA,0,ITA,8071,1,11.521,11.2394
+2018,SARIMA,0,ITA,8071,2,10.614,10.4686
+2018,SARIMA,0,ITA,8071,3,9.269,10.0145
+2018,SARIMA,0,ITA,8071,4,10.739,10.7721
+2018,SARIMA,0,ITA,8072,1,10.614,10.7227
+2018,SARIMA,0,ITA,8072,2,9.269,10.2451
+2018,SARIMA,0,ITA,8072,3,10.739,10.981
+2018,SARIMA,0,ITA,8072,4,10.997,11.2874
+2018,SARIMA,0,ITA,8073,1,9.269,10.15
+2018,SARIMA,0,ITA,8073,2,10.739,10.892
+2018,SARIMA,0,ITA,8073,3,10.997,11.2077
+2018,SARIMA,0,ITA,8073,4,9.669,10.2027
+2018,SARIMA,0,ITA,8074,1,10.739,10.1079
+2018,SARIMA,0,ITA,8074,2,10.997,10.5113
+2018,SARIMA,0,ITA,8074,3,9.669,9.5408
+2018,SARIMA,0,ITA,8074,4,9.03,8.8402
+2018,SARIMA,0,LTU,8071,1,7.163,7.1699
+2018,SARIMA,0,LTU,8071,2,5.9,6.5396
+2018,SARIMA,0,LTU,8071,3,5.57,6.5275
+2018,SARIMA,0,LTU,8071,4,5.972,6.6555
+2018,SARIMA,0,LTU,8072,1,5.9,6.5334
+2018,SARIMA,0,LTU,8072,2,5.57,6.5218
+2018,SARIMA,0,LTU,8072,3,5.972,6.6504
+2018,SARIMA,0,LTU,8072,4,6.474,6.9202
+2018,SARIMA,0,LTU,8073,1,5.57,5.9386
+2018,SARIMA,0,LTU,8073,2,5.972,6.1131
+2018,SARIMA,0,LTU,8073,3,6.474,6.4265
+2018,SARIMA,0,LTU,8073,4,6.129,5.7252
+2018,SARIMA,0,LTU,8074,1,5.972,5.7776
+2018,SARIMA,0,LTU,8074,2,6.474,6.1219
+2018,SARIMA,0,LTU,8074,3,6.129,5.443
+2018,SARIMA,0,LTU,8074,4,6.058,4.813
+2018,SARIMA,0,MEX,8071,1,3.108,3.2185
+2018,SARIMA,0,MEX,8071,2,3.315,3.2544
+2018,SARIMA,0,MEX,8071,3,3.425,3.3761
+2018,SARIMA,0,MEX,8071,4,3.246,3.1517
+2018,SARIMA,0,MEX,8072,1,3.315,3.1554
+2018,SARIMA,0,MEX,8072,2,3.425,3.2877
+2018,SARIMA,0,MEX,8072,3,3.246,3.0712
+2018,SARIMA,0,MEX,8072,4,3.327,2.9332
+2018,SARIMA,0,MEX,8073,1,3.425,3.4326
+2018,SARIMA,0,MEX,8073,2,3.246,3.2023
+2018,SARIMA,0,MEX,8073,3,3.327,3.051
+2018,SARIMA,0,MEX,8073,4,3.507,3.2243
+2018,SARIMA,0,MEX,8074,1,3.246,3.1954
+2018,SARIMA,0,MEX,8074,2,3.327,3.0449
+2018,SARIMA,0,MEX,8074,3,3.507,3.2186
+2018,SARIMA,0,MEX,8074,4,3.712,3.3148
+2018,SARIMA,0,MKD,8071,1,22.346,22.5628
+2018,SARIMA,0,MKD,8071,2,21.513,21.7781
+2018,SARIMA,0,MKD,8071,3,21.024,21.3395
+2018,SARIMA,0,MKD,8071,4,19.962,21.4551
+2018,SARIMA,0,MKD,8072,1,21.513,21.6538
+2018,SARIMA,0,MKD,8072,2,21.024,21.2546
+2018,SARIMA,0,MKD,8072,3,19.962,21.3767
+2018,SARIMA,0,MKD,8072,4,18.051,21.6979
+2018,SARIMA,0,MKD,8073,1,21.024,21.1742
+2018,SARIMA,0,MKD,8073,2,19.962,21.3223
+2018,SARIMA,0,MKD,8073,3,18.051,21.6556
+2018,SARIMA,0,MKD,8073,4,17.553,20.3286
+2018,SARIMA,0,MKD,8074,1,19.962,21.2356
+2018,SARIMA,0,MKD,8074,2,18.051,21.5978
+2018,SARIMA,0,MKD,8074,3,17.553,20.2842
+2018,SARIMA,0,MKD,8074,4,17.142,19.7494
+2018,SARIMA,0,MNE,8071,1,16.161,17.2774
+2018,SARIMA,0,MNE,8071,2,14.474,16.2111
+2018,SARIMA,0,MNE,8071,3,14.118,15.6732
+2018,SARIMA,0,MNE,8071,4,16.071,17.1523
+2018,SARIMA,0,MNE,8072,1,14.474,15.608
+2018,SARIMA,0,MNE,8072,2,14.118,15.2899
+2018,SARIMA,0,MNE,8072,3,16.071,16.9418
+2018,SARIMA,0,MNE,8072,4,15.033,16.6872
+2018,SARIMA,0,MNE,8073,1,14.118,14.5574
+2018,SARIMA,0,MNE,8073,2,16.071,16.5855
+2018,SARIMA,0,MNE,8073,3,15.033,16.3514
+2018,SARIMA,0,MNE,8073,4,14.346,14.7929
+2018,SARIMA,0,MNE,8074,1,16.071,16.3779
+2018,SARIMA,0,MNE,8074,2,15.033,16.2117
+2018,SARIMA,0,MNE,8074,3,14.346,14.6406
+2018,SARIMA,0,MNE,8074,4,15.233,14.0526
+2018,SARIMA,0,NLD,8071,1,4.368,4.4581
+2018,SARIMA,0,NLD,8071,2,3.876,4.0796
+2018,SARIMA,0,NLD,8071,3,3.58,3.7979
+2018,SARIMA,0,NLD,8071,4,3.507,3.6168
+2018,SARIMA,0,NLD,8072,1,3.876,3.9986
+2018,SARIMA,0,NLD,8072,2,3.58,3.725
+2018,SARIMA,0,NLD,8072,3,3.507,3.551
+2018,SARIMA,0,NLD,8072,4,3.714,3.62
+2018,SARIMA,0,NLD,8073,1,3.58,3.6126
+2018,SARIMA,0,NLD,8073,2,3.507,3.4486
+2018,SARIMA,0,NLD,8073,3,3.714,3.5275
+2018,SARIMA,0,NLD,8073,4,3.29,3.2702
+2018,SARIMA,0,NLD,8074,1,3.507,3.4191
+2018,SARIMA,0,NLD,8074,2,3.714,3.5008
+2018,SARIMA,0,NLD,8074,3,3.29,3.2455
+2018,SARIMA,0,NLD,8074,4,3.228,3.1913
+2018,SARIMA,0,NOR,8071,1,3.899,3.8823
+2018,SARIMA,0,NOR,8071,2,3.825,3.8145
+2018,SARIMA,0,NOR,8071,3,3.991,3.6091
+2018,SARIMA,0,NOR,8071,4,3.484,3.4079
+2018,SARIMA,0,NOR,8072,1,3.825,3.8295
+2018,SARIMA,0,NOR,8072,2,3.991,3.6228
+2018,SARIMA,0,NOR,8072,3,3.484,3.4203
+2018,SARIMA,0,NOR,8072,4,3.781,3.5483
+2018,SARIMA,0,NOR,8073,1,3.991,3.6187
+2018,SARIMA,0,NOR,8073,2,3.484,3.4166
+2018,SARIMA,0,NOR,8073,3,3.781,3.545
+2018,SARIMA,0,NOR,8073,4,3.429,3.5047
+2018,SARIMA,0,NOR,8074,1,3.484,3.752
+2018,SARIMA,0,NOR,8074,2,3.781,3.8471
+2018,SARIMA,0,NOR,8074,3,3.429,3.7769
+2018,SARIMA,0,NOR,8074,4,3.79,3.8798
+2018,SARIMA,0,PER,8071,1,4.642,4.864
+2018,SARIMA,0,PER,8071,2,3.51,4.141
+2018,SARIMA,0,PER,8071,3,3.686,3.3629
+2018,SARIMA,0,PER,8071,4,2.951,3.0996
+2018,SARIMA,0,PER,8072,1,3.51,4.0887
+2018,SARIMA,0,PER,8072,2,3.686,3.3374
+2018,SARIMA,0,PER,8072,3,2.951,3.084
+2018,SARIMA,0,PER,8072,4,4.493,4.6322
+2018,SARIMA,0,PER,8073,1,3.686,3.1742
+2018,SARIMA,0,PER,8073,2,2.951,3.0322
+2018,SARIMA,0,PER,8073,3,4.493,4.6741
+2018,SARIMA,0,PER,8073,4,3.274,3.8733
+2018,SARIMA,0,PER,8074,1,2.951,3.182
+2018,SARIMA,0,PER,8074,2,4.493,4.7368
+2018,SARIMA,0,PER,8074,3,3.274,3.9026
+2018,SARIMA,0,PER,8074,4,3.578,3.5325
+2018,SARIMA,0,POL,8071,1,4.15,4.4949
+2018,SARIMA,0,POL,8071,2,3.594,4.1044
+2018,SARIMA,0,POL,8071,3,3.817,3.9648
+2018,SARIMA,0,POL,8071,4,3.779,3.9847
+2018,SARIMA,0,POL,8072,1,3.594,3.7909
+2018,SARIMA,0,POL,8072,2,3.817,3.6785
+2018,SARIMA,0,POL,8072,3,3.779,3.7216
+2018,SARIMA,0,POL,8072,4,3.926,3.6038
+2018,SARIMA,0,POL,8073,1,3.817,3.4983
+2018,SARIMA,0,POL,8073,2,3.779,3.5593
+2018,SARIMA,0,POL,8073,3,3.926,3.4559
+2018,SARIMA,0,POL,8073,4,3.187,2.8891
+2018,SARIMA,0,POL,8074,1,3.779,3.8503
+2018,SARIMA,0,POL,8074,2,3.926,3.7224
+2018,SARIMA,0,POL,8074,3,3.187,3.1347
+2018,SARIMA,0,POL,8074,4,3.089,3.3384
+2018,SARIMA,0,PRT,8071,1,7.846,7.9529
+2018,SARIMA,0,PRT,8071,2,6.733,7.1503
+2018,SARIMA,0,PRT,8071,3,6.704,7.0337
+2018,SARIMA,0,PRT,8071,4,6.587,6.781
+2018,SARIMA,0,PRT,8072,1,6.733,7.054
+2018,SARIMA,0,PRT,8072,2,6.704,6.9469
+2018,SARIMA,0,PRT,8072,3,6.587,6.6998
+2018,SARIMA,0,PRT,8072,4,6.733,6.617
+2018,SARIMA,0,PRT,8073,1,6.704,6.6553
+2018,SARIMA,0,PRT,8073,2,6.587,6.4355
+2018,SARIMA,0,PRT,8073,3,6.733,6.3779
+2018,SARIMA,0,PRT,8073,4,6.197,5.6665
+2018,SARIMA,0,PRT,8074,1,6.587,6.4793
+2018,SARIMA,0,PRT,8074,2,6.733,6.4174
+2018,SARIMA,0,PRT,8074,3,6.197,5.7021
+2018,SARIMA,0,PRT,8074,4,6.082,5.7661
+2018,SARIMA,0,ROU,8071,1,4.654,5.0615
+2018,SARIMA,0,ROU,8071,2,4.122,4.5994
+2018,SARIMA,0,ROU,8071,3,3.872,4.7175
+2018,SARIMA,0,ROU,8071,4,4.114,5.0058
+2018,SARIMA,0,ROU,8072,1,4.122,4.2317
+2018,SARIMA,0,ROU,8072,2,3.872,4.3784
+2018,SARIMA,0,ROU,8072,3,4.114,4.6818
+2018,SARIMA,0,ROU,8072,4,4.111,4.9117
+2018,SARIMA,0,ROU,8073,1,3.872,4.2784
+2018,SARIMA,0,ROU,8073,2,4.114,4.592
+2018,SARIMA,0,ROU,8073,3,4.111,4.83
+2018,SARIMA,0,ROU,8073,4,3.764,4.3384
+2018,SARIMA,0,ROU,8074,1,4.114,4.2149
+2018,SARIMA,0,ROU,8074,2,4.111,4.4828
+2018,SARIMA,0,ROU,8074,3,3.764,4.021
+2018,SARIMA,0,ROU,8074,4,3.844,4.1581
+2018,SARIMA,0,SRB,8071,1,14.852,15.1447
+2018,SARIMA,0,SRB,8071,2,11.977,9.765
+2018,SARIMA,0,SRB,8071,3,11.267,8.0292
+2018,SARIMA,0,SRB,8071,4,12.929,10.3863
+2018,SARIMA,0,SRB,8072,1,11.977,9.6052
+2018,SARIMA,0,SRB,8072,2,11.267,7.9301
+2018,SARIMA,0,SRB,8072,3,12.929,10.3168
+2018,SARIMA,0,SRB,8072,4,12.136,12.8088
+2018,SARIMA,0,SRB,8073,1,11.267,10.0388
+2018,SARIMA,0,SRB,8073,2,12.929,11.4863
+2018,SARIMA,0,SRB,8073,3,12.136,13.3777
+2018,SARIMA,0,SRB,8073,4,10.305,9.0353
+2018,SARIMA,0,SRB,8074,1,12.929,12.4331
+2018,SARIMA,0,SRB,8074,2,12.136,13.8704
+2018,SARIMA,0,SRB,8074,3,10.305,10.0384
+2018,SARIMA,0,SRB,8074,4,9.503,9.6979
+2018,SARIMA,0,SVN,8071,1,5.933,5.8023
+2018,SARIMA,0,SVN,8071,2,5.19,5.2319
+2018,SARIMA,0,SVN,8071,3,4.979,5.1409
+2018,SARIMA,0,SVN,8071,4,4.335,5.2496
+2018,SARIMA,0,SVN,8072,1,5.19,5.3515
+2018,SARIMA,0,SVN,8072,2,4.979,5.2531
+2018,SARIMA,0,SVN,8072,3,4.335,5.3523
+2018,SARIMA,0,SVN,8072,4,4.819,5.5415
+2018,SARIMA,0,SVN,8073,1,4.979,5.1084
+2018,SARIMA,0,SVN,8073,2,4.335,5.2155
+2018,SARIMA,0,SVN,8073,3,4.819,5.4188
+2018,SARIMA,0,SVN,8073,4,4.203,4.9327
+2018,SARIMA,0,SVN,8074,1,4.335,5.1013
+2018,SARIMA,0,SVN,8074,2,4.819,5.3181
+2018,SARIMA,0,SVN,8074,3,4.203,4.8397
+2018,SARIMA,0,SVN,8074,4,4.768,4.884
+2018,SARIMA,0,SWE,8071,1,6.665,6.8296
+2018,SARIMA,0,SWE,8071,2,6.871,6.9295
+2018,SARIMA,0,SWE,8071,3,6.028,6.0271
+2018,SARIMA,0,SWE,8071,4,5.894,5.8893
+2018,SARIMA,0,SWE,8072,1,6.871,6.7816
+2018,SARIMA,0,SWE,8072,2,6.028,5.8942
+2018,SARIMA,0,SWE,8072,3,5.894,5.7693
+2018,SARIMA,0,SWE,8072,4,7.331,6.3195
+2018,SARIMA,0,SWE,8073,1,6.028,5.9747
+2018,SARIMA,0,SWE,8073,2,5.894,5.8415
+2018,SARIMA,0,SWE,8073,3,7.331,6.3843
+2018,SARIMA,0,SWE,8073,4,7.099,6.5733
+2018,SARIMA,0,SWE,8074,1,5.894,5.8894
+2018,SARIMA,0,SWE,8074,2,7.331,6.4274
+2018,SARIMA,0,SWE,8074,3,7.099,6.6121
+2018,SARIMA,0,SWE,8074,4,6.586,5.8571
+2018,SARIMA,0,TUR,8071,1,10.6,10.6992
+2018,SARIMA,0,TUR,8071,2,9.7,9.0369
+2018,SARIMA,0,TUR,8071,3,11.1,9.7991
+2018,SARIMA,0,TUR,8071,4,12.3,10.1265
+2018,SARIMA,0,TUR,8072,1,9.7,8.9492
+2018,SARIMA,0,TUR,8072,2,11.1,9.7152
+2018,SARIMA,0,TUR,8072,3,12.3,10.0503
+2018,SARIMA,0,TUR,8072,4,14.7,10.4916
+2018,SARIMA,0,TUR,8073,1,11.1,10.3761
+2018,SARIMA,0,TUR,8073,2,12.3,10.6469
+2018,SARIMA,0,TUR,8073,3,14.7,11.0219
+2018,SARIMA,0,TUR,8073,4,12.8,9.4912
+2018,SARIMA,0,TUR,8074,1,12.3,11.301
+2018,SARIMA,0,TUR,8074,2,14.7,11.633
+2018,SARIMA,0,TUR,8074,3,12.8,10.0449
+2018,SARIMA,0,TUR,8074,4,14.0,10.6078
+2018,SARIMA,0,URY,8071,1,8.781,7.9148
+2018,SARIMA,0,URY,8071,2,8.049,8.0417
+2018,SARIMA,0,URY,8071,3,8.478,8.2512
+2018,SARIMA,0,URY,8071,4,8.149,8.0075
+2018,SARIMA,0,URY,8072,1,8.049,8.8195
+2018,SARIMA,0,URY,8072,2,8.478,8.95
+2018,SARIMA,0,URY,8072,3,8.149,8.6355
+2018,SARIMA,0,URY,8073,1,8.478,8.2461
+2018,SARIMA,0,URY,8073,2,8.149,7.9954
+2018,SARIMA,0,URY,8074,1,8.149,8.206

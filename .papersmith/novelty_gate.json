@@ -1,11 +1,19 @@
 {
   "schema": 1,
   "status": "approved",
-  "decided_at": "2026-12-18T22:46:44+00:00",
+  "decided_at": "2026-12-24T02:28:29+00:00",
   "actor": "operator",
-  "rationale": "Operator, verbatim, 2026-12-18: \"si, apruebo la novedad\". Read on the v05 held-out run (Unemployment-Forecast-Heldout): novelty partially justified at one quarter (pooled LSTNet h1 -0.088 pp, both bounds below zero); H8 inconclusive, H13 not supported, H9/H12 supported, H10/H11 inconclusive, H14 supported; contribution type Use-Inspired.",
+  "rationale": "Operator, verbatim, 2026-12-23: \"sí, apruebo el plan, empieza la reescritura\". The plan as put to the operator: the main model excludes GDP growth, because the pilot rule fixed before the run was not met; the results of 2023-2025 without GDP are the main results; the version with GDP and the 2026 window, including the pre-specified test that was not supported (H15, +0.016 pp, upper bound +0.081), are reported as robustness, and in the abstract and the limitations. Novelty bounded to 2023-2025: one-quarter error below the pooled LSTNet (-0.088 pp). The operator also asks that the paper present an acceptable forecaster with strong explainability (phase planes, local biplots), not only a gain in prediction.",
   "target_stage": "scaffolding",
-  "history": [],
+  "history": [
+    {
+      "status": "approved",
+      "decided_at": "2026-12-18T22:46:44+00:00",
+      "actor": "operator",
+      "rationale": "Operator, verbatim, 2026-12-18: \"si, apruebo la novedad\". Read on the v05 held-out run (Unemployment-Forecast-Heldout): novelty partially justified at one quarter (pooled LSTNet h1 -0.088 pp, both bounds below zero); H8 inconclusive, H13 not supported, H9/H12 supported, H10/H11 inconclusive, H14 supported; contribution type Use-Inspired.",
+      "target_stage": "scaffolding"
+    }
+  ],
   "poc": {
     "status": "approved",
     "decided_at": "2026-12-18T21:26:54+00:00",

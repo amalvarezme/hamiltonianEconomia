@@ -1,0 +1,48 @@
+path | fold | n | psanh | ridge-line+SARIMA | psanh+SARIMA | SARIMA | Ridge | Gradient boosting | LSTNet
+2012 97 0.708 0.612 0.634 0.703 0.775 0.739 0.674
+2013 97 0.782 0.633 0.699 0.710 0.767 0.780 0.767
+2014 93 0.575 0.464 0.508 0.597 0.598 0.614 0.590
+2015 96 0.561 0.506 0.477 0.556 0.708 0.607 0.548
+2016 102 0.577 0.525 0.545 0.600 0.655 0.633 0.636
+2017 108 0.666 0.494 0.560 0.544 0.678 0.626 0.642
+2018 105 0.571 0.491 0.480 0.530 0.646 0.534 0.527
+2019 96 0.679 0.652 0.648 0.693 0.754 0.632 0.734
+2020 83 1.312 1.246 1.268 1.293 1.298 1.324 1.303
+2021 74 0.813 0.962 0.945 1.146 0.893 1.071 0.902
+2022 20 0.509 0.506 0.561 0.773 0.512 0.565 0.442
+all 971 0.707 0.637 0.656 0.716 0.759 0.734 0.712
+no pandemic target 822 0.633 0.553 0.574 0.635 0.690 0.659 0.630
+2019 to 2022, no pandemic target 124 0.629 0.674 0.671 0.808 0.696 0.730 0.654
+  no pandemic target: ridge-line+SARIMA - psanh -0.080 [-0.129,-0.036] p 0.005 better 21/28
+  no pandemic target: psanh - SARIMA -0.002 [-0.053,+0.048] p 1.000 better 15/28
+  no pandemic target: ridge-line+SARIMA - SARIMA -0.082 [-0.138,-0.040] p 0.000 better 22/28
+  no pandemic target: psanh - LSTNet +0.003 [-0.030,+0.037] p 0.973 better 15/28
+  no pandemic target: ridge-line+SARIMA - LSTNet -0.077 [-0.130,-0.025] p 0.001 better 24/28
+  no pandemic target: psanh - Ridge -0.057 [-0.103,-0.010] p 0.006 better 21/28
+  no pandemic target: ridge-line+SARIMA - Ridge -0.137 [-0.174,-0.105] p 0.000 better 27/28
+  no pandemic target: psanh - Gradient boosting -0.026 [-0.059,+0.017] p 0.034 better 21/28
+  no pandemic target: ridge-line+SARIMA - Gradient boosting -0.106 [-0.151,-0.069] p 0.000 better 23/28
+one | fold | n | psanh | ridge-line+SARIMA | psanh+SARIMA | SARIMA | Ridge | Gradient boosting | LSTNet
+2012 100 0.392 0.415 0.412 0.501 0.437 0.442 0.431
+2013 100 0.452 0.420 0.403 0.440 0.508 0.502 0.524
+2014 96 0.425 0.397 0.430 0.482 0.459 0.477 0.446
+2015 96 0.393 0.371 0.366 0.435 0.522 0.446 0.421
+2016 104 0.394 0.355 0.363 0.395 0.479 0.439 0.432
+2017 109 0.409 0.324 0.363 0.402 0.459 0.408 0.454
+2018 108 0.410 0.333 0.340 0.358 0.429 0.355 0.360
+2019 107 0.334 0.329 0.316 0.388 0.427 0.323 0.317
+2020 93 0.867 0.819 0.836 0.861 0.849 0.824 0.846
+2021 80 0.472 0.558 0.574 0.770 0.699 0.568 0.642
+2022 82 0.438 0.438 0.448 0.515 0.399 0.416 0.390
+all 1075 0.449 0.425 0.434 0.494 0.510 0.467 0.472
+no pandemic target 986 0.403 0.381 0.388 0.450 0.470 0.425 0.428
+2019 to 2022, no pandemic target 273 0.383 0.404 0.405 0.506 0.471 0.394 0.403
+  no pandemic target: ridge-line+SARIMA - psanh -0.022 [-0.038,-0.008] p 0.011 better 22/28
+  no pandemic target: psanh - SARIMA -0.047 [-0.082,-0.020] p 0.000 better 24/28
+  no pandemic target: ridge-line+SARIMA - SARIMA -0.069 [-0.102,-0.045] p 0.000 better 27/28
+  no pandemic target: psanh - LSTNet -0.025 [-0.047,-0.005] p 0.015 better 21/28
+  no pandemic target: ridge-line+SARIMA - LSTNet -0.047 [-0.071,-0.021] p 0.000 better 24/28
+  no pandemic target: psanh - Ridge -0.067 [-0.117,-0.027] p 0.001 better 19/28
+  no pandemic target: ridge-line+SARIMA - Ridge -0.089 [-0.142,-0.048] p 0.000 better 22/28
+  no pandemic target: psanh - Gradient boosting -0.022 [-0.044,+0.001] p 0.053 better 21/28
+  no pandemic target: ridge-line+SARIMA - Gradient boosting -0.044 [-0.067,-0.022] p 0.000 better 20/28

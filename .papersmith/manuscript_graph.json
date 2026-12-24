@@ -11,6 +11,11 @@
       "to": "hypothesis:H9"
     },
     {
+      "from": "pillar:P8",
+      "rel": "predicts",
+      "to": "hypothesis:H15"
+    },
+    {
       "from": "pillar:P9",
       "rel": "predicts",
       "to": "hypothesis:H10"
@@ -71,6 +76,11 @@
       "to": "novelty_concept:eq:objective"
     },
     {
+      "from": "base_concept:eq:goal",
+      "rel": "builds_on",
+      "to": "novelty_concept:eq:coalition"
+    },
+    {
       "from": "base_concept:eq:shap",
       "rel": "builds_on",
       "to": "novelty_concept:eq:phconditions"
@@ -86,9 +96,9 @@
       "to": "novelty_concept:eq:phconditions"
     },
     {
-      "from": "base_concept:eq:shap",
+      "from": "base_concept:eq:cp",
       "rel": "builds_on",
-      "to": "novelty_concept:eq:gcp"
+      "to": "novelty_concept:eq:band"
     },
     {
       "from": "topic",
@@ -146,116 +156,6 @@
       "to": "pillar:P10"
     },
     {
-      "from": "sota:cite:levin2017markov",
-      "rel": "cited_by",
-      "to": "novelty_concept:eq:split"
-    },
-    {
-      "from": "sota:cite:levin2017markov",
-      "rel": "cited_by",
-      "to": "novelty_concept:eq:start"
-    },
-    {
-      "from": "sota:cite:levin2017markov",
-      "rel": "cited_by",
-      "to": "novelty_concept:eq:hybrid"
-    },
-    {
-      "from": "sota:cite:levin2017markov",
-      "rel": "cited_by",
-      "to": "novelty_concept:eq:loss"
-    },
-    {
-      "from": "sota:cite:levin2017markov",
-      "rel": "cited_by",
-      "to": "novelty_concept:eq:pandemic"
-    },
-    {
-      "from": "sota:cite:levin2017markov",
-      "rel": "cited_by",
-      "to": "novelty_concept:eq:objective"
-    },
-    {
-      "from": "sota:cite:levin2017markov",
-      "rel": "cited_by",
-      "to": "novelty_concept:eq:coalition"
-    },
-    {
-      "from": "sota:cite:levin2017markov",
-      "rel": "cited_by",
-      "to": "novelty_concept:eq:phconditions"
-    },
-    {
-      "from": "sota:cite:levin2017markov",
-      "rel": "cited_by",
-      "to": "novelty_concept:eq:implied"
-    },
-    {
-      "from": "sota:cite:levin2017markov",
-      "rel": "cited_by",
-      "to": "novelty_concept:eq:flow"
-    },
-    {
-      "from": "sota:cite:levin2017markov",
-      "rel": "cited_by",
-      "to": "novelty_concept:eq:gcp"
-    },
-    {
-      "from": "sota:cite:seifert2012stochastic",
-      "rel": "cited_by",
-      "to": "novelty_concept:eq:split"
-    },
-    {
-      "from": "sota:cite:seifert2012stochastic",
-      "rel": "cited_by",
-      "to": "novelty_concept:eq:start"
-    },
-    {
-      "from": "sota:cite:seifert2012stochastic",
-      "rel": "cited_by",
-      "to": "novelty_concept:eq:hybrid"
-    },
-    {
-      "from": "sota:cite:seifert2012stochastic",
-      "rel": "cited_by",
-      "to": "novelty_concept:eq:loss"
-    },
-    {
-      "from": "sota:cite:seifert2012stochastic",
-      "rel": "cited_by",
-      "to": "novelty_concept:eq:pandemic"
-    },
-    {
-      "from": "sota:cite:seifert2012stochastic",
-      "rel": "cited_by",
-      "to": "novelty_concept:eq:objective"
-    },
-    {
-      "from": "sota:cite:seifert2012stochastic",
-      "rel": "cited_by",
-      "to": "novelty_concept:eq:coalition"
-    },
-    {
-      "from": "sota:cite:seifert2012stochastic",
-      "rel": "cited_by",
-      "to": "novelty_concept:eq:phconditions"
-    },
-    {
-      "from": "sota:cite:seifert2012stochastic",
-      "rel": "cited_by",
-      "to": "novelty_concept:eq:implied"
-    },
-    {
-      "from": "sota:cite:seifert2012stochastic",
-      "rel": "cited_by",
-      "to": "novelty_concept:eq:flow"
-    },
-    {
-      "from": "sota:cite:seifert2012stochastic",
-      "rel": "cited_by",
-      "to": "novelty_concept:eq:gcp"
-    },
-    {
       "from": "experiment:E13",
       "rel": "yields",
       "to": "finding:H10",
@@ -278,6 +178,11 @@
       "rel": "yields",
       "to": "finding:H11",
       "verdict": "supported"
+    },
+    {
+      "from": "finding:H11",
+      "rel": "summarized_in",
+      "to": "conclusion:conclusions.concl-block-2"
     },
     {
       "from": "experiment:E12",
@@ -303,15 +208,55 @@
       "verdict": "refuted"
     },
     {
-      "from": "finding:H13",
-      "rel": "summarized_in",
-      "to": "conclusion:conclusions.concl-block-2"
-    },
-    {
       "from": "experiment:E15",
       "rel": "yields",
       "to": "finding:H14",
       "verdict": "supported"
+    },
+    {
+      "from": "experiment:E22",
+      "rel": "yields",
+      "to": "finding:H14",
+      "verdict": "supported"
+    },
+    {
+      "from": "experiment:E21",
+      "rel": "yields",
+      "to": "finding:H15",
+      "verdict": "refuted"
+    },
+    {
+      "from": "experiment:E23",
+      "rel": "yields",
+      "to": "finding:H15",
+      "verdict": "refuted"
+    },
+    {
+      "from": "finding:H15",
+      "rel": "summarized_in",
+      "to": "conclusion:conclusions.concl-block-2"
+    },
+    {
+      "from": "experiment:E24",
+      "rel": "yields",
+      "to": "finding:H16",
+      "verdict": "inconclusive"
+    },
+    {
+      "from": "finding:H16",
+      "rel": "summarized_in",
+      "to": "conclusion:conclusions.concl-block-2"
+    },
+    {
+      "from": "experiment:E25",
+      "rel": "yields",
+      "to": "finding:H17",
+      "verdict": "inconclusive"
+    },
+    {
+      "from": "finding:H17",
+      "rel": "summarized_in",
+      "to": "conclusion:conclusions.concl-block-2"
     },
     {
       "from": "experiment:E14",
@@ -343,11 +288,6 @@
       "verdict": "supported"
     },
     {
-      "from": "finding:H8",
-      "rel": "summarized_in",
-      "to": "conclusion:conclusions.concl-block-2"
-    },
-    {
       "from": "experiment:E12",
       "rel": "yields",
       "to": "finding:H9",
@@ -363,29 +303,24 @@
       "from": "finding:H9",
       "rel": "summarized_in",
       "to": "conclusion:conclusions.concl-block-2"
-    },
-    {
-      "from": "finding:novelty",
-      "rel": "summarized_in",
-      "to": "conclusion:conclusions.concl-block-2"
     }
   ],
   "generated_from": {
-    ".papersmith/model_spec.json": "fe40e2c7677c37d3c859aabf1f9b03d4d6ab2ba52a44844dc4a1bb74b0c5859f",
-    "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v13.md": "abf64742ada9a2e25ff6c57fd4f1a35c666e43da7c565088b01a8d7f8c9fdb6a",
+    ".papersmith/model_spec.json": "e64aee2fa4dfc5a09078253d28557b5a8ce7f2e63a536d038396660027d479d3",
+    "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md": "772aadc6cfcd867bbe36e02175ae3bcaf5582112fd76db5f6b9469bf56f8a318",
     "implementations/unemployment-forecast/Unemployment-Forecast-Full/Results/discussion.json": "129ce70478edbed7f89951b7449a83c671e161d1d31184ed8c348bce6a36f484",
-    "implementations/unemployment-forecast/Unemployment-Forecast-Heldout/Results/discussion.json": "651cfb31168bd4a794ea7dcb9119af84680a02a7159d9d445ff29bbeb8086e5f",
+    "implementations/unemployment-forecast/Unemployment-Forecast-Heldout/Results/discussion.json": "6b3514738d501f4f61839331bccde03499236d1742b1b78ef2c1613715aac2eb",
     "implementations/unemployment-forecast/Unemployment-Forecast-R25-Dev/Results/discussion.json": "3dfea1994e717b1ee0dd8638ce3fe8ec4267e1eed3992850b28925c4b25a194d",
     "implementations/unemployment-forecast/Unemployment-Forecast/Results/discussion.json": "2c58abdd06c060572ceaf83d3865910d64e9797db0e06f8e2a7094d5eac189c4",
-    "paper/.paper-writing/evidence": "78dec54de9897240989ab0c8ca71e6e81ba5aab6b0de89133147209ec23ed6cc",
+    "paper/.paper-writing/evidence": "8aff640c4fe89df506c97d9550b93b6114e6eb55b809eba22d299788a15d8e5a",
     "paper/couplings.json": "f70d7feb05fa0f90cf2e66b56debffb0a200c387402873ee03d405bd44e516d8",
-    "paper/main.tex": "1034d4cb77d31958dc4acb0d3b424c15f246a650fe69e43e6445a397a4b951a0",
-    "paper/refs.bib": "3c25dd71957f20f822f39b6ef15b2c544fea66475d78066b6e246073b5f5166f",
+    "paper/main.tex": "e98b3886d48be54b57429ee437ed9bd71ab6c781ac4f6c4ff64d09789555fcc0",
+    "paper/refs.bib": "07c7b880a5aaa93ef7397479a8459924728ef6f17a024b01309eab89cc445d94",
     "papersmith.yaml": "c0e496b04e3ba531f033439b0f37ff772f2d4570514f78c3441a10fb83f15b7a",
-    "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.md": "8ddae649255031aa2e14a3873a244e9dd693ea5524b278eec09c79919735d648",
-    "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.sky.json": "55bd6274ebea78916822038959e8a6e8e493e2e08989488f4f52b1332289939a",
+    "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.md": "c060bddcb496598146a3bc18a0cce1ea57ac8625736d3489378cd0876372d27d",
+    "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.sky.json": "c45ebb0f737e54ad9de7edbdd46fa6f0b927064f560542006798f7db09096f2f",
     "sota-pool/atlas.json": "d41a6e9de6ed0f7ffb6150a060a8be98f382509088a48da89a997213b60d3d5f",
-    "sota-pool/candidates.json": "7452ba0d305af16acf0ec2163e750ea1af88ef34818c48e09c2b5a23dfc12770"
+    "sota-pool/candidates.json": "4fd050b9ef1bd323834dfd12fee364f58ce9876ef9efbcc8e381a17f7e76359d"
   },
   "nodes": [
     {
@@ -409,7 +344,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "planet problem (slot problem)",
-        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.sky.json"
+        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.sky.json"
       },
       "status": {
         "state": "present"
@@ -418,13 +353,13 @@
     },
     {
       "contribution": "pooled_hybrid",
-      "detail": "One network for all economies, with LSTNet's autoregressive highway and convolutional-recurrent core, country and group embeddings, country seasonal profiles shrunk toward the group and started from the data, a loss scaled by each country's seasonal-naive error and downweighted pandemic targets.",
+      "detail": "One network for all economies, with LSTNet's autoregressive highway and convolutional-recurrent core, a group embedding, country seasonal profiles shrunk toward the group and started from the data, a loss scaled by each country's seasonal-naive error and downweighted pandemic targets.",
       "id": "pillar:P8",
       "label": "A pooled hybrid with in-model seasonality",
       "paper_blocks": [],
       "source": {
         "locator": "pillars[0]",
-        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.sky.json"
+        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.sky.json"
       },
       "status": {
         "state": "present"
@@ -433,13 +368,13 @@
     },
     {
       "contribution": "posthoc_lenses",
-      "detail": "Exact group Shapley values over nine input groups, damped phase-plane cycles of observable pairs fitted outside the network, and a relaxation and circulation reading of the labour-market flows.",
+      "detail": "Three checked layers: exact group Shapley values over nine input groups, a local biplot of the forecast paths placed by those values, and Hamiltonian-based phase planes, the damped cycles of observable pairs fitted outside the network, with a flow relaxation reading. None is causal.",
       "id": "pillar:P9",
       "label": "Post-hoc economic lenses",
       "paper_blocks": [],
       "source": {
         "locator": "pillars[1]",
-        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.sky.json"
+        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.sky.json"
       },
       "status": {
         "state": "present"
@@ -448,13 +383,13 @@
     },
     {
       "contribution": "calibrated_intervals",
-      "detail": "Group-conditional conformal intervals, rolling-origin development folds, group-out checks and a single held-out test.",
+      "detail": "Group-conditional conformal intervals, rolling-origin development folds, group-out checks, a single held-out test of the reported hybrid and a single test of its robustness version with GDP growth.",
       "id": "pillar:P10",
       "label": "Calibrated uncertainty and honest evaluation",
       "paper_blocks": [],
       "source": {
         "locator": "pillars[2]",
-        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.sky.json"
+        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.sky.json"
       },
       "status": {
         "state": "present"
@@ -469,7 +404,7 @@
       "pillar": "P8",
       "source": {
         "locator": "hypotheses[0]",
-        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.sky.json"
+        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.sky.json"
       },
       "status": {
         "state": "present"
@@ -485,12 +420,28 @@
       "pillar": "P8",
       "source": {
         "locator": "hypotheses[1]",
-        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.sky.json"
+        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.sky.json"
       },
       "status": {
         "state": "present"
       },
       "title": "Seasonal start: stable profiles, seasonal economies",
+      "type": "hypothesis"
+    },
+    {
+      "detail": "On the one-quarter targets of 2026 Q1 to Q3, the paired absolute-error difference of the hybrid with GDP growth minus the pooled LSTNet with GDP growth has a one-sided upper 95% bound below zero.",
+      "id": "hypothesis:H15",
+      "label": "On the one-quarter targets of 2026 Q1 to Q3, the paired absolute-error difference of the hybrid with GDP growth minus the pooled LSTNet with GDP growth has a one-sided upper 95% bound below zero.",
+      "paper_blocks": [],
+      "pillar": "P8",
+      "source": {
+        "locator": "hypotheses[2]",
+        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.sky.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "title": "Fresh test with GDP growth",
       "type": "hypothesis"
     },
     {
@@ -500,8 +451,8 @@
       "paper_blocks": [],
       "pillar": "P9",
       "source": {
-        "locator": "hypotheses[2]",
-        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.sky.json"
+        "locator": "hypotheses[3]",
+        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.sky.json"
       },
       "status": {
         "state": "present"
@@ -516,8 +467,8 @@
       "paper_blocks": [],
       "pillar": "P9",
       "source": {
-        "locator": "hypotheses[3]",
-        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.sky.json"
+        "locator": "hypotheses[4]",
+        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.sky.json"
       },
       "status": {
         "state": "present"
@@ -532,8 +483,8 @@
       "paper_blocks": [],
       "pillar": "P9",
       "source": {
-        "locator": "hypotheses[4]",
-        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.sky.json"
+        "locator": "hypotheses[5]",
+        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.sky.json"
       },
       "status": {
         "state": "present"
@@ -548,8 +499,8 @@
       "paper_blocks": [],
       "pillar": "P10",
       "source": {
-        "locator": "hypotheses[5]",
-        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.sky.json"
+        "locator": "hypotheses[6]",
+        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.sky.json"
       },
       "status": {
         "state": "present"
@@ -564,8 +515,8 @@
       "paper_blocks": [],
       "pillar": "P9",
       "source": {
-        "locator": "hypotheses[6]",
-        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.sky.json"
+        "locator": "hypotheses[7]",
+        "path": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.sky.json"
       },
       "status": {
         "state": "present"
@@ -721,33 +672,16 @@
     },
     {
       "cite_keys": [
-        "cariou2024regional"
-      ],
-      "detail": "For jobseekers of a French region, the best nowcasting performance came from dynamic factor models and from an elastic-net model with a prior screening step.",
-      "id": "sota:for_3125",
-      "label": "Are national or regional surveys useful for nowcasting regional jobseekers? The case of the French region of Pays‐de‐la‐Loire",
-      "paper_blocks": [
-        "related-work.rw-problem-blocks"
-      ],
-      "source": {
-        "locator": "systems[for_3125]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
         "goulet2022macroforecasting"
       ],
-      "detail": "Machine learning methods can improve the accuracy of macroeconomic forecasts.; The forecasting gains of nonlinear techniques are associated with high macroeconomic uncertainty, financial stress and housing bubble bursts.",
+      "detail": "Machine learning methods can improve the accuracy of macroeconomic forecasts.; The forecasting gains of nonlinear techniques are associated with high macroeconomic uncertainty, financial stress and housing bubble bursts.; Forecasting gains of nonlinear methods are associated with high macroeconomic uncertainty and financial stress.; Forecasting gains of nonlinear methods are associated with high macroeconomic uncertainty and financial stress.",
       "id": "sota:jae_2910",
       "label": "How is Machine Learning Useful for Macroeconomic Forecasting? (Journal of Applied Econometrics)",
       "paper_blocks": [
         "introduction.block-2",
-        "related-work.rw-problem-blocks"
+        "related-work.rw-problem-blocks",
+        "results-and-discussion.rd-contribution-blocks",
+        "results-and-discussion.rd-general-task"
       ],
       "source": {
         "locator": "systems[jae_2910]",
@@ -825,25 +759,6 @@
     },
     {
       "cite_keys": [
-        "eidnes2024pdes"
-      ],
-      "detail": "The pseudo-Hamiltonian model for partial differential equations comprises up to three neural networks modelling terms representing conservation, dissipation and external forces.",
-      "id": "sota:jcp_112738",
-      "label": "Pseudo-Hamiltonian neural networks for learning partial differential equations",
-      "paper_blocks": [
-        "related-work.rw-problem-blocks"
-      ],
-      "source": {
-        "locator": "systems[jcp_112738]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
         "eidnes2023external"
       ],
       "detail": "Pseudo-Hamiltonian neural networks can learn external forces as separate terms in the demonstrated systems.; Numerical results for the pseudo-Hamiltonian formulation are provided for a forced and damped mass–spring system and a tank system.; The pseudo-Hamiltonian structure facilitates the separation of internal and external forces when the external forces are state dependent.",
@@ -855,25 +770,6 @@
       ],
       "source": {
         "locator": "systems[physd_133673]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "desai2021porthamiltonian"
-      ],
-      "detail": "The study learns nonautonomous systems by embedding the port-Hamiltonian formalism into neural networks, a framework that can capture energy dissipation and time-dependent control forces.",
-      "id": "sota:pre_034312",
-      "label": "Port-Hamiltonian Neural Networks for Learning Explicit Time-Dependent Dynamical Systems",
-      "paper_blocks": [
-        "related-work.rw-problem-blocks"
-      ],
-      "source": {
-        "locator": "systems[pre_034312]",
         "path": "sota-pool/atlas.manuscript.json"
       },
       "status": {
@@ -899,25 +795,6 @@
       ],
       "source": {
         "locator": "systems[tpami_3272339]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "clark2023bart"
-      ],
-      "detail": "Multivariate time-series models with Bayesian additive regression trees improve forecast accuracy both overall and in the tails for a set of United States macroeconomic and financial indicators.",
-      "id": "sota:iere_12619",
-      "label": "Tail Forecasting with Multivariate Bayesian Additive Regression Trees",
-      "paper_blocks": [
-        "related-work.rw-problem-blocks"
-      ],
-      "source": {
-        "locator": "systems[iere_12619]",
         "path": "sota-pool/atlas.manuscript.json"
       },
       "status": {
@@ -974,10 +851,11 @@
       "cite_keys": [
         "huang2023shapley"
       ],
-      "detail": "Shapley values used for explainable AI can yield provably misleading information about the relative importance of features for predictions.; Shapley values can assign more importance to features that are irrelevant for a prediction than to relevant ones; Given recent complexity results the existence of efficient algorithms for the computation of rigorous feature attribution values for some restricted classes of classifiers should be deemed unlikely at best.; There exist classifiers and associated predictions for which the relative importance of features determined by Shapley values incorrectly assigns more importance to provably irrelevant features and less to provably relevant ones.; Shapley values used in explainable AI can yield provably misleading information about the relative importance of features for predictions.",
+      "detail": "Shapley values used for explainable AI can yield provably misleading information about the relative importance of features for predictions.; Shapley values used for explainable AI can yield provably misleading information about the relative importance of features for predictions.; Shapley values can assign more importance to features that are irrelevant for a prediction than to relevant ones; Given recent complexity results the existence of efficient algorithms for the computation of rigorous feature attribution values for some restricted classes of classifiers should be deemed unlikely at best.; There exist classifiers and associated predictions for which the relative importance of features determined by Shapley values incorrectly assigns more importance to provably irrelevant features and less to provably relevant ones.; Shapley values used in explainable AI can yield provably misleading information about the relative importance of features for predictions.",
       "id": "sota:shapley_inadequacy",
       "label": "The Inadequacy of Shapley Values for Explainability",
       "paper_blocks": [
+        "limitations.lim-proposal-items",
         "limitations.lim-validation-items",
         "materials-and-methods.mm-proposal",
         "related-work.rw-problem-blocks",
@@ -1036,12 +914,13 @@
       "cite_keys": [
         "perezrosero2025biplots"
       ],
-      "detail": "That study computes silhouette coefficients for clustering configurations that vary the number of clusters from three to six.; The UMAP-based local biplot of Pérez-Rosero et al. reduces the dimensionality to two with a minimum distance of 0.75.; The UMAP-based local biplot study sets the number of neighbours to the rounded half square root of the number of points.; The number of K-means clusters in that local biplot is fixed by a silhouette score-based analysis.; A framework for Colombian unemployment rate prediction couples a Gaussian Processes regressor with kernel-based feature relevance analysis.; Effective unemployment rate prediction requires addressing the non-stationary and non-linear characteristics of labour data, and preserving interpretability in samples and features is equally important.; For Colombian unemployment rate prediction, the framework integrates a Local Biplot technique with a Gaussian Processes regressor to preserve interpretability in samples and features.",
+      "detail": "That study computes silhouette coefficients for clustering configurations that vary the number of clusters from three to six.; The UMAP-based local biplot of Pérez-Rosero et al. reduces the dimensionality to two with a minimum distance of 0.75.; The UMAP-based local biplot study sets the number of neighbours to the rounded half square root of the number of points.; The number of K-means clusters in that local biplot is fixed by a silhouette score-based analysis.; A framework for Colombian unemployment rate prediction couples a Gaussian Processes regressor with kernel-based feature relevance analysis.; Effective unemployment rate prediction requires addressing the non-stationary and non-linear characteristics of labour data, and preserving interpretability in samples and features is equally important.; For Colombian unemployment rate prediction, the framework integrates a Local Biplot technique with a Gaussian Processes regressor to preserve interpretability in samples and features.; The local biplot framework takes the input feature matrix as the data placed on the biplot.; The local biplot framework was applied to the input variables for the Colombian unemployment rate.",
       "id": "sota:colbiplot_gp",
       "label": "An Explainable Framework Integrating Local Biplots and Gaussian Processes for Unemployment Rate Prediction in Colombia",
       "paper_blocks": [
         "experimental-setup.es-training-details",
-        "related-work.rw-problem-blocks"
+        "related-work.rw-problem-blocks",
+        "results-and-discussion.rd-contribution-blocks"
       ],
       "source": {
         "locator": "systems[colbiplot_gp]",
@@ -1077,13 +956,17 @@
       "cite_keys": [
         "aristizabal2024arepas"
       ],
-      "detail": "Unemployment rates differ across Latin American countries and respond strongly to long-term structural change in the Baltic countries.; Worker flows into and out of unemployment shape its movements, and they differ across labour markets in the UK, the US and eight Latin American countries.; Labour markets across eight Latin American countries differ substantially in unemployment, informality and transition probabilities, and the authors highlight the importance of using country-specific parameters when simulating labour market and aggregate outcomes.; Transition probabilities and directional flows between labour-market states differ significantly across Latin American countries.",
+      "detail": "Unemployment rates differ across Latin American countries and respond strongly to long-term structural change in the Baltic countries.; Worker flows into and out of unemployment shape its movements, and they differ across labour markets in the UK, the US and eight Latin American countries.; Country-specific parameters matter when simulating labour market outcomes across Latin American countries.; Country-specific parameters matter when simulating labour market outcomes across Latin American countries.; Across eight Latin American countries, economies mostly cluster into high unemployment-low informality or low unemployment-high informality groups.; Labour markets across eight Latin American countries differ substantially in unemployment, informality and transition probabilities, and the authors highlight the importance of using country-specific parameters when simulating labour market and aggregate outcomes.; Country-specific parameters matter when simulating Latin American labour markets.; Transition probabilities and directional flows between labour-market states differ significantly across Latin American countries.; Country-specific parameters matter when simulating Latin American labour markets.",
       "id": "sota:arepas_tacos",
       "label": "Arepas are not tacos: On the labor markets of Latin America",
       "paper_blocks": [
         "introduction.block-1",
+        "limitations.lim-closing",
+        "limitations.lim-proposal-items",
+        "limitations.lim-validation-items",
         "related-work.rw-problem-blocks",
-        "results-and-discussion.rd-contribution-blocks"
+        "results-and-discussion.rd-contribution-blocks",
+        "results-and-discussion.rd-general-task"
       ],
       "source": {
         "locator": "systems[arepas_tacos]",
@@ -1330,55 +1213,60 @@
     },
     {
       "cite_keys": [
-        "madhyastha2019model"
+        "aickin1996holm"
       ],
-      "detail": "Model stability can be quantified as a function of the random seed.",
-      "id": "sota:madhyastha_seed_stability",
-      "label": "On Model Stability as a Function of Random Seed",
-      "paper_blocks": [
-        "experimental-setup.es-training-details"
-      ],
-      "source": {
-        "locator": "systems[madhyastha_seed_stability]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "zhou2024conformalized"
-      ],
-      "detail": "Conformal methods can produce simultaneous forecasting bands designed to cover the entire path of a new trajectory with high probability.",
-      "id": "sota:cafht",
-      "label": "Conformalized Adaptive Forecasting of Heterogeneous Trajectories",
-      "paper_blocks": [
-        "experimental-setup.es-training-details"
-      ],
-      "source": {
-        "locator": "systems[cafht]",
-        "path": "sota-pool/atlas.manuscript.json"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "angelopoulos2023conformal"
-      ],
-      "detail": "Algorithms built on conformal prediction and control theory model conformal scores in an online setting and adapt to systematic errors due to seasonality, trends and general distribution shifts.",
-      "id": "sota:cite:angelopoulos2023conformal",
-      "label": "Conformal PID Control for Time Series Prediction",
+      "detail": "Holm's procedure is uniformly better than the Bonferroni correction for multiple tests.",
+      "id": "sota:cite:aickin1996holm",
+      "label": "Adjusting for multiple testing when reporting research results: the Bonferroni vs Holm methods.",
       "outside_pool": true,
       "paper_blocks": [
-        "related-work.rw-problem-blocks"
+        "experimental-setup.es-assessment"
       ],
       "source": {
-        "locator": "angelopoulos2023conformal",
+        "locator": "aickin1996holm",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "an2019forecasts"
+      ],
+      "detail": "The IMF unemployment forecasts have been assessed in earlier work.; An assessment finds the average performance of IMF unemployment forecasts good, with room for improvement in year-ahead forecasts.; The IMF unemployment forecasts are on average consistent with the observed output-unemployment relationship, with room for improvement in year-ahead and middle-income cases.; Earlier work found room for improvement in the Fund's forecasts, particularly in the year-ahead ones and for middle-income countries.",
+      "id": "sota:cite:an2019forecasts",
+      "label": "Do IMF forecasts respect Okun’s law? Evidence for advanced and developing economies",
+      "outside_pool": true,
+      "paper_blocks": [
+        "experimental-setup.es-training-details",
+        "limitations.lim-validation-items",
+        "results-and-discussion.rd-contribution-blocks"
+      ],
+      "source": {
+        "locator": "an2019forecasts",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "ball2017okun"
+      ],
+      "detail": "Okun's law is a strong relationship between output and unemployment in most countries and fairly stable over time.; The Okun coefficient varies substantially across countries.; Okun's law is a strong relationship between output and unemployment in most countries studied.",
+      "id": "sota:cite:ball2017okun",
+      "label": "Okun's Law: Fit at 50?",
+      "outside_pool": true,
+      "paper_blocks": [
+        "limitations.lim-closing",
+        "limitations.lim-validation-items"
+      ],
+      "source": {
+        "locator": "ball2017okun",
         "path": "paper/refs.bib"
       },
       "status": {
@@ -1409,6 +1297,30 @@
     },
     {
       "cite_keys": [
+        "barnichon2016forecasting"
+      ],
+      "detail": "The flow approach forecasts unemployment from inflow and outflow rates.; A flow-based forecasting study covered France, Spain and the United Kingdom, among other economies.; Gains of the flow approach are observed only at short horizons for the US, whereas European countries gain at short and long horizons.; The flow approach gives substantial accuracy gains over professional forecasts in all the countries studied, especially large at one-year horizons for European ones.; The flow approach uses a two-state model of the labour market.; Barnichon and Garda evaluate the flow approach for France, Germany, Spain, the UK, Japan and the US.; Gains of the flow approach are observed only at short horizons for the US, whereas European countries gain at short and long horizons.; The flow approach gives substantial accuracy gains over professional forecasts in all the countries studied, especially large at one-year horizons for European ones.; The flow approach has the highest predictive ability during recessions and turning points.; The flow approach rests on a two-state model driven by inflow and outflow rates.; The flow approach uses a two-state model of the labour market.; Unemployment can be forecast from inflow and outflow rates in a two-state model.",
+      "id": "sota:cite:barnichon2016forecasting",
+      "label": "Forecasting unemployment across countries: The ins and outs",
+      "outside_pool": true,
+      "paper_blocks": [
+        "experimental-setup.es-training-details",
+        "limitations.lim-validation-items",
+        "related-work.rw-panorama",
+        "related-work.rw-problem-blocks",
+        "results-and-discussion.rd-contribution-blocks"
+      ],
+      "source": {
+        "locator": "barnichon2016forecasting",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
         "benjamini1995fdr"
       ],
       "detail": "Benjamini and Hochberg’s procedure targets the expected proportion of false rejections among the rejected hypotheses.; Benjamini and Hochberg’s procedure targets the expected proportion of false rejections among the rejected hypotheses.",
@@ -1421,49 +1333,6 @@
       ],
       "source": {
         "locator": "benjamini1995fdr",
-        "path": "paper/refs.bib"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "berger1982iut"
-      ],
-      "detail": "Testing each parameter individually and accepting only when every parameter passes its test attains exactly the prespecified risk, from tests of null hypotheses formed as unions of sets.; Testing each parameter individually and accepting only when every parameter passes its test attains exactly the prespecified risk, from tests of null hypotheses formed as unions of sets.",
-      "id": "sota:cite:berger1982iut",
-      "label": "Multiparameter Hypothesis Testing and Acceptance Sampling",
-      "outside_pool": true,
-      "paper_blocks": [
-        "experimental-setup.es-assessment",
-        "experimental-setup.es-training-details"
-      ],
-      "source": {
-        "locator": "berger1982iut",
-        "path": "paper/refs.bib"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
-        "cameron2008bootstrap"
-      ],
-      "detail": "Cluster bootstrap procedures address inference with within-group dependence when the number of clusters is small.; Cluster bootstrap procedures address inference with within-group dependence when the number of clusters is small.; Standard asymptotic tests with clustered errors can over-reject when there are few clusters, from five to thirty.; Standard asymptotic tests can over-reject when the number of clusters is small, from five to thirty.",
-      "id": "sota:cite:cameron2008bootstrap",
-      "label": "Bootstrap-Based Improvements for Inference with Clustered Errors",
-      "outside_pool": true,
-      "paper_blocks": [
-        "experimental-setup.es-assessment",
-        "experimental-setup.es-training-details",
-        "limitations.lim-validation-items"
-      ],
-      "source": {
-        "locator": "cameron2008bootstrap",
         "path": "paper/refs.bib"
       },
       "status": {
@@ -1516,17 +1385,39 @@
       "cite_keys": [
         "hewamalage2021recurrent"
       ],
-      "detail": "Forecasting experiments are run both with and without removing the seasonality.; MASE normalizes absolute forecast errors by the in-sample seasonal naive forecast error for seasonal data.; Recurrent forecasting studies normalize each time series by its mean before modelling.; Seasonal naive is one of the simple traditional univariate forecasting methods.; Training forecasting networks from several random seeds addresses their parameter uncertainty.; A deseasonalization step is recommended when the series of a dataset do not possess homogeneous seasonal patterns.; Forecasting evaluations can use a non-parametric paired Wilcoxon signed-rank test to measure the statistical significance of the difference between two techniques.; MASE normalizes absolute forecast errors by the in-sample seasonal naive forecast error for seasonal data.; Recurrent-network forecasting practice reserves the final part of each series for validation, used to find the optimal hyperparameter values, and trains on the rest.; Seasonal naive is one of the simple traditional univariate forecasting methods.; The inputs of recurrent networks should be normalized so that the cell outputs do not fall in the saturated range of the activation functions.; Whether off-the-shelf deep learning techniques outperform classical benchmarks is disputed in the forecasting community.",
+      "detail": "A non-parametric Friedman rank-sum test determines whether the performance differences of several forecasting techniques are statistically significant, and a paired Wilcoxon signed-rank test compares two of them.; Forecasting experiments are run both with and without removing the seasonality.; MASE normalizes absolute forecast errors by the in-sample seasonal naive forecast error for seasonal data.; Recurrent forecasting studies normalize each time series by its mean before modelling.; Seasonal naive is one of the simple traditional univariate forecasting methods.; Training forecasting networks from several random seeds addresses their parameter uncertainty.; A deseasonalization step is recommended when the series of a dataset do not possess homogeneous seasonal patterns.; Forecasting evaluations can use a non-parametric paired Wilcoxon signed-rank test to measure the statistical significance of the difference between two techniques.; MASE normalizes absolute forecast errors by the in-sample seasonal naive forecast error for seasonal data.; Recurrent-network forecasting practice reserves the final part of each series for validation, used to find the optimal hyperparameter values, and trains on the rest.; Seasonal naive is one of the simple traditional univariate forecasting methods.; The inputs of recurrent networks should be normalized so that the cell outputs do not fall in the saturated range of the activation functions.; Training forecasting networks from several random seeds addresses their parameter uncertainty.; Whether off-the-shelf deep learning techniques outperform classical benchmarks is disputed in the forecasting community.; Recurrent networks are weak in modelling seasonality on their own when the series do not share homogeneous seasonal patterns, and a deseasonalization step is recommended.",
       "id": "sota:cite:hewamalage2021recurrent",
       "label": "Recurrent Neural Networks for Time Series Forecasting: Current status and future directions",
       "outside_pool": true,
       "paper_blocks": [
         "experimental-setup.es-assessment",
         "experimental-setup.es-training-details",
-        "limitations.lim-validation-items"
+        "limitations.lim-proposal-items",
+        "limitations.lim-validation-items",
+        "materials-and-methods.mm-borrowed-machinery"
       ],
       "source": {
         "locator": "hewamalage2021recurrent",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "hutter2015indicator"
+      ],
+      "detail": "In Germany, the Federal Employment Agency began surveying its local agencies in 2008, with the original aim of an early warning system for the labour market.",
+      "id": "sota:cite:hutter2015indicator",
+      "label": "Constructing a new leading indicator for unemployment from a survey among German employment agencies",
+      "outside_pool": true,
+      "paper_blocks": [
+        "introduction.block-1"
+      ],
+      "source": {
+        "locator": "hutter2015indicator",
         "path": "paper/refs.bib"
       },
       "status": {
@@ -1557,17 +1448,57 @@
     },
     {
       "cite_keys": [
-        "jorda2013empirical"
+        "jullum2021groupshapley"
       ],
-      "detail": "Simultaneous prediction regions for a path forecast can be built as approximate rectangular regions, one interval per horizon, that hold the whole path with a stated probability.",
-      "id": "sota:cite:jorda2013empirical",
-      "label": "Empirical simultaneous prediction regions for path-forecasts",
+      "detail": "Grouping features and computing Shapley values for the groups makes exact computation practically feasible and simplifies presentation.",
+      "id": "sota:cite:jullum2021groupshapley",
+      "label": "groupShapley: Efficient prediction explanation with Shapley values for feature groups",
+      "outside_pool": true,
+      "paper_blocks": [
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "jullum2021groupshapley",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "kaski2003trustworthiness"
+      ],
+      "detail": "Trustworthiness asks whether samples that appear similar in a visualization are really similar.",
+      "id": "sota:cite:kaski2003trustworthiness",
+      "label": "Trustworthiness and metrics in visualizing similarity of gene expression",
       "outside_pool": true,
       "paper_blocks": [
         "experimental-setup.es-training-details"
       ],
       "source": {
-        "locator": "jorda2013empirical",
+        "locator": "kaski2003trustworthiness",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "kohler2022linearvar"
+      ],
+      "detail": "In first-order bivariate linear models, complex eigenvalues of the coefficient matrix indicate genuine oscillations.; Linear vector autoregressions detect the presence of cycle mechanisms well.",
+      "id": "sota:cite:kohler2022linearvar",
+      "label": "Estimating Nonlinear Business Cycle Mechanisms with Linear Vector Autoregressions: A Monte Carlo Study",
+      "outside_pool": true,
+      "paper_blocks": [
+        "experimental-setup.es-assessment"
+      ],
+      "source": {
+        "locator": "kohler2022linearvar",
         "path": "paper/refs.bib"
       },
       "status": {
@@ -1623,17 +1554,18 @@
     },
     {
       "cite_keys": [
-        "levin2017markov"
+        "montgomery1998forecasting"
       ],
-      "detail": "The absolute spectral gap of a transition matrix is one minus the largest modulus among its eigenvalues other than one",
-      "id": "sota:cite:levin2017markov",
-      "label": "Markov Chains and Mixing Times",
+      "detail": "Forecast performance for unemployment has been measured separately in expansions and contractions.; For the US unemployment rate, linear and nonlinear time series models were compared, with performance measured separately in economic expansions and contractions.; The study compared its forecasts with the Survey of Professional Forecasters consensus.; The study used initial jobless claims as a leading indicator and compared its forecasts with professional consensus forecasts.",
+      "id": "sota:cite:montgomery1998forecasting",
+      "label": "Forecasting the U.S. Unemployment Rate",
       "outside_pool": true,
       "paper_blocks": [
-        "materials-and-methods.mm-proposal"
+        "limitations.lim-validation-items",
+        "related-work.rw-problem-blocks"
       ],
       "source": {
-        "locator": "levin2017markov",
+        "locator": "montgomery1998forecasting",
         "path": "paper/refs.bib"
       },
       "status": {
@@ -1652,6 +1584,31 @@
       "paper_blocks": [],
       "source": {
         "locator": "perezrosero2026papersmith",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "petropoulos2022forecasting"
+      ],
+      "detail": "Gradient boosted decision trees are among the machine-learning methods used in forecasting.; Tests of superior predictive ability were developed as a reality check on data snooping when several forecasting models are compared.; The combination of several forecasts of the same event is generally more accurate than the forecasts it includes.; Unemployment rate data are highly non-stationary with abrupt distributional shifts, and persistent within regimes.; A review finds the evidence on the best unemployment forecasting model inconclusive, varying by country, period and horizon.; The review reports that Proietti (2003) finds linear models with higher persistence perform significantly better.; Unemployment rate data are highly non-stationary with abrupt distributional shifts.; The combination of several forecasts of the same event is generally more accurate than the forecasts it includes.",
+      "id": "sota:cite:petropoulos2022forecasting",
+      "label": "Forecasting: theory and practice",
+      "outside_pool": true,
+      "paper_blocks": [
+        "experimental-setup.es-assessment",
+        "limitations.lim-proposal-items",
+        "limitations.lim-validation-items",
+        "related-work.rw-problem-blocks",
+        "results-and-discussion.rd-contribution-blocks",
+        "results-and-discussion.rd-general-task"
+      ],
+      "source": {
+        "locator": "petropoulos2022forecasting",
         "path": "paper/refs.bib"
       },
       "status": {
@@ -1681,17 +1638,17 @@
     },
     {
       "cite_keys": [
-        "seifert2012stochastic"
+        "samek2017evaluating"
       ],
-      "detail": "A steady state of a Markov network is a genuine equilibrium when detailed balance holds and otherwise carries non-vanishing probability currents",
-      "id": "sota:cite:seifert2012stochastic",
-      "label": "Stochastic thermodynamics, fluctuation theorems, and molecular machines",
+      "detail": "An ordering of input regions by relevance can be evaluated by removing the most relevant regions first and measuring the change of the output.",
+      "id": "sota:cite:samek2017evaluating",
+      "label": "Evaluating the Visualization of What a Deep Neural Network Has Learned",
       "outside_pool": true,
       "paper_blocks": [
-        "materials-and-methods.mm-proposal"
+        "experimental-setup.es-training-details"
       ],
       "source": {
-        "locator": "seifert2012stochastic",
+        "locator": "samek2017evaluating",
         "path": "paper/refs.bib"
       },
       "status": {
@@ -1721,26 +1678,6 @@
     },
     {
       "cite_keys": [
-        "vaswani2017attention"
-      ],
-      "detail": "The Transformer layer pairs a multi-head self-attention sub-layer with a position-wise fully connected feed-forward sub-layer.",
-      "id": "sota:cite:vaswani2017attention",
-      "label": "Attention Is All You Need",
-      "outside_pool": true,
-      "paper_blocks": [
-        "experimental-setup.es-training-details"
-      ],
-      "source": {
-        "locator": "vaswani2017attention",
-        "path": "paper/refs.bib"
-      },
-      "status": {
-        "state": "present"
-      },
-      "type": "sota"
-    },
-    {
-      "cite_keys": [
         "vinh2010information"
       ],
       "detail": "The permutation model corrects clustering-comparison measures for chance by generating random clusterings with a fixed number of clusters and a fixed number of points in each cluster.",
@@ -1752,6 +1689,26 @@
       ],
       "source": {
         "locator": "vinh2010information",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "zheng2026clustering"
+      ],
+      "detail": "On synthetic data, clustering patients in the SHAP space recovered true subgroups better than clustering in the raw feature space.",
+      "id": "sota:cite:zheng2026clustering",
+      "label": "Clustering of disease trajectories with explainable machine learning: A case study on postoperative delirium phenotypes",
+      "outside_pool": true,
+      "paper_blocks": [
+        "related-work.rw-problem-blocks"
+      ],
+      "source": {
+        "locator": "zheng2026clustering",
         "path": "paper/refs.bib"
       },
       "status": {
@@ -1846,7 +1803,7 @@
     },
     {
       "concept_kind": "equation",
-      "detail": "\\mathbf{e}_{c}=(\\mathbf{E}^{\\mathrm{c}})^{\\top}\\mathbf{1}_{c},\\qquad \\boldsymbol{\\varepsilon}_{g}=(\\mathbf{E}^{\\mathrm{g}})^{\\top}\\mathbf{1}_{g},",
+      "detail": "\\boldsymbol{\\varepsilon}_{g}=(\\mathbf{E}^{\\mathrm{g}})^{\\top}\\mathbf{1}_{g},",
       "id": "base_concept:eq:embed",
       "label": "eq:embed",
       "paper_blocks": [
@@ -1982,7 +1939,7 @@
     },
     {
       "concept_kind": "equation",
-      "detail": "\\hat{y}_{c,o,h}=\\mathbf{a}_{h}^{\\top}\\tilde{\\mathbf{u}}_{c,o}+\\mathbf{v}'^{\\top}_{h}\\big[\\operatorname{Core}(\\tilde{\\mathbf{X}}_{c,o});\\,\\mathbf{e}_{c};\\,\\boldsymbol{\\varepsilon}_{g(c)}\\big]+b_{h}+s_{c,o,h},",
+      "detail": "\\hat{y}^{\\mathrm{net}}_{c,o,h}=\\mathbf{w}^{\\mathrm{sk}\\top}_{h}\\boldsymbol{\\varpi}_{c,o}+\\mathbf{v}'^{\\top}_{h}\\big[\\operatorname{Core}(\\tilde{\\mathbf{X}}_{c,o});\\,\\boldsymbol{\\varepsilon}_{g(c)}\\big]+b_{h}+s_{c,o,h},",
       "id": "novelty_concept:eq:hybrid",
       "label": "eq:hybrid",
       "paper_blocks": [
@@ -1999,7 +1956,7 @@
     },
     {
       "concept_kind": "equation",
-      "detail": "\\mathcal{L}(\\boldsymbol{\\theta})=\\frac{1}{n_{\\mathrm{tr}}}\\sum_{(c,o,h)\\in\\mathcal{I}_{\\mathrm{tr}}}\\tilde{\\sigma}_{c}^{-2}\\,\\rho_{c,o,h}\\big(y_{c,o,h}-\\hat{y}_{c,o,h}\\big)^{2}+\\beta_{\\mathrm{E}}\\,\\operatorname{msq}(\\mathbf{E}^{\\mathrm{c}})+\\beta_{\\mathrm{D}}\\,\\operatorname{msq}(\\mathbf{S}^{\\mathrm{D}})+\\beta_{\\mathrm{G}}\\,\\operatorname{msq}(\\mathbf{S}^{\\mathrm{G}}),",
+      "detail": "\\mathcal{L}(\\boldsymbol{\\theta})=\\frac{1}{n_{\\mathrm{tr}}}\\sum_{(c,o,h)\\in\\mathcal{I}_{\\mathrm{tr}}}\\tilde{\\sigma}_{c}^{-2}\\,\\rho_{c,o,h}\\big(y_{c,o,h}-\\hat{y}^{\\mathrm{net}}_{c,o,h}\\big)^{2}+\\beta_{\\mathrm{D}}\\,\\operatorname{msq}(\\mathbf{S}^{\\mathrm{D}})+\\beta_{\\mathrm{G}}\\,\\operatorname{msq}(\\mathbf{S}^{\\mathrm{G}}),",
       "id": "novelty_concept:eq:loss",
       "label": "eq:loss",
       "paper_blocks": [
@@ -2050,9 +2007,9 @@
     },
     {
       "concept_kind": "equation",
-      "detail": "\\nu_{c,o,h}(\\mathcal{B})=f_{\\hat{\\boldsymbol{\\theta}},h}\\big(\\tilde{\\mathbf{X}}^{\\mathcal{B}}_{c,o},\\,c^{\\mathcal{B}}\\big),",
-      "id": "novelty_concept:eq:coalition",
-      "label": "eq:coalition",
+      "detail": "u_{c,k}=\\mu_{c}+\\boldsymbol{\\gamma}_{c}^{\\top}\\mathbf{p}_{c,k-4}+\\varsigma_{c,k},\\qquad (1-\\phi_{c}\\mathsf{B})(1-\\Phi_{c}\\mathsf{B}^{4})\\,\\varsigma_{c,k}=\\epsilon_{c,k},",
+      "id": "novelty_concept:eq:sarima",
+      "label": "eq:sarima",
       "paper_blocks": [
         "materials-and-methods.mm-proposal"
       ],
@@ -2067,9 +2024,9 @@
     },
     {
       "concept_kind": "equation",
-      "detail": "\\max\\big\\{\\big|\\lambda_{1}(\\mathbf{I}+\\mathbf{A})\\big|,\\big|\\lambda_{2}(\\mathbf{I}+\\mathbf{A})\\big|\\big\\}<1,\\qquad \\mathbf{x}^{\\top}\\mathbf{R}\\,\\mathbf{x}\\geq 0\\quad\\text{for all }\\mathbf{x}\\in\\mathbb{R}^{2},",
-      "id": "novelty_concept:eq:phconditions",
-      "label": "eq:phconditions",
+      "detail": "\\hat{y}_{c,o,h}=\\begin{cases}\\tfrac{1}{2}\\big(\\hat{y}^{\\mathrm{net}}_{c,o,h}+\\hat{y}^{\\mathrm{sar}}_{c,o,h}\\big), & \\text{if }\\hat{y}^{\\mathrm{sar}}_{c,o,h}\\text{ exists},\\\\ \\hat{y}^{\\mathrm{net}}_{c,o,h}, & \\text{otherwise,}\\end{cases}",
+      "id": "novelty_concept:eq:average",
+      "label": "eq:average",
       "paper_blocks": [
         "materials-and-methods.mm-proposal"
       ],
@@ -2084,9 +2041,9 @@
     },
     {
       "concept_kind": "equation",
-      "detail": "\\Delta\\hat{u}^{(h)}_{c,o}=\\mu_{u}\\,\\boldsymbol{\\iota}^{\\top}\\big((\\mathbf{I}+\\mathbf{A})^{h}-\\mathbf{I}\\big)\\mathbf{z}_{c,o},",
-      "id": "novelty_concept:eq:implied",
-      "label": "eq:implied",
+      "detail": "\\nu_{c,o,h}(\\mathcal{B})=\\tfrac{1}{2}\\Big(f_{\\hat{\\boldsymbol{\\theta}},h}\\big(\\tilde{\\mathbf{X}}^{\\mathcal{B}}_{c,o},\\,c^{\\mathcal{B}}\\big)+\\hat{y}^{\\mathrm{sar}}_{c,o,h}(\\mathcal{B})\\Big),",
+      "id": "novelty_concept:eq:coalition",
+      "label": "eq:coalition",
       "paper_blocks": [
         "materials-and-methods.mm-proposal"
       ],
@@ -2101,9 +2058,9 @@
     },
     {
       "concept_kind": "equation",
-      "detail": "\\chi=\\ln\\frac{P_{\\mathrm{EU}}\\,P_{\\mathrm{UI}}\\,P_{\\mathrm{IE}}}{P_{\\mathrm{EI}}\\,P_{\\mathrm{IU}}\\,P_{\\mathrm{UE}}},\\qquad \\gamma=1-\\big|\\lambda_{2}(\\mathbf{P}_{c,o})\\big|,",
-      "id": "novelty_concept:eq:flow",
-      "label": "eq:flow",
+      "detail": "\\max\\big\\{\\big|\\lambda_{1}(\\mathbf{I}+\\mathbf{A})\\big|,\\big|\\lambda_{2}(\\mathbf{I}+\\mathbf{A})\\big|\\big\\}<1,\\qquad \\mathbf{x}^{\\top}\\mathbf{R}\\,\\mathbf{x}\\geq 0\\quad\\text{for all }\\mathbf{x}\\in\\mathbb{R}^{2},",
+      "id": "novelty_concept:eq:phconditions",
+      "label": "eq:phconditions",
       "paper_blocks": [
         "materials-and-methods.mm-proposal"
       ],
@@ -2126,6 +2083,23 @@
       ],
       "source": {
         "locator": "materials-and-methods.mm-proposal equation 11",
+        "path": "paper/main.tex"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "novelty_concept"
+    },
+    {
+      "concept_kind": "equation",
+      "detail": "\\hat{y}_{c,o,h}\\pm Q\\,a_{h,g(c)},\\qquad h=1,\\dots,4,",
+      "id": "novelty_concept:eq:band",
+      "label": "eq:band",
+      "paper_blocks": [
+        "materials-and-methods.mm-proposal"
+      ],
+      "source": {
+        "locator": "materials-and-methods.mm-proposal equation 12",
         "path": "paper/main.tex"
       },
       "status": {
@@ -2200,7 +2174,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E10]",
-        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v13.md"
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md"
       },
       "status": {
         "state": "present"
@@ -2214,7 +2188,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E11]",
-        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v13.md"
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md"
       },
       "status": {
         "state": "present"
@@ -2228,7 +2202,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E12]",
-        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v13.md"
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md"
       },
       "status": {
         "state": "present"
@@ -2242,7 +2216,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E13]",
-        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v13.md"
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md"
       },
       "status": {
         "state": "present"
@@ -2256,7 +2230,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E14]",
-        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v13.md"
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md"
       },
       "status": {
         "state": "present"
@@ -2270,7 +2244,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E15]",
-        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v13.md"
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md"
       },
       "status": {
         "state": "present"
@@ -2284,7 +2258,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E16]",
-        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v13.md"
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md"
       },
       "status": {
         "state": "present"
@@ -2298,7 +2272,7 @@
       "paper_blocks": [],
       "source": {
         "locator": "[exp:E17]",
-        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v13.md"
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md"
       },
       "status": {
         "state": "present"
@@ -2306,7 +2280,217 @@
       "type": "experiment"
     },
     {
-      "detail": "For the planes of unemployment against the long-term share, vacancies and informality, and of the employment rate against the wage share, the dynamics fitted through 2022 form a stable spiral, rotate one way in at least two thirds of the economies and decay with an interval excluding zero.; E13: inconclusive; E16: not_supported; Observed: Moving-average planes on the v05 snapshot: LTU -0.042 +- 0.089i, 24/26, decay [0.032, 0.055]; Beveridge -0.022 +- 0.045i, 14/19, [0.009, 0.038]; Goodwin -0.023 +- 0.068i, 21/21, [0.016, 0.033]; informality -0.054 +- 0.075i, 6/6, [0.020, 0.098] with six economies. Slutsky-Yule surrogates reach the observed rotation in 0.000, 0.000, 0.000 and 0.026 of draws. v13 surrogate check (exploratory, post hoc, 500 surrogate draws, seed 0, reproducing the recorded surrogate rotation and decay): the surrogate R is positive semidefinite in every draw of every plane (share 1.000); the share of surrogates whose smallest eigenvalue of R is at least the observed one is 1.000 (long-term share), 1.000 (Beveridge), 0.878 (Goodwin) and 0.986 (informality), so under the declared rule (below 0.05) no plane's port-Hamiltonian reading is distinguished from smoothing.; Observed: Simultaneous band joint coverage [economy-bootstrap 95% interval]: Europe 0.971 [0.942, 0.994]; Balkans 1.000 [1.000, 1.000]; Latin America 1.000 [1.000, 1.000]. Mean band width h1 / h4: Europe 2.29 / 5.68 pp, Balkans 5.86 / 9.05 pp, Latin America 10.27 / 12.28 pp. Group quantile of the max-normalized score: Europe 3.0 to 3.2, Balkans 2.3 to 2.9, Latin America 12.2 to 18.5 (calibration with pandemic quarters, as declared). Bonferroni band coverage 1.000 in every group.",
+      "detail": "",
+      "id": "experiment:E18",
+      "label": "Exploratory reading of the held-out errors by economy and in persons",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E18]",
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "",
+      "id": "experiment:E19",
+      "label": "Exploratory reading of the errors in turbulent episodes",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E19]",
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "",
+      "id": "experiment:E20",
+      "label": "Exploratory comparison with the unemployment projections of the International Monetary Fund",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E20]",
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "",
+      "id": "experiment:E21",
+      "label": "Fresh test of the hybrid with GDP growth, 2026 (H15)",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E21]",
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "",
+      "id": "experiment:E22",
+      "label": "Secondary readings of the 2026 window",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E22]",
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "",
+      "id": "experiment:E23",
+      "label": "Exploratory repetition of the evaluation with GDP growth, targets to 2025",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E23]",
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "",
+      "id": "experiment:E24",
+      "label": "Exploratory sensitivity to the timing and the identity of GDP growth",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E24]",
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "",
+      "id": "experiment:E25",
+      "label": "Exploratory comparison with a flow model",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E25]",
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "",
+      "id": "experiment:E26",
+      "label": "Exploratory comparison of forecaster families at one quarter and over the whole path",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E26]",
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "",
+      "id": "experiment:E27",
+      "label": "Exploratory comparison of the attributions of the pooled forecasters",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E27]",
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "",
+      "id": "experiment:E28",
+      "label": "Exploratory bridge between the phase planes, the attributions and the forecasts",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E28]",
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "",
+      "id": "experiment:E29",
+      "label": "Exploratory reading of the held-out contrasts with folds cut by the origin",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E29]",
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "",
+      "id": "experiment:E30",
+      "label": "Exploratory evaluation of a combined PSANH",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E30]",
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "",
+      "id": "experiment:E31",
+      "label": "Exploratory readings of the adopted PSANH",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E31]",
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "",
+      "id": "experiment:E32",
+      "label": "Exploratory like-for-like comparison and seasonal start of PSANH",
+      "paper_blocks": [],
+      "source": {
+        "locator": "[exp:E32]",
+        "path": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "experiment"
+    },
+    {
+      "detail": "For the planes of unemployment against the long-term share, vacancies and informality, and of the employment rate against the wage share, the dynamics fitted through 2022 form a stable spiral, rotate one way in at least two thirds of the economies and decay with an interval excluding zero.; E13: inconclusive; E16: not_supported; Observed: Moving-average planes on the v05 snapshot: LTU -0.042 +- 0.089i, 24/26, decay [0.032, 0.055]; Beveridge -0.022 +- 0.045i, 14/19, [0.009, 0.038]; Goodwin -0.023 +- 0.068i, 21/21, [0.016, 0.033]; informality -0.054 +- 0.075i, 6/6, [0.020, 0.098] with six economies. Slutsky-Yule surrogates reach the observed rotation in 0.000, 0.000, 0.000 and 0.026 of draws. v13 surrogate check (exploratory, post hoc, 500 surrogate draws, seed 0, reproducing the recorded surrogate rotation and decay): the surrogate R is positive semidefinite in every draw of every plane (share 1.000); the share of surrogates whose smallest eigenvalue of R is at least the observed one is 1.000 (long-term share), 1.000 (Beveridge), 0.878 (Goodwin) and 0.986 (informality), so under the declared rule (below 0.05) no plane's port-Hamiltonian reading is distinguished from smoothing.; Observed: Simultaneous band joint coverage [economy-bootstrap 95% interval]: Europe 0.971 [0.942, 0.994]; Balkans 1.000 [1.000, 1.000]; Latin America 1.000 [1.000, 1.000]. Mean band width h1 / h4: Europe 2.29 / 5.68 pp, Balkans 5.86 / 9.05 pp, Latin America 10.27 / 12.28 pp. Group quantile of the max-normalized score: Europe 3.0 to 3.2, Balkans 2.3 to 2.9, Latin America 12.2 to 18.5 (calibration with pandemic quarters, as declared). Bonferroni band coverage 1.000 in every group. Beside it, with GDP growth (E23, exploratory; the verdict above is unchanged): simultaneous band coverage Europe 0.959 [0.924, 0.988], Balkans and Latin America 1.000; TR4 still reads not supported.",
       "discussion_ids": [
         "H4",
         "H10"
@@ -2334,7 +2518,7 @@
       "verdict": "not_supported"
     },
     {
-      "detail": "H11: in European economies, the four-quarter change of unemployment implied by the Goodwin and Beveridge cycles, fitted only on data before each evaluation year, correlates positively with the hybrid's four-quarter error. H14: in European and Balkan economies, the flows' share of the network's one-quarter attribution falls with the relaxation rate of the flow chain across economies, and with the strength of its circulation within each economy.; E15: partially_supported; E17: inconclusive; Observed: H11 at h4, European economies: Beveridge +0.06 [-0.18, +0.34] (18 economies), Goodwin +0.07 [-0.21, +0.40] (19). H14 on development data: relaxation between economies -0.42 [-0.58, -0.18], circulation within economies -0.21 [-0.37, -0.04], BH-adjusted p 0.008 and 0.034.; Observed: 171 European trajectories, 27 missed by the per-horizon 90% intervals centred on the trajectory; 9 economies hold both kinds (CYP, FIN, GRC, ITA, LTU, ROU, SVN, SWE, TUR), so no test was run. Descriptive rank-biserial, missed minus covered, with its economy-bootstrap interval: own history +0.111 [-0.733, 0.733]; youth and prime-age -0.289 [-1.000, 0.422]; participation +0.156 [-0.600, 0.778]; long-term share -0.156 [-0.778, 0.644]; education composition -0.378 [-0.956, 0.333]; unemployment by education -0.378 [-0.956, 0.378]; flows -0.244 [-0.867, 0.511]; country identity +0.200 [-0.556, 0.956]; break and pandemic flags -0.467 [-1.000, 0.244]. Every interval spans zero.",
+      "detail": "H11: in European economies, the four-quarter change of unemployment implied by the Goodwin and Beveridge cycles, fitted only on data before each evaluation year, correlates positively with the hybrid's four-quarter error. H14: in European and Balkan economies, the flows' share of the network's one-quarter attribution falls with the relaxation rate of the flow chain across economies, and with the strength of its circulation within each economy.; E15: partially_supported; E17: inconclusive; Observed: H11 at h4, European economies: Beveridge +0.06 [-0.18, +0.34] (18 economies), Goodwin +0.07 [-0.21, +0.40] (19). H14 on development data: relaxation between economies -0.42 [-0.58, -0.18], circulation within economies -0.21 [-0.37, -0.04], BH-adjusted p 0.008 and 0.034. Beside it, with GDP growth (E23, exploratory; the verdict above is unchanged): H11 stays inconclusive (+0.02 and +0.04 at h4); H14 stays supported on development data (-0.32 [-0.50, -0.07], -0.22 [-0.36, -0.09]).; Observed: 171 European trajectories, 27 missed by the per-horizon 90% intervals centred on the trajectory; 9 economies hold both kinds (CYP, FIN, GRC, ITA, LTU, ROU, SVN, SWE, TUR), so no test was run. Descriptive rank-biserial, missed minus covered, with its economy-bootstrap interval: own history +0.111 [-0.733, 0.733]; youth and prime-age -0.289 [-1.000, 0.422]; participation +0.156 [-0.600, 0.778]; long-term share -0.156 [-0.778, 0.644]; education composition -0.378 [-0.956, 0.333]; unemployment by education -0.378 [-0.956, 0.378]; flows -0.244 [-0.867, 0.511]; country identity +0.200 [-0.556, 0.956]; break and pandemic flags -0.467 [-1.000, 0.244]. Every interval spans zero. Beside it, with GDP growth (E23, exploratory; the verdict above is unchanged): eight European economies hold both kinds, so TA1 stays inconclusive.",
       "discussion_ids": [
         "H6",
         "H11"
@@ -2347,7 +2531,7 @@
       ],
       "id": "finding:H11",
       "label": "H11: partially_supported",
-      "observed": "H11 at h4, European economies: Beveridge +0.06 [-0.18, +0.34] (18 economies), Goodwin +0.07 [-0.21, +0.40] (19). H14 on development data: relaxation between economies -0.42 [-0.58, -0.18], circulation within economies -0.21 [-0.37, -0.04], BH-adjusted p 0.008 and 0.034. 171 European trajectories, 27 missed by the per-horizon 90% intervals centred on the trajectory; 9 economies hold both kinds (CYP, FIN, GRC, ITA, LTU, ROU, SVN, SWE, TUR), so no test was run. Descriptive rank-biserial, missed minus covered, with its economy-bootstrap interval: own history +0.111 [-0.733, 0.733]; youth and prime",
+      "observed": "H11 at h4, European economies: Beveridge +0.06 [-0.18, +0.34] (18 economies), Goodwin +0.07 [-0.21, +0.40] (19). H14 on development data: relaxation between economies -0.42 [-0.58, -0.18], circulation within economies -0.21 [-0.37, -0.04], BH-adjusted p 0.008 and 0.034. Beside it, with GDP growth (E23, exploratory; the verdict above is unchanged): H11 stays inconclusive (+0.02 and +0.04 at h4); H14 stays supported on development data (-0.32 [-0.50, -0.07], -0.22 [-0.36, -0.09]). 171 European trajectories, 27 missed by the per-horizon 90% intervals centred on the trajectory; 9 economies hold bo",
       "outcome": "supported",
       "paper_blocks": [],
       "source": {
@@ -2362,7 +2546,7 @@
       "verdict": "partially_supported"
     },
     {
-      "detail": "H9: against a zero start, starting the seasonal profiles from the training data keeps every fold's lowest seed-pair profile correlation at or above 0.9 and lowers the one-quarter absolute error, with an upper 95% bound below zero, in the five economies with the largest seasonal amplitude in fold 2022. H12: the learned country seasonal profiles agree with a correlation of at least 0.9 across seeds and between the model trained through 2022 and the model trained through 2019.; E12: supported; E17: partially_supported; Observed: Lowest data-start seed-pair correlation: 0.963 (2023), 0.996 (2024), 0.993 (2025). Data minus zero start at h1 in the five economies: -0.159 pp, upper bounds -0.069 (quarters) and -0.099 (economies), 60 cells. H12 (operator reading: trained through 2022): 0.995 against the model trained through 2019; seed pairs 0.999, 0.965, 0.963.; Observed: 252 trajectories, 16 level and shape values each (country identity excluded). AMI and relabelling p by UMAP seed: 0.127 (p 0.0272), 0.100 (0.0455), 0.085 (0.1143), 0.042 (0.3105), 0.057 (0.2644); clusters 4, 4, 3, 3, 5; seed-0 relabelling median AMI 0.035; trustworthiness 0.958 to 0.967; adjusted Rand index 0.001 to 0.032. K-means on the 16 raw values without embedding: AMI 0.083, p 0.033.",
+      "detail": "H9: against a zero start, starting the seasonal profiles from the training data keeps every fold's lowest seed-pair profile correlation at or above 0.9 and lowers the one-quarter absolute error, with an upper 95% bound below zero, in the five economies with the largest seasonal amplitude in fold 2022. H12: the learned country seasonal profiles agree with a correlation of at least 0.9 across seeds and between the model trained through 2022 and the model trained through 2019.; E12: supported; E17: partially_supported; Observed: Lowest data-start seed-pair correlation: 0.963 (2023), 0.996 (2024), 0.993 (2025). Data minus zero start at h1 in the five economies: -0.159 pp, upper bounds -0.069 (quarters) and -0.099 (economies), 60 cells. H12 (operator reading: trained through 2022): 0.995 against the model trained through 2019; seed pairs 0.999, 0.965, 0.963. Beside it, with GDP growth (E23, exploratory; the verdict above is unchanged): H9 and H12 both read NOT supported: the lowest data-start seed-pair correlation is 0.893 in fold 2023 and for the model trained through 2022 (threshold 0.9). The h1 gain of the data start stays (-0.121, upper bounds -0.039 and -0.019).; Observed: 252 trajectories, 16 level and shape values each (country identity excluded). AMI and relabelling p by UMAP seed: 0.127 (p 0.0272), 0.100 (0.0455), 0.085 (0.1143), 0.042 (0.3105), 0.057 (0.2644); clusters 4, 4, 3, 3, 5; seed-0 relabelling median AMI 0.035; trustworthiness 0.958 to 0.967; adjusted Rand index 0.001 to 0.032. K-means on the 16 raw values without embedding: AMI 0.083, p 0.033. Beside it, with GDP growth (E23, exploratory; the verdict above is unchanged): TA2 reads supported (p below 0.05 in seeds 0, 1, 3 and 4; AMI 0.179, 0.189, 0.135, 0.082).",
       "discussion_ids": [
         "H3",
         "H12"
@@ -2375,7 +2559,7 @@
       ],
       "id": "finding:H12",
       "label": "H12: partially_supported",
-      "observed": "Lowest data-start seed-pair correlation: 0.963 (2023), 0.996 (2024), 0.993 (2025). Data minus zero start at h1 in the five economies: -0.159 pp, upper bounds -0.069 (quarters) and -0.099 (economies), 60 cells. H12 (operator reading: trained through 2022): 0.995 against the model trained through 2019; seed pairs 0.999, 0.965, 0.963. 252 trajectories, 16 level and shape values each (country identity excluded). AMI and relabelling p by UMAP seed: 0.127 (p 0.0272), 0.100 (0.0455), 0.085 (0.1143), 0.042 (0.3105), 0.057 (0.2644); clusters 4, 4, 3, 3, 5; seed-0 relabelling median AMI 0.035; trustwort",
+      "observed": "Lowest data-start seed-pair correlation: 0.963 (2023), 0.996 (2024), 0.993 (2025). Data minus zero start at h1 in the five economies: -0.159 pp, upper bounds -0.069 (quarters) and -0.099 (economies), 60 cells. H12 (operator reading: trained through 2022): 0.995 against the model trained through 2019; seed pairs 0.999, 0.965, 0.963. Beside it, with GDP growth (E23, exploratory; the verdict above is unchanged): H9 and H12 both read NOT supported: the lowest data-start seed-pair correlation is 0.893 in fold 2023 and for the model trained through 2022 (threshold 0.9). The h1 gain of the data start",
       "outcome": "supported",
       "paper_blocks": [],
       "source": {
@@ -2390,7 +2574,7 @@
       "verdict": "partially_supported"
     },
     {
-      "detail": "On targets from 2023 onward, 90% conformal intervals calibrated by horizon and group, with pandemic residuals kept in the calibration set, cover between 85% and 95% of outcomes in each of the four groups.; Observed: Europe 0.955 (912 outcomes, mean width 2.42 pp), Balkans 0.993 (144, 5.31), Pacific Alliance 0.964 (192, 2.61), other Latin America 0.990 (96, 2.55).",
+      "detail": "On targets from 2023 onward, 90% conformal intervals calibrated by horizon and group, with pandemic residuals kept in the calibration set, cover between 85% and 95% of outcomes in each of the four groups.; Observed: Europe 0.955 (912 outcomes, mean width 2.42 pp), Balkans 0.993 (144, 5.31), Pacific Alliance 0.964 (192, 2.61), other Latin America 0.990 (96, 2.55). Beside it, with GDP growth (E23, exploratory; the verdict above is unchanged): coverage Europe 0.951, Balkans 0.993, Pacific Alliance 0.958, other Latin America 0.990; H13 also reads not supported.",
       "discussion_ids": [
         "H2"
       ],
@@ -2401,7 +2585,7 @@
       ],
       "id": "finding:H13",
       "label": "H13: not_supported",
-      "observed": "Europe 0.955 (912 outcomes, mean width 2.42 pp), Balkans 0.993 (144, 5.31), Pacific Alliance 0.964 (192, 2.61), other Latin America 0.990 (96, 2.55).",
+      "observed": "Europe 0.955 (912 outcomes, mean width 2.42 pp), Balkans 0.993 (144, 5.31), Pacific Alliance 0.964 (192, 2.61), other Latin America 0.990 (96, 2.55). Beside it, with GDP growth (E23, exploratory; the verdict above is unchanged): coverage Europe 0.951, Balkans 0.993, Pacific Alliance 0.958, other Latin America 0.990; H13 also reads not supported.",
       "outcome": "refuted",
       "paper_blocks": [],
       "source": {
@@ -2416,18 +2600,20 @@
       "verdict": "not_supported"
     },
     {
-      "detail": "H11: in European economies, the four-quarter change of unemployment implied by the Goodwin and Beveridge cycles, fitted only on data before each evaluation year, correlates positively with the hybrid's four-quarter error. H14: in European and Balkan economies, the flows' share of the network's one-quarter attribution falls with the relaxation rate of the flow chain across economies, and with the strength of its circulation within each economy.; Observed: H11 at h4, European economies: Beveridge +0.06 [-0.18, +0.34] (18 economies), Goodwin +0.07 [-0.21, +0.40] (19). H14 on development data: relaxation between economies -0.42 [-0.58, -0.18], circulation within economies -0.21 [-0.37, -0.04], BH-adjusted p 0.008 and 0.034.",
+      "detail": "H11: in European economies, the four-quarter change of unemployment implied by the Goodwin and Beveridge cycles, fitted only on data before each evaluation year, correlates positively with the hybrid's four-quarter error. H14: in European and Balkan economies, the flows' share of the network's one-quarter attribution falls with the relaxation rate of the flow chain across economies, and with the strength of its circulation within each economy.; E15: partially_supported; E22: inconclusive; Observed: H11 at h4, European economies: Beveridge +0.06 [-0.18, +0.34] (18 economies), Goodwin +0.07 [-0.21, +0.40] (19). H14 on development data: relaxation between economies -0.42 [-0.58, -0.18], circulation within economies -0.21 [-0.37, -0.04], BH-adjusted p 0.008 and 0.034. Beside it, with GDP growth (E23, exploratory; the verdict above is unchanged): H11 stays inconclusive (+0.02 and +0.04 at h4); H14 stays supported on development data (-0.32 [-0.50, -0.07], -0.22 [-0.36, -0.09]).; Observed: Hybrid with / without GDP: h1 0.351 / 0.348, h4 0.388 / 0.463. Pooled LSTNet with / without GDP: h1 0.335 / 0.379, h4 0.447 / 0.442. With minus without GDP: h1 +0.003 [-0.022, +0.029], h4 -0.074 [-0.111, -0.039]. Coverage of all 292 outcomes 0.949 with GDP and 0.942 without. Exploratory, post hoc, neither side with GDP, hybrid minus pooled LSTNet: h1 -0.031 [-0.127, +0.058], h2 +0.025 [-0.044, +0.099], h3 +0.077 [+0.015, +0.134], h4 +0.020 [-0.022, +0.059]. Against the ridge with country seasonal effects the hybrid trails at two and three quarters with GDP in both (0.391 and 0.421 against 0.350 and 0.359) and leads at four (0.388 against 0.418); without GDP in both it trails at two, three and four (0.404, 0.466 and 0.463 against 0.365, 0.368 and 0.416). SARIMA at one quarter 0.347; persistence at four 0.410. These are point errors without a paired interval.",
       "discussion_ids": [
-        "H6"
+        "H6",
+        "H14"
       ],
       "discussion_status": "complete",
       "experiment": "E15",
       "experiments": [
-        "E15"
+        "E15",
+        "E22"
       ],
       "id": "finding:H14",
       "label": "H14: partially_supported",
-      "observed": "H11 at h4, European economies: Beveridge +0.06 [-0.18, +0.34] (18 economies), Goodwin +0.07 [-0.21, +0.40] (19). H14 on development data: relaxation between economies -0.42 [-0.58, -0.18], circulation within economies -0.21 [-0.37, -0.04], BH-adjusted p 0.008 and 0.034.",
+      "observed": "H11 at h4, European economies: Beveridge +0.06 [-0.18, +0.34] (18 economies), Goodwin +0.07 [-0.21, +0.40] (19). H14 on development data: relaxation between economies -0.42 [-0.58, -0.18], circulation within economies -0.21 [-0.37, -0.04], BH-adjusted p 0.008 and 0.034. Beside it, with GDP growth (E23, exploratory; the verdict above is unchanged): H11 stays inconclusive (+0.02 and +0.04 at h4); H14 stays supported on development data (-0.32 [-0.50, -0.07], -0.22 [-0.36, -0.09]). Hybrid with / without GDP: h1 0.351 / 0.348, h4 0.388 / 0.463. Pooled LSTNet with / without GDP: h1 0.335 / 0.379, h",
       "outcome": "supported",
       "paper_blocks": [],
       "source": {
@@ -2442,7 +2628,87 @@
       "verdict": "partially_supported"
     },
     {
-      "detail": "Descriptive: exact group Shapley values over the nine input groups by horizon and group of economies, with efficiency checked per forecast (Ec. 7).; Observed: Largest efficiency residual 1.1e-7 pp over every forecast, seed and horizon. Held-out shares at h1: country identity 43%, education composition and unemployment by education 10% each, flows 8%; at h4 education composition 22%, unemployment by education 21%, country identity 0%.",
+      "detail": "H15: on the one-quarter targets of 2026 Q1 to Q3, the paired absolute-error difference of the hybrid with GDP growth minus the pooled LSTNet with GDP growth has a one-sided upper 95% bound below zero.; E21: not_supported; E23: inconclusive; Observed: Hybrid with GDP minus pooled LSTNet with GDP +0.016 pp, upper bound +0.081, 73 cells, 27 economies (MAE 0.351 against 0.335). By quarter: 2026 Q1 +0.077 (27 economies), Q2 -0.074 (26), Q3 +0.052 (20). Hybrid without GDP, descriptive: 0.348.; Observed: Hybrid with / without GDP: 0.315 / 0.319, 0.421 / 0.418, 0.474 / 0.474, 0.497 / 0.489 at h1 to h4; no paired difference excludes zero. Pooled LSTNet without GDP 0.404, 0.495, 0.513, 0.487; both ridges without GDP 0.363, 0.469, 0.503, 0.537. The readings with GDP stand beside E10 to E17 above; H9 and H12 turn to not supported. The simpler arm with attention and highway, with GDP, has errors of 0.315, 0.408, 0.455 and 0.492; its paired intervals against the hybrid include zero, so the LSTNet core shows no measured gain over it.",
+      "discussion_ids": [
+        "H13",
+        "H15"
+      ],
+      "discussion_status": "complete",
+      "experiment": "E21",
+      "experiments": [
+        "E21",
+        "E23"
+      ],
+      "id": "finding:H15",
+      "label": "H15: not_supported",
+      "observed": "Hybrid with GDP minus pooled LSTNet with GDP +0.016 pp, upper bound +0.081, 73 cells, 27 economies (MAE 0.351 against 0.335). By quarter: 2026 Q1 +0.077 (27 economies), Q2 -0.074 (26), Q3 +0.052 (20). Hybrid without GDP, descriptive: 0.348. Hybrid with / without GDP: 0.315 / 0.319, 0.421 / 0.418, 0.474 / 0.474, 0.497 / 0.489 at h1 to h4; no paired difference excludes zero. Pooled LSTNet without GDP 0.404, 0.495, 0.513, 0.487; both ridges without GDP 0.363, 0.469, 0.503, 0.537. The readings with GDP stand beside E10 to E17 above; H9 and H12 turn to not supported. The simpler arm with attention ",
+      "outcome": "refuted",
+      "paper_blocks": [],
+      "source": {
+        "locator": "hypotheses[12]",
+        "path": "implementations/unemployment-forecast/Unemployment-Forecast-Heldout/Results/discussion.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "finding",
+      "unmapped": false,
+      "verdict": "not_supported"
+    },
+    {
+      "detail": "Exploratory sensitivity to the timing (one quarter late) and the identity (another economy's) of GDP growth, targets of 2023 to 2026.; Observed: 2023-2025 at h1: current 0.316, lagged 0.322, placebo 0.332, without 0.320. 2026 at h4: current 0.388, lagged 0.456, placebo 0.437, without 0.463; lagged minus without -0.007 [-0.062, +0.057], current minus placebo -0.049 [-0.095, -0.004]. The development pilot's inclusion rule was not met: the gain was not established with the lagged series and the placebo did as well.",
+      "discussion_ids": [
+        "H16"
+      ],
+      "discussion_status": "complete",
+      "experiment": "E24",
+      "experiments": [
+        "E24"
+      ],
+      "id": "finding:H16",
+      "label": "H16: inconclusive",
+      "observed": "2023-2025 at h1: current 0.316, lagged 0.322, placebo 0.332, without 0.320. 2026 at h4: current 0.388, lagged 0.456, placebo 0.437, without 0.463; lagged minus without -0.007 [-0.062, +0.057], current minus placebo -0.049 [-0.095, -0.004]. The development pilot's inclusion rule was not met: the gain was not established with the lagged series and the placebo did as well.",
+      "outcome": "inconclusive",
+      "paper_blocks": [],
+      "source": {
+        "locator": "hypotheses[15]",
+        "path": "implementations/unemployment-forecast/Unemployment-Forecast-Heldout/Results/discussion.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "finding",
+      "unmapped": true,
+      "verdict": "inconclusive"
+    },
+    {
+      "detail": "Exploratory comparison with a flow model after Barnichon and Garda (2016), an adaptation, on the economies with linked flows, 2023 to 2026.; Observed: Flow model minus hybrid with GDP, 2023-2025: h1 +0.034 [-0.002, +0.071], h2 +0.081, h3 +0.101, h4 +0.158 (the last three exclude zero). 2026 (21 economies): h1 -0.061 [-0.115, -0.012], h2 -0.009 [-0.117, +0.087], h3 +0.185 [+0.052, +0.326], h4 +0.357 [+0.162, +0.579].",
+      "discussion_ids": [
+        "H17"
+      ],
+      "discussion_status": "complete",
+      "experiment": "E25",
+      "experiments": [
+        "E25"
+      ],
+      "id": "finding:H17",
+      "label": "H17: inconclusive",
+      "observed": "Flow model minus hybrid with GDP, 2023-2025: h1 +0.034 [-0.002, +0.071], h2 +0.081, h3 +0.101, h4 +0.158 (the last three exclude zero). 2026 (21 economies): h1 -0.061 [-0.115, -0.012], h2 -0.009 [-0.117, +0.087], h3 +0.185 [+0.052, +0.326], h4 +0.357 [+0.162, +0.579].",
+      "outcome": "inconclusive",
+      "paper_blocks": [],
+      "source": {
+        "locator": "hypotheses[16]",
+        "path": "implementations/unemployment-forecast/Unemployment-Forecast-Heldout/Results/discussion.json"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "finding",
+      "unmapped": true,
+      "verdict": "inconclusive"
+    },
+    {
+      "detail": "Descriptive: exact group Shapley values over the nine input groups by horizon and group of economies, with efficiency checked per forecast (Ec. 7).; Observed: Largest efficiency residual 1.1e-7 pp over every forecast, seed and horizon. Held-out shares at h1: country identity 43%, education composition and unemployment by education 10% each, flows 8%; at h4 education composition 22%, unemployment by education 21%, country identity 0%. With GDP growth (E23, exploratory; ten groups, largest residual 9.6e-08 pp): all held-out shares at h1 country identity 42.5%, education composition 13.2%, unemployment by education 9.2%, flows 8.5%, GDP growth 6.4%; at h4 own history 29.4%, education composition 17.6%, flows 12.0%, GDP growth 11.1%, country identity 0%.",
       "discussion_ids": [
         "H5"
       ],
@@ -2453,7 +2719,7 @@
       ],
       "id": "finding:H5",
       "label": "H5: supported",
-      "observed": "Largest efficiency residual 1.1e-7 pp over every forecast, seed and horizon. Held-out shares at h1: country identity 43%, education composition and unemployment by education 10% each, flows 8%; at h4 education composition 22%, unemployment by education 21%, country identity 0%.",
+      "observed": "Largest efficiency residual 1.1e-7 pp over every forecast, seed and horizon. Held-out shares at h1: country identity 43%, education composition and unemployment by education 10% each, flows 8%; at h4 education composition 22%, unemployment by education 21%, country identity 0%. With GDP growth (E23, exploratory; ten groups, largest residual 9.6e-08 pp): all held-out shares at h1 country identity 42.5%, education composition 13.2%, unemployment by education 9.2%, flows 8.5%, GDP growth 6.4%; at h4 own history 29.4%, education composition 17.6%, flows 12.0%, GDP growth 11.1%, country identity 0%",
       "outcome": "supported",
       "paper_blocks": [],
       "source": {
@@ -2468,7 +2734,7 @@
       "verdict": "supported"
     },
     {
-      "detail": "TR1: the hybrid's horizon-averaged absolute error per trajectory is lower than each comparator's.; Observed: 252 trajectories, 28 economies, origins 2022 Q4 to 2024 Q4. Hybrid minus comparator, mean path MAE [quarter / economy upper bound; adjusted p quarter / economy]: pooled LSTNet -0.073 [-0.045 / -0.042; 0.003 / 0.003]; local linear -0.078 [-0.040 / -0.007; 0.005 / 0.055]; ridge with country effects -0.018 [+0.036 / +0.024; 0.301 / 0.278]; ridge with country seasonal effects -0.018 [+0.036 / +0.025; 0.301 / 0.278]; seasonal naive -0.067 [-0.018 / +0.003; 0.037 / 0.090]; persistence -0.067 [-0.009 / -0.012; 0.054 / 0.047]. Moving-block bound (block 4): -0.061, -0.021, +0.041, +0.042, +0.006, +0.009.",
+      "detail": "TR1: the hybrid's horizon-averaged absolute error per trajectory is lower than each comparator's.; Observed: 252 trajectories, 28 economies, origins 2022 Q4 to 2024 Q4. Hybrid minus comparator, mean path MAE [quarter / economy upper bound; adjusted p quarter / economy]: pooled LSTNet -0.073 [-0.045 / -0.042; 0.003 / 0.003]; local linear -0.078 [-0.040 / -0.007; 0.005 / 0.055]; ridge with country effects -0.018 [+0.036 / +0.024; 0.301 / 0.278]; ridge with country seasonal effects -0.018 [+0.036 / +0.025; 0.301 / 0.278]; seasonal naive -0.067 [-0.018 / +0.003; 0.037 / 0.090]; persistence -0.067 [-0.009 / -0.012; 0.054 / 0.047]. Moving-block bound (block 4): -0.061, -0.021, +0.041, +0.042, +0.006, +0.009. Beside it, with GDP growth (E23, exploratory; the verdict above is unchanged): TR1 reads supported against all six comparators (pooled LSTNet with GDP -0.054).",
       "discussion_ids": [
         "H7"
       ],
@@ -2494,7 +2760,7 @@
       "verdict": "partially_supported"
     },
     {
-      "detail": "On targets from 2023 onward, the upper 95% bound of the paired absolute-error difference is below zero against per-country local linear models and against both pooled ridge regressions at three and four quarters, and against a pooled LSTNet at one quarter.; E10: inconclusive; E16: partially_supported; Observed: Hybrid minus comparator, mean [quarter bound / economy bound]: local linear h3 -0.120 [-0.100 / -0.043], h4 -0.174 [-0.139 / -0.078]; ridge with country effects h3 -0.029 [+0.015 / +0.009], h4 -0.048 [-0.018 / -0.009]; ridge with country seasonal effects h3 -0.029 [+0.015 / +0.009], h4 -0.049 [-0.018 / -0.009]; pooled LSTNet h1 -0.088 [-0.057 / -0.054]. MAE h1-h4 of the hybrid 0.320, 0.418, 0.474, 0.489.; Observed: Hybrid minus comparator, mean increment MAE [quarter / economy upper bound; adjusted p quarter / economy]: pooled LSTNet -0.066 [-0.041 / -0.029; 0.003 / 0.008]; local linear -0.019 [-0.007 / +0.008; 0.018 / 0.174]; ridge with country effects -0.033 [-0.008 / +0.008; 0.037 / 0.113]; ridge with country seasonal effects -0.033 [-0.008 / +0.008; 0.037 / 0.113]. Moving-block bound: -0.044, -0.004, -0.012, -0.011.",
+      "detail": "On targets from 2023 onward, the upper 95% bound of the paired absolute-error difference is below zero against per-country local linear models and against both pooled ridge regressions at three and four quarters, and against a pooled LSTNet at one quarter.; E10: inconclusive; E16: partially_supported; Observed: Hybrid minus comparator, mean [quarter bound / economy bound]: local linear h3 -0.120 [-0.100 / -0.043], h4 -0.174 [-0.139 / -0.078]; ridge with country effects h3 -0.029 [+0.015 / +0.009], h4 -0.048 [-0.018 / -0.009]; ridge with country seasonal effects h3 -0.029 [+0.015 / +0.009], h4 -0.049 [-0.018 / -0.009]; pooled LSTNet h1 -0.088 [-0.057 / -0.054]. MAE h1-h4 of the hybrid 0.320, 0.418, 0.474, 0.489. Beside it, with GDP growth (E23, exploratory; the verdict above is unchanged): H8 also reads inconclusive; local linear h3 -0.120, h4 -0.165; both ridges h3 -0.035 [+0.014 / +0.001], h4 -0.048 and -0.049; pooled LSTNet with GDP h1 -0.079 [-0.043 / -0.042].; Observed: Hybrid minus comparator, mean increment MAE [quarter / economy upper bound; adjusted p quarter / economy]: pooled LSTNet -0.066 [-0.041 / -0.029; 0.003 / 0.008]; local linear -0.019 [-0.007 / +0.008; 0.018 / 0.174]; ridge with country effects -0.033 [-0.008 / +0.008; 0.037 / 0.113]; ridge with country seasonal effects -0.033 [-0.008 / +0.008; 0.037 / 0.113]. Moving-block bound: -0.044, -0.004, -0.012, -0.011. Beside it, with GDP growth (E23, exploratory; the verdict above is unchanged): TR2 reads supported against the pooled LSTNet with GDP (-0.056) and partially supported against the local linear model and both ridges.",
       "discussion_ids": [
         "H1",
         "H8"
@@ -2507,7 +2773,7 @@
       ],
       "id": "finding:H8",
       "label": "H8: partially_supported",
-      "observed": "Hybrid minus comparator, mean [quarter bound / economy bound]: local linear h3 -0.120 [-0.100 / -0.043], h4 -0.174 [-0.139 / -0.078]; ridge with country effects h3 -0.029 [+0.015 / +0.009], h4 -0.048 [-0.018 / -0.009]; ridge with country seasonal effects h3 -0.029 [+0.015 / +0.009], h4 -0.049 [-0.018 / -0.009]; pooled LSTNet h1 -0.088 [-0.057 / -0.054]. MAE h1-h4 of the hybrid 0.320, 0.418, 0.474, 0.489. Hybrid minus comparator, mean increment MAE [quarter / economy upper bound; adjusted p quarter / economy]: pooled LSTNet -0.066 [-0.041 / -0.029; 0.003 / 0.008]; local linear -0.019 [-0.007 / ",
+      "observed": "Hybrid minus comparator, mean [quarter bound / economy bound]: local linear h3 -0.120 [-0.100 / -0.043], h4 -0.174 [-0.139 / -0.078]; ridge with country effects h3 -0.029 [+0.015 / +0.009], h4 -0.048 [-0.018 / -0.009]; ridge with country seasonal effects h3 -0.029 [+0.015 / +0.009], h4 -0.049 [-0.018 / -0.009]; pooled LSTNet h1 -0.088 [-0.057 / -0.054]. MAE h1-h4 of the hybrid 0.320, 0.418, 0.474, 0.489. Beside it, with GDP growth (E23, exploratory; the verdict above is unchanged): H8 also reads inconclusive; local linear h3 -0.120, h4 -0.165; both ridges h3 -0.035 [+0.014 / +0.001], h4 -0.048",
       "outcome": "supported",
       "paper_blocks": [],
       "source": {
@@ -2522,7 +2788,7 @@
       "verdict": "partially_supported"
     },
     {
-      "detail": "H9: against a zero start, starting the seasonal profiles from the training data keeps every fold's lowest seed-pair profile correlation at or above 0.9 and lowers the one-quarter absolute error, with an upper 95% bound below zero, in the five economies with the largest seasonal amplitude in fold 2022. H12: the learned country seasonal profiles agree with a correlation of at least 0.9 across seeds and between the model trained through 2022 and the model trained through 2019.; E12: supported; E16: not_supported; Observed: Lowest data-start seed-pair correlation: 0.963 (2023), 0.996 (2024), 0.993 (2025). Data minus zero start at h1 in the five economies: -0.159 pp, upper bounds -0.069 (quarters) and -0.099 (economies), 60 cells. H12 (operator reading: trained through 2022): 0.995 against the model trained through 2019; seed pairs 0.999, 0.965, 0.963.; Observed: Joint coverage [economy-bootstrap 95% interval]: Europe 0.842 [0.743, 0.930] over 171 trajectories and 19 economies; Balkans 1.000 [1.000, 1.000] over 27 trajectories and 3 economies; Latin America 0.944 [0.870, 1.000] over 54 trajectories and 6 economies. As E11 built them (centred on the stored cell of each target's fold), no verdict: 0.854, 1.000, 0.944.",
+      "detail": "H9: against a zero start, starting the seasonal profiles from the training data keeps every fold's lowest seed-pair profile correlation at or above 0.9 and lowers the one-quarter absolute error, with an upper 95% bound below zero, in the five economies with the largest seasonal amplitude in fold 2022. H12: the learned country seasonal profiles agree with a correlation of at least 0.9 across seeds and between the model trained through 2022 and the model trained through 2019.; E12: supported; E16: not_supported; Observed: Lowest data-start seed-pair correlation: 0.963 (2023), 0.996 (2024), 0.993 (2025). Data minus zero start at h1 in the five economies: -0.159 pp, upper bounds -0.069 (quarters) and -0.099 (economies), 60 cells. H12 (operator reading: trained through 2022): 0.995 against the model trained through 2019; seed pairs 0.999, 0.965, 0.963. Beside it, with GDP growth (E23, exploratory; the verdict above is unchanged): H9 and H12 both read NOT supported: the lowest data-start seed-pair correlation is 0.893 in fold 2023 and for the model trained through 2022 (threshold 0.9). The h1 gain of the data start stays (-0.121, upper bounds -0.039 and -0.019).; Observed: Joint coverage [economy-bootstrap 95% interval]: Europe 0.842 [0.743, 0.930] over 171 trajectories and 19 economies; Balkans 1.000 [1.000, 1.000] over 27 trajectories and 3 economies; Latin America 0.944 [0.870, 1.000] over 54 trajectories and 6 economies. As E11 built them (centred on the stored cell of each target's fold), no verdict: 0.854, 1.000, 0.944. Beside it, with GDP growth (E23, exploratory; the verdict above is unchanged): coverage Europe 0.842 [0.743, 0.930], Balkans 1.000, Latin America 0.889 [0.759, 0.981]; TR3 is still not supported in the Balkans and inconclusive elsewhere.",
       "discussion_ids": [
         "H3",
         "H9"
@@ -2535,7 +2801,7 @@
       ],
       "id": "finding:H9",
       "label": "H9: partially_supported",
-      "observed": "Lowest data-start seed-pair correlation: 0.963 (2023), 0.996 (2024), 0.993 (2025). Data minus zero start at h1 in the five economies: -0.159 pp, upper bounds -0.069 (quarters) and -0.099 (economies), 60 cells. H12 (operator reading: trained through 2022): 0.995 against the model trained through 2019; seed pairs 0.999, 0.965, 0.963. Joint coverage [economy-bootstrap 95% interval]: Europe 0.842 [0.743, 0.930] over 171 trajectories and 19 economies; Balkans 1.000 [1.000, 1.000] over 27 trajectories and 3 economies; Latin America 0.944 [0.870, 1.000] over 54 trajectories and 6 economies. As E11 bu",
+      "observed": "Lowest data-start seed-pair correlation: 0.963 (2023), 0.996 (2024), 0.993 (2025). Data minus zero start at h1 in the five economies: -0.159 pp, upper bounds -0.069 (quarters) and -0.099 (economies), 60 cells. H12 (operator reading: trained through 2022): 0.995 against the model trained through 2019; seed pairs 0.999, 0.965, 0.963. Beside it, with GDP growth (E23, exploratory; the verdict above is unchanged): H9 and H12 both read NOT supported: the lowest data-start seed-pair correlation is 0.893 in fold 2023 and for the model trained through 2022 (threshold 0.9). The h1 gain of the data start",
       "outcome": "supported",
       "paper_blocks": [],
       "source": {
@@ -2550,13 +2816,13 @@
       "verdict": "partially_supported"
     },
     {
-      "detail": "The proposal's own additions over LSTNet (country and group embeddings, in-model seasonal term with a data-driven start, scaled loss) lower the one-quarter error against the pooled LSTNet.; Observed: Held-out h1 difference against the pooled LSTNet -0.088 pp with both upper bounds below zero (-0.057, -0.054), and the data start alone lowers h1 error by 0.159 pp in the five most seasonal economies. The gain fades with the horizon (LSTNet h4 +0.002 [-0.026, +0.031]) and H8 as a whole is inconclusive, so the claim holds at one quarter only. Exploratory (E16, post-hoc): over whole trajectories the hybrid's path error and increment error are lower than the pooled LSTNet's under both bootstraps (-0.073 and -0.066 pp), so the gain over LSTNet appears in the shape of the four-quarter path, not only at one quarter; this reading supports no claim.",
+      "detail": "On targets of 2023 to 2025, the hybrid without GDP growth, which adds country and group embeddings and an in-model seasonal term with a data-driven start to LSTNet, lowers the one-quarter error against the pooled LSTNet; on the later 2026 window, tested with GDP growth in both models, that advantage was not confirmed. The additions are tested together, not one by one.; Observed: Held-out h1 difference against the pooled LSTNet -0.088 pp with both upper bounds below zero (-0.057, -0.054), and the data start alone lowers h1 error by 0.159 pp in the five most seasonal economies. The gain fades with the horizon (LSTNet h4 +0.002 [-0.026, +0.031]) and H8 as a whole is inconclusive, so the claim is made at one quarter only; the two-quarter gain over LSTNet (-0.077 [-0.121, -0.039] over quarters, [-0.144, -0.022] over economies) carries no claim. The scaled loss is common to both models and is not one of the additions. Exploratory (E16, post-hoc): over whole trajectories the hybrid's path error and increment error are lower than the pooled LSTNet's under both bootstraps (-0.073 and -0.066 pp), so the gain over LSTNet appears in the shape of the four-quarter path, not only at one quarter; this reading supports no claim. New results bound the claim to 2023-2025. H15, the confirmatory test on 2026 with GDP on both sides, is not supported (+0.016, upper bound +0.081). Without GDP on both sides (exploratory) 2026 gives -0.031 [-0.127, +0.058] at one quarter and +0.077 [+0.015, +0.134] at three. Three quarters are too few to conclude equality. With GDP the data start no longer passes H9's stability threshold, and the GDP input itself has no established gain: none detectable on 2023-2025, and its 2026 four-quarter gain is not kept by the lagged series.",
       "discussion_status": "complete",
       "experiment": "",
       "experiments": [],
       "id": "finding:novelty",
       "label": "novelty: partially_justified",
-      "observed": "Held-out h1 difference against the pooled LSTNet -0.088 pp with both upper bounds below zero (-0.057, -0.054), and the data start alone lowers h1 error by 0.159 pp in the five most seasonal economies. The gain fades with the horizon (LSTNet h4 +0.002 [-0.026, +0.031]) and H8 as a whole is inconclusive, so the claim holds at one quarter only. Exploratory (E16, post-hoc): over whole trajectories the hybrid's path error and increment error are lower than the pooled LSTNet's under both bootstraps (-0.073 and -0.066 pp), so the gain over LSTNet appears in the shape of the four-quarter path, not onl",
+      "observed": "Held-out h1 difference against the pooled LSTNet -0.088 pp with both upper bounds below zero (-0.057, -0.054), and the data start alone lowers h1 error by 0.159 pp in the five most seasonal economies. The gain fades with the horizon (LSTNet h4 +0.002 [-0.026, +0.031]) and H8 as a whole is inconclusive, so the claim is made at one quarter only; the two-quarter gain over LSTNet (-0.077 [-0.121, -0.039] over quarters, [-0.144, -0.022] over economies) carries no claim. The scaled loss is common to both models and is not one of the additions. Exploratory (E16, post-hoc): over whole trajectories the",
       "outcome": "supported",
       "paper_blocks": [],
       "source": {
@@ -2570,9 +2836,9 @@
       "verdict": "partially_justified"
     },
     {
-      "detail": "The paper introduced PSANH, a forecaster for quarterly changes in unemployment. Data-driven seasonal levels started from each economy's training series. Pooled hybrid forecaster, the second component, combined a linear autoregressive highway with a neural core, economy and group embeddings, and a seasonal shift. Post-hoc economic lenses decomposed forecasts by input group and characterized observable labour-market cycles. Group-conditional conformal intervals took their widths from earlier forecast errors by horizon and group. The cycle analysis characterized labour-market dynamics without imposing Hamiltonian structure on the predictor.",
+      "detail": "This work introduced PSANH, a forecaster for quarterly changes in unemployment. Data-driven seasonal levels started from each economy's training series. The pooled hybrid forecaster, the second component, combined a linear skip with a neural core, a group embedding and a seasonal shift, and averaged that network with a seasonal model of each economy. Post-hoc economic lenses decomposed forecasts by input group and characterized observable labour-market cycles. Group-conditional conformal intervals took their widths from earlier forecast errors by horizon and group, and a band covered the whole path. The cycle analysis characterized labour-market dynamics as rotation and damping beside the forecast, without imposing Hamiltonian structure on PSANH.",
       "id": "conclusion:conclusions.concl-block-1",
-      "label": "The paper introduced PSANH, a forecaster for quarterly changes in unemployment.",
+      "label": "This work introduced PSANH, a forecaster for quarterly changes in unemployment.",
       "paper_blocks": [
         "conclusions.concl-block-1"
       ],
@@ -2586,9 +2852,9 @@
       "type": "conclusion"
     },
     {
-      "detail": "Starting the seasonal profiles from the training data lowered the one-quarter error by 0.159 pp in the five most seasonal economies, while the seasonal profiles that each economy learned across the three seeds correlated above the 0.9 threshold in every fold, whether the levels started from the training data or from zero. PSANH reached the smallest mean absolute error from one to three quarters across the 28 economies on the held-out years 2023 to 2025, 0.320 pp at one quarter, ahead of per-country local linear models, pooled ridges and pooled LSTNet, and level with per-country SARIMA at one quarter. All seven paired contrasts against the local linear, pooled ridge and pooled LSTNet comparators favoured PSANH, and five of them excluded zero when either quarters or economies were resampled, among them the one-quarter contrast against pooled LSTNet. Exact group Shapley attribution satisfied efficiency within its tolerance, so each forecast splits exactly into the shares of its input groups. The phase planes fitted to the observed labour-market cycles rotated beyond what smoothing alone produces in surrogate series, while their decay stayed below that of those surrogates; no plane qualified for a port-Hamiltonian reading, since the dissipation was indefinite in two planes and not distinguished from smoothing in the other two. On the development data, the flows' share of attribution fell where labour-market transitions relaxed faster across economies and circulated more within them. The group-conditional conformal intervals covered from 0.955 to 0.993 of held-out outcomes across the groups of economies, above the declared range of 0.85 to 0.95, so they erred on the conservative side. The Balkans showed both the highest coverage and the widest intervals.",
+      "detail": "The seasonal profiles learned by PSANH agreed across its three seeds, under either start, with a correlation of at least 0.981 in every held-out fold, above the 0.9 threshold. Starting those profiles from the training data lowered the path error on 2012 to 2022; on 2023 to 2025 the difference had the same sign and its intervals include zero. On 2023 to 2025, PSANH reached the smallest mean absolute error among eight forecasters, both at one quarter and over the whole path, where it was 0.399 pp. Over the path it was separated from pooled LSTNet, the ridge, the local linear model and the two simple references, and not from SARIMA or gradient boosting. Averaging the pooled network with a seasonal model of each economy gave a lower mean error than the network alone in both views, and the difference was separated at one quarter only. Exact group Shapley attribution splits each forecast into the shares of its input groups, and the group ranked first moved the forecast 7.29 times as much as another one at one quarter, the highest ratio of the four pooled forecasters. By economy that ratio was separated from those of pooled LSTNet and gradient boosting and not from the ridge's. With the first two or three groups masked together, the ratio stayed above one over 27 economies taken together, but over all 28 its interval included one, because two large contributions offset each other in North Macedonia. Read on the network alone and country identity aside, unemployment by education and worker flows lead in almost every economy, and a local biplot grouped the paths by those inputs, without an established agreement with the regions. The Hamiltonian-based phase planes describe the observed labour-market cycles beside the forecast: in surrogate series, smoothing alone did not reproduce the rotation of four-quarter averages, and no plane was found to correlate with what PSANH attributes or forecasts. The 90\\% intervals covered 97.6\\% of the outcomes over all horizons, and the band ",
       "id": "conclusion:conclusions.concl-block-2",
-      "label": "Starting the seasonal profiles from the training data lowered the one-quarter error by 0.159 pp in the five most seasonal economies, while the seasonal profiles that each economy learned across the three seeds correlated above the 0.9 threshold in every fold, whether the levels started from the training data or from zero.",
+      "label": "The seasonal profiles learned by PSANH agreed across its three seeds, under either start, with a correlation of at least 0.981 in every held-out fold, above the 0.9 threshold.",
       "paper_blocks": [
         "conclusions.concl-block-2"
       ],
@@ -2602,7 +2868,7 @@
       "type": "conclusion"
     },
     {
-      "detail": "Beyond the forecasts themselves, the consequence concerns those who must justify an unemployment projection to others. A forecast that decomposes exactly over its input groups can be split into the shares each input group contributes, and those shares change with the horizon. Which input groups carry a projection therefore depends on the horizon requested, and that dependence can be reported to whoever relies on it.",
+      "detail": "Beyond the forecasts themselves, the consequence concerns those who must justify an unemployment projection to others. Each forecast can be split exactly into the shares of its input groups, so the justification can state how much of the number is assigned to each input group. Those shares describe how a forecast divides among its input groups, not causes of unemployment, and the phase planes add the direction in which the observed labour-market series turn.",
       "id": "conclusion:conclusions.concl-block-3",
       "label": "Beyond the forecasts themselves, the consequence concerns those who must justify an unemployment projection to others.",
       "paper_blocks": [
@@ -2634,22 +2900,22 @@
       "type": "conclusion"
     }
   ],
-  "protocol": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v13.md",
+  "protocol": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md",
   "schema": "papersmith.manuscript-graph/v1",
   "summary": {
     "counts": {
       "base_concept": 11,
       "conclusion": 4,
-      "experiment": 8,
-      "finding": 10,
-      "hypothesis": 7,
-      "novelty_concept": 15,
+      "experiment": 23,
+      "finding": 13,
+      "hypothesis": 8,
+      "novelty_concept": 16,
       "pillar": 3,
       "problem": 1,
-      "sota": 58,
+      "sota": 57,
       "topic": 1
     },
-    "edges": 71,
+    "edges": 57,
     "missing": []
   },
   "superseded": [
@@ -2668,14 +2934,6 @@
       "stage": "full",
       "status": "complete",
       "version": 4
-    },
-    {
-      "name": "Unemployment-Forecast-R25-Dev",
-      "product": "implementations/unemployment-forecast/Unemployment-Forecast-R25-Dev",
-      "protocol": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v05.md",
-      "stage": "poc",
-      "status": "complete",
-      "version": 5
     }
   ]
 }

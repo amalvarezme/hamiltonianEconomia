@@ -605,6 +605,11 @@
         "id": "10.1002/jae.3030",
         "why": "Interpretability of an unemployment forecaster through its parameters supports post-hoc lenses on the hybrid.",
         "quote": "MRF is directly interpretable—via its GTVPs"
+      },
+      {
+        "id": "10.3390/computation13050116",
+        "why": "The local biplot of unemployment data is the direct antecedent of the biplot of forecast paths in P9.",
+        "quote": "we used a Local Biplot technique from the widely recognized Uniform Manifold Approximation and Projection (UMAP) method along with local affine transformations"
       }
     ],
     "pillar:P10": [
@@ -651,6 +656,18 @@
         "id": "10.1002/for.3125",
         "why": "National data inform regional series, as the group level informs each economy's seasonal start.",
         "quote": "the national data are the most frequently selected data"
+      }
+    ],
+    "hypothesis:H15": [
+      {
+        "id": "10.1111/obes.12677",
+        "why": "Shows that data revisions affect predictive accuracy, the reason H15 is read as a result on revised, not first-released, GDP growth.",
+        "quote": "the central role of data revisions as a determinant of predictive accuracy in macroeconomic models"
+      },
+      {
+        "id": "10.1002/for.3276",
+        "why": "Compares multivariate forecasters of unemployment out of sample, the kind of comparison H15 tests.",
+        "quote": "In a real‐time forecast exercise, the model delivers accurate now‐ and forecasts and, on average, outperforms its competitors. Particularly, inflation and unemployment rate forecasts are more precise"
       }
     ],
     "hypothesis:H10": [
@@ -980,6 +997,220 @@
         "id": "2302.08160",
         "why": "Shows Shapley importance can misrank features, which is why E17 reads attributions descriptively and tests cluster agreement against relabellings rather than claiming importance.",
         "quote": "the relative importance of features determined by the Shapley values will incorrectly assign more importance to features that are provably irrelevant for the prediction"
+      }
+    ],
+    "experiment:E18": [
+      {
+        "id": "10.17016/IFDP.2024.1396",
+        "why": "Labour markets differ across Latin American countries, which is why errors are read economy by economy.",
+        "quote": "We highlight the importance of using country-specific parameters when simulating labor market and aggregate outcomes."
+      },
+      {
+        "id": "10.1111/obes.12222",
+        "why": "Labour market forecasts serve public budgeting, which motivates expressing the error in persons.",
+        "quote": "Forecasting labour market flows is important for budgeting and decision‐making in government departments and public administration."
+      }
+    ],
+    "experiment:E19": [
+      {
+        "id": "10.1080/01621459.1998.10473696",
+        "why": "Forecast performance for unemployment is measured separately in expansions and contractions.",
+        "quote": "Our main emphases are on measuring forecasting performance during economic expansions and contractions"
+      },
+      {
+        "id": "10.1002/jae.2910",
+        "why": "Gains of nonlinear forecasting methods depend on the macroeconomic state, so errors are read by episode.",
+        "quote": "The forecasting gains of nonlinear techniques are associated with high macroeconomic uncertainty, financial stress and housing bubble bursts."
+      }
+    ],
+    "experiment:E20": [
+      {
+        "id": "10.1016/j.ijforecast.2019.03.001",
+        "why": "The IMF unemployment projections used as the external benchmark have been assessed before.",
+        "quote": "This paper provides an assessment of the IMF’s unemployment forecasts, which have not received much scrutiny to date."
+      },
+      {
+        "id": "10.1080/01621459.1998.10473696",
+        "why": "Comparing model forecasts of unemployment with published professional forecasts has precedent.",
+        "quote": "Comparisons are also made with the consensus forecasts from the Survey of Professional Forecasters."
+      }
+    ],
+    "experiment:E21": [
+      {
+        "id": "10.1002/for.3276",
+        "why": "Out-of-sample accuracy compared across unemployment forecasters is the form of E21's single paired contrast.",
+        "quote": "a detailed assessment of the real‐time forecast accuracy of a wide range of vector autoregressive models"
+      },
+      {
+        "id": "2507.01979",
+        "why": "LSTNet applied to labour-market series is the pooled comparator of E21.",
+        "quote": "leverages a Long- and Short-Term Time-series Network (LSTNet) to process multivariate time series data, including employment levels, wages, turnover rates, and job openings"
+      }
+    ],
+    "experiment:E22": [
+      {
+        "id": "10.1080/07350015.2019.1620074",
+        "why": "A model can lead at one horizon and trail at another, so E22 reports each horizon with its own difference.",
+        "quote": "the latter allows inferior performance at some horizons to be compensated by others"
+      },
+      {
+        "id": "10.1109/TPAMI.2023.3272339",
+        "why": "Conformal intervals for time series are the object whose coverage and width E22 measures.",
+        "quote": "a general framework for constructing distribution-free prediction intervals for time series"
+      }
+    ],
+    "experiment:E23": [
+      {
+        "id": "10.1016/j.ijforecast.2019.03.001",
+        "why": "Okun's law ties growth to unemployment forecasts, the economic ground for repeating the evaluation with GDP growth.",
+        "quote": "a linear combination of Okun-based unemployment forecasts and WEO unemployment forecasts can deliver significant gains in forecast accuracy for developing economies"
+      },
+      {
+        "id": "10.1002/for.2824",
+        "why": "Explanatory variables beyond the unemployment rate are fed to machine learning forecasters, as E23 does with GDP growth.",
+        "quote": "The data set includes the unemployment rate and 36 explanatory variables, as suggested by theory and the relevant literature"
+      }
+    ],
+    "experiment:E24": [
+      {
+        "id": "10.1111/obes.12677",
+        "why": "Revisions change predictive accuracy, so E24 varies the timing of GDP growth.",
+        "quote": "the central role of data revisions as a determinant of predictive accuracy in macroeconomic models"
+      },
+      {
+        "id": "10.1002/jae.2944",
+        "why": "Later vintages revise macroeconomic series, the gap between revised and real-time GDP growth that E24 cannot close.",
+        "quote": "Macroeconomic data are subject to data revisions as later vintages are released"
+      }
+    ],
+    "experiment:E25": [
+      {
+        "id": "10.1016/j.labeco.2022.102304",
+        "why": "Separations and job finding drive the unemployment rate, the two flows of the model compared in E25.",
+        "quote": "fluctuations in layoffs and job finding conditional on separation are both important drivers of fluctuations in the ins of unemployment"
+      },
+      {
+        "id": "10.1111/obes.12222",
+        "why": "Labour market flows are themselves forecast from several data structures, the approach E25 sets beside the hybrid.",
+        "quote": "Macroeconomic forecasts are normally obtained from time series data. In this article, we follow another approach that uses individual‐level statistical analysis to predict the number of exits out of unemployment insurance claims"
+      }
+    ],
+    "experiment:E26": [
+      {
+        "id": "10.1080/07350015.2019.1620074",
+        "why": "E26 scores the whole forecast path beside the next quarter, the joint reading of horizons this work proposes.",
+        "quote": "we propose to jointly consider all horizons of a forecast path"
+      },
+      {
+        "id": "10.1002/for.2824",
+        "why": "Tree-based learners set beside an econometric model on unemployment are the precedent for the family comparison of E26.",
+        "quote": "The results show that the optimal RF model outperforms the other models"
+      }
+    ],
+    "experiment:E27": [
+      {
+        "id": "1705.07874",
+        "why": "The additive attribution gives every pooled forecaster of E27 the same measure of importance.",
+        "quote": "SHAP assigns each feature an importance value for a particular prediction"
+      },
+      {
+        "id": "2302.08160",
+        "why": "Shapley values may rank irrelevant inputs first, which is why E27 tests each ranking by deleting the groups it puts first.",
+        "quote": "less importance to features that are provably relevant for the prediction"
+      }
+    ],
+    "experiment:E28": [
+      {
+        "id": "10.1080/01621459.1998.10473696",
+        "why": "The cyclical behaviour of unemployment has been used to read forecasts, the link E28 looks for between planes and forecasts.",
+        "quote": "the asymmetric cyclical behavior of unemployment numbers"
+      },
+      {
+        "id": "10.3390/computation13050116",
+        "why": "Joining unemployment prediction with a local biplot is the precedent for the joint table of E28.",
+        "quote": "integrating unsupervised and supervised machine learning to enhance unemployment rate prediction and interpretability"
+      }
+    ],
+    "experiment:E29": [
+      {
+        "id": "10.1111/obes.12677",
+        "why": "Evaluates forecasts with the data available at each date, the condition the folds of E10 miss beyond one quarter.",
+        "quote": "We evaluate the impact of real‐time macroeconomic data and data revisions on the forecasting performance of DSGE models"
+      },
+      {
+        "id": "10.1002/for.3276",
+        "why": "A real-time exercise gives each forecast only what was available when it was issued, the rule this reading applies to the folds.",
+        "quote": "In a real‐time forecast exercise, the model delivers accurate now‐ and forecasts"
+      }
+    ],
+    "experiment:E30": [
+      {
+        "id": "10.1080/01621459.1998.10473696",
+        "why": "Combines nonlinear models of the unemployment rate with another forecast, as the combined version does with a linear seasonal model.",
+        "quote": "the forecasts of nonlinear models are combined with the consensus forecasts"
+      },
+      {
+        "id": "10.1016/j.ijforecast.2019.03.001",
+        "why": "Reports accuracy gains from a linear combination of two unemployment forecasts, the operation tested here with a fixed weight.",
+        "quote": "a linear combination of Okun-based unemployment forecasts and WEO unemployment forecasts can deliver significant gains in forecast accuracy"
+      }
+    ],
+    "equation:12": [
+      {
+        "id": "10.1080/01621459.1998.10473696",
+        "why": "Ec. 12 combines the forecasts of two models of unemployment, as this study combined nonlinear and consensus forecasts.",
+        "quote": "the forecasts of nonlinear models are combined with the consensus forecasts"
+      },
+      {
+        "id": "10.1016/j.ijforecast.2019.03.001",
+        "why": "A linear combination of two unemployment forecasts lowered the error in developing economies; Ec. 12 uses fixed equal weights.",
+        "quote": "a linear combination of Okun-based unemployment forecasts and WEO unemployment forecasts can deliver significant gains in forecast accuracy for developing economies"
+      }
+    ],
+    "equation:13": [
+      {
+        "id": "10.1111/jtsa.12099",
+        "why": "Ec. 13 aims at the same object, a region that holds the whole path.",
+        "quote": "such a region is supposed to contain the entire future path with a prespecified probability"
+      },
+      {
+        "id": "2402.09623",
+        "why": "Ec. 13 is a conformal band of this kind, with the maximum scaled error of a path as its score.",
+        "quote": "a new conformal method for generating simultaneous forecasting bands"
+      }
+    ],
+    "experiment:E31": [
+      {
+        "id": "10.1111/jtsa.12099",
+        "why": "E31 reads the share of paths inside a joint band.",
+        "quote": "such a region is supposed to contain the entire future path with a prespecified probability"
+      },
+      {
+        "id": "1705.07874",
+        "why": "E31 reads the exact Shapley shares of the adopted forecaster.",
+        "quote": "the highest accuracy for large modern datasets is often achieved by complex models that even experts struggle to interpret"
+      },
+      {
+        "id": "10.1016/j.ijforecast.2019.03.001",
+        "why": "E31 compares annual changes with the Fund's unemployment forecasts.",
+        "quote": "a linear combination of Okun-based unemployment forecasts and WEO unemployment forecasts can deliver significant gains in forecast accuracy for developing economies"
+      }
+    ],
+    "experiment:E32": [
+      {
+        "id": "2502.02480",
+        "why": "Strong structural biases for learning from sparse data are what the zero start of the seasonal levels removes in E32.",
+        "quote": "these strong inductive biases facilitate robust learning of stable dynamics from sparse data"
+      },
+      {
+        "id": "10.1080/07350015.2019.1620074",
+        "why": "E32 compares every forecaster over the whole path beside the next quarter, a joint reading of horizons.",
+        "quote": "we propose to jointly consider all horizons of a forecast path"
+      },
+      {
+        "id": "10.1002/for.2824",
+        "why": "Setting tree learners beside an econometric model on unemployment precedes the comparison of E32.",
+        "quote": "The results show that the optimal RF model outperforms the other models"
       }
     ]
   }

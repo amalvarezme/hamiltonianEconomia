@@ -1,0 +1,10 @@
+ridge-line+SARIMA            path 0.9181 vs 0.9244 (-0.7%) [-0.055,+0.042] p 0.465 better 16/28 n 311 | one 0.5400 vs 0.5283 (+2.2%) [-0.011,+0.036] p 0.274 better 10/28 n 430
+--- the choice against every comparator and control
+ridge-line+SARIMA            path 0.9058 vs 1.0040 (-9.8%) [-0.148,-0.052] p 0.000 better 23/27 n 273 | one 0.5304 vs 0.6229 (-14.9%) [-0.122,-0.066] p 0.000 better 26/27 n 362
+[Ridge] ridge-line+SARIMA            path 0.9181 vs 0.9812 (-6.4%) [-0.126,-0.003] p 0.032 better 17/28 n 311 | one 0.5400 vs 0.6169 (-12.5%) [-0.142,-0.022] p 0.018 better 21/28 n 430
+[Gradient boosting] ridge-line+SARIMA            path 0.9181 vs 0.9963 (-7.8%) [-0.153,-0.014] p 0.074 better 19/28 n 311 | one 0.5400 vs 0.5533 (-2.4%) [-0.057,+0.023] p 0.991 better 12/28 n 430
+[LSTNet] ridge-line+SARIMA            path 0.9181 vs 0.9611 (-4.5%) [-0.085,-0.000] p 0.028 better 20/28 n 311 | one 0.5400 vs 0.5738 (-5.9%) [-0.063,-0.005] p 0.081 better 17/28 n 430
+[LSTNet+SARIMA] ridge-line+SARIMA            path 0.9181 vs 0.9621 (-4.6%) [-0.074,-0.013] p 0.003 better 20/28 n 311 | one 0.5400 vs 0.5845 (-7.6%) [-0.072,-0.019] p 0.007 better 20/28 n 430
+[Ridge+SARIMA] ridge-line+SARIMA            path 0.9181 vs 0.9725 (-5.6%) [-0.097,-0.017] p 0.002 better 22/28 n 311 | one 0.5400 vs 0.5932 (-9.0%) [-0.096,-0.016] p 0.013 better 20/28 n 430
+[Gradient boosting+SARIMA] ridge-line+SARIMA            path 0.9181 vs 0.9832 (-6.6%) [-0.127,-0.016] p 0.022 better 20/28 n 311 | one 0.5400 vs 0.5669 (-4.7%) [-0.065,+0.005] p 0.126 better 18/28 n 430
+[psanh+SARIMA] ridge-line+SARIMA            path 0.9181 vs 0.9381 (-2.1%) [-0.052,+0.011] p 0.077 better 18/28 n 311 | one 0.5400 vs 0.5379 (+0.4%) [-0.013,+0.018] p 0.920 better 17/28 n 430

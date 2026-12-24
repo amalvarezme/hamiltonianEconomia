@@ -1,0 +1,60 @@
+
+selection, targets 2015-2019: 2200 cells
+method coverage width score | coverage by group ['Balkans', 'Europe', 'Other Latin America', 'Pacific Alliance'] | by horizon | lowest economy, economies under 80%
+A 0.929 2.792 3.445 | 0.93 0.93 0.93 0.90 | 0.92 0.92 0.93 0.94 | 0.45 2
+B 0.928 2.860 3.411 | 0.88 0.94 0.80 0.96 | 0.93 0.92 0.94 0.92 | 0.61 3
+C 0.929 2.792 3.445 | 0.93 0.93 0.93 0.90 | 0.92 0.92 0.93 0.94 | 0.45 2
+D 0.928 2.860 3.411 | 0.88 0.94 0.80 0.96 | 0.93 0.92 0.94 0.92 | 0.61 3
+E 0.922 2.790 3.386 | 0.88 0.93 0.80 0.96 | 0.92 0.92 0.93 0.92 | 0.61 3
+F 0.919 2.794 3.368 | 0.90 0.92 0.85 0.94 | 0.91 0.91 0.93 0.92 | 0.70 3
+G 0.930 2.604 3.097 | 0.94 0.94 0.89 0.91 | 0.92 0.95 0.93 0.93 | 0.60 1
+path A: 466 paths, all four inside the band 0.936, width 3.661; inside the separate intervals 0.824
+path B: 466 paths, all four inside the band 0.942, width 4.193; inside the separate intervals 0.820
+path D: 466 paths, all four inside the band 0.942, width 4.193; inside the separate intervals 0.820
+path G: 466 paths, all four inside the band 0.916, width 3.427; inside the separate intervals 0.807
+
+pandemic, targets 2020Q1-2021Q1: 485 cells
+method coverage width score | coverage by group ['Balkans', 'Europe', 'Other Latin America', 'Pacific Alliance'] | by horizon | lowest economy, economies under 80%
+A 0.680 2.594 11.504 | 0.84 0.73 0.55 0.26 | 0.72 0.63 0.66 0.71 | 0.05 14
+B 0.664 2.666 12.316 | 0.80 0.71 0.50 0.28 | 0.68 0.67 0.66 0.65 | 0.00 13
+C 0.674 2.561 11.542 | 0.84 0.72 0.55 0.25 | 0.70 0.63 0.66 0.71 | 0.05 14
+D 0.660 2.621 12.363 | 0.80 0.71 0.50 0.26 | 0.67 0.66 0.66 0.65 | 0.00 13
+E 0.654 2.549 12.452 | 0.80 0.70 0.50 0.26 | 0.66 0.66 0.65 0.65 | 0.00 14
+F 0.645 2.554 12.499 | 0.80 0.69 0.55 0.26 | 0.68 0.65 0.62 0.63 | 0.05 14
+G 0.633 2.310 12.557 | 0.80 0.68 0.55 0.23 | 0.64 0.65 0.61 0.64 | 0.05 15
+path A: 46 paths, all four inside the band 0.457, width 3.412; inside the separate intervals 0.283
+path B: 46 paths, all four inside the band 0.457, width 3.716; inside the separate intervals 0.348
+path D: 46 paths, all four inside the band 0.457, width 3.716; inside the separate intervals 0.348
+path G: 46 paths, all four inside the band 0.391, width 3.034; inside the separate intervals 0.261
+
+after, origins 2021Q2-2022Q3: 477 cells
+method coverage width score | coverage by group ['Balkans', 'Europe', 'Other Latin America', 'Pacific Alliance'] | by horizon | lowest economy, economies under 80%
+A 0.901 2.813 3.708 | 0.96 0.91 0.52 0.98 | 0.91 0.91 0.86 0.92 | 0.39 5
+B 0.857 3.088 4.256 | 0.93 0.87 0.52 0.89 | 0.90 0.84 0.83 0.83 | 0.33 9
+C 0.851 2.583 3.771 | 0.96 0.88 0.48 0.72 | 0.88 0.81 0.83 0.87 | 0.33 11
+D 0.834 2.800 4.293 | 0.91 0.84 0.52 0.87 | 0.88 0.82 0.80 0.80 | 0.33 11
+E 0.851 3.143 4.412 | 0.91 0.86 0.56 0.87 | 0.89 0.84 0.83 0.80 | 0.39 10
+F 0.908 4.134 4.856 | 0.96 0.88 0.96 1.00 | 0.92 0.91 0.88 0.91 | 0.61 6
+G 0.834 2.550 3.897 | 0.96 0.83 0.63 0.85 | 0.84 0.86 0.81 0.81 | 0.50 12
+path A: 75 paths, all four inside the band 0.893, width 4.092; inside the separate intervals 0.800
+path B: 75 paths, all four inside the band 0.800, width 4.795; inside the separate intervals 0.720
+path D: 75 paths, all four inside the band 0.760, width 4.127; inside the separate intervals 0.653
+path G: 75 paths, all four inside the band 0.800, width 3.539; inside the separate intervals 0.600
+selection, targets 2015-2019: B - A = -0.035 [-0.506, +0.519]
+selection, targets 2015-2019: C - A = +0.000 [+0.000, +0.000]
+selection, targets 2015-2019: D - A = -0.035 [-0.507, +0.533]
+selection, targets 2015-2019: E - A = -0.059 [-0.517, +0.450]
+selection, targets 2015-2019: F - A = -0.077 [-0.500, +0.408]
+selection, targets 2015-2019: G - A = -0.348 [-0.567, -0.102]
+pandemic, targets 2020Q1-2021Q1: B - A = +0.813 [-0.362, +2.031]
+pandemic, targets 2020Q1-2021Q1: C - A = +0.039 [+0.000, +0.080]
+pandemic, targets 2020Q1-2021Q1: D - A = +0.859 [-0.366, +2.103]
+pandemic, targets 2020Q1-2021Q1: E - A = +0.948 [-0.290, +2.273]
+pandemic, targets 2020Q1-2021Q1: F - A = +0.995 [-0.218, +2.088]
+pandemic, targets 2020Q1-2021Q1: G - A = +1.053 [+0.341, +1.830]
+after, origins 2021Q2-2022Q3: B - A = +0.548 [+0.127, +1.008]
+after, origins 2021Q2-2022Q3: C - A = +0.062 [-0.052, +0.198]
+after, origins 2021Q2-2022Q3: D - A = +0.585 [+0.161, +1.014]
+after, origins 2021Q2-2022Q3: E - A = +0.704 [+0.271, +1.147]
+after, origins 2021Q2-2022Q3: F - A = +1.148 [+0.561, +1.749]
+after, origins 2021Q2-2022Q3: G - A = +0.189 [-0.273, +0.605]

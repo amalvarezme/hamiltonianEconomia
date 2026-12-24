@@ -1,0 +1,99 @@
+{
+ "folds": {
+  "2012": {
+   "stored": 376,
+   "committed_blank": 0,
+   "differ_over_0001": 0,
+   "max_abs": 0.0,
+   "code_hash_stored": "b89bfab768db"
+  },
+  "2013": {
+   "stored": 378,
+   "committed_blank": 0,
+   "differ_over_0001": 0,
+   "max_abs": 0.0,
+   "code_hash_stored": "b89bfab768db"
+  },
+  "2014": {
+   "stored": 410,
+   "committed_blank": 0,
+   "differ_over_0001": 0,
+   "max_abs": 0.0,
+   "code_hash_stored": "b89bfab768db"
+  },
+  "2015": {
+   "stored": 416,
+   "committed_blank": 0,
+   "differ_over_0001": 0,
+   "max_abs": 0.0,
+   "code_hash_stored": "b89bfab768db"
+  },
+  "2016": {
+   "stored": 448,
+   "committed_blank": 16,
+   "differ_over_0001": 211,
+   "max_abs": 0.5507,
+   "code_hash_stored": "3e908fd37bee"
+  },
+  "2017": {
+   "stored": 439,
+   "committed_blank": 8,
+   "differ_over_0001": 207,
+   "max_abs": 1.1157,
+   "code_hash_stored": "3e908fd37bee"
+  },
+  "2018": {
+   "stored": 447,
+   "committed_blank": 0,
+   "differ_over_0001": 222,
+   "max_abs": 0.5503,
+   "code_hash_stored": "3e908fd37bee"
+  },
+  "2019": {
+   "stored": 438,
+   "committed_blank": 0,
+   "differ_over_0001": 193,
+   "max_abs": 0.1827,
+   "code_hash_stored": "3e908fd37bee"
+  },
+  "2020": {
+   "stored": 391,
+   "committed_blank": 0,
+   "differ_over_0001": 174,
+   "max_abs": 0.3294,
+   "code_hash_stored": "3e908fd37bee"
+  },
+  "2021": {
+   "stored": 396,
+   "committed_blank": 0,
+   "differ_over_0001": 200,
+   "max_abs": 0.2483,
+   "code_hash_stored": "3e908fd37bee"
+  },
+  "2022": {
+   "stored": 418,
+   "committed_blank": 0,
+   "differ_over_0001": 177,
+   "max_abs": 0.0742,
+   "code_hash_stored": "3e908fd37bee"
+  }
+ },
+ "mae": {
+  "h1": {
+   "stored": 0.4036,
+   "committed": 0.4036
+  },
+  "h2": {
+   "stored": 0.6066,
+   "committed": 0.6069
+  },
+  "h3": {
+   "stored": 0.7377,
+   "committed": 0.7413
+  },
+  "h4": {
+   "stored": 0.9262,
+   "committed": 0.9281
+  }
+ }
+}

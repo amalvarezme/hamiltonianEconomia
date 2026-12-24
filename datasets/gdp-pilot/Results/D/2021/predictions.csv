@@ -1,0 +1,1981 @@
+fold,model,seed,country,group,origin,h,y,pred,epochs
+2021,local linear,0,AUT,Europe,8080,4,8.12,5.0517,
+2021,local linear,0,AUT,Europe,8081,3,8.12,6.1147,
+2021,local linear,0,AUT,Europe,8081,4,6.98,5.5547,
+2021,local linear,0,AUT,Europe,8082,2,8.12,5.5035,
+2021,local linear,0,AUT,Europe,8082,3,6.98,5.1678,
+2021,local linear,0,AUT,Europe,8082,4,5.522,5.3309,
+2021,local linear,0,AUT,Europe,8083,1,8.12,5.3299,
+2021,local linear,0,AUT,Europe,8083,2,6.98,5.0559,
+2021,local linear,0,AUT,Europe,8083,3,5.522,5.1559,
+2021,local linear,0,AUT,Europe,8083,4,5.251,5.0683,
+2021,local linear,0,AUT,Europe,8084,1,6.98,7.2058,
+2021,local linear,0,AUT,Europe,8084,2,5.522,6.8347,
+2021,local linear,0,AUT,Europe,8084,3,5.251,6.5644,
+2021,local linear,0,AUT,Europe,8085,1,5.522,5.79,
+2021,local linear,0,AUT,Europe,8085,2,5.251,5.2772,
+2021,local linear,0,AUT,Europe,8086,1,5.251,5.6014,
+2021,local linear,0,BEL,Europe,8080,4,6.706,5.9899,
+2021,local linear,0,BEL,Europe,8081,3,6.706,6.9585,
+2021,local linear,0,BEL,Europe,8081,4,6.117,7.2724,
+2021,local linear,0,BEL,Europe,8082,2,6.706,6.893,
+2021,local linear,0,BEL,Europe,8082,3,6.117,7.2333,
+2021,local linear,0,BEL,Europe,8082,4,6.498,7.7538,
+2021,local linear,0,BEL,Europe,8083,1,6.706,6.4686,
+2021,local linear,0,BEL,Europe,8083,2,6.117,6.7681,
+2021,local linear,0,BEL,Europe,8083,3,6.498,7.3875,
+2021,local linear,0,BEL,Europe,8083,4,5.747,7.6753,
+2021,local linear,0,BEL,Europe,8084,1,6.117,6.608,
+2021,local linear,0,BEL,Europe,8084,2,6.498,7.2871,
+2021,local linear,0,BEL,Europe,8084,3,5.747,7.5332,
+2021,local linear,0,BEL,Europe,8085,1,6.498,6.1264,
+2021,local linear,0,BEL,Europe,8085,2,5.747,6.3173,
+2021,local linear,0,BEL,Europe,8086,1,5.747,6.2498,
+2021,local linear,0,CHE,Europe,8080,4,5.796,4.7781,
+2021,local linear,0,CHE,Europe,8081,3,5.796,5.6129,
+2021,local linear,0,CHE,Europe,8081,4,5.001,5.2924,
+2021,local linear,0,CHE,Europe,8082,2,5.796,5.2762,
+2021,local linear,0,CHE,Europe,8082,3,5.001,5.4831,
+2021,local linear,0,CHE,Europe,8082,4,5.01,5.9154,
+2021,local linear,0,CHE,Europe,8083,1,5.796,4.8071,
+2021,local linear,0,CHE,Europe,8083,2,5.001,5.0086,
+2021,local linear,0,CHE,Europe,8083,3,5.01,5.7603,
+2021,local linear,0,CHE,Europe,8083,4,4.252,4.634,
+2021,local linear,0,CHE,Europe,8084,1,5.001,4.9527,
+2021,local linear,0,CHE,Europe,8084,2,5.01,5.0088,
+2021,local linear,0,CHE,Europe,8084,3,4.252,3.6005,
+2021,local linear,0,CHE,Europe,8085,1,5.01,4.9973,
+2021,local linear,0,CHE,Europe,8085,2,4.252,4.2166,
+2021,local linear,0,CHE,Europe,8086,1,4.252,4.3495,
+2021,local linear,0,CHL,Pacific Alliance,8080,4,10.991,7.4586,
+2021,local linear,0,CHL,Pacific Alliance,8081,3,10.991,13.7515,
+2021,local linear,0,CHL,Pacific Alliance,8081,4,10.107,8.3606,
+2021,local linear,0,CHL,Pacific Alliance,8082,2,10.991,11.9424,
+2021,local linear,0,CHL,Pacific Alliance,8082,3,10.107,11.6176,
+2021,local linear,0,CHL,Pacific Alliance,8082,4,8.905,8.9684,
+2021,local linear,0,CHL,Pacific Alliance,8083,1,10.991,10.3274,
+2021,local linear,0,CHL,Pacific Alliance,8083,2,10.107,9.9291,
+2021,local linear,0,CHL,Pacific Alliance,8083,3,8.905,9.5079,
+2021,local linear,0,CHL,Pacific Alliance,8083,4,7.728,7.9712,
+2021,local linear,0,CHL,Pacific Alliance,8084,1,10.107,14.1251,
+2021,local linear,0,CHL,Pacific Alliance,8084,2,8.905,13.8347,
+2021,local linear,0,CHL,Pacific Alliance,8084,3,7.728,11.3093,
+2021,local linear,0,CHL,Pacific Alliance,8085,1,8.905,9.4465,
+2021,local linear,0,CHL,Pacific Alliance,8085,2,7.728,8.9731,
+2021,local linear,0,CHL,Pacific Alliance,8086,1,7.728,9.7007,
+2021,local linear,0,COL,Pacific Alliance,8080,4,15.179,13.4296,
+2021,local linear,0,COL,Pacific Alliance,8081,3,15.179,24.9385,
+2021,local linear,0,COL,Pacific Alliance,8081,4,14.396,23.7849,
+2021,local linear,0,COL,Pacific Alliance,8082,2,15.179,25.872,
+2021,local linear,0,COL,Pacific Alliance,8082,3,14.396,22.1971,
+2021,local linear,0,COL,Pacific Alliance,8082,4,13.585,23.7346,
+2021,local linear,0,COL,Pacific Alliance,8083,1,15.179,16.0308,
+2021,local linear,0,COL,Pacific Alliance,8083,2,14.396,13.693,
+2021,local linear,0,COL,Pacific Alliance,8083,3,13.585,16.5262,
+2021,local linear,0,COL,Pacific Alliance,8083,4,12.448,13.2867,
+2021,local linear,0,COL,Pacific Alliance,8084,1,14.396,15.466,
+2021,local linear,0,COL,Pacific Alliance,8084,2,13.585,14.2679,
+2021,local linear,0,COL,Pacific Alliance,8084,3,12.448,13.1055,
+2021,local linear,0,COL,Pacific Alliance,8085,1,13.585,14.5211,
+2021,local linear,0,COL,Pacific Alliance,8085,2,12.448,12.8574,
+2021,local linear,0,COL,Pacific Alliance,8086,1,12.448,9.9205,
+2021,local linear,0,CYP,Europe,8080,4,8.524,9.9968,
+2021,local linear,0,CYP,Europe,8081,3,8.524,22.7581,
+2021,local linear,0,CYP,Europe,8081,4,7.851,20.4967,
+2021,local linear,0,CYP,Europe,8082,2,8.524,16.1656,
+2021,local linear,0,CYP,Europe,8082,3,7.851,10.6333,
+2021,local linear,0,CYP,Europe,8082,4,6.401,12.2721,
+2021,local linear,0,CYP,Europe,8083,1,8.524,13.4272,
+2021,local linear,0,CYP,Europe,8083,2,7.851,10.0271,
+2021,local linear,0,CYP,Europe,8083,3,6.401,9.7436,
+2021,local linear,0,CYP,Europe,8083,4,6.07,8.4317,
+2021,local linear,0,CYP,Europe,8084,1,7.851,8.2664,
+2021,local linear,0,CYP,Europe,8084,2,6.401,9.8896,
+2021,local linear,0,CYP,Europe,8084,3,6.07,12.575,
+2021,local linear,0,CYP,Europe,8085,1,6.401,7.1558,
+2021,local linear,0,CYP,Europe,8085,2,6.07,8.175,
+2021,local linear,0,CYP,Europe,8086,1,6.07,7.4411,
+2021,local linear,0,CZE,Europe,8080,4,3.343,2.0209,
+2021,local linear,0,CZE,Europe,8081,3,3.343,3.0615,
+2021,local linear,0,CZE,Europe,8081,4,2.975,2.7984,
+2021,local linear,0,CZE,Europe,8082,2,3.343,3.019,
+2021,local linear,0,CZE,Europe,8082,3,2.975,2.8553,
+2021,local linear,0,CZE,Europe,8082,4,2.695,3.0089,
+2021,local linear,0,CZE,Europe,8083,1,3.343,3.1442,
+2021,local linear,0,CZE,Europe,8083,2,2.975,2.9762,
+2021,local linear,0,CZE,Europe,8083,3,2.695,3.2767,
+2021,local linear,0,CZE,Europe,8083,4,2.204,3.3233,
+2021,local linear,0,CZE,Europe,8084,1,2.975,3.1491,
+2021,local linear,0,CZE,Europe,8084,2,2.695,3.4757,
+2021,local linear,0,CZE,Europe,8084,3,2.204,3.5706,
+2021,local linear,0,CZE,Europe,8085,1,2.695,3.0122,
+2021,local linear,0,CZE,Europe,8085,2,2.204,2.9828,
+2021,local linear,0,CZE,Europe,8086,1,2.204,2.6364,
+2021,local linear,0,DEU,Europe,8084,1,3.64,3.449,
+2021,local linear,0,DEU,Europe,8084,2,3.351,3.1654,
+2021,local linear,0,DEU,Europe,8084,3,3.254,2.7643,
+2021,local linear,0,DEU,Europe,8085,1,3.351,1.8109,
+2021,local linear,0,DEU,Europe,8085,2,3.254,0.8539,
+2021,local linear,0,DEU,Europe,8086,1,3.254,3.8267,
+2021,local linear,0,DOM,Other Latin America,8080,4,8.444,5.9985,
+2021,local linear,0,DOM,Other Latin America,8081,3,8.444,4.5548,
+2021,local linear,0,DOM,Other Latin America,8081,4,8.015,4.1624,
+2021,local linear,0,DOM,Other Latin America,8082,2,8.444,6.313,
+2021,local linear,0,DOM,Other Latin America,8082,3,8.015,5.9729,
+2021,local linear,0,DOM,Other Latin America,8082,4,7.063,7.4768,
+2021,local linear,0,DOM,Other Latin America,8083,1,8.444,6.9686,
+2021,local linear,0,DOM,Other Latin America,8083,2,8.015,5.8387,
+2021,local linear,0,DOM,Other Latin America,8083,3,7.063,8.248,
+2021,local linear,0,DOM,Other Latin America,8083,4,7.314,7.6191,
+2021,local linear,0,DOM,Other Latin America,8084,1,8.015,6.5646,
+2021,local linear,0,DOM,Other Latin America,8084,2,7.063,8.4915,
+2021,local linear,0,DOM,Other Latin America,8084,3,7.314,9.3407,
+2021,local linear,0,DOM,Other Latin America,8085,1,7.063,7.7302,
+2021,local linear,0,DOM,Other Latin America,8085,2,7.314,7.2537,
+2021,local linear,0,DOM,Other Latin America,8086,1,7.314,6.5954,
+2021,local linear,0,FIN,Europe,8080,4,8.366,7.7,
+2021,local linear,0,FIN,Europe,8081,3,8.366,8.6792,
+2021,local linear,0,FIN,Europe,8081,4,8.952,9.8673,
+2021,local linear,0,FIN,Europe,8082,2,8.366,9.0519,
+2021,local linear,0,FIN,Europe,8082,3,8.952,10.2261,
+2021,local linear,0,FIN,Europe,8082,4,6.835,8.3898,
+2021,local linear,0,FIN,Europe,8083,1,8.366,8.455,
+2021,local linear,0,FIN,Europe,8083,2,8.952,9.7789,
+2021,local linear,0,FIN,Europe,8083,3,6.835,8.1135,
+2021,local linear,0,FIN,Europe,8083,4,6.246,7.6499,
+2021,local linear,0,FIN,Europe,8084,1,8.952,8.8756,
+2021,local linear,0,FIN,Europe,8084,2,6.835,7.3095,
+2021,local linear,0,FIN,Europe,8084,3,6.246,7.123,
+2021,local linear,0,FIN,Europe,8085,1,6.835,6.7265,
+2021,local linear,0,FIN,Europe,8085,2,6.246,6.7001,
+2021,local linear,0,FIN,Europe,8086,1,6.246,7.1504,
+2021,local linear,0,GRC,Europe,8084,1,15.631,16.3048,
+2021,local linear,0,GRC,Europe,8084,2,12.984,16.6036,
+2021,local linear,0,GRC,Europe,8084,3,13.218,17.4731,
+2021,local linear,0,GRC,Europe,8085,1,12.984,15.3312,
+2021,local linear,0,GRC,Europe,8085,2,13.218,16.1533,
+2021,local linear,0,GRC,Europe,8086,1,13.218,13.673,
+2021,local linear,0,HUN,Europe,8080,4,4.481,3.8342,
+2021,local linear,0,HUN,Europe,8081,3,4.481,5.1264,
+2021,local linear,0,HUN,Europe,8081,4,4.066,4.9673,
+2021,local linear,0,HUN,Europe,8082,2,4.481,4.7291,
+2021,local linear,0,HUN,Europe,8082,3,4.066,4.5323,
+2021,local linear,0,HUN,Europe,8082,4,3.878,4.5722,
+2021,local linear,0,HUN,Europe,8083,1,4.481,4.5433,
+2021,local linear,0,HUN,Europe,8083,2,4.066,4.2869,
+2021,local linear,0,HUN,Europe,8083,3,3.878,4.3362,
+2021,local linear,0,HUN,Europe,8083,4,3.67,4.0768,
+2021,local linear,0,HUN,Europe,8084,1,4.066,3.8608,
+2021,local linear,0,HUN,Europe,8084,2,3.878,3.729,
+2021,local linear,0,HUN,Europe,8084,3,3.67,3.5691,
+2021,local linear,0,HUN,Europe,8085,1,3.878,3.7339,
+2021,local linear,0,HUN,Europe,8085,2,3.67,3.7254,
+2021,local linear,0,HUN,Europe,8086,1,3.67,3.8385,
+2021,local linear,0,ITA,Europe,8080,4,10.601,8.3431,
+2021,local linear,0,ITA,Europe,8081,3,10.601,8.3131,
+2021,local linear,0,ITA,Europe,8081,4,9.565,4.8841,
+2021,local linear,0,ITA,Europe,8082,2,10.601,9.0253,
+2021,local linear,0,ITA,Europe,8082,3,9.565,7.9051,
+2021,local linear,0,ITA,Europe,8082,4,8.81,8.6977,
+2021,local linear,0,ITA,Europe,8083,1,10.601,8.8532,
+2021,local linear,0,ITA,Europe,8083,2,9.565,7.7925,
+2021,local linear,0,ITA,Europe,8083,3,8.81,8.1579,
+2021,local linear,0,ITA,Europe,8083,4,9.046,7.9286,
+2021,local linear,0,ITA,Europe,8084,1,9.565,9.1045,
+2021,local linear,0,ITA,Europe,8084,2,8.81,8.07,
+2021,local linear,0,ITA,Europe,8084,3,9.046,7.4703,
+2021,local linear,0,ITA,Europe,8085,1,8.81,6.1115,
+2021,local linear,0,ITA,Europe,8085,2,9.046,7.0814,
+2021,local linear,0,ITA,Europe,8086,1,9.046,11.5388,
+2021,local linear,0,LTU,Europe,8080,4,7.45,8.4935,
+2021,local linear,0,LTU,Europe,8081,3,7.45,15.0053,
+2021,local linear,0,LTU,Europe,8081,4,7.386,15.3037,
+2021,local linear,0,LTU,Europe,8082,2,7.45,10.4297,
+2021,local linear,0,LTU,Europe,8082,3,7.386,9.4463,
+2021,local linear,0,LTU,Europe,8082,4,6.664,10.5632,
+2021,local linear,0,LTU,Europe,8083,1,7.45,10.6105,
+2021,local linear,0,LTU,Europe,8083,2,7.386,11.761,
+2021,local linear,0,LTU,Europe,8083,3,6.664,12.1139,
+2021,local linear,0,LTU,Europe,8083,4,6.955,12.78,
+2021,local linear,0,LTU,Europe,8084,1,7.386,9.1872,
+2021,local linear,0,LTU,Europe,8084,2,6.664,9.1867,
+2021,local linear,0,LTU,Europe,8084,3,6.955,10.4267,
+2021,local linear,0,LTU,Europe,8085,1,6.664,5.3086,
+2021,local linear,0,LTU,Europe,8085,2,6.955,6.8736,
+2021,local linear,0,LTU,Europe,8086,1,6.955,8.9367,
+2021,local linear,0,MEX,Pacific Alliance,8082,2,4.242,4.4399,
+2021,local linear,0,MEX,Pacific Alliance,8082,3,3.805,4.9224,
+2021,local linear,0,MEX,Pacific Alliance,8082,4,4.136,4.6247,
+2021,local linear,0,MEX,Pacific Alliance,8083,1,4.242,4.0428,
+2021,local linear,0,MEX,Pacific Alliance,8083,2,3.805,4.4567,
+2021,local linear,0,MEX,Pacific Alliance,8083,3,4.136,4.3231,
+2021,local linear,0,MEX,Pacific Alliance,8083,4,3.579,3.9533,
+2021,local linear,0,MEX,Pacific Alliance,8084,1,3.805,4.0959,
+2021,local linear,0,MEX,Pacific Alliance,8084,2,4.136,3.9839,
+2021,local linear,0,MEX,Pacific Alliance,8084,3,3.579,3.5579,
+2021,local linear,0,MEX,Pacific Alliance,8085,1,4.136,4.1523,
+2021,local linear,0,MEX,Pacific Alliance,8085,2,3.579,3.6027,
+2021,local linear,0,MEX,Pacific Alliance,8086,1,3.579,3.8624,
+2021,local linear,0,MKD,Balkans,8080,4,16.183,14.626,
+2021,local linear,0,MKD,Balkans,8081,3,16.183,16.1931,
+2021,local linear,0,MKD,Balkans,8081,4,15.929,15.7217,
+2021,local linear,0,MKD,Balkans,8082,2,16.183,16.52,
+2021,local linear,0,MKD,Balkans,8082,3,15.929,16.7097,
+2021,local linear,0,MKD,Balkans,8082,4,15.775,14.8547,
+2021,local linear,0,MKD,Balkans,8083,1,16.183,16.3373,
+2021,local linear,0,MKD,Balkans,8083,2,15.929,16.5492,
+2021,local linear,0,MKD,Balkans,8083,3,15.775,14.4863,
+2021,local linear,0,MKD,Balkans,8083,4,15.314,15.1373,
+2021,local linear,0,MKD,Balkans,8084,1,15.929,15.4969,
+2021,local linear,0,MKD,Balkans,8084,2,15.775,14.2193,
+2021,local linear,0,MKD,Balkans,8084,3,15.314,14.8508,
+2021,local linear,0,MKD,Balkans,8085,1,15.775,15.0754,
+2021,local linear,0,MKD,Balkans,8085,2,15.314,15.5436,
+2021,local linear,0,MKD,Balkans,8086,1,15.314,16.0797,
+2021,local linear,0,MNE,Balkans,8080,4,19.35,16.6218,
+2021,local linear,0,MNE,Balkans,8081,3,19.35,17.1676,
+2021,local linear,0,MNE,Balkans,8081,4,17.09,14.5574,
+2021,local linear,0,MNE,Balkans,8082,2,19.35,16.2611,
+2021,local linear,0,MNE,Balkans,8082,3,17.09,16.1051,
+2021,local linear,0,MNE,Balkans,8082,4,14.766,19.0386,
+2021,local linear,0,MNE,Balkans,8083,1,19.35,17.3238,
+2021,local linear,0,MNE,Balkans,8083,2,17.09,16.5774,
+2021,local linear,0,MNE,Balkans,8083,3,14.766,18.9876,
+2021,local linear,0,MNE,Balkans,8083,4,15.389,21.1567,
+2021,local linear,0,MNE,Balkans,8084,1,17.09,18.7185,
+2021,local linear,0,MNE,Balkans,8084,2,14.766,20.5172,
+2021,local linear,0,MNE,Balkans,8084,3,15.389,21.7679,
+2021,local linear,0,MNE,Balkans,8085,1,14.766,16.1126,
+2021,local linear,0,MNE,Balkans,8085,2,15.389,16.4142,
+2021,local linear,0,MNE,Balkans,8086,1,15.389,15.4714,
+2021,local linear,0,NLD,Europe,8080,4,4.825,4.2773,
+2021,local linear,0,NLD,Europe,8081,3,4.825,6.0073,
+2021,local linear,0,NLD,Europe,8081,4,4.304,6.3538,
+2021,local linear,0,NLD,Europe,8082,2,4.825,5.3176,
+2021,local linear,0,NLD,Europe,8082,3,4.304,5.5841,
+2021,local linear,0,NLD,Europe,8082,4,3.997,5.7747,
+2021,local linear,0,NLD,Europe,8083,1,4.825,4.447,
+2021,local linear,0,NLD,Europe,8083,2,4.304,4.9059,
+2021,local linear,0,NLD,Europe,8083,3,3.997,4.9294,
+2021,local linear,0,NLD,Europe,8083,4,3.724,4.6196,
+2021,local linear,0,NLD,Europe,8084,1,4.304,5.2026,
+2021,local linear,0,NLD,Europe,8084,2,3.997,5.1513,
+2021,local linear,0,NLD,Europe,8084,3,3.724,5.2256,
+2021,local linear,0,NLD,Europe,8085,1,3.997,3.628,
+2021,local linear,0,NLD,Europe,8085,2,3.724,3.6293,
+2021,local linear,0,NLD,Europe,8086,1,3.724,4.3954,
+2021,local linear,0,NOR,Europe,8080,4,4.941,3.6224,
+2021,local linear,0,NOR,Europe,8081,3,4.941,5.0431,
+2021,local linear,0,NOR,Europe,8081,4,5.033,5.4288,
+2021,local linear,0,NOR,Europe,8082,2,4.941,4.7503,
+2021,local linear,0,NOR,Europe,8082,3,5.033,5.1487,
+2021,local linear,0,NOR,Europe,8082,4,4.115,5.0629,
+2021,local linear,0,NOR,Europe,8083,1,4.941,5.3498,
+2021,local linear,0,NOR,Europe,8083,2,5.033,5.8517,
+2021,local linear,0,NOR,Europe,8083,3,4.115,5.6709,
+2021,local linear,0,NOR,Europe,8083,4,3.401,5.281,
+2021,local linear,0,NOR,Europe,8084,1,5.033,5.2613,
+2021,local linear,0,NOR,Europe,8084,2,4.115,5.1472,
+2021,local linear,0,NOR,Europe,8084,3,3.401,4.722,
+2021,local linear,0,NOR,Europe,8085,1,4.115,4.406,
+2021,local linear,0,NOR,Europe,8085,2,3.401,3.8178,
+2021,local linear,0,NOR,Europe,8086,1,3.401,4.0645,
+2021,local linear,0,PER,Pacific Alliance,8080,4,6.779,5.3698,
+2021,local linear,0,PER,Pacific Alliance,8081,3,6.779,10.0819,
+2021,local linear,0,PER,Pacific Alliance,8081,4,5.017,10.2026,
+2021,local linear,0,PER,Pacific Alliance,8082,2,6.779,8.8041,
+2021,local linear,0,PER,Pacific Alliance,8082,3,5.017,9.7458,
+2021,local linear,0,PER,Pacific Alliance,8082,4,4.839,9.2285,
+2021,local linear,0,PER,Pacific Alliance,8083,1,6.779,6.4923,
+2021,local linear,0,PER,Pacific Alliance,8083,2,5.017,7.6419,
+2021,local linear,0,PER,Pacific Alliance,8083,3,4.839,7.4315,
+2021,local linear,0,PER,Pacific Alliance,8083,4,3.846,6.1078,
+2021,local linear,0,PER,Pacific Alliance,8084,1,5.017,6.9363,
+2021,local linear,0,PER,Pacific Alliance,8084,2,4.839,6.2095,
+2021,local linear,0,PER,Pacific Alliance,8084,3,3.846,4.4113,
+2021,local linear,0,PER,Pacific Alliance,8085,1,4.839,4.752,
+2021,local linear,0,PER,Pacific Alliance,8085,2,3.846,4.9595,
+2021,local linear,0,PER,Pacific Alliance,8086,1,3.846,5.507,
+2021,local linear,0,POL,Europe,8080,4,3.912,3.9292,
+2021,local linear,0,POL,Europe,8081,3,3.912,7.2489,
+2021,local linear,0,POL,Europe,8081,4,3.413,6.9561,
+2021,local linear,0,POL,Europe,8082,2,3.912,5.3703,
+2021,local linear,0,POL,Europe,8082,3,3.413,3.6674,
+2021,local linear,0,POL,Europe,8082,4,2.968,3.1742,
+2021,local linear,0,POL,Europe,8083,1,3.912,4.2658,
+2021,local linear,0,POL,Europe,8083,2,3.413,3.0169,
+2021,local linear,0,POL,Europe,8083,3,2.968,2.2084,
+2021,local linear,0,POL,Europe,8083,4,2.787,1.8353,
+2021,local linear,0,POL,Europe,8084,1,3.413,2.7923,
+2021,local linear,0,POL,Europe,8084,2,2.968,2.361,
+2021,local linear,0,POL,Europe,8084,3,2.787,2.4048,
+2021,local linear,0,POL,Europe,8085,1,2.968,1.8186,
+2021,local linear,0,POL,Europe,8085,2,2.787,1.3279,
+2021,local linear,0,POL,Europe,8086,1,2.787,2.5399,
+2021,local linear,0,PRT,Europe,8080,4,7.203,7.7258,
+2021,local linear,0,PRT,Europe,8081,3,7.203,6.2609,
+2021,local linear,0,PRT,Europe,8081,4,6.949,5.8887,
+2021,local linear,0,PRT,Europe,8082,2,7.203,8.8046,
+2021,local linear,0,PRT,Europe,8082,3,6.949,8.6457,
+2021,local linear,0,PRT,Europe,8082,4,6.332,9.2608,
+2021,local linear,0,PRT,Europe,8083,1,7.203,7.4751,
+2021,local linear,0,PRT,Europe,8083,2,6.949,7.228,
+2021,local linear,0,PRT,Europe,8083,3,6.332,7.698,
+2021,local linear,0,PRT,Europe,8083,4,6.382,8.1063,
+2021,local linear,0,PRT,Europe,8084,1,6.949,7.1643,
+2021,local linear,0,PRT,Europe,8084,2,6.332,7.7271,
+2021,local linear,0,PRT,Europe,8084,3,6.382,7.9622,
+2021,local linear,0,PRT,Europe,8085,1,6.332,6.8796,
+2021,local linear,0,PRT,Europe,8085,2,6.382,7.2188,
+2021,local linear,0,PRT,Europe,8086,1,6.382,6.5502,
+2021,local linear,0,ROU,Europe,8080,4,6.1,4.731,
+2021,local linear,0,ROU,Europe,8081,3,6.1,6.77,
+2021,local linear,0,ROU,Europe,8081,4,5.061,5.9431,
+2021,local linear,0,ROU,Europe,8082,2,6.1,6.4728,
+2021,local linear,0,ROU,Europe,8082,3,5.061,5.8657,
+2021,local linear,0,ROU,Europe,8082,4,5.303,5.6585,
+2021,local linear,0,ROU,Europe,8083,1,6.1,6.1979,
+2021,local linear,0,ROU,Europe,8083,2,5.061,5.5806,
+2021,local linear,0,ROU,Europe,8083,3,5.303,5.3391,
+2021,local linear,0,ROU,Europe,8083,4,5.904,5.5131,
+2021,local linear,0,ROU,Europe,8084,1,5.061,5.2382,
+2021,local linear,0,ROU,Europe,8084,2,5.303,5.0463,
+2021,local linear,0,ROU,Europe,8084,3,5.904,5.0886,
+2021,local linear,0,ROU,Europe,8085,1,5.303,4.506,
+2021,local linear,0,ROU,Europe,8085,2,5.904,4.7285,
+2021,local linear,0,ROU,Europe,8086,1,5.904,5.2705,
+2021,local linear,0,SRB,Balkans,8084,1,9.771,11.0917,
+2021,local linear,0,SRB,Balkans,8084,2,9.246,13.5718,
+2021,local linear,0,SRB,Balkans,8084,3,8.933,12.9792,
+2021,local linear,0,SRB,Balkans,8085,1,9.246,7.1857,
+2021,local linear,0,SRB,Balkans,8085,2,8.933,9.7593,
+2021,local linear,0,SRB,Balkans,8086,1,8.933,10.2889,
+2021,local linear,0,SVN,Europe,8080,4,5.649,6.1353,
+2021,local linear,0,SVN,Europe,8081,3,5.649,8.6663,
+2021,local linear,0,SVN,Europe,8081,4,4.343,8.9949,
+2021,local linear,0,SVN,Europe,8082,2,5.649,6.2145,
+2021,local linear,0,SVN,Europe,8082,3,4.343,5.6726,
+2021,local linear,0,SVN,Europe,8082,4,4.517,4.9039,
+2021,local linear,0,SVN,Europe,8083,1,5.649,5.7888,
+2021,local linear,0,SVN,Europe,8083,2,4.343,6.0634,
+2021,local linear,0,SVN,Europe,8083,3,4.517,5.7288,
+2021,local linear,0,SVN,Europe,8083,4,4.509,6.4376,
+2021,local linear,0,SVN,Europe,8084,1,4.343,6.3485,
+2021,local linear,0,SVN,Europe,8084,2,4.517,6.0797,
+2021,local linear,0,SVN,Europe,8084,3,4.509,7.2513,
+2021,local linear,0,SVN,Europe,8085,1,4.517,3.2499,
+2021,local linear,0,SVN,Europe,8085,2,4.509,3.704,
+2021,local linear,0,SVN,Europe,8086,1,4.509,5.1349,
+2021,local linear,0,SWE,Europe,8080,4,9.641,7.8439,
+2021,local linear,0,SWE,Europe,8081,3,9.641,9.689,
+2021,local linear,0,SWE,Europe,8081,4,9.849,10.0577,
+2021,local linear,0,SWE,Europe,8082,2,9.641,9.4726,
+2021,local linear,0,SWE,Europe,8082,3,9.849,9.6438,
+2021,local linear,0,SWE,Europe,8082,4,8.219,8.6073,
+2021,local linear,0,SWE,Europe,8083,1,9.641,8.8602,
+2021,local linear,0,SWE,Europe,8083,2,9.849,9.1165,
+2021,local linear,0,SWE,Europe,8083,3,8.219,7.9276,
+2021,local linear,0,SWE,Europe,8083,4,7.491,7.5296,
+2021,local linear,0,SWE,Europe,8084,1,9.849,9.6772,
+2021,local linear,0,SWE,Europe,8084,2,8.219,8.5033,
+2021,local linear,0,SWE,Europe,8084,3,7.491,8.3372,
+2021,local linear,0,SWE,Europe,8085,1,8.219,7.7801,
+2021,local linear,0,SWE,Europe,8085,2,7.491,7.5201,
+2021,local linear,0,SWE,Europe,8086,1,7.491,8.1794,
+2021,local linear,0,TUR,Europe,8084,1,11.8,11.422,
+2021,local linear,0,TUR,Europe,8084,2,11.7,11.5333,
+2021,local linear,0,TUR,Europe,8084,3,11.0,11.7896,
+2021,local linear,0,TUR,Europe,8085,1,11.7,12.089,
+2021,local linear,0,TUR,Europe,8085,2,11.0,12.2821,
+2021,local linear,0,TUR,Europe,8086,1,11.0,11.9425,
+2021,local linear,0,URY,Other Latin America,8080,4,10.478,10.2069,
+2021,local linear,0,URY,Other Latin America,8081,3,10.478,10.472,
+2021,local linear,0,URY,Other Latin America,8082,2,10.478,11.6118,
+2021,local linear,0,URY,Other Latin America,8083,1,10.478,11.6173,
+2021,local linear,0,URY,Other Latin America,8085,1,9.62,9.2519,
+2021,local linear,0,URY,Other Latin America,8085,2,7.489,8.8421,
+2021,local linear,0,URY,Other Latin America,8086,1,7.489,8.9629,
+2021,ridge,0,AUT,Europe,8080,4,8.12,4.8251,
+2021,ridge,0,AUT,Europe,8081,3,8.12,4.8593,
+2021,ridge,0,AUT,Europe,8081,4,6.98,4.8645,
+2021,ridge,0,AUT,Europe,8082,2,8.12,5.7972,
+2021,ridge,0,AUT,Europe,8082,3,6.98,5.8126,
+2021,ridge,0,AUT,Europe,8082,4,5.522,5.8135,
+2021,ridge,0,AUT,Europe,8083,1,8.12,5.5558,
+2021,ridge,0,AUT,Europe,8083,2,6.98,5.5839,
+2021,ridge,0,AUT,Europe,8083,3,5.522,5.5915,
+2021,ridge,0,AUT,Europe,8083,4,5.251,5.5855,
+2021,ridge,0,AUT,Europe,8084,1,6.98,8.1134,
+2021,ridge,0,AUT,Europe,8084,2,5.522,8.1301,
+2021,ridge,0,AUT,Europe,8084,3,5.251,8.1338,
+2021,ridge,0,AUT,Europe,8085,1,5.522,6.9328,
+2021,ridge,0,AUT,Europe,8085,2,5.251,6.9358,
+2021,ridge,0,AUT,Europe,8086,1,5.251,5.4947,
+2021,ridge,0,BEL,Europe,8080,4,6.706,5.0783,
+2021,ridge,0,BEL,Europe,8081,3,6.706,4.9389,
+2021,ridge,0,BEL,Europe,8081,4,6.117,4.9366,
+2021,ridge,0,BEL,Europe,8082,2,6.706,6.4756,
+2021,ridge,0,BEL,Europe,8082,3,6.117,6.4694,
+2021,ridge,0,BEL,Europe,8082,4,6.498,6.4764,
+2021,ridge,0,BEL,Europe,8083,1,6.706,5.7957,
+2021,ridge,0,BEL,Europe,8083,2,6.117,5.8113,
+2021,ridge,0,BEL,Europe,8083,3,6.498,5.8106,
+2021,ridge,0,BEL,Europe,8083,4,5.747,5.8005,
+2021,ridge,0,BEL,Europe,8084,1,6.117,6.6941,
+2021,ridge,0,BEL,Europe,8084,2,6.498,6.7165,
+2021,ridge,0,BEL,Europe,8084,3,5.747,6.7045,
+2021,ridge,0,BEL,Europe,8085,1,6.498,6.0858,
+2021,ridge,0,BEL,Europe,8085,2,5.747,6.0887,
+2021,ridge,0,BEL,Europe,8086,1,5.747,6.4584,
+2021,ridge,0,CHE,Europe,8080,4,5.796,4.5771,
+2021,ridge,0,CHE,Europe,8081,3,5.796,4.7198,
+2021,ridge,0,CHE,Europe,8081,4,5.001,4.7282,
+2021,ridge,0,CHE,Europe,8082,2,5.796,5.3389,
+2021,ridge,0,CHE,Europe,8082,3,5.001,5.3604,
+2021,ridge,0,CHE,Europe,8082,4,5.01,5.3785,
+2021,ridge,0,CHE,Europe,8083,1,5.796,4.9637,
+2021,ridge,0,CHE,Europe,8083,2,5.001,5.0042,
+2021,ridge,0,CHE,Europe,8083,3,5.01,5.0383,
+2021,ridge,0,CHE,Europe,8083,4,4.252,5.024,
+2021,ridge,0,CHE,Europe,8084,1,5.001,5.798,
+2021,ridge,0,CHE,Europe,8084,2,5.01,5.8396,
+2021,ridge,0,CHE,Europe,8084,3,4.252,5.8394,
+2021,ridge,0,CHE,Europe,8085,1,5.01,4.9688,
+2021,ridge,0,CHE,Europe,8085,2,4.252,4.9592,
+2021,ridge,0,CHE,Europe,8086,1,4.252,4.9532,
+2021,ridge,0,CHL,Pacific Alliance,8080,4,10.991,8.862,
+2021,ridge,0,CHL,Pacific Alliance,8081,3,10.991,12.6674,
+2021,ridge,0,CHL,Pacific Alliance,8081,4,10.107,12.6987,
+2021,ridge,0,CHL,Pacific Alliance,8082,2,10.991,12.9802,
+2021,ridge,0,CHL,Pacific Alliance,8082,3,10.107,13.0123,
+2021,ridge,0,CHL,Pacific Alliance,8082,4,8.905,13.0256,
+2021,ridge,0,CHL,Pacific Alliance,8083,1,10.991,10.8015,
+2021,ridge,0,CHL,Pacific Alliance,8083,2,10.107,10.8405,
+2021,ridge,0,CHL,Pacific Alliance,8083,3,8.905,10.8463,
+2021,ridge,0,CHL,Pacific Alliance,8083,4,7.728,10.827,
+2021,ridge,0,CHL,Pacific Alliance,8084,1,10.107,10.9761,
+2021,ridge,0,CHL,Pacific Alliance,8084,2,8.905,10.9889,
+2021,ridge,0,CHL,Pacific Alliance,8084,3,7.728,10.9583,
+2021,ridge,0,CHL,Pacific Alliance,8085,1,8.905,10.0525,
+2021,ridge,0,CHL,Pacific Alliance,8085,2,7.728,10.0194,
+2021,ridge,0,CHL,Pacific Alliance,8086,1,7.728,8.8268,
+2021,ridge,0,COL,Pacific Alliance,8080,4,15.179,12.4995,
+2021,ridge,0,COL,Pacific Alliance,8081,3,15.179,19.2668,
+2021,ridge,0,COL,Pacific Alliance,8081,4,14.396,19.28,
+2021,ridge,0,COL,Pacific Alliance,8082,2,15.179,17.3968,
+2021,ridge,0,COL,Pacific Alliance,8082,3,14.396,17.3948,
+2021,ridge,0,COL,Pacific Alliance,8082,4,13.585,17.4138,
+2021,ridge,0,COL,Pacific Alliance,8083,1,15.179,13.6472,
+2021,ridge,0,COL,Pacific Alliance,8083,2,14.396,13.6608,
+2021,ridge,0,COL,Pacific Alliance,8083,3,13.585,13.6508,
+2021,ridge,0,COL,Pacific Alliance,8083,4,12.448,13.6153,
+2021,ridge,0,COL,Pacific Alliance,8084,1,14.396,15.1229,
+2021,ridge,0,COL,Pacific Alliance,8084,2,13.585,15.1309,
+2021,ridge,0,COL,Pacific Alliance,8084,3,12.448,15.0664,
+2021,ridge,0,COL,Pacific Alliance,8085,1,13.585,14.3049,
+2021,ridge,0,COL,Pacific Alliance,8085,2,12.448,14.2403,
+2021,ridge,0,COL,Pacific Alliance,8086,1,12.448,13.4425,
+2021,ridge,0,CYP,Europe,8080,4,8.524,7.5513,
+2021,ridge,0,CYP,Europe,8081,3,8.524,7.205,
+2021,ridge,0,CYP,Europe,8081,4,7.851,7.1416,
+2021,ridge,0,CYP,Europe,8082,2,8.524,8.1942,
+2021,ridge,0,CYP,Europe,8082,3,7.851,8.1481,
+2021,ridge,0,CYP,Europe,8082,4,6.401,8.1244,
+2021,ridge,0,CYP,Europe,8083,1,8.524,8.0687,
+2021,ridge,0,CYP,Europe,8083,2,7.851,8.0442,
+2021,ridge,0,CYP,Europe,8083,3,6.401,8.0366,
+2021,ridge,0,CYP,Europe,8083,4,6.07,7.9933,
+2021,ridge,0,CYP,Europe,8084,1,7.851,8.4921,
+2021,ridge,0,CYP,Europe,8084,2,6.401,8.5115,
+2021,ridge,0,CYP,Europe,8084,3,6.07,8.4783,
+2021,ridge,0,CYP,Europe,8085,1,6.401,7.7917,
+2021,ridge,0,CYP,Europe,8085,2,6.07,7.7619,
+2021,ridge,0,CYP,Europe,8086,1,6.07,6.3428,
+2021,ridge,0,CZE,Europe,8080,4,3.343,2.074,
+2021,ridge,0,CZE,Europe,8081,3,3.343,2.5041,
+2021,ridge,0,CZE,Europe,8081,4,2.975,2.5216,
+2021,ridge,0,CZE,Europe,8082,2,3.343,2.9441,
+2021,ridge,0,CZE,Europe,8082,3,2.975,2.9817,
+2021,ridge,0,CZE,Europe,8082,4,2.695,3.0011,
+2021,ridge,0,CZE,Europe,8083,1,3.343,3.0357,
+2021,ridge,0,CZE,Europe,8083,2,2.975,3.0729,
+2021,ridge,0,CZE,Europe,8083,3,2.695,3.11,
+2021,ridge,0,CZE,Europe,8083,4,2.204,3.1104,
+2021,ridge,0,CZE,Europe,8084,1,2.975,3.3533,
+2021,ridge,0,CZE,Europe,8084,2,2.695,3.3839,
+2021,ridge,0,CZE,Europe,8084,3,2.204,3.4004,
+2021,ridge,0,CZE,Europe,8085,1,2.695,2.9592,
+2021,ridge,0,CZE,Europe,8085,2,2.204,2.9664,
+2021,ridge,0,CZE,Europe,8086,1,2.204,2.6932,
+2021,ridge,0,DEU,Europe,8084,1,3.64,4.1273,
+2021,ridge,0,DEU,Europe,8084,2,3.351,4.1657,
+2021,ridge,0,DEU,Europe,8084,3,3.254,4.1811,
+2021,ridge,0,DEU,Europe,8085,1,3.351,3.5736,
+2021,ridge,0,DEU,Europe,8085,2,3.254,3.5971,
+2021,ridge,0,DEU,Europe,8086,1,3.254,3.3105,
+2021,ridge,0,DOM,Other Latin America,8080,4,8.444,6.2299,
+2021,ridge,0,DOM,Other Latin America,8081,3,8.444,3.5654,
+2021,ridge,0,DOM,Other Latin America,8081,4,8.015,3.6143,
+2021,ridge,0,DOM,Other Latin America,8082,2,8.444,7.5079,
+2021,ridge,0,DOM,Other Latin America,8082,3,8.015,7.5451,
+2021,ridge,0,DOM,Other Latin America,8082,4,7.063,7.6277,
+2021,ridge,0,DOM,Other Latin America,8083,1,8.444,7.5727,
+2021,ridge,0,DOM,Other Latin America,8083,2,8.015,7.6369,
+2021,ridge,0,DOM,Other Latin America,8083,3,7.063,7.7043,
+2021,ridge,0,DOM,Other Latin America,8083,4,7.314,7.7743,
+2021,ridge,0,DOM,Other Latin America,8084,1,8.015,8.4471,
+2021,ridge,0,DOM,Other Latin America,8084,2,7.063,8.5405,
+2021,ridge,0,DOM,Other Latin America,8084,3,7.314,8.594,
+2021,ridge,0,DOM,Other Latin America,8085,1,7.063,8.0521,
+2021,ridge,0,DOM,Other Latin America,8085,2,7.314,8.1352,
+2021,ridge,0,DOM,Other Latin America,8086,1,7.314,7.0964,
+2021,ridge,0,FIN,Europe,8080,4,8.366,7.0605,
+2021,ridge,0,FIN,Europe,8081,3,8.366,8.9048,
+2021,ridge,0,FIN,Europe,8081,4,8.952,8.8897,
+2021,ridge,0,FIN,Europe,8082,2,8.366,7.7105,
+2021,ridge,0,FIN,Europe,8082,3,8.952,7.7019,
+2021,ridge,0,FIN,Europe,8082,4,6.835,7.6487,
+2021,ridge,0,FIN,Europe,8083,1,8.366,7.3941,
+2021,ridge,0,FIN,Europe,8083,2,8.952,7.3984,
+2021,ridge,0,FIN,Europe,8083,3,6.835,7.3525,
+2021,ridge,0,FIN,Europe,8083,4,6.246,7.3239,
+2021,ridge,0,FIN,Europe,8084,1,8.952,8.3448,
+2021,ridge,0,FIN,Europe,8084,2,6.835,8.3208,
+2021,ridge,0,FIN,Europe,8084,3,6.246,8.3039,
+2021,ridge,0,FIN,Europe,8085,1,6.835,8.8622,
+2021,ridge,0,FIN,Europe,8085,2,6.246,8.8533,
+2021,ridge,0,FIN,Europe,8086,1,6.246,6.7874,
+2021,ridge,0,GRC,Europe,8084,1,15.631,16.7628,
+2021,ridge,0,GRC,Europe,8084,2,12.984,16.5687,
+2021,ridge,0,GRC,Europe,8084,3,13.218,16.3726,
+2021,ridge,0,GRC,Europe,8085,1,12.984,15.3929,
+2021,ridge,0,GRC,Europe,8085,2,13.218,15.214,
+2021,ridge,0,GRC,Europe,8086,1,13.218,12.8084,
+2021,ridge,0,HUN,Europe,8080,4,4.481,3.806,
+2021,ridge,0,HUN,Europe,8081,3,4.481,4.7396,
+2021,ridge,0,HUN,Europe,8081,4,4.066,4.7529,
+2021,ridge,0,HUN,Europe,8082,2,4.481,4.5308,
+2021,ridge,0,HUN,Europe,8082,3,4.066,4.5583,
+2021,ridge,0,HUN,Europe,8082,4,3.878,4.561,
+2021,ridge,0,HUN,Europe,8083,1,4.481,4.2438,
+2021,ridge,0,HUN,Europe,8083,2,4.066,4.2825,
+2021,ridge,0,HUN,Europe,8083,3,3.878,4.2933,
+2021,ridge,0,HUN,Europe,8083,4,3.67,4.2944,
+2021,ridge,0,HUN,Europe,8084,1,4.066,4.4891,
+2021,ridge,0,HUN,Europe,8084,2,3.878,4.5047,
+2021,ridge,0,HUN,Europe,8084,3,3.67,4.5152,
+2021,ridge,0,HUN,Europe,8085,1,3.878,4.033,
+2021,ridge,0,HUN,Europe,8085,2,3.67,4.0431,
+2021,ridge,0,HUN,Europe,8086,1,3.67,3.8647,
+2021,ridge,0,ITA,Europe,8080,4,10.601,9.0943,
+2021,ridge,0,ITA,Europe,8081,3,10.601,7.55,
+2021,ridge,0,ITA,Europe,8081,4,9.565,7.4542,
+2021,ridge,0,ITA,Europe,8082,2,10.601,10.0044,
+2021,ridge,0,ITA,Europe,8082,3,9.565,9.8763,
+2021,ridge,0,ITA,Europe,8082,4,8.81,9.8223,
+2021,ridge,0,ITA,Europe,8083,1,10.601,9.5243,
+2021,ridge,0,ITA,Europe,8083,2,9.565,9.4418,
+2021,ridge,0,ITA,Europe,8083,3,8.81,9.3576,
+2021,ridge,0,ITA,Europe,8083,4,9.046,9.2853,
+2021,ridge,0,ITA,Europe,8084,1,9.565,10.4986,
+2021,ridge,0,ITA,Europe,8084,2,8.81,10.4497,
+2021,ridge,0,ITA,Europe,8084,3,9.046,10.3499,
+2021,ridge,0,ITA,Europe,8085,1,8.81,9.4268,
+2021,ridge,0,ITA,Europe,8085,2,9.046,9.334,
+2021,ridge,0,ITA,Europe,8086,1,9.046,8.7061,
+2021,ridge,0,LTU,Europe,8080,4,7.45,7.0733,
+2021,ridge,0,LTU,Europe,8081,3,7.45,8.5272,
+2021,ridge,0,LTU,Europe,8081,4,7.386,8.5004,
+2021,ridge,0,LTU,Europe,8082,2,7.45,9.2516,
+2021,ridge,0,LTU,Europe,8082,3,7.386,9.2347,
+2021,ridge,0,LTU,Europe,8082,4,6.664,9.2083,
+2021,ridge,0,LTU,Europe,8083,1,7.45,9.0089,
+2021,ridge,0,LTU,Europe,8083,2,7.386,8.993,
+2021,ridge,0,LTU,Europe,8083,3,6.664,8.9741,
+2021,ridge,0,LTU,Europe,8083,4,6.955,8.909,
+2021,ridge,0,LTU,Europe,8084,1,7.386,7.4117,
+2021,ridge,0,LTU,Europe,8084,2,6.664,7.4018,
+2021,ridge,0,LTU,Europe,8084,3,6.955,7.3472,
+2021,ridge,0,LTU,Europe,8085,1,6.664,7.3082,
+2021,ridge,0,LTU,Europe,8085,2,6.955,7.2444,
+2021,ridge,0,LTU,Europe,8086,1,6.955,6.5704,
+2021,ridge,0,MEX,Pacific Alliance,8082,2,4.242,5.2235,
+2021,ridge,0,MEX,Pacific Alliance,8082,3,3.805,5.3312,
+2021,ridge,0,MEX,Pacific Alliance,8082,4,4.136,5.4442,
+2021,ridge,0,MEX,Pacific Alliance,8083,1,4.242,4.5221,
+2021,ridge,0,MEX,Pacific Alliance,8083,2,3.805,4.6608,
+2021,ridge,0,MEX,Pacific Alliance,8083,3,4.136,4.7598,
+2021,ridge,0,MEX,Pacific Alliance,8083,4,3.579,4.8578,
+2021,ridge,0,MEX,Pacific Alliance,8084,1,3.805,4.3295,
+2021,ridge,0,MEX,Pacific Alliance,8084,2,4.136,4.4542,
+2021,ridge,0,MEX,Pacific Alliance,8084,3,3.579,4.5332,
+2021,ridge,0,MEX,Pacific Alliance,8085,1,4.136,3.8558,
+2021,ridge,0,MEX,Pacific Alliance,8085,2,3.579,3.952,
+2021,ridge,0,MEX,Pacific Alliance,8086,1,3.579,4.1768,
+2021,ridge,0,MKD,Balkans,8080,4,16.183,15.6149,
+2021,ridge,0,MKD,Balkans,8081,3,16.183,16.2264,
+2021,ridge,0,MKD,Balkans,8081,4,15.929,16.0088,
+2021,ridge,0,MKD,Balkans,8082,2,16.183,16.2133,
+2021,ridge,0,MKD,Balkans,8082,3,15.929,15.9914,
+2021,ridge,0,MKD,Balkans,8082,4,15.775,15.8026,
+2021,ridge,0,MKD,Balkans,8083,1,16.183,16.309,
+2021,ridge,0,MKD,Balkans,8083,2,15.929,16.1198,
+2021,ridge,0,MKD,Balkans,8083,3,15.775,15.9265,
+2021,ridge,0,MKD,Balkans,8083,4,15.314,15.7282,
+2021,ridge,0,MKD,Balkans,8084,1,15.929,15.9839,
+2021,ridge,0,MKD,Balkans,8084,2,15.775,15.8144,
+2021,ridge,0,MKD,Balkans,8084,3,15.314,15.6132,
+2021,ridge,0,MKD,Balkans,8085,1,15.775,15.731,
+2021,ridge,0,MKD,Balkans,8085,2,15.314,15.5415,
+2021,ridge,0,MKD,Balkans,8086,1,15.314,15.5864,
+2021,ridge,0,MNE,Balkans,8080,4,19.35,15.7358,
+2021,ridge,0,MNE,Balkans,8081,3,19.35,14.7981,
+2021,ridge,0,MNE,Balkans,8081,4,17.09,14.6306,
+2021,ridge,0,MNE,Balkans,8082,2,19.35,18.6871,
+2021,ridge,0,MNE,Balkans,8082,3,17.09,18.4885,
+2021,ridge,0,MNE,Balkans,8082,4,14.766,18.3584,
+2021,ridge,0,MNE,Balkans,8083,1,19.35,20.9827,
+2021,ridge,0,MNE,Balkans,8083,2,17.09,20.7875,
+2021,ridge,0,MNE,Balkans,8083,3,14.766,20.6317,
+2021,ridge,0,MNE,Balkans,8083,4,15.389,20.5106,
+2021,ridge,0,MNE,Balkans,8084,1,17.09,19.1105,
+2021,ridge,0,MNE,Balkans,8084,2,14.766,18.9509,
+2021,ridge,0,MNE,Balkans,8084,3,15.389,18.7935,
+2021,ridge,0,MNE,Balkans,8085,1,14.766,16.865,
+2021,ridge,0,MNE,Balkans,8085,2,15.389,16.6985,
+2021,ridge,0,MNE,Balkans,8086,1,15.389,14.5817,
+2021,ridge,0,NLD,Europe,8080,4,4.825,3.4266,
+2021,ridge,0,NLD,Europe,8081,3,4.825,3.9641,
+2021,ridge,0,NLD,Europe,8081,4,4.304,4.0043,
+2021,ridge,0,NLD,Europe,8082,2,4.825,4.4065,
+2021,ridge,0,NLD,Europe,8082,3,4.304,4.4573,
+2021,ridge,0,NLD,Europe,8082,4,3.997,4.4979,
+2021,ridge,0,NLD,Europe,8083,1,4.825,4.049,
+2021,ridge,0,NLD,Europe,8083,2,4.304,4.1231,
+2021,ridge,0,NLD,Europe,8083,3,3.997,4.174,
+2021,ridge,0,NLD,Europe,8083,4,3.724,4.1986,
+2021,ridge,0,NLD,Europe,8084,1,4.304,4.867,
+2021,ridge,0,NLD,Europe,8084,2,3.997,4.9369,
+2021,ridge,0,NLD,Europe,8084,3,3.724,4.9742,
+2021,ridge,0,NLD,Europe,8085,1,3.997,4.3128,
+2021,ridge,0,NLD,Europe,8085,2,3.724,4.3587,
+2021,ridge,0,NLD,Europe,8086,1,3.724,4.0046,
+2021,ridge,0,NOR,Europe,8080,4,4.941,3.747,
+2021,ridge,0,NOR,Europe,8081,3,4.941,4.6325,
+2021,ridge,0,NOR,Europe,8081,4,5.033,4.666,
+2021,ridge,0,NOR,Europe,8082,2,4.941,5.1593,
+2021,ridge,0,NOR,Europe,8082,3,5.033,5.2014,
+2021,ridge,0,NOR,Europe,8082,4,4.115,5.2284,
+2021,ridge,0,NOR,Europe,8083,1,4.941,4.6955,
+2021,ridge,0,NOR,Europe,8083,2,5.033,4.759,
+2021,ridge,0,NOR,Europe,8083,3,4.115,4.7953,
+2021,ridge,0,NOR,Europe,8083,4,3.401,4.8054,
+2021,ridge,0,NOR,Europe,8084,1,5.033,4.9676,
+2021,ridge,0,NOR,Europe,8084,2,4.115,5.0202,
+2021,ridge,0,NOR,Europe,8084,3,3.401,5.0366,
+2021,ridge,0,NOR,Europe,8085,1,4.115,4.9922,
+2021,ridge,0,NOR,Europe,8085,2,3.401,5.0121,
+2021,ridge,0,NOR,Europe,8086,1,3.401,4.1015,
+2021,ridge,0,PER,Pacific Alliance,8080,4,6.779,5.0843,
+2021,ridge,0,PER,Pacific Alliance,8081,3,6.779,10.9272,
+2021,ridge,0,PER,Pacific Alliance,8081,4,5.017,11.0473,
+2021,ridge,0,PER,Pacific Alliance,8082,2,6.779,9.4121,
+2021,ridge,0,PER,Pacific Alliance,8082,3,5.017,9.5274,
+2021,ridge,0,PER,Pacific Alliance,8082,4,4.839,9.5927,
+2021,ridge,0,PER,Pacific Alliance,8083,1,6.779,6.3452,
+2021,ridge,0,PER,Pacific Alliance,8083,2,5.017,6.468,
+2021,ridge,0,PER,Pacific Alliance,8083,3,4.839,6.5233,
+2021,ridge,0,PER,Pacific Alliance,8083,4,3.846,6.5512,
+2021,ridge,0,PER,Pacific Alliance,8084,1,5.017,6.8317,
+2021,ridge,0,PER,Pacific Alliance,8084,2,4.839,6.8947,
+2021,ridge,0,PER,Pacific Alliance,8084,3,3.846,6.9112,
+2021,ridge,0,PER,Pacific Alliance,8085,1,4.839,4.993,
+2021,ridge,0,PER,Pacific Alliance,8085,2,3.846,4.9981,
+2021,ridge,0,PER,Pacific Alliance,8086,1,3.846,4.7767,
+2021,ridge,0,POL,Europe,8080,4,3.912,3.3743,
+2021,ridge,0,POL,Europe,8081,3,3.912,3.3807,
+2021,ridge,0,POL,Europe,8081,4,3.413,3.4242,
+2021,ridge,0,POL,Europe,8082,2,3.912,3.481,
+2021,ridge,0,POL,Europe,8082,3,3.413,3.5296,
+2021,ridge,0,POL,Europe,8082,4,2.968,3.5829,
+2021,ridge,0,POL,Europe,8083,1,3.912,3.1879,
+2021,ridge,0,POL,Europe,8083,2,3.413,3.2716,
+2021,ridge,0,POL,Europe,8083,3,2.968,3.3284,
+2021,ridge,0,POL,Europe,8083,4,2.787,3.3915,
+2021,ridge,0,POL,Europe,8084,1,3.413,3.9599,
+2021,ridge,0,POL,Europe,8084,2,2.968,4.0362,
+2021,ridge,0,POL,Europe,8084,3,2.787,4.093,
+2021,ridge,0,POL,Europe,8085,1,2.968,3.4306,
+2021,ridge,0,POL,Europe,8085,2,2.787,3.5021,
+2021,ridge,0,POL,Europe,8086,1,2.787,3.0019,
+2021,ridge,0,PRT,Europe,8080,4,7.203,6.7189,
+2021,ridge,0,PRT,Europe,8081,3,7.203,5.6024,
+2021,ridge,0,PRT,Europe,8081,4,6.949,5.6059,
+2021,ridge,0,PRT,Europe,8082,2,7.203,8.0056,
+2021,ridge,0,PRT,Europe,8082,3,6.949,8.0012,
+2021,ridge,0,PRT,Europe,8082,4,6.332,8.0263,
+2021,ridge,0,PRT,Europe,8083,1,7.203,7.1519,
+2021,ridge,0,PRT,Europe,8083,2,6.949,7.177,
+2021,ridge,0,PRT,Europe,8083,3,6.332,7.1876,
+2021,ridge,0,PRT,Europe,8083,4,6.382,7.1897,
+2021,ridge,0,PRT,Europe,8084,1,6.949,7.1987,
+2021,ridge,0,PRT,Europe,8084,2,6.332,7.2377,
+2021,ridge,0,PRT,Europe,8084,3,6.382,7.2237,
+2021,ridge,0,PRT,Europe,8085,1,6.332,6.9373,
+2021,ridge,0,PRT,Europe,8085,2,6.382,6.948,
+2021,ridge,0,PRT,Europe,8086,1,6.382,6.3002,
+2021,ridge,0,ROU,Europe,8080,4,6.1,4.3536,
+2021,ridge,0,ROU,Europe,8081,3,6.1,5.4802,
+2021,ridge,0,ROU,Europe,8081,4,5.061,5.475,
+2021,ridge,0,ROU,Europe,8082,2,6.1,5.3428,
+2021,ridge,0,ROU,Europe,8082,3,5.061,5.337,
+2021,ridge,0,ROU,Europe,8082,4,5.303,5.3408,
+2021,ridge,0,ROU,Europe,8083,1,6.1,5.2907,
+2021,ridge,0,ROU,Europe,8083,2,5.061,5.3099,
+2021,ridge,0,ROU,Europe,8083,3,5.303,5.3135,
+2021,ridge,0,ROU,Europe,8083,4,5.904,5.3144,
+2021,ridge,0,ROU,Europe,8084,1,5.061,6.0873,
+2021,ridge,0,ROU,Europe,8084,2,5.303,6.1039,
+2021,ridge,0,ROU,Europe,8084,3,5.904,6.1084,
+2021,ridge,0,ROU,Europe,8085,1,5.303,5.0137,
+2021,ridge,0,ROU,Europe,8085,2,5.904,5.012,
+2021,ridge,0,ROU,Europe,8086,1,5.904,5.264,
+2021,ridge,0,SRB,Balkans,8084,1,9.771,11.4088,
+2021,ridge,0,SRB,Balkans,8084,2,9.246,11.3507,
+2021,ridge,0,SRB,Balkans,8084,3,8.933,11.284,
+2021,ridge,0,SRB,Balkans,8085,1,9.246,9.6769,
+2021,ridge,0,SRB,Balkans,8085,2,8.933,9.629,
+2021,ridge,0,SRB,Balkans,8086,1,8.933,9.179,
+2021,ridge,0,SVN,Europe,8080,4,5.649,4.5941,
+2021,ridge,0,SVN,Europe,8081,3,5.649,5.2346,
+2021,ridge,0,SVN,Europe,8081,4,4.343,5.2332,
+2021,ridge,0,SVN,Europe,8082,2,5.649,5.1663,
+2021,ridge,0,SVN,Europe,8082,3,4.343,5.166,
+2021,ridge,0,SVN,Europe,8082,4,4.517,5.1704,
+2021,ridge,0,SVN,Europe,8083,1,5.649,5.1039,
+2021,ridge,0,SVN,Europe,8083,2,4.343,5.1172,
+2021,ridge,0,SVN,Europe,8083,3,4.517,5.1236,
+2021,ridge,0,SVN,Europe,8083,4,4.509,5.1072,
+2021,ridge,0,SVN,Europe,8084,1,4.343,5.6462,
+2021,ridge,0,SVN,Europe,8084,2,4.517,5.6701,
+2021,ridge,0,SVN,Europe,8084,3,4.509,5.6546,
+2021,ridge,0,SVN,Europe,8085,1,4.517,4.3029,
+2021,ridge,0,SVN,Europe,8085,2,4.509,4.2958,
+2021,ridge,0,SVN,Europe,8086,1,4.509,4.4862,
+2021,ridge,0,SWE,Europe,8080,4,9.641,7.4792,
+2021,ridge,0,SWE,Europe,8081,3,9.641,9.0535,
+2021,ridge,0,SWE,Europe,8081,4,9.849,9.0079,
+2021,ridge,0,SWE,Europe,8082,2,9.641,8.6058,
+2021,ridge,0,SWE,Europe,8082,3,9.849,8.5839,
+2021,ridge,0,SWE,Europe,8082,4,8.219,8.5041,
+2021,ridge,0,SWE,Europe,8083,1,9.641,7.9086,
+2021,ridge,0,SWE,Europe,8083,2,9.849,7.8878,
+2021,ridge,0,SWE,Europe,8083,3,8.219,7.8309,
+2021,ridge,0,SWE,Europe,8083,4,7.491,7.7562,
+2021,ridge,0,SWE,Europe,8084,1,9.849,9.5993,
+2021,ridge,0,SWE,Europe,8084,2,8.219,9.5524,
+2021,ridge,0,SWE,Europe,8084,3,7.491,9.5067,
+2021,ridge,0,SWE,Europe,8085,1,8.219,9.7327,
+2021,ridge,0,SWE,Europe,8085,2,7.491,9.6852,
+2021,ridge,0,SWE,Europe,8086,1,7.491,8.1257,
+2021,ridge,0,TUR,Europe,8084,1,11.8,13.4287,
+2021,ridge,0,TUR,Europe,8084,2,11.7,13.3971,
+2021,ridge,0,TUR,Europe,8084,3,11.0,13.3242,
+2021,ridge,0,TUR,Europe,8085,1,11.7,11.7231,
+2021,ridge,0,TUR,Europe,8085,2,11.0,11.6838,
+2021,ridge,0,TUR,Europe,8086,1,11.0,11.6371,
+2021,ridge,0,URY,Other Latin America,8080,4,10.478,9.9535,
+2021,ridge,0,URY,Other Latin America,8081,3,10.478,10.4686,
+2021,ridge,0,URY,Other Latin America,8082,2,10.478,11.0432,
+2021,ridge,0,URY,Other Latin America,8083,1,10.478,10.9146,
+2021,ridge,0,URY,Other Latin America,8085,1,9.62,9.6979,
+2021,ridge,0,URY,Other Latin America,8085,2,7.489,9.7041,
+2021,ridge,0,URY,Other Latin America,8086,1,7.489,9.5379,
+2021,final,801,AUT,Europe,8080,4,8.12,4.9101,7
+2021,final,801,AUT,Europe,8081,3,8.12,5.426,7
+2021,final,801,AUT,Europe,8081,4,6.98,4.9027,7
+2021,final,801,AUT,Europe,8082,2,8.12,6.3512,7
+2021,final,801,AUT,Europe,8082,3,6.98,5.9314,7
+2021,final,801,AUT,Europe,8082,4,5.522,5.8233,7
+2021,final,801,AUT,Europe,8083,1,8.12,6.1214,7
+2021,final,801,AUT,Europe,8083,2,6.98,5.725,7
+2021,final,801,AUT,Europe,8083,3,5.522,5.7452,7
+2021,final,801,AUT,Europe,8083,4,5.251,5.5832,7
+2021,final,801,AUT,Europe,8084,1,6.98,7.5737,7
+2021,final,801,AUT,Europe,8084,2,5.522,7.8025,7
+2021,final,801,AUT,Europe,8084,3,5.251,7.7162,7
+2021,final,801,AUT,Europe,8085,1,5.522,6.9618,7
+2021,final,801,AUT,Europe,8085,2,5.251,7.1755,7
+2021,final,801,AUT,Europe,8086,1,5.251,5.6174,7
+2021,final,801,BEL,Europe,8080,4,6.706,5.2158,7
+2021,final,801,BEL,Europe,8081,3,6.706,5.4867,7
+2021,final,801,BEL,Europe,8081,4,6.117,5.0372,7
+2021,final,801,BEL,Europe,8082,2,6.706,6.5728,7
+2021,final,801,BEL,Europe,8082,3,6.117,6.07,7
+2021,final,801,BEL,Europe,8082,4,6.498,6.5255,7
+2021,final,801,BEL,Europe,8083,1,6.706,5.9414,7
+2021,final,801,BEL,Europe,8083,2,6.117,5.5948,7
+2021,final,801,BEL,Europe,8083,3,6.498,6.1378,7
+2021,final,801,BEL,Europe,8083,4,5.747,5.8493,7
+2021,final,801,BEL,Europe,8084,1,6.117,6.2307,7
+2021,final,801,BEL,Europe,8084,2,6.498,6.754,7
+2021,final,801,BEL,Europe,8084,3,5.747,6.7234,7
+2021,final,801,BEL,Europe,8085,1,6.498,6.5535,7
+2021,final,801,BEL,Europe,8085,2,5.747,6.594,7
+2021,final,801,BEL,Europe,8086,1,5.747,6.3316,7
+2021,final,801,CHE,Europe,8080,4,5.796,4.6099,7
+2021,final,801,CHE,Europe,8081,3,5.796,5.3786,7
+2021,final,801,CHE,Europe,8081,4,5.001,4.6862,7
+2021,final,801,CHE,Europe,8082,2,5.796,5.6102,7
+2021,final,801,CHE,Europe,8082,3,5.001,5.0332,7
+2021,final,801,CHE,Europe,8082,4,5.01,5.3231,7
+2021,final,801,CHE,Europe,8083,1,5.796,5.5713,7
+2021,final,801,CHE,Europe,8083,2,5.001,5.0206,7
+2021,final,801,CHE,Europe,8083,3,5.01,5.4728,7
+2021,final,801,CHE,Europe,8083,4,4.252,4.9862,7
+2021,final,801,CHE,Europe,8084,1,5.001,5.1766,7
+2021,final,801,CHE,Europe,8084,2,5.01,5.7161,7
+2021,final,801,CHE,Europe,8084,3,4.252,5.3808,7
+2021,final,801,CHE,Europe,8085,1,5.01,5.4348,7
+2021,final,801,CHE,Europe,8085,2,4.252,5.2543,7
+2021,final,801,CHE,Europe,8086,1,4.252,4.7027,7
+2021,final,801,CHL,Pacific Alliance,8080,4,10.991,8.5102,7
+2021,final,801,CHL,Pacific Alliance,8081,3,10.991,12.4417,7
+2021,final,801,CHL,Pacific Alliance,8081,4,10.107,12.1483,7
+2021,final,801,CHL,Pacific Alliance,8082,2,10.991,13.3319,7
+2021,final,801,CHL,Pacific Alliance,8082,3,10.107,13.205,7
+2021,final,801,CHL,Pacific Alliance,8082,4,8.905,12.3949,7
+2021,final,801,CHL,Pacific Alliance,8083,1,10.991,11.2438,7
+2021,final,801,CHL,Pacific Alliance,8083,2,10.107,11.5639,7
+2021,final,801,CHL,Pacific Alliance,8083,3,8.905,11.4871,7
+2021,final,801,CHL,Pacific Alliance,8083,4,7.728,10.222,7
+2021,final,801,CHL,Pacific Alliance,8084,1,10.107,10.9253,7
+2021,final,801,CHL,Pacific Alliance,8084,2,8.905,11.4119,7
+2021,final,801,CHL,Pacific Alliance,8084,3,7.728,10.2255,7
+2021,final,801,CHL,Pacific Alliance,8085,1,8.905,9.8438,7
+2021,final,801,CHL,Pacific Alliance,8085,2,7.728,9.932,7
+2021,final,801,CHL,Pacific Alliance,8086,1,7.728,8.258,7
+2021,final,801,COL,Pacific Alliance,8080,4,15.179,11.9229,7
+2021,final,801,COL,Pacific Alliance,8081,3,15.179,20.077,7
+2021,final,801,COL,Pacific Alliance,8081,4,14.396,18.3625,7
+2021,final,801,COL,Pacific Alliance,8082,2,15.179,19.1553,7
+2021,final,801,COL,Pacific Alliance,8082,3,14.396,17.9253,7
+2021,final,801,COL,Pacific Alliance,8082,4,13.585,16.4121,7
+2021,final,801,COL,Pacific Alliance,8083,1,15.179,15.8002,7
+2021,final,801,COL,Pacific Alliance,8083,2,14.396,14.8098,7
+2021,final,801,COL,Pacific Alliance,8083,3,13.585,14.5908,7
+2021,final,801,COL,Pacific Alliance,8083,4,12.448,12.7061,7
+2021,final,801,COL,Pacific Alliance,8084,1,14.396,13.6859,7
+2021,final,801,COL,Pacific Alliance,8084,2,13.585,14.5092,7
+2021,final,801,COL,Pacific Alliance,8084,3,12.448,12.2597,7
+2021,final,801,COL,Pacific Alliance,8085,1,13.585,13.8252,7
+2021,final,801,COL,Pacific Alliance,8085,2,12.448,13.944,7
+2021,final,801,COL,Pacific Alliance,8086,1,12.448,12.4784,7
+2021,final,801,CYP,Europe,8080,4,8.524,7.4704,7
+2021,final,801,CYP,Europe,8081,3,8.524,8.4795,7
+2021,final,801,CYP,Europe,8081,4,7.851,7.0236,7
+2021,final,801,CYP,Europe,8082,2,8.524,9.3445,7
+2021,final,801,CYP,Europe,8082,3,7.851,8.0468,7
+2021,final,801,CYP,Europe,8082,4,6.401,7.9657,7
+2021,final,801,CYP,Europe,8083,1,8.524,8.9761,7
+2021,final,801,CYP,Europe,8083,2,7.851,8.158,7
+2021,final,801,CYP,Europe,8083,3,6.401,8.114,7
+2021,final,801,CYP,Europe,8083,4,6.07,7.8122,7
+2021,final,801,CYP,Europe,8084,1,7.851,7.0605,7
+2021,final,801,CYP,Europe,8084,2,6.401,7.5776,7
+2021,final,801,CYP,Europe,8084,3,6.07,7.399,7
+2021,final,801,CYP,Europe,8085,1,6.401,7.8042,7
+2021,final,801,CYP,Europe,8085,2,6.07,8.1353,7
+2021,final,801,CYP,Europe,8086,1,6.07,6.2392,7
+2021,final,801,CZE,Europe,8080,4,3.343,2.3322,7
+2021,final,801,CZE,Europe,8081,3,3.343,3.0484,7
+2021,final,801,CZE,Europe,8081,4,2.975,2.7245,7
+2021,final,801,CZE,Europe,8082,2,3.343,3.1799,7
+2021,final,801,CZE,Europe,8082,3,2.975,3.0023,7
+2021,final,801,CZE,Europe,8082,4,2.695,3.1897,7
+2021,final,801,CZE,Europe,8083,1,3.343,3.3491,7
+2021,final,801,CZE,Europe,8083,2,2.975,2.9525,7
+2021,final,801,CZE,Europe,8083,3,2.695,3.3823,7
+2021,final,801,CZE,Europe,8083,4,2.204,3.3118,7
+2021,final,801,CZE,Europe,8084,1,2.975,2.906,7
+2021,final,801,CZE,Europe,8084,2,2.695,3.0625,7
+2021,final,801,CZE,Europe,8084,3,2.204,3.2614,7
+2021,final,801,CZE,Europe,8085,1,2.695,3.0839,7
+2021,final,801,CZE,Europe,8085,2,2.204,3.0584,7
+2021,final,801,CZE,Europe,8086,1,2.204,2.6371,7
+2021,final,801,DEU,Europe,8084,1,3.64,4.0328,7
+2021,final,801,DEU,Europe,8084,2,3.351,3.6781,7
+2021,final,801,DEU,Europe,8084,3,3.254,3.6412,7
+2021,final,801,DEU,Europe,8085,1,3.351,3.6642,7
+2021,final,801,DEU,Europe,8085,2,3.254,3.4161,7
+2021,final,801,DEU,Europe,8086,1,3.254,3.3124,7
+2021,final,801,DOM,Other Latin America,8080,4,8.444,6.0222,7
+2021,final,801,DOM,Other Latin America,8081,3,8.444,3.749,7
+2021,final,801,DOM,Other Latin America,8081,4,8.015,3.5452,7
+2021,final,801,DOM,Other Latin America,8082,2,8.444,7.2409,7
+2021,final,801,DOM,Other Latin America,8082,3,8.015,6.7772,7
+2021,final,801,DOM,Other Latin America,8082,4,7.063,7.484,7
+2021,final,801,DOM,Other Latin America,8083,1,8.444,7.6902,7
+2021,final,801,DOM,Other Latin America,8083,2,8.015,7.868,7
+2021,final,801,DOM,Other Latin America,8083,3,7.063,8.2156,7
+2021,final,801,DOM,Other Latin America,8083,4,7.314,7.5758,7
+2021,final,801,DOM,Other Latin America,8084,1,8.015,8.2918,7
+2021,final,801,DOM,Other Latin America,8084,2,7.063,8.7505,7
+2021,final,801,DOM,Other Latin America,8084,3,7.314,8.6314,7
+2021,final,801,DOM,Other Latin America,8085,1,7.063,8.5652,7
+2021,final,801,DOM,Other Latin America,8085,2,7.314,8.301,7
+2021,final,801,DOM,Other Latin America,8086,1,7.314,6.6355,7
+2021,final,801,FIN,Europe,8080,4,8.366,7.0494,7
+2021,final,801,FIN,Europe,8081,3,8.366,8.3904,7
+2021,final,801,FIN,Europe,8081,4,8.952,8.7533,7
+2021,final,801,FIN,Europe,8082,2,8.366,9.2857,7
+2021,final,801,FIN,Europe,8082,3,8.952,9.9354,7
+2021,final,801,FIN,Europe,8082,4,6.835,7.5079,7
+2021,final,801,FIN,Europe,8083,1,8.366,8.6357,7
+2021,final,801,FIN,Europe,8083,2,8.952,9.2566,7
+2021,final,801,FIN,Europe,8083,3,6.835,7.1909,7
+2021,final,801,FIN,Europe,8083,4,6.246,7.1948,7
+2021,final,801,FIN,Europe,8084,1,8.952,8.8408,7
+2021,final,801,FIN,Europe,8084,2,6.835,7.2083,7
+2021,final,801,FIN,Europe,8084,3,6.246,7.0205,7
+2021,final,801,FIN,Europe,8085,1,6.835,6.806,7
+2021,final,801,FIN,Europe,8085,2,6.246,7.406,7
+2021,final,801,FIN,Europe,8086,1,6.246,7.1475,7
+2021,final,801,GRC,Europe,8084,1,15.631,15.4382,7
+2021,final,801,GRC,Europe,8084,2,12.984,15.9076,7
+2021,final,801,GRC,Europe,8084,3,13.218,16.1214,7
+2021,final,801,GRC,Europe,8085,1,12.984,15.0274,7
+2021,final,801,GRC,Europe,8085,2,13.218,16.1627,7
+2021,final,801,GRC,Europe,8086,1,13.218,13.4396,7
+2021,final,801,HUN,Europe,8080,4,4.481,3.9702,7
+2021,final,801,HUN,Europe,8081,3,4.481,5.2772,7
+2021,final,801,HUN,Europe,8081,4,4.066,4.8409,7
+2021,final,801,HUN,Europe,8082,2,4.481,4.98,7
+2021,final,801,HUN,Europe,8082,3,4.066,4.7563,7
+2021,final,801,HUN,Europe,8082,4,3.878,4.6399,7
+2021,final,801,HUN,Europe,8083,1,4.481,4.7484,7
+2021,final,801,HUN,Europe,8083,2,4.066,4.2438,7
+2021,final,801,HUN,Europe,8083,3,3.878,4.4363,7
+2021,final,801,HUN,Europe,8083,4,3.67,4.3856,7
+2021,final,801,HUN,Europe,8084,1,4.066,4.003,7
+2021,final,801,HUN,Europe,8084,2,3.878,4.0325,7
+2021,final,801,HUN,Europe,8084,3,3.67,4.0915,7
+2021,final,801,HUN,Europe,8085,1,3.878,4.0115,7
+2021,final,801,HUN,Europe,8085,2,3.67,4.0534,7
+2021,final,801,HUN,Europe,8086,1,3.67,3.8828,7
+2021,final,801,ITA,Europe,8080,4,10.601,9.3986,7
+2021,final,801,ITA,Europe,8081,3,10.601,8.4418,7
+2021,final,801,ITA,Europe,8081,4,9.565,7.7165,7
+2021,final,801,ITA,Europe,8082,2,10.601,11.3268,7
+2021,final,801,ITA,Europe,8082,3,9.565,10.4304,7
+2021,final,801,ITA,Europe,8082,4,8.81,10.0499,7
+2021,final,801,ITA,Europe,8083,1,10.601,9.7452,7
+2021,final,801,ITA,Europe,8083,2,9.565,9.3029,7
+2021,final,801,ITA,Europe,8083,3,8.81,8.6743,7
+2021,final,801,ITA,Europe,8083,4,9.046,9.5368,7
+2021,final,801,ITA,Europe,8084,1,9.565,9.76,7
+2021,final,801,ITA,Europe,8084,2,8.81,9.2227,7
+2021,final,801,ITA,Europe,8084,3,9.046,10.3575,7
+2021,final,801,ITA,Europe,8085,1,8.81,8.9301,7
+2021,final,801,ITA,Europe,8085,2,9.046,9.9662,7
+2021,final,801,ITA,Europe,8086,1,9.046,9.736,7
+2021,final,801,LTU,Europe,8080,4,7.45,6.9903,7
+2021,final,801,LTU,Europe,8081,3,7.45,9.3051,7
+2021,final,801,LTU,Europe,8081,4,7.386,8.3095,7
+2021,final,801,LTU,Europe,8082,2,7.45,10.6466,7
+2021,final,801,LTU,Europe,8082,3,7.386,9.7959,7
+2021,final,801,LTU,Europe,8082,4,6.664,8.9753,7
+2021,final,801,LTU,Europe,8083,1,7.45,9.5493,7
+2021,final,801,LTU,Europe,8083,2,7.386,9.2126,7
+2021,final,801,LTU,Europe,8083,3,6.664,8.6963,7
+2021,final,801,LTU,Europe,8083,4,6.955,8.6951,7
+2021,final,801,LTU,Europe,8084,1,7.386,6.5958,7
+2021,final,801,LTU,Europe,8084,2,6.664,6.4508,7
+2021,final,801,LTU,Europe,8084,3,6.955,6.7365,7
+2021,final,801,LTU,Europe,8085,1,6.664,6.722,7
+2021,final,801,LTU,Europe,8085,2,6.955,7.5377,7
+2021,final,801,LTU,Europe,8086,1,6.955,6.8891,7
+2021,final,801,MEX,Pacific Alliance,8082,2,4.242,4.9395,7
+2021,final,801,MEX,Pacific Alliance,8082,3,3.805,4.9204,7
+2021,final,801,MEX,Pacific Alliance,8082,4,4.136,5.1827,7
+2021,final,801,MEX,Pacific Alliance,8083,1,4.242,4.8154,7
+2021,final,801,MEX,Pacific Alliance,8083,2,3.805,4.5358,7
+2021,final,801,MEX,Pacific Alliance,8083,3,4.136,5.1642,7
+2021,final,801,MEX,Pacific Alliance,8083,4,3.579,4.6036,7
+2021,final,801,MEX,Pacific Alliance,8084,1,3.805,4.2443,7
+2021,final,801,MEX,Pacific Alliance,8084,2,4.136,4.6008,7
+2021,final,801,MEX,Pacific Alliance,8084,3,3.579,4.2277,7
+2021,final,801,MEX,Pacific Alliance,8085,1,4.136,4.3279,7
+2021,final,801,MEX,Pacific Alliance,8085,2,3.579,3.916,7
+2021,final,801,MEX,Pacific Alliance,8086,1,3.579,3.8559,7
+2021,final,801,MKD,Balkans,8080,4,16.183,15.7513,7
+2021,final,801,MKD,Balkans,8081,3,16.183,16.7362,7
+2021,final,801,MKD,Balkans,8081,4,15.929,16.0451,7
+2021,final,801,MKD,Balkans,8082,2,16.183,17.2605,7
+2021,final,801,MKD,Balkans,8082,3,15.929,16.2809,7
+2021,final,801,MKD,Balkans,8082,4,15.775,15.8066,7
+2021,final,801,MKD,Balkans,8083,1,16.183,16.1223,7
+2021,final,801,MKD,Balkans,8083,2,15.929,16.2004,7
+2021,final,801,MKD,Balkans,8083,3,15.775,15.5414,7
+2021,final,801,MKD,Balkans,8083,4,15.314,15.7044,7
+2021,final,801,MKD,Balkans,8084,1,15.929,15.3835,7
+2021,final,801,MKD,Balkans,8084,2,15.775,15.7773,7
+2021,final,801,MKD,Balkans,8084,3,15.314,15.7213,7
+2021,final,801,MKD,Balkans,8085,1,15.775,15.4102,7
+2021,final,801,MKD,Balkans,8085,2,15.314,16.4231,7
+2021,final,801,MKD,Balkans,8086,1,15.314,15.9621,7
+2021,final,801,MNE,Balkans,8080,4,19.35,15.6934,7
+2021,final,801,MNE,Balkans,8081,3,19.35,15.8698,7
+2021,final,801,MNE,Balkans,8081,4,17.09,14.5654,7
+2021,final,801,MNE,Balkans,8082,2,19.35,20.2458,7
+2021,final,801,MNE,Balkans,8082,3,17.09,18.6654,7
+2021,final,801,MNE,Balkans,8082,4,14.766,18.2033,7
+2021,final,801,MNE,Balkans,8083,1,19.35,20.8515,7
+2021,final,801,MNE,Balkans,8083,2,17.09,20.887,7
+2021,final,801,MNE,Balkans,8083,3,14.766,20.0023,7
+2021,final,801,MNE,Balkans,8083,4,15.389,20.238,7
+2021,final,801,MNE,Balkans,8084,1,17.09,18.1469,7
+2021,final,801,MNE,Balkans,8084,2,14.766,18.2627,7
+2021,final,801,MNE,Balkans,8084,3,15.389,19.0092,7
+2021,final,801,MNE,Balkans,8085,1,14.766,16.6529,7
+2021,final,801,MNE,Balkans,8085,2,15.389,17.6977,7
+2021,final,801,MNE,Balkans,8086,1,15.389,15.304,7
+2021,final,801,NLD,Europe,8080,4,4.825,3.5292,7
+2021,final,801,NLD,Europe,8081,3,4.825,4.4068,7
+2021,final,801,NLD,Europe,8081,4,4.304,4.0321,7
+2021,final,801,NLD,Europe,8082,2,4.825,5.0223,7
+2021,final,801,NLD,Europe,8082,3,4.304,4.7557,7
+2021,final,801,NLD,Europe,8082,4,3.997,4.4941,7
+2021,final,801,NLD,Europe,8083,1,4.825,4.6071,7
+2021,final,801,NLD,Europe,8083,2,4.304,4.1547,7
+2021,final,801,NLD,Europe,8083,3,3.997,4.1339,7
+2021,final,801,NLD,Europe,8083,4,3.724,4.1931,7
+2021,final,801,NLD,Europe,8084,1,4.304,4.4974,7
+2021,final,801,NLD,Europe,8084,2,3.997,4.3063,7
+2021,final,801,NLD,Europe,8084,3,3.724,4.5519,7
+2021,final,801,NLD,Europe,8085,1,3.997,4.1505,7
+2021,final,801,NLD,Europe,8085,2,3.724,4.3672,7
+2021,final,801,NLD,Europe,8086,1,3.724,4.2572,7
+2021,final,801,NOR,Europe,8080,4,4.941,3.8083,7
+2021,final,801,NOR,Europe,8081,3,4.941,4.5707,7
+2021,final,801,NOR,Europe,8081,4,5.033,4.6276,7
+2021,final,801,NOR,Europe,8082,2,4.941,5.2489,7
+2021,final,801,NOR,Europe,8082,3,5.033,5.3748,7
+2021,final,801,NOR,Europe,8082,4,4.115,5.166,7
+2021,final,801,NOR,Europe,8083,1,4.941,5.1544,7
+2021,final,801,NOR,Europe,8083,2,5.033,5.1995,7
+2021,final,801,NOR,Europe,8083,3,4.115,5.2784,7
+2021,final,801,NOR,Europe,8083,4,3.401,4.7739,7
+2021,final,801,NOR,Europe,8084,1,5.033,5.0749,7
+2021,final,801,NOR,Europe,8084,2,4.115,4.997,7
+2021,final,801,NOR,Europe,8084,3,3.401,4.7402,7
+2021,final,801,NOR,Europe,8085,1,4.115,4.9477,7
+2021,final,801,NOR,Europe,8085,2,3.401,4.7466,7
+2021,final,801,NOR,Europe,8086,1,3.401,3.8993,7
+2021,final,801,PER,Pacific Alliance,8080,4,6.779,4.8642,7
+2021,final,801,PER,Pacific Alliance,8081,3,6.779,11.7348,7
+2021,final,801,PER,Pacific Alliance,8081,4,5.017,10.5116,7
+2021,final,801,PER,Pacific Alliance,8082,2,6.779,10.8539,7
+2021,final,801,PER,Pacific Alliance,8082,3,5.017,10.0697,7
+2021,final,801,PER,Pacific Alliance,8082,4,4.839,8.9752,7
+2021,final,801,PER,Pacific Alliance,8083,1,6.779,8.1584,7
+2021,final,801,PER,Pacific Alliance,8083,2,5.017,6.9661,7
+2021,final,801,PER,Pacific Alliance,8083,3,4.839,7.1029,7
+2021,final,801,PER,Pacific Alliance,8083,4,3.846,5.9899,7
+2021,final,801,PER,Pacific Alliance,8084,1,5.017,5.7396,7
+2021,final,801,PER,Pacific Alliance,8084,2,4.839,5.9885,7
+2021,final,801,PER,Pacific Alliance,8084,3,3.846,4.8187,7
+2021,final,801,PER,Pacific Alliance,8085,1,4.839,4.7131,7
+2021,final,801,PER,Pacific Alliance,8085,2,3.846,4.7056,7
+2021,final,801,PER,Pacific Alliance,8086,1,3.846,4.401,7
+2021,final,801,POL,Europe,8080,4,3.912,3.5004,7
+2021,final,801,POL,Europe,8081,3,3.912,4.0989,7
+2021,final,801,POL,Europe,8081,4,3.413,3.5039,7
+2021,final,801,POL,Europe,8082,2,3.912,4.2311,7
+2021,final,801,POL,Europe,8082,3,3.413,3.8364,7
+2021,final,801,POL,Europe,8082,4,2.968,3.6419,7
+2021,final,801,POL,Europe,8083,1,3.912,4.0408,7
+2021,final,801,POL,Europe,8083,2,3.413,3.2519,7
+2021,final,801,POL,Europe,8083,3,2.968,3.2594,7
+2021,final,801,POL,Europe,8083,4,2.787,3.441,7
+2021,final,801,POL,Europe,8084,1,3.413,3.2777,7
+2021,final,801,POL,Europe,8084,2,2.968,2.9698,7
+2021,final,801,POL,Europe,8084,3,2.787,3.3012,7
+2021,final,801,POL,Europe,8085,1,2.968,3.2215,7
+2021,final,801,POL,Europe,8085,2,2.787,3.2832,7
+2021,final,801,POL,Europe,8086,1,2.787,3.1812,7
+2021,final,801,PRT,Europe,8080,4,7.203,6.8182,7
+2021,final,801,PRT,Europe,8081,3,7.203,6.3426,7
+2021,final,801,PRT,Europe,8081,4,6.949,5.712,7
+2021,final,801,PRT,Europe,8082,2,7.203,8.5715,7
+2021,final,801,PRT,Europe,8082,3,6.949,7.8819,7
+2021,final,801,PRT,Europe,8082,4,6.332,8.064,7
+2021,final,801,PRT,Europe,8083,1,7.203,7.5035,7
+2021,final,801,PRT,Europe,8083,2,6.949,6.9785,7
+2021,final,801,PRT,Europe,8083,3,6.332,7.0883,7
+2021,final,801,PRT,Europe,8083,4,6.382,7.216,7
+2021,final,801,PRT,Europe,8084,1,6.949,6.6692,7
+2021,final,801,PRT,Europe,8084,2,6.332,6.5493,7
+2021,final,801,PRT,Europe,8084,3,6.382,7.0614,7
+2021,final,801,PRT,Europe,8085,1,6.332,7.032,7
+2021,final,801,PRT,Europe,8085,2,6.382,7.3138,7
+2021,final,801,PRT,Europe,8086,1,6.382,6.6168,7
+2021,final,801,ROU,Europe,8080,4,6.1,4.5458,7
+2021,final,801,ROU,Europe,8081,3,6.1,6.3334,7
+2021,final,801,ROU,Europe,8081,4,5.061,5.5721,7
+2021,final,801,ROU,Europe,8082,2,6.1,6.2828,7
+2021,final,801,ROU,Europe,8082,3,5.061,5.741,7
+2021,final,801,ROU,Europe,8082,4,5.303,5.4077,7
+2021,final,801,ROU,Europe,8083,1,6.1,5.8315,7
+2021,final,801,ROU,Europe,8083,2,5.061,5.1131,7
+2021,final,801,ROU,Europe,8083,3,5.303,5.0972,7
+2021,final,801,ROU,Europe,8083,4,5.904,5.3747,7
+2021,final,801,ROU,Europe,8084,1,5.061,5.1812,7
+2021,final,801,ROU,Europe,8084,2,5.303,5.1387,7
+2021,final,801,ROU,Europe,8084,3,5.904,5.5239,7
+2021,final,801,ROU,Europe,8085,1,5.303,4.7246,7
+2021,final,801,ROU,Europe,8085,2,5.904,5.1508,7
+2021,final,801,ROU,Europe,8086,1,5.904,5.5641,7
+2021,final,801,SRB,Balkans,8084,1,9.771,9.7089,7
+2021,final,801,SRB,Balkans,8084,2,9.246,9.68,7
+2021,final,801,SRB,Balkans,8084,3,8.933,10.5736,7
+2021,final,801,SRB,Balkans,8085,1,9.246,9.6412,7
+2021,final,801,SRB,Balkans,8085,2,8.933,10.4871,7
+2021,final,801,SRB,Balkans,8086,1,8.933,10.0703,7
+2021,final,801,SVN,Europe,8080,4,5.649,4.6973,7
+2021,final,801,SVN,Europe,8081,3,5.649,5.9898,7
+2021,final,801,SVN,Europe,8081,4,4.343,5.2791,7
+2021,final,801,SVN,Europe,8082,2,5.649,5.9257,7
+2021,final,801,SVN,Europe,8082,3,4.343,5.366,7
+2021,final,801,SVN,Europe,8082,4,4.517,5.2294,7
+2021,final,801,SVN,Europe,8083,1,5.649,5.5506,7
+2021,final,801,SVN,Europe,8083,2,4.343,4.8734,7
+2021,final,801,SVN,Europe,8083,3,4.517,4.9584,7
+2021,final,801,SVN,Europe,8083,4,4.509,5.1692,7
+2021,final,801,SVN,Europe,8084,1,4.343,4.9101,7
+2021,final,801,SVN,Europe,8084,2,4.517,5.0196,7
+2021,final,801,SVN,Europe,8084,3,4.509,5.3129,7
+2021,final,801,SVN,Europe,8085,1,4.517,4.3373,7
+2021,final,801,SVN,Europe,8085,2,4.509,4.6625,7
+2021,final,801,SVN,Europe,8086,1,4.509,4.8406,7
+2021,final,801,SWE,Europe,8080,4,9.641,7.3665,7
+2021,final,801,SWE,Europe,8081,3,9.641,8.9972,7
+2021,final,801,SWE,Europe,8081,4,9.849,8.7898,7
+2021,final,801,SWE,Europe,8082,2,9.641,9.7608,7
+2021,final,801,SWE,Europe,8082,3,9.849,9.807,7
+2021,final,801,SWE,Europe,8082,4,8.219,8.2829,7
+2021,final,801,SWE,Europe,8083,1,9.641,8.781,7
+2021,final,801,SWE,Europe,8083,2,9.849,9.193,7
+2021,final,801,SWE,Europe,8083,3,8.219,8.0261,7
+2021,final,801,SWE,Europe,8083,4,7.491,7.5622,7
+2021,final,801,SWE,Europe,8084,1,9.849,9.5318,7
+2021,final,801,SWE,Europe,8084,2,8.219,9.1261,7
+2021,final,801,SWE,Europe,8084,3,7.491,8.5419,7
+2021,final,801,SWE,Europe,8085,1,8.219,8.5995,7
+2021,final,801,SWE,Europe,8085,2,7.491,9.1584,7
+2021,final,801,SWE,Europe,8086,1,7.491,8.0884,7
+2021,final,801,TUR,Europe,8084,1,11.8,11.5197,7
+2021,final,801,TUR,Europe,8084,2,11.7,12.296,7
+2021,final,801,TUR,Europe,8084,3,11.0,12.2181,7
+2021,final,801,TUR,Europe,8085,1,11.7,12.2828,7
+2021,final,801,TUR,Europe,8085,2,11.0,12.6924,7
+2021,final,801,TUR,Europe,8086,1,11.0,11.9228,7
+2021,final,801,URY,Other Latin America,8080,4,10.478,9.524,7
+2021,final,801,URY,Other Latin America,8081,3,10.478,10.2107,7
+2021,final,801,URY,Other Latin America,8082,2,10.478,11.1356,7
+2021,final,801,URY,Other Latin America,8083,1,10.478,11.2579,7
+2021,final,801,URY,Other Latin America,8085,1,9.62,9.5858,7
+2021,final,801,URY,Other Latin America,8085,2,7.489,9.4786,7
+2021,final,801,URY,Other Latin America,8086,1,7.489,9.1561,7
+2021,final,802,AUT,Europe,8080,4,8.12,5.2399,168
+2021,final,802,AUT,Europe,8081,3,8.12,5.6191,168
+2021,final,802,AUT,Europe,8081,4,6.98,5.0487,168
+2021,final,802,AUT,Europe,8082,2,8.12,5.5787,168
+2021,final,802,AUT,Europe,8082,3,6.98,5.0078,168
+2021,final,802,AUT,Europe,8082,4,5.522,4.8173,168
+2021,final,802,AUT,Europe,8083,1,8.12,5.6702,168
+2021,final,802,AUT,Europe,8083,2,6.98,5.0197,168
+2021,final,802,AUT,Europe,8083,3,5.522,4.8261,168
+2021,final,802,AUT,Europe,8083,4,5.251,4.5866,168
+2021,final,802,AUT,Europe,8084,1,6.98,7.3092,168
+2021,final,802,AUT,Europe,8084,2,5.522,7.0555,168
+2021,final,802,AUT,Europe,8084,3,5.251,6.7224,168
+2021,final,802,AUT,Europe,8085,1,5.522,6.3887,168
+2021,final,802,AUT,Europe,8085,2,5.251,5.947,168
+2021,final,802,AUT,Europe,8086,1,5.251,5.0921,168
+2021,final,802,BEL,Europe,8080,4,6.706,5.3921,168
+2021,final,802,BEL,Europe,8081,3,6.706,6.3522,168
+2021,final,802,BEL,Europe,8081,4,6.117,6.0989,168
+2021,final,802,BEL,Europe,8082,2,6.706,6.3363,168
+2021,final,802,BEL,Europe,8082,3,6.117,6.1587,168
+2021,final,802,BEL,Europe,8082,4,6.498,6.8761,168
+2021,final,802,BEL,Europe,8083,1,6.706,5.8088,168
+2021,final,802,BEL,Europe,8083,2,6.117,5.4461,168
+2021,final,802,BEL,Europe,8083,3,6.498,6.0101,168
+2021,final,802,BEL,Europe,8083,4,5.747,5.8034,168
+2021,final,802,BEL,Europe,8084,1,6.117,6.2033,168
+2021,final,802,BEL,Europe,8084,2,6.498,6.7424,168
+2021,final,802,BEL,Europe,8084,3,5.747,6.5754,168
+2021,final,802,BEL,Europe,8085,1,6.498,6.1464,168
+2021,final,802,BEL,Europe,8085,2,5.747,5.7543,168
+2021,final,802,BEL,Europe,8086,1,5.747,6.0098,168
+2021,final,802,CHE,Europe,8080,4,5.796,4.3401,168
+2021,final,802,CHE,Europe,8081,3,5.796,5.5948,168
+2021,final,802,CHE,Europe,8081,4,5.001,4.959,168
+2021,final,802,CHE,Europe,8082,2,5.796,5.171,168
+2021,final,802,CHE,Europe,8082,3,5.001,4.904,168
+2021,final,802,CHE,Europe,8082,4,5.01,5.4097,168
+2021,final,802,CHE,Europe,8083,1,5.796,5.0818,168
+2021,final,802,CHE,Europe,8083,2,5.001,4.4745,168
+2021,final,802,CHE,Europe,8083,3,5.01,4.7595,168
+2021,final,802,CHE,Europe,8083,4,4.252,4.335,168
+2021,final,802,CHE,Europe,8084,1,5.001,4.9675,168
+2021,final,802,CHE,Europe,8084,2,5.01,5.1856,168
+2021,final,802,CHE,Europe,8084,3,4.252,4.5596,168
+2021,final,802,CHE,Europe,8085,1,5.01,4.7311,168
+2021,final,802,CHE,Europe,8085,2,4.252,3.8951,168
+2021,final,802,CHE,Europe,8086,1,4.252,4.0471,168
+2021,final,802,CHL,Pacific Alliance,8080,4,10.991,8.9054,168
+2021,final,802,CHL,Pacific Alliance,8081,3,10.991,11.8164,168
+2021,final,802,CHL,Pacific Alliance,8081,4,10.107,11.3341,168
+2021,final,802,CHL,Pacific Alliance,8082,2,10.991,11.557,168
+2021,final,802,CHL,Pacific Alliance,8082,3,10.107,11.6048,168
+2021,final,802,CHL,Pacific Alliance,8082,4,8.905,10.9891,168
+2021,final,802,CHL,Pacific Alliance,8083,1,10.991,10.284,168
+2021,final,802,CHL,Pacific Alliance,8083,2,10.107,9.6926,168
+2021,final,802,CHL,Pacific Alliance,8083,3,8.905,9.4019,168
+2021,final,802,CHL,Pacific Alliance,8083,4,7.728,8.0534,168
+2021,final,802,CHL,Pacific Alliance,8084,1,10.107,10.0266,168
+2021,final,802,CHL,Pacific Alliance,8084,2,8.905,9.3121,168
+2021,final,802,CHL,Pacific Alliance,8084,3,7.728,8.1022,168
+2021,final,802,CHL,Pacific Alliance,8085,1,8.905,9.2346,168
+2021,final,802,CHL,Pacific Alliance,8085,2,7.728,7.9114,168
+2021,final,802,CHL,Pacific Alliance,8086,1,7.728,7.7591,168
+2021,final,802,COL,Pacific Alliance,8080,4,15.179,14.3157,168
+2021,final,802,COL,Pacific Alliance,8081,3,15.179,20.1699,168
+2021,final,802,COL,Pacific Alliance,8081,4,14.396,19.1708,168
+2021,final,802,COL,Pacific Alliance,8082,2,15.179,17.7132,168
+2021,final,802,COL,Pacific Alliance,8082,3,14.396,17.5012,168
+2021,final,802,COL,Pacific Alliance,8082,4,13.585,17.0782,168
+2021,final,802,COL,Pacific Alliance,8083,1,15.179,14.6112,168
+2021,final,802,COL,Pacific Alliance,8083,2,14.396,13.5479,168
+2021,final,802,COL,Pacific Alliance,8083,3,13.585,13.8272,168
+2021,final,802,COL,Pacific Alliance,8083,4,12.448,12.3338,168
+2021,final,802,COL,Pacific Alliance,8084,1,14.396,13.328,168
+2021,final,802,COL,Pacific Alliance,8084,2,13.585,12.6403,168
+2021,final,802,COL,Pacific Alliance,8084,3,12.448,11.1072,168
+2021,final,802,COL,Pacific Alliance,8085,1,13.585,13.4933,168
+2021,final,802,COL,Pacific Alliance,8085,2,12.448,11.8354,168
+2021,final,802,COL,Pacific Alliance,8086,1,12.448,12.1037,168
+2021,final,802,CYP,Europe,8080,4,8.524,8.1063,168
+2021,final,802,CYP,Europe,8081,3,8.524,8.9492,168
+2021,final,802,CYP,Europe,8081,4,7.851,7.8192,168
+2021,final,802,CYP,Europe,8082,2,8.524,8.9698,168
+2021,final,802,CYP,Europe,8082,3,7.851,8.1955,168
+2021,final,802,CYP,Europe,8082,4,6.401,8.5446,168
+2021,final,802,CYP,Europe,8083,1,8.524,8.7757,168
+2021,final,802,CYP,Europe,8083,2,7.851,7.7567,168
+2021,final,802,CYP,Europe,8083,3,6.401,7.9663,168
+2021,final,802,CYP,Europe,8083,4,6.07,7.9891,168
+2021,final,802,CYP,Europe,8084,1,7.851,7.2605,168
+2021,final,802,CYP,Europe,8084,2,6.401,7.3584,168
+2021,final,802,CYP,Europe,8084,3,6.07,7.1766,168
+2021,final,802,CYP,Europe,8085,1,6.401,7.2094,168
+2021,final,802,CYP,Europe,8085,2,6.07,6.52,168
+2021,final,802,CYP,Europe,8086,1,6.07,5.7118,168
+2021,final,802,CZE,Europe,8080,4,3.343,2.501,168
+2021,final,802,CZE,Europe,8081,3,3.343,3.1983,168
+2021,final,802,CZE,Europe,8081,4,2.975,2.7727,168
+2021,final,802,CZE,Europe,8082,2,3.343,2.8338,168
+2021,final,802,CZE,Europe,8082,3,2.975,2.599,168
+2021,final,802,CZE,Europe,8082,4,2.695,2.8504,168
+2021,final,802,CZE,Europe,8083,1,3.343,2.9795,168
+2021,final,802,CZE,Europe,8083,2,2.975,2.4189,168
+2021,final,802,CZE,Europe,8083,3,2.695,2.364,168
+2021,final,802,CZE,Europe,8083,4,2.204,2.2168,168
+2021,final,802,CZE,Europe,8084,1,2.975,2.8764,168
+2021,final,802,CZE,Europe,8084,2,2.695,3.0131,168
+2021,final,802,CZE,Europe,8084,3,2.204,2.8388,168
+2021,final,802,CZE,Europe,8085,1,2.695,2.8053,168
+2021,final,802,CZE,Europe,8085,2,2.204,2.5487,168
+2021,final,802,CZE,Europe,8086,1,2.204,2.4696,168
+2021,final,802,DEU,Europe,8084,1,3.64,4.0428,168
+2021,final,802,DEU,Europe,8084,2,3.351,4.1127,168
+2021,final,802,DEU,Europe,8084,3,3.254,3.9817,168
+2021,final,802,DEU,Europe,8085,1,3.351,3.1232,168
+2021,final,802,DEU,Europe,8085,2,3.254,3.0583,168
+2021,final,802,DEU,Europe,8086,1,3.254,3.202,168
+2021,final,802,DOM,Other Latin America,8080,4,8.444,6.0447,168
+2021,final,802,DOM,Other Latin America,8081,3,8.444,4.8271,168
+2021,final,802,DOM,Other Latin America,8081,4,8.015,4.8176,168
+2021,final,802,DOM,Other Latin America,8082,2,8.444,7.2893,168
+2021,final,802,DOM,Other Latin America,8082,3,8.015,7.1526,168
+2021,final,802,DOM,Other Latin America,8082,4,7.063,7.8463,168
+2021,final,802,DOM,Other Latin America,8083,1,8.444,7.2348,168
+2021,final,802,DOM,Other Latin America,8083,2,8.015,6.748,168
+2021,final,802,DOM,Other Latin America,8083,3,7.063,7.1763,168
+2021,final,802,DOM,Other Latin America,8083,4,7.314,6.6509,168
+2021,final,802,DOM,Other Latin America,8084,1,8.015,7.5855,168
+2021,final,802,DOM,Other Latin America,8084,2,7.063,7.7028,168
+2021,final,802,DOM,Other Latin America,8084,3,7.314,7.3145,168
+2021,final,802,DOM,Other Latin America,8085,1,7.063,7.9827,168
+2021,final,802,DOM,Other Latin America,8085,2,7.314,7.4108,168
+2021,final,802,DOM,Other Latin America,8086,1,7.314,6.4061,168
+2021,final,802,FIN,Europe,8080,4,8.366,9.3431,168
+2021,final,802,FIN,Europe,8081,3,8.366,10.3116,168
+2021,final,802,FIN,Europe,8081,4,8.952,11.2819,168
+2021,final,802,FIN,Europe,8082,2,8.366,8.7162,168
+2021,final,802,FIN,Europe,8082,3,8.952,9.5385,168
+2021,final,802,FIN,Europe,8082,4,6.835,7.4135,168
+2021,final,802,FIN,Europe,8083,1,8.366,7.871,168
+2021,final,802,FIN,Europe,8083,2,8.952,8.223,168
+2021,final,802,FIN,Europe,8083,3,6.835,5.9954,168
+2021,final,802,FIN,Europe,8083,4,6.246,5.8837,168
+2021,final,802,FIN,Europe,8084,1,8.952,8.4222,168
+2021,final,802,FIN,Europe,8084,2,6.835,6.1014,168
+2021,final,802,FIN,Europe,8084,3,6.246,6.1246,168
+2021,final,802,FIN,Europe,8085,1,6.835,6.1382,168
+2021,final,802,FIN,Europe,8085,2,6.246,5.7203,168
+2021,final,802,FIN,Europe,8086,1,6.246,6.6661,168
+2021,final,802,GRC,Europe,8084,1,15.631,15.3096,168
+2021,final,802,GRC,Europe,8084,2,12.984,14.6827,168
+2021,final,802,GRC,Europe,8084,3,13.218,15.3521,168
+2021,final,802,GRC,Europe,8085,1,12.984,14.6413,168
+2021,final,802,GRC,Europe,8085,2,13.218,14.8456,168
+2021,final,802,GRC,Europe,8086,1,13.218,13.2623,168
+2021,final,802,HUN,Europe,8080,4,4.481,3.9871,168
+2021,final,802,HUN,Europe,8081,3,4.481,5.5129,168
+2021,final,802,HUN,Europe,8081,4,4.066,5.1106,168
+2021,final,802,HUN,Europe,8082,2,4.481,4.5072,168
+2021,final,802,HUN,Europe,8082,3,4.066,4.1385,168
+2021,final,802,HUN,Europe,8082,4,3.878,3.9112,168
+2021,final,802,HUN,Europe,8083,1,4.481,4.4603,168
+2021,final,802,HUN,Europe,8083,2,4.066,3.9788,168
+2021,final,802,HUN,Europe,8083,3,3.878,3.717,168
+2021,final,802,HUN,Europe,8083,4,3.67,3.5677,168
+2021,final,802,HUN,Europe,8084,1,4.066,3.9803,168
+2021,final,802,HUN,Europe,8084,2,3.878,3.9981,168
+2021,final,802,HUN,Europe,8084,3,3.67,3.7891,168
+2021,final,802,HUN,Europe,8085,1,3.878,3.6631,168
+2021,final,802,HUN,Europe,8085,2,3.67,3.5132,168
+2021,final,802,HUN,Europe,8086,1,3.67,3.6501,168
+2021,final,802,ITA,Europe,8080,4,10.601,8.71,168
+2021,final,802,ITA,Europe,8081,3,10.601,9.5425,168
+2021,final,802,ITA,Europe,8081,4,9.565,9.0067,168
+2021,final,802,ITA,Europe,8082,2,10.601,11.2959,168
+2021,final,802,ITA,Europe,8082,3,9.565,11.0086,168
+2021,final,802,ITA,Europe,8082,4,8.81,11.1938,168
+2021,final,802,ITA,Europe,8083,1,10.601,9.6221,168
+2021,final,802,ITA,Europe,8083,2,9.565,9.1251,168
+2021,final,802,ITA,Europe,8083,3,8.81,8.8238,168
+2021,final,802,ITA,Europe,8083,4,9.046,9.861,168
+2021,final,802,ITA,Europe,8084,1,9.565,9.683,168
+2021,final,802,ITA,Europe,8084,2,8.81,9.0178,168
+2021,final,802,ITA,Europe,8084,3,9.046,9.7564,168
+2021,final,802,ITA,Europe,8085,1,8.81,8.568,168
+2021,final,802,ITA,Europe,8085,2,9.046,9.0838,168
+2021,final,802,ITA,Europe,8086,1,9.046,9.4648,168
+2021,final,802,LTU,Europe,8080,4,7.45,6.2796,168
+2021,final,802,LTU,Europe,8081,3,7.45,8.9567,168
+2021,final,802,LTU,Europe,8081,4,7.386,7.9745,168
+2021,final,802,LTU,Europe,8082,2,7.45,9.3714,168
+2021,final,802,LTU,Europe,8082,3,7.386,8.9552,168
+2021,final,802,LTU,Europe,8082,4,6.664,8.4536,168
+2021,final,802,LTU,Europe,8083,1,7.45,8.8869,168
+2021,final,802,LTU,Europe,8083,2,7.386,8.0194,168
+2021,final,802,LTU,Europe,8083,3,6.664,7.708,168
+2021,final,802,LTU,Europe,8083,4,6.955,7.9672,168
+2021,final,802,LTU,Europe,8084,1,7.386,6.2792,168
+2021,final,802,LTU,Europe,8084,2,6.664,5.7147,168
+2021,final,802,LTU,Europe,8084,3,6.955,5.9601,168
+2021,final,802,LTU,Europe,8085,1,6.664,6.2384,168
+2021,final,802,LTU,Europe,8085,2,6.955,6.0299,168
+2021,final,802,LTU,Europe,8086,1,6.955,6.4606,168
+2021,final,802,MEX,Pacific Alliance,8082,2,4.242,3.704,168
+2021,final,802,MEX,Pacific Alliance,8082,3,3.805,3.5216,168
+2021,final,802,MEX,Pacific Alliance,8082,4,4.136,3.5058,168
+2021,final,802,MEX,Pacific Alliance,8083,1,4.242,4.1623,168
+2021,final,802,MEX,Pacific Alliance,8083,2,3.805,3.664,168
+2021,final,802,MEX,Pacific Alliance,8083,3,4.136,3.8784,168
+2021,final,802,MEX,Pacific Alliance,8083,4,3.579,3.037,168
+2021,final,802,MEX,Pacific Alliance,8084,1,3.805,3.7694,168
+2021,final,802,MEX,Pacific Alliance,8084,2,4.136,3.8002,168
+2021,final,802,MEX,Pacific Alliance,8084,3,3.579,3.0925,168
+2021,final,802,MEX,Pacific Alliance,8085,1,4.136,3.65,168
+2021,final,802,MEX,Pacific Alliance,8085,2,3.579,2.8693,168
+2021,final,802,MEX,Pacific Alliance,8086,1,3.579,3.3745,168
+2021,final,802,MKD,Balkans,8080,4,16.183,14.4465,168
+2021,final,802,MKD,Balkans,8081,3,16.183,15.7786,168
+2021,final,802,MKD,Balkans,8081,4,15.929,14.9549,168
+2021,final,802,MKD,Balkans,8082,2,16.183,15.5248,168
+2021,final,802,MKD,Balkans,8082,3,15.929,14.6455,168
+2021,final,802,MKD,Balkans,8082,4,15.775,14.3416,168
+2021,final,802,MKD,Balkans,8083,1,16.183,15.6169,168
+2021,final,802,MKD,Balkans,8083,2,15.929,14.528,168
+2021,final,802,MKD,Balkans,8083,3,15.775,14.1619,168
+2021,final,802,MKD,Balkans,8083,4,15.314,14.3419,168
+2021,final,802,MKD,Balkans,8084,1,15.929,14.8728,168
+2021,final,802,MKD,Balkans,8084,2,15.775,14.3208,168
+2021,final,802,MKD,Balkans,8084,3,15.314,14.5613,168
+2021,final,802,MKD,Balkans,8085,1,15.775,15.0714,168
+2021,final,802,MKD,Balkans,8085,2,15.314,15.1403,168
+2021,final,802,MKD,Balkans,8086,1,15.314,15.8884,168
+2021,final,802,MNE,Balkans,8080,4,19.35,16.6352,168
+2021,final,802,MNE,Balkans,8081,3,19.35,16.8535,168
+2021,final,802,MNE,Balkans,8081,4,17.09,15.8972,168
+2021,final,802,MNE,Balkans,8082,2,19.35,19.4806,168
+2021,final,802,MNE,Balkans,8082,3,17.09,18.5145,168
+2021,final,802,MNE,Balkans,8082,4,14.766,18.6287,168
+2021,final,802,MNE,Balkans,8083,1,19.35,20.5945,168
+2021,final,802,MNE,Balkans,8083,2,17.09,19.2571,168
+2021,final,802,MNE,Balkans,8083,3,14.766,19.3805,168
+2021,final,802,MNE,Balkans,8083,4,15.389,20.1507,168
+2021,final,802,MNE,Balkans,8084,1,17.09,17.6655,168
+2021,final,802,MNE,Balkans,8084,2,14.766,17.2184,168
+2021,final,802,MNE,Balkans,8084,3,15.389,18.477,168
+2021,final,802,MNE,Balkans,8085,1,14.766,16.3296,168
+2021,final,802,MNE,Balkans,8085,2,15.389,16.7693,168
+2021,final,802,MNE,Balkans,8086,1,15.389,15.3328,168
+2021,final,802,NLD,Europe,8080,4,4.825,4.0804,168
+2021,final,802,NLD,Europe,8081,3,4.825,5.2218,168
+2021,final,802,NLD,Europe,8081,4,4.304,5.0189,168
+2021,final,802,NLD,Europe,8082,2,4.825,4.9593,168
+2021,final,802,NLD,Europe,8082,3,4.304,4.9218,168
+2021,final,802,NLD,Europe,8082,4,3.997,4.9015,168
+2021,final,802,NLD,Europe,8083,1,4.825,4.514,168
+2021,final,802,NLD,Europe,8083,2,4.304,4.3752,168
+2021,final,802,NLD,Europe,8083,3,3.997,4.1238,168
+2021,final,802,NLD,Europe,8083,4,3.724,4.2593,168
+2021,final,802,NLD,Europe,8084,1,4.304,4.5551,168
+2021,final,802,NLD,Europe,8084,2,3.997,4.3435,168
+2021,final,802,NLD,Europe,8084,3,3.724,4.171,168
+2021,final,802,NLD,Europe,8085,1,3.997,3.6951,168
+2021,final,802,NLD,Europe,8085,2,3.724,3.5107,168
+2021,final,802,NLD,Europe,8086,1,3.724,3.7511,168
+2021,final,802,NOR,Europe,8080,4,4.941,4.5157,168
+2021,final,802,NOR,Europe,8081,3,4.941,5.7276,168
+2021,final,802,NOR,Europe,8081,4,5.033,6.0548,168
+2021,final,802,NOR,Europe,8082,2,4.941,5.2238,168
+2021,final,802,NOR,Europe,8082,3,5.033,5.8628,168
+2021,final,802,NOR,Europe,8082,4,4.115,6.0963,168
+2021,final,802,NOR,Europe,8083,1,4.941,4.7887,168
+2021,final,802,NOR,Europe,8083,2,5.033,4.9483,168
+2021,final,802,NOR,Europe,8083,3,4.115,4.7918,168
+2021,final,802,NOR,Europe,8083,4,3.401,4.3122,168
+2021,final,802,NOR,Europe,8084,1,5.033,4.9114,168
+2021,final,802,NOR,Europe,8084,2,4.115,4.5535,168
+2021,final,802,NOR,Europe,8084,3,3.401,3.9108,168
+2021,final,802,NOR,Europe,8085,1,4.115,4.0535,168
+2021,final,802,NOR,Europe,8085,2,3.401,2.967,168
+2021,final,802,NOR,Europe,8086,1,3.401,3.1326,168
+2021,final,802,PER,Pacific Alliance,8080,4,6.779,4.9328,168
+2021,final,802,PER,Pacific Alliance,8081,3,6.779,11.9904,168
+2021,final,802,PER,Pacific Alliance,8081,4,5.017,11.1607,168
+2021,final,802,PER,Pacific Alliance,8082,2,6.779,9.9531,168
+2021,final,802,PER,Pacific Alliance,8082,3,5.017,9.6508,168
+2021,final,802,PER,Pacific Alliance,8082,4,4.839,9.0208,168
+2021,final,802,PER,Pacific Alliance,8083,1,6.779,7.7602,168
+2021,final,802,PER,Pacific Alliance,8083,2,5.017,7.1064,168
+2021,final,802,PER,Pacific Alliance,8083,3,4.839,6.8691,168
+2021,final,802,PER,Pacific Alliance,8083,4,3.846,6.0511,168
+2021,final,802,PER,Pacific Alliance,8084,1,5.017,5.9293,168
+2021,final,802,PER,Pacific Alliance,8084,2,4.839,5.8593,168
+2021,final,802,PER,Pacific Alliance,8084,3,3.846,4.7087,168
+2021,final,802,PER,Pacific Alliance,8085,1,4.839,4.4589,168
+2021,final,802,PER,Pacific Alliance,8085,2,3.846,3.7138,168
+2021,final,802,PER,Pacific Alliance,8086,1,3.846,3.9823,168
+2021,final,802,POL,Europe,8080,4,3.912,3.6825,168
+2021,final,802,POL,Europe,8081,3,3.912,4.2006,168
+2021,final,802,POL,Europe,8081,4,3.413,3.444,168
+2021,final,802,POL,Europe,8082,2,3.912,3.8646,168
+2021,final,802,POL,Europe,8082,3,3.413,3.0837,168
+2021,final,802,POL,Europe,8082,4,2.968,2.7341,168
+2021,final,802,POL,Europe,8083,1,3.912,3.7502,168
+2021,final,802,POL,Europe,8083,2,3.413,2.9074,168
+2021,final,802,POL,Europe,8083,3,2.968,2.3864,168
+2021,final,802,POL,Europe,8083,4,2.787,2.3629,168
+2021,final,802,POL,Europe,8084,1,3.413,3.1341,168
+2021,final,802,POL,Europe,8084,2,2.968,2.7724,168
+2021,final,802,POL,Europe,8084,3,2.787,2.6453,168
+2021,final,802,POL,Europe,8085,1,2.968,2.7733,168
+2021,final,802,POL,Europe,8085,2,2.787,2.6667,168
+2021,final,802,POL,Europe,8086,1,2.787,2.867,168
+2021,final,802,PRT,Europe,8080,4,7.203,6.8256,168
+2021,final,802,PRT,Europe,8081,3,7.203,6.7598,168
+2021,final,802,PRT,Europe,8081,4,6.949,6.169,168
+2021,final,802,PRT,Europe,8082,2,7.203,8.0432,168
+2021,final,802,PRT,Europe,8082,3,6.949,7.3477,168
+2021,final,802,PRT,Europe,8082,4,6.332,7.4913,168
+2021,final,802,PRT,Europe,8083,1,7.203,6.834,168
+2021,final,802,PRT,Europe,8083,2,6.949,5.8385,168
+2021,final,802,PRT,Europe,8083,3,6.332,5.6446,168
+2021,final,802,PRT,Europe,8083,4,6.382,5.4517,168
+2021,final,802,PRT,Europe,8084,1,6.949,6.1291,168
+2021,final,802,PRT,Europe,8084,2,6.332,5.8701,168
+2021,final,802,PRT,Europe,8084,3,6.382,5.8594,168
+2021,final,802,PRT,Europe,8085,1,6.332,6.3744,168
+2021,final,802,PRT,Europe,8085,2,6.382,6.0676,168
+2021,final,802,PRT,Europe,8086,1,6.382,5.9184,168
+2021,final,802,ROU,Europe,8080,4,6.1,5.4479,168
+2021,final,802,ROU,Europe,8081,3,6.1,6.8757,168
+2021,final,802,ROU,Europe,8081,4,5.061,6.1152,168
+2021,final,802,ROU,Europe,8082,2,6.1,5.9909,168
+2021,final,802,ROU,Europe,8082,3,5.061,5.5277,168
+2021,final,802,ROU,Europe,8082,4,5.303,5.3435,168
+2021,final,802,ROU,Europe,8083,1,6.1,5.6867,168
+2021,final,802,ROU,Europe,8083,2,5.061,4.9373,168
+2021,final,802,ROU,Europe,8083,3,5.303,4.6406,168
+2021,final,802,ROU,Europe,8083,4,5.904,5.0013,168
+2021,final,802,ROU,Europe,8084,1,5.061,5.1591,168
+2021,final,802,ROU,Europe,8084,2,5.303,4.8103,168
+2021,final,802,ROU,Europe,8084,3,5.904,4.8375,168
+2021,final,802,ROU,Europe,8085,1,5.303,4.4491,168
+2021,final,802,ROU,Europe,8085,2,5.904,4.5586,168
+2021,final,802,ROU,Europe,8086,1,5.904,5.4875,168
+2021,final,802,SRB,Balkans,8084,1,9.771,9.9352,168
+2021,final,802,SRB,Balkans,8084,2,9.246,9.391,168
+2021,final,802,SRB,Balkans,8084,3,8.933,9.7993,168
+2021,final,802,SRB,Balkans,8085,1,9.246,8.906,168
+2021,final,802,SRB,Balkans,8085,2,8.933,8.9702,168
+2021,final,802,SRB,Balkans,8086,1,8.933,9.2986,168
+2021,final,802,SVN,Europe,8080,4,5.649,4.829,168
+2021,final,802,SVN,Europe,8081,3,5.649,6.2082,168
+2021,final,802,SVN,Europe,8081,4,4.343,5.5202,168
+2021,final,802,SVN,Europe,8082,2,5.649,5.3259,168
+2021,final,802,SVN,Europe,8082,3,4.343,4.9033,168
+2021,final,802,SVN,Europe,8082,4,4.517,4.8959,168
+2021,final,802,SVN,Europe,8083,1,5.649,5.2959,168
+2021,final,802,SVN,Europe,8083,2,4.343,4.6364,168
+2021,final,802,SVN,Europe,8083,3,4.517,4.4983,168
+2021,final,802,SVN,Europe,8083,4,4.509,4.6055,168
+2021,final,802,SVN,Europe,8084,1,4.343,4.9292,168
+2021,final,802,SVN,Europe,8084,2,4.517,4.8843,168
+2021,final,802,SVN,Europe,8084,3,4.509,4.8794,168
+2021,final,802,SVN,Europe,8085,1,4.517,3.7762,168
+2021,final,802,SVN,Europe,8085,2,4.509,3.6624,168
+2021,final,802,SVN,Europe,8086,1,4.509,4.4148,168
+2021,final,802,SWE,Europe,8080,4,9.641,7.3436,168
+2021,final,802,SWE,Europe,8081,3,9.641,8.5413,168
+2021,final,802,SWE,Europe,8081,4,9.849,8.5971,168
+2021,final,802,SWE,Europe,8082,2,9.641,8.4675,168
+2021,final,802,SWE,Europe,8082,3,9.849,8.7193,168
+2021,final,802,SWE,Europe,8082,4,8.219,7.5801,168
+2021,final,802,SWE,Europe,8083,1,9.641,7.9518,168
+2021,final,802,SWE,Europe,8083,2,9.849,7.915,168
+2021,final,802,SWE,Europe,8083,3,8.219,6.8156,168
+2021,final,802,SWE,Europe,8083,4,7.491,6.552,168
+2021,final,802,SWE,Europe,8084,1,9.849,9.0903,168
+2021,final,802,SWE,Europe,8084,2,8.219,7.6996,168
+2021,final,802,SWE,Europe,8084,3,7.491,7.2691,168
+2021,final,802,SWE,Europe,8085,1,8.219,7.7969,168
+2021,final,802,SWE,Europe,8085,2,7.491,6.8582,168
+2021,final,802,SWE,Europe,8086,1,7.491,7.3014,168
+2021,final,802,TUR,Europe,8084,1,11.8,10.625,168
+2021,final,802,TUR,Europe,8084,2,11.7,10.4636,168
+2021,final,802,TUR,Europe,8084,3,11.0,10.4101,168
+2021,final,802,TUR,Europe,8085,1,11.7,11.4833,168
+2021,final,802,TUR,Europe,8085,2,11.0,11.0062,168
+2021,final,802,TUR,Europe,8086,1,11.0,11.4612,168
+2021,final,802,URY,Other Latin America,8080,4,10.478,9.395,168
+2021,final,802,URY,Other Latin America,8081,3,10.478,9.4174,168
+2021,final,802,URY,Other Latin America,8082,2,10.478,10.4636,168
+2021,final,802,URY,Other Latin America,8083,1,10.478,10.4672,168
+2021,final,802,URY,Other Latin America,8085,1,9.62,8.7539,168
+2021,final,802,URY,Other Latin America,8085,2,7.489,7.4329,168
+2021,final,802,URY,Other Latin America,8086,1,7.489,8.4956,168
+2021,final,803,AUT,Europe,8080,4,8.12,4.9444,6
+2021,final,803,AUT,Europe,8081,3,8.12,5.1922,6
+2021,final,803,AUT,Europe,8081,4,6.98,4.9528,6
+2021,final,803,AUT,Europe,8082,2,8.12,6.3111,6
+2021,final,803,AUT,Europe,8082,3,6.98,5.6971,6
+2021,final,803,AUT,Europe,8082,4,5.522,5.8861,6
+2021,final,803,AUT,Europe,8083,1,8.12,6.1001,6
+2021,final,803,AUT,Europe,8083,2,6.98,5.6307,6
+2021,final,803,AUT,Europe,8083,3,5.522,5.4398,6
+2021,final,803,AUT,Europe,8083,4,5.251,5.6608,6
+2021,final,803,AUT,Europe,8084,1,6.98,7.5376,6
+2021,final,803,AUT,Europe,8084,2,5.522,7.8439,6
+2021,final,803,AUT,Europe,8084,3,5.251,7.5905,6
+2021,final,803,AUT,Europe,8085,1,5.522,6.918,6
+2021,final,803,AUT,Europe,8085,2,5.251,7.0604,6
+2021,final,803,AUT,Europe,8086,1,5.251,5.5611,6
+2021,final,803,BEL,Europe,8080,4,6.706,5.2798,6
+2021,final,803,BEL,Europe,8081,3,6.706,5.2376,6
+2021,final,803,BEL,Europe,8081,4,6.117,5.0905,6
+2021,final,803,BEL,Europe,8082,2,6.706,6.3611,6
+2021,final,803,BEL,Europe,8082,3,6.117,5.9331,6
+2021,final,803,BEL,Europe,8082,4,6.498,6.5749,6
+2021,final,803,BEL,Europe,8083,1,6.706,6.0017,6
+2021,final,803,BEL,Europe,8083,2,6.117,5.3435,6
+2021,final,803,BEL,Europe,8083,3,6.498,5.7612,6
+2021,final,803,BEL,Europe,8083,4,5.747,5.9686,6
+2021,final,803,BEL,Europe,8084,1,6.117,6.2951,6
+2021,final,803,BEL,Europe,8084,2,6.498,6.6674,6
+2021,final,803,BEL,Europe,8084,3,5.747,6.4453,6
+2021,final,803,BEL,Europe,8085,1,6.498,6.6918,6
+2021,final,803,BEL,Europe,8085,2,5.747,6.3808,6
+2021,final,803,BEL,Europe,8086,1,5.747,6.4345,6
+2021,final,803,CHE,Europe,8080,4,5.796,4.6584,6
+2021,final,803,CHE,Europe,8081,3,5.796,5.1636,6
+2021,final,803,CHE,Europe,8081,4,5.001,4.7234,6
+2021,final,803,CHE,Europe,8082,2,5.796,5.6172,6
+2021,final,803,CHE,Europe,8082,3,5.001,4.763,6
+2021,final,803,CHE,Europe,8082,4,5.01,5.4024,6
+2021,final,803,CHE,Europe,8083,1,5.796,5.5073,6
+2021,final,803,CHE,Europe,8083,2,5.001,4.9801,6
+2021,final,803,CHE,Europe,8083,3,5.01,5.1361,6
+2021,final,803,CHE,Europe,8083,4,4.252,5.0605,6
+2021,final,803,CHE,Europe,8084,1,5.001,5.1616,6
+2021,final,803,CHE,Europe,8084,2,5.01,5.7734,6
+2021,final,803,CHE,Europe,8084,3,4.252,5.188,6
+2021,final,803,CHE,Europe,8085,1,5.01,5.4693,6
+2021,final,803,CHE,Europe,8085,2,4.252,5.2172,6
+2021,final,803,CHE,Europe,8086,1,4.252,4.7612,6
+2021,final,803,CHL,Pacific Alliance,8080,4,10.991,8.5822,6
+2021,final,803,CHL,Pacific Alliance,8081,3,10.991,12.5206,6
+2021,final,803,CHL,Pacific Alliance,8081,4,10.107,12.2572,6
+2021,final,803,CHL,Pacific Alliance,8082,2,10.991,13.2666,6
+2021,final,803,CHL,Pacific Alliance,8082,3,10.107,12.7849,6
+2021,final,803,CHL,Pacific Alliance,8082,4,8.905,12.6617,6
+2021,final,803,CHL,Pacific Alliance,8083,1,10.991,10.9602,6
+2021,final,803,CHL,Pacific Alliance,8083,2,10.107,11.5172,6
+2021,final,803,CHL,Pacific Alliance,8083,3,8.905,10.8183,6
+2021,final,803,CHL,Pacific Alliance,8083,4,7.728,10.4962,6
+2021,final,803,CHL,Pacific Alliance,8084,1,10.107,10.9909,6
+2021,final,803,CHL,Pacific Alliance,8084,2,8.905,11.2132,6
+2021,final,803,CHL,Pacific Alliance,8084,3,7.728,10.2276,6
+2021,final,803,CHL,Pacific Alliance,8085,1,8.905,9.9655,6
+2021,final,803,CHL,Pacific Alliance,8085,2,7.728,9.5551,6
+2021,final,803,CHL,Pacific Alliance,8086,1,7.728,8.2924,6
+2021,final,803,COL,Pacific Alliance,8080,4,15.179,11.9958,6
+2021,final,803,COL,Pacific Alliance,8081,3,15.179,20.4243,6
+2021,final,803,COL,Pacific Alliance,8081,4,14.396,18.4662,6
+2021,final,803,COL,Pacific Alliance,8082,2,15.179,19.3314,6
+2021,final,803,COL,Pacific Alliance,8082,3,14.396,17.0387,6
+2021,final,803,COL,Pacific Alliance,8082,4,13.585,16.8748,6
+2021,final,803,COL,Pacific Alliance,8083,1,15.179,15.3956,6
+2021,final,803,COL,Pacific Alliance,8083,2,14.396,14.9814,6
+2021,final,803,COL,Pacific Alliance,8083,3,13.585,13.6381,6
+2021,final,803,COL,Pacific Alliance,8083,4,12.448,13.0603,6
+2021,final,803,COL,Pacific Alliance,8084,1,14.396,13.8854,6
+2021,final,803,COL,Pacific Alliance,8084,2,13.585,14.3207,6
+2021,final,803,COL,Pacific Alliance,8084,3,12.448,12.6797,6
+2021,final,803,COL,Pacific Alliance,8085,1,13.585,13.925,6
+2021,final,803,COL,Pacific Alliance,8085,2,12.448,13.6174,6
+2021,final,803,COL,Pacific Alliance,8086,1,12.448,12.3742,6
+2021,final,803,CYP,Europe,8080,4,8.524,7.5019,6
+2021,final,803,CYP,Europe,8081,3,8.524,8.2676,6
+2021,final,803,CYP,Europe,8081,4,7.851,7.1039,6
+2021,final,803,CYP,Europe,8082,2,8.524,9.2914,6
+2021,final,803,CYP,Europe,8082,3,7.851,7.7695,6
+2021,final,803,CYP,Europe,8082,4,6.401,8.0866,6
+2021,final,803,CYP,Europe,8083,1,8.524,9.1617,6
+2021,final,803,CYP,Europe,8083,2,7.851,8.0124,6
+2021,final,803,CYP,Europe,8083,3,6.401,7.9093,6
+2021,final,803,CYP,Europe,8083,4,6.07,7.9025,6
+2021,final,803,CYP,Europe,8084,1,7.851,7.1759,6
+2021,final,803,CYP,Europe,8084,2,6.401,7.5251,6
+2021,final,803,CYP,Europe,8084,3,6.07,7.1279,6
+2021,final,803,CYP,Europe,8085,1,6.401,8.0006,6
+2021,final,803,CYP,Europe,8085,2,6.07,7.9896,6
+2021,final,803,CYP,Europe,8086,1,6.07,6.3933,6
+2021,final,803,CZE,Europe,8080,4,3.343,2.3543,6
+2021,final,803,CZE,Europe,8081,3,3.343,2.8182,6
+2021,final,803,CZE,Europe,8081,4,2.975,2.7188,6
+2021,final,803,CZE,Europe,8082,2,3.343,2.9767,6
+2021,final,803,CZE,Europe,8082,3,2.975,2.7477,6
+2021,final,803,CZE,Europe,8082,4,2.695,3.1989,6
+2021,final,803,CZE,Europe,8083,1,3.343,3.4901,6
+2021,final,803,CZE,Europe,8083,2,2.975,2.7621,6
+2021,final,803,CZE,Europe,8083,3,2.695,3.0588,6
+2021,final,803,CZE,Europe,8083,4,2.204,3.3456,6
+2021,final,803,CZE,Europe,8084,1,2.975,3.0365,6
+2021,final,803,CZE,Europe,8084,2,2.695,2.906,6
+2021,final,803,CZE,Europe,8084,3,2.204,2.9937,6
+2021,final,803,CZE,Europe,8085,1,2.695,3.2709,6
+2021,final,803,CZE,Europe,8085,2,2.204,2.8698,6
+2021,final,803,CZE,Europe,8086,1,2.204,2.815,6
+2021,final,803,DEU,Europe,8084,1,3.64,3.9331,6
+2021,final,803,DEU,Europe,8084,2,3.351,3.5799,6
+2021,final,803,DEU,Europe,8084,3,3.254,3.1106,6
+2021,final,803,DEU,Europe,8085,1,3.351,3.8618,6
+2021,final,803,DEU,Europe,8085,2,3.254,3.3366,6
+2021,final,803,DEU,Europe,8086,1,3.254,3.642,6
+2021,final,803,DOM,Other Latin America,8080,4,8.444,6.0419,6
+2021,final,803,DOM,Other Latin America,8081,3,8.444,3.403,6
+2021,final,803,DOM,Other Latin America,8081,4,8.015,3.5374,6
+2021,final,803,DOM,Other Latin America,8082,2,8.444,7.2466,6
+2021,final,803,DOM,Other Latin America,8082,3,8.015,6.9109,6
+2021,final,803,DOM,Other Latin America,8082,4,7.063,7.4022,6
+2021,final,803,DOM,Other Latin America,8083,1,8.444,7.7043,6
+2021,final,803,DOM,Other Latin America,8083,2,8.015,7.7156,6
+2021,final,803,DOM,Other Latin America,8083,3,7.063,8.0608,6
+2021,final,803,DOM,Other Latin America,8083,4,7.314,7.6028,6
+2021,final,803,DOM,Other Latin America,8084,1,8.015,8.062,6
+2021,final,803,DOM,Other Latin America,8084,2,7.063,8.9163,6
+2021,final,803,DOM,Other Latin America,8084,3,7.314,8.0194,6
+2021,final,803,DOM,Other Latin America,8085,1,7.063,8.5577,6
+2021,final,803,DOM,Other Latin America,8085,2,7.314,8.2458,6
+2021,final,803,DOM,Other Latin America,8086,1,7.314,6.6169,6
+2021,final,803,FIN,Europe,8080,4,8.366,7.0432,6
+2021,final,803,FIN,Europe,8081,3,8.366,8.2317,6
+2021,final,803,FIN,Europe,8081,4,8.952,8.8809,6
+2021,final,803,FIN,Europe,8082,2,8.366,9.1606,6
+2021,final,803,FIN,Europe,8082,3,8.952,9.4993,6
+2021,final,803,FIN,Europe,8082,4,6.835,7.7265,6
+2021,final,803,FIN,Europe,8083,1,8.366,8.6283,6
+2021,final,803,FIN,Europe,8083,2,8.952,9.1592,6
+2021,final,803,FIN,Europe,8083,3,6.835,6.8133,6
+2021,final,803,FIN,Europe,8083,4,6.246,7.345,6
+2021,final,803,FIN,Europe,8084,1,8.952,8.9946,6
+2021,final,803,FIN,Europe,8084,2,6.835,6.9785,6
+2021,final,803,FIN,Europe,8084,3,6.246,7.0353,6
+2021,final,803,FIN,Europe,8085,1,6.835,6.7759,6
+2021,final,803,FIN,Europe,8085,2,6.246,7.1967,6
+2021,final,803,FIN,Europe,8086,1,6.246,7.1368,6
+2021,final,803,GRC,Europe,8084,1,15.631,15.6996,6
+2021,final,803,GRC,Europe,8084,2,12.984,15.6796,6
+2021,final,803,GRC,Europe,8084,3,13.218,16.0879,6
+2021,final,803,GRC,Europe,8085,1,12.984,15.1954,6
+2021,final,803,GRC,Europe,8085,2,13.218,15.9413,6
+2021,final,803,GRC,Europe,8086,1,13.218,13.6527,6
+2021,final,803,HUN,Europe,8080,4,4.481,3.9805,6
+2021,final,803,HUN,Europe,8081,3,4.481,5.0855,6
+2021,final,803,HUN,Europe,8081,4,4.066,4.8515,6
+2021,final,803,HUN,Europe,8082,2,4.481,4.8056,6
+2021,final,803,HUN,Europe,8082,3,4.066,4.4073,6
+2021,final,803,HUN,Europe,8082,4,3.878,4.7078,6
+2021,final,803,HUN,Europe,8083,1,4.481,4.8358,6
+2021,final,803,HUN,Europe,8083,2,4.066,4.1041,6
+2021,final,803,HUN,Europe,8083,3,3.878,4.0806,6
+2021,final,803,HUN,Europe,8083,4,3.67,4.4371,6
+2021,final,803,HUN,Europe,8084,1,4.066,4.1559,6
+2021,final,803,HUN,Europe,8084,2,3.878,3.8671,6
+2021,final,803,HUN,Europe,8084,3,3.67,3.925,6
+2021,final,803,HUN,Europe,8085,1,3.878,4.161,6
+2021,final,803,HUN,Europe,8085,2,3.67,3.8665,6
+2021,final,803,HUN,Europe,8086,1,3.67,4.0222,6
+2021,final,803,ITA,Europe,8080,4,10.601,9.3125,6
+2021,final,803,ITA,Europe,8081,3,10.601,8.0002,6
+2021,final,803,ITA,Europe,8081,4,9.565,7.687,6
+2021,final,803,ITA,Europe,8082,2,10.601,10.969,6
+2021,final,803,ITA,Europe,8082,3,9.565,10.4651,6
+2021,final,803,ITA,Europe,8082,4,8.81,9.8958,6
+2021,final,803,ITA,Europe,8083,1,10.601,9.9541,6
+2021,final,803,ITA,Europe,8083,2,9.565,8.8595,6
+2021,final,803,ITA,Europe,8083,3,8.81,8.4557,6
+2021,final,803,ITA,Europe,8083,4,9.046,9.482,6
+2021,final,803,ITA,Europe,8084,1,9.565,9.833,6
+2021,final,803,ITA,Europe,8084,2,8.81,9.0491,6
+2021,final,803,ITA,Europe,8084,3,9.046,9.9919,6
+2021,final,803,ITA,Europe,8085,1,8.81,9.0915,6
+2021,final,803,ITA,Europe,8085,2,9.046,9.5974,6
+2021,final,803,ITA,Europe,8086,1,9.046,9.8421,6
+2021,final,803,LTU,Europe,8080,4,7.45,7.0579,6
+2021,final,803,LTU,Europe,8081,3,7.45,9.1966,6
+2021,final,803,LTU,Europe,8081,4,7.386,8.4223,6
+2021,final,803,LTU,Europe,8082,2,7.45,10.5739,6
+2021,final,803,LTU,Europe,8082,3,7.386,9.5052,6
+2021,final,803,LTU,Europe,8082,4,6.664,9.1312,6
+2021,final,803,LTU,Europe,8083,1,7.45,9.6144,6
+2021,final,803,LTU,Europe,8083,2,7.386,9.0613,6
+2021,final,803,LTU,Europe,8083,3,6.664,8.2909,6
+2021,final,803,LTU,Europe,8083,4,6.955,8.863,6
+2021,final,803,LTU,Europe,8084,1,7.386,6.6579,6
+2021,final,803,LTU,Europe,8084,2,6.664,6.1962,6
+2021,final,803,LTU,Europe,8084,3,6.955,6.3554,6
+2021,final,803,LTU,Europe,8085,1,6.664,7.0074,6
+2021,final,803,LTU,Europe,8085,2,6.955,7.2864,6
+2021,final,803,LTU,Europe,8086,1,6.955,7.1906,6
+2021,final,803,MEX,Pacific Alliance,8082,2,4.242,4.8524,6
+2021,final,803,MEX,Pacific Alliance,8082,3,3.805,4.6238,6
+2021,final,803,MEX,Pacific Alliance,8082,4,4.136,5.1894,6
+2021,final,803,MEX,Pacific Alliance,8083,1,4.242,4.6372,6
+2021,final,803,MEX,Pacific Alliance,8083,2,3.805,4.4727,6
+2021,final,803,MEX,Pacific Alliance,8083,3,4.136,4.7392,6
+2021,final,803,MEX,Pacific Alliance,8083,4,3.579,4.6439,6
+2021,final,803,MEX,Pacific Alliance,8084,1,3.805,4.1901,6
+2021,final,803,MEX,Pacific Alliance,8084,2,4.136,4.4836,6
+2021,final,803,MEX,Pacific Alliance,8084,3,3.579,4.0268,6
+2021,final,803,MEX,Pacific Alliance,8085,1,4.136,4.3087,6
+2021,final,803,MEX,Pacific Alliance,8085,2,3.579,3.7522,6
+2021,final,803,MEX,Pacific Alliance,8086,1,3.579,3.8435,6
+2021,final,803,MKD,Balkans,8080,4,16.183,15.5732,6
+2021,final,803,MKD,Balkans,8081,3,16.183,16.7114,6
+2021,final,803,MKD,Balkans,8081,4,15.929,15.8863,6
+2021,final,803,MKD,Balkans,8082,2,16.183,17.0226,6
+2021,final,803,MKD,Balkans,8082,3,15.929,16.1501,6
+2021,final,803,MKD,Balkans,8082,4,15.775,15.6622,6
+2021,final,803,MKD,Balkans,8083,1,16.183,16.216,6
+2021,final,803,MKD,Balkans,8083,2,15.929,15.9579,6
+2021,final,803,MKD,Balkans,8083,3,15.775,15.3754,6
+2021,final,803,MKD,Balkans,8083,4,15.314,15.5829,6
+2021,final,803,MKD,Balkans,8084,1,15.929,15.4664,6
+2021,final,803,MKD,Balkans,8084,2,15.775,15.4894,6
+2021,final,803,MKD,Balkans,8084,3,15.314,15.5732,6
+2021,final,803,MKD,Balkans,8085,1,15.775,15.5169,6
+2021,final,803,MKD,Balkans,8085,2,15.314,16.1723,6
+2021,final,803,MKD,Balkans,8086,1,15.314,16.025,6
+2021,final,803,MNE,Balkans,8080,4,19.35,15.5579,6
+2021,final,803,MNE,Balkans,8081,3,19.35,15.6366,6
+2021,final,803,MNE,Balkans,8081,4,17.09,14.4259,6
+2021,final,803,MNE,Balkans,8082,2,19.35,20.2715,6
+2021,final,803,MNE,Balkans,8082,3,17.09,18.8177,6
+2021,final,803,MNE,Balkans,8082,4,14.766,17.9725,6
+2021,final,803,MNE,Balkans,8083,1,19.35,20.7657,6
+2021,final,803,MNE,Balkans,8083,2,17.09,20.8395,6
+2021,final,803,MNE,Balkans,8083,3,14.766,19.9782,6
+2021,final,803,MNE,Balkans,8083,4,15.389,20.0743,6
+2021,final,803,MNE,Balkans,8084,1,17.09,17.7632,6
+2021,final,803,MNE,Balkans,8084,2,14.766,18.3364,6
+2021,final,803,MNE,Balkans,8084,3,15.389,18.2599,6
+2021,final,803,MNE,Balkans,8085,1,14.766,16.5789,6
+2021,final,803,MNE,Balkans,8085,2,15.389,17.6364,6
+2021,final,803,MNE,Balkans,8086,1,15.389,15.4537,6
+2021,final,803,NLD,Europe,8080,4,4.825,3.5403,6
+2021,final,803,NLD,Europe,8081,3,4.825,4.1681,6
+2021,final,803,NLD,Europe,8081,4,4.304,4.0413,6
+2021,final,803,NLD,Europe,8082,2,4.825,5.0099,6
+2021,final,803,NLD,Europe,8082,3,4.304,4.4814,6
+2021,final,803,NLD,Europe,8082,4,3.997,4.5168,6
+2021,final,803,NLD,Europe,8083,1,4.825,4.5564,6
+2021,final,803,NLD,Europe,8083,2,4.304,4.1434,6
+2021,final,803,NLD,Europe,8083,3,3.997,3.7502,6
+2021,final,803,NLD,Europe,8083,4,3.724,4.2487,6
+2021,final,803,NLD,Europe,8084,1,4.304,4.4735,6
+2021,final,803,NLD,Europe,8084,2,3.997,4.3485,6
+2021,final,803,NLD,Europe,8084,3,3.724,4.3219,6
+2021,final,803,NLD,Europe,8085,1,3.997,4.1712,6
+2021,final,803,NLD,Europe,8085,2,3.724,4.3628,6
+2021,final,803,NLD,Europe,8086,1,3.724,4.2616,6
+2021,final,803,NOR,Europe,8080,4,4.941,3.843,6
+2021,final,803,NOR,Europe,8081,3,4.941,4.3572,6
+2021,final,803,NOR,Europe,8081,4,5.033,4.6308,6
+2021,final,803,NOR,Europe,8082,2,4.941,5.2366,6
+2021,final,803,NOR,Europe,8082,3,5.033,5.1298,6
+2021,final,803,NOR,Europe,8082,4,4.115,5.1994,6
+2021,final,803,NOR,Europe,8083,1,4.941,5.0968,6
+2021,final,803,NOR,Europe,8083,2,5.033,5.2366,6
+2021,final,803,NOR,Europe,8083,3,4.115,4.8758,6
+2021,final,803,NOR,Europe,8083,4,3.401,4.8613,6
+2021,final,803,NOR,Europe,8084,1,5.033,5.0667,6
+2021,final,803,NOR,Europe,8084,2,4.115,5.0199,6
+2021,final,803,NOR,Europe,8084,3,3.401,4.455,6
+2021,final,803,NOR,Europe,8085,1,4.115,4.9754,6
+2021,final,803,NOR,Europe,8085,2,3.401,4.6818,6
+2021,final,803,NOR,Europe,8086,1,3.401,3.8868,6
+2021,final,803,PER,Pacific Alliance,8080,4,6.779,4.9584,6
+2021,final,803,PER,Pacific Alliance,8081,3,6.779,11.9068,6
+2021,final,803,PER,Pacific Alliance,8081,4,5.017,10.6411,6
+2021,final,803,PER,Pacific Alliance,8082,2,6.779,10.8524,6
+2021,final,803,PER,Pacific Alliance,8082,3,5.017,9.3347,6
+2021,final,803,PER,Pacific Alliance,8082,4,4.839,9.3799,6
+2021,final,803,PER,Pacific Alliance,8083,1,6.779,7.8129,6
+2021,final,803,PER,Pacific Alliance,8083,2,5.017,7.0454,6
+2021,final,803,PER,Pacific Alliance,8083,3,4.839,6.2035,6
+2021,final,803,PER,Pacific Alliance,8083,4,3.846,6.3577,6
+2021,final,803,PER,Pacific Alliance,8084,1,5.017,5.9283,6
+2021,final,803,PER,Pacific Alliance,8084,2,4.839,5.7471,6
+2021,final,803,PER,Pacific Alliance,8084,3,3.846,5.0247,6
+2021,final,803,PER,Pacific Alliance,8085,1,4.839,4.8591,6
+2021,final,803,PER,Pacific Alliance,8085,2,3.846,4.3385,6
+2021,final,803,PER,Pacific Alliance,8086,1,3.846,4.4488,6
+2021,final,803,POL,Europe,8080,4,3.912,3.4635,6
+2021,final,803,POL,Europe,8081,3,3.912,3.8178,6
+2021,final,803,POL,Europe,8081,4,3.413,3.4876,6
+2021,final,803,POL,Europe,8082,2,3.912,4.1976,6
+2021,final,803,POL,Europe,8082,3,3.413,3.5142,6
+2021,final,803,POL,Europe,8082,4,2.968,3.6391,6
+2021,final,803,POL,Europe,8083,1,3.912,4.1548,6
+2021,final,803,POL,Europe,8083,2,3.413,3.1702,6
+2021,final,803,POL,Europe,8083,3,2.968,2.9027,6
+2021,final,803,POL,Europe,8083,4,2.787,3.4311,6
+2021,final,803,POL,Europe,8084,1,3.413,3.3589,6
+2021,final,803,POL,Europe,8084,2,2.968,2.9048,6
+2021,final,803,POL,Europe,8084,3,2.787,3.0591,6
+2021,final,803,POL,Europe,8085,1,2.968,3.3211,6
+2021,final,803,POL,Europe,8085,2,2.787,3.2145,6
+2021,final,803,POL,Europe,8086,1,2.787,3.3059,6
+2021,final,803,PRT,Europe,8080,4,7.203,6.8226,6
+2021,final,803,PRT,Europe,8081,3,7.203,5.9592,6
+2021,final,803,PRT,Europe,8081,4,6.949,5.7441,6
+2021,final,803,PRT,Europe,8082,2,7.203,8.4312,6
+2021,final,803,PRT,Europe,8082,3,6.949,7.8492,6
+2021,final,803,PRT,Europe,8082,4,6.332,8.0086,6
+2021,final,803,PRT,Europe,8083,1,7.203,7.5377,6
+2021,final,803,PRT,Europe,8083,2,6.949,6.7366,6
+2021,final,803,PRT,Europe,8083,3,6.332,6.7768,6
+2021,final,803,PRT,Europe,8083,4,6.382,7.2466,6
+2021,final,803,PRT,Europe,8084,1,6.949,6.6508,6
+2021,final,803,PRT,Europe,8084,2,6.332,6.4998,6
+2021,final,803,PRT,Europe,8084,3,6.382,6.6327,6
+2021,final,803,PRT,Europe,8085,1,6.332,7.1879,6
+2021,final,803,PRT,Europe,8085,2,6.382,7.1094,6
+2021,final,803,PRT,Europe,8086,1,6.382,6.7202,6
+2021,final,803,ROU,Europe,8080,4,6.1,4.5459,6
+2021,final,803,ROU,Europe,8081,3,6.1,6.1194,6
+2021,final,803,ROU,Europe,8081,4,5.061,5.5697,6
+2021,final,803,ROU,Europe,8082,2,6.1,6.0329,6
+2021,final,803,ROU,Europe,8082,3,5.061,5.3785,6
+2021,final,803,ROU,Europe,8082,4,5.303,5.4329,6
+2021,final,803,ROU,Europe,8083,1,6.1,5.9705,6
+2021,final,803,ROU,Europe,8083,2,5.061,4.885,6
+2021,final,803,ROU,Europe,8083,3,5.303,4.7114,6
+2021,final,803,ROU,Europe,8083,4,5.904,5.3962,6
+2021,final,803,ROU,Europe,8084,1,5.061,5.3931,6
+2021,final,803,ROU,Europe,8084,2,5.303,4.9276,6
+2021,final,803,ROU,Europe,8084,3,5.904,5.3883,6
+2021,final,803,ROU,Europe,8085,1,5.303,4.9276,6
+2021,final,803,ROU,Europe,8085,2,5.904,4.9128,6
+2021,final,803,ROU,Europe,8086,1,5.904,5.7937,6
+2021,final,803,SRB,Balkans,8084,1,9.771,9.5719,6
+2021,final,803,SRB,Balkans,8084,2,9.246,9.4615,6
+2021,final,803,SRB,Balkans,8084,3,8.933,10.2235,6
+2021,final,803,SRB,Balkans,8085,1,9.246,9.5912,6
+2021,final,803,SRB,Balkans,8085,2,8.933,10.1976,6
+2021,final,803,SRB,Balkans,8086,1,8.933,10.1058,6
+2021,final,803,SVN,Europe,8080,4,5.649,4.7588,6
+2021,final,803,SVN,Europe,8081,3,5.649,5.8395,6
+2021,final,803,SVN,Europe,8081,4,4.343,5.3059,6
+2021,final,803,SVN,Europe,8082,2,5.649,5.7611,6
+2021,final,803,SVN,Europe,8082,3,4.343,5.0348,6
+2021,final,803,SVN,Europe,8082,4,4.517,5.323,6
+2021,final,803,SVN,Europe,8083,1,5.649,5.6048,6
+2021,final,803,SVN,Europe,8083,2,4.343,4.7072,6
+2021,final,803,SVN,Europe,8083,3,4.517,4.6423,6
+2021,final,803,SVN,Europe,8083,4,4.509,5.2477,6
+2021,final,803,SVN,Europe,8084,1,4.343,5.021,6
+2021,final,803,SVN,Europe,8084,2,4.517,4.8818,6
+2021,final,803,SVN,Europe,8084,3,4.509,5.1528,6
+2021,final,803,SVN,Europe,8085,1,4.517,4.4533,6
+2021,final,803,SVN,Europe,8085,2,4.509,4.4925,6
+2021,final,803,SVN,Europe,8086,1,4.509,4.9724,6
+2021,final,803,SWE,Europe,8080,4,9.641,7.4202,6
+2021,final,803,SWE,Europe,8081,3,9.641,8.8554,6
+2021,final,803,SWE,Europe,8081,4,9.849,8.9258,6
+2021,final,803,SWE,Europe,8082,2,9.641,9.6783,6
+2021,final,803,SWE,Europe,8082,3,9.849,9.3793,6
+2021,final,803,SWE,Europe,8082,4,8.219,8.522,6
+2021,final,803,SWE,Europe,8083,1,9.641,8.7975,6
+2021,final,803,SWE,Europe,8083,2,9.849,9.1011,6
+2021,final,803,SWE,Europe,8083,3,8.219,7.652,6
+2021,final,803,SWE,Europe,8083,4,7.491,7.7509,6
+2021,final,803,SWE,Europe,8084,1,9.849,9.654,6
+2021,final,803,SWE,Europe,8084,2,8.219,9.0057,6
+2021,final,803,SWE,Europe,8084,3,7.491,8.5499,6
+2021,final,803,SWE,Europe,8085,1,8.219,8.6442,6
+2021,final,803,SWE,Europe,8085,2,7.491,8.9676,6
+2021,final,803,SWE,Europe,8086,1,7.491,8.0711,6
+2021,final,803,TUR,Europe,8084,1,11.8,11.54,6
+2021,final,803,TUR,Europe,8084,2,11.7,12.113,6
+2021,final,803,TUR,Europe,8084,3,11.0,12.1081,6
+2021,final,803,TUR,Europe,8085,1,11.7,12.3225,6
+2021,final,803,TUR,Europe,8085,2,11.0,12.4539,6
+2021,final,803,TUR,Europe,8086,1,11.0,12.0056,6
+2021,final,803,URY,Other Latin America,8080,4,10.478,9.5158,6
+2021,final,803,URY,Other Latin America,8081,3,10.478,10.0221,6
+2021,final,803,URY,Other Latin America,8082,2,10.478,11.2134,6
+2021,final,803,URY,Other Latin America,8083,1,10.478,11.157,6
+2021,final,803,URY,Other Latin America,8085,1,9.62,9.5685,6
+2021,final,803,URY,Other Latin America,8085,2,7.489,9.4039,6
+2021,final,803,URY,Other Latin America,8086,1,7.489,9.1715,6

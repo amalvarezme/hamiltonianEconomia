@@ -1,43 +1,43 @@
 {
-  "contribution_type_revision": "r25",
+  "contribution_type_revision": "r27",
   "contribution_type": {
     "type": "Use-Inspired",
-    "why": "r25 builds one forecaster for one use, quarterly unemployment changes in 28 economies: break-admissible targets (Ec. 1), a pandemic weight (Ec. 6), country seasonal profiles that \"shrink toward their group and start from the training data\" (Ec. 3-4) and intervals \"calibrated by horizon and group\" (Ec. 10), judged against per-country SARIMA, local linear and pooled ridge. The four-quarter gain \"comes from replacing a ridge skip ... by an autoregressive highway\", and the pooled LSTNet is \"ahead by 0.010 to 0.032\" at two to four quarters: the value lies in fit to the use.",
+    "why": "r27 serves one use, one- to four-quarter unemployment changes in 28 economies: break-admissible targets (Ec. 1), seasonal levels per economy (Ec. 3-4), a pandemic weight (Ec. 6). It claims \"One pooled forecaster whose accuracy is acceptable against named benchmarks\", not a method gain: H8 is \"inconclusive\", H13 \"not supported\". The explanation reads that use, exact shares (Ec. 7) and a local biplot that \"supports no claim\", while the phase planes (Ec. 8) \"do not explain the network\". The value is a documented forecast for these economies, with its limits.",
     "affinity": {
       "Use-Inspired": {
-        "score": 78,
-        "why": "Ec. 1, 4, 6 and 10, the econometric comparators (SARIMA, local linear, pooled ridge) and the Goodwin, Beveridge and flow lenses all serve multi-economy unemployment forecasting. Missing: a named decision or user, and Beveridge, Goodwin and informality explained for an ML reader."
-      },
-      "General": {
-        "score": 28,
-        "why": "Ec. 2 is LSTNet's highway and core plus embeddings and a seasonal term; the factorial credits the four-quarter gain to the highway (-0.108) and the pooled LSTNet without the additions leads at two to four quarters. One panel and one domain cannot carry a general-method claim."
-      },
-      "Concept & Feasibility": {
-        "score": 24,
-        "why": "Exact group Shapley through the network's own masks and port-Hamiltonian readings of observable planes are ideas, but neither is shown to change how forecasting is approached; under Ec. 8 only the wage-share plane has a positive semidefinite R (PSD shares 0.01, 0.02, 0.98, 0.77)."
+        "score": 74,
+        "why": "Ec. 1, 4, 6 and 10, the SARIMA, local linear and ridge comparators, and attributions by labour-market group fit multi-economy unemployment forecasting. Leaving GDP growth out by the pilot's rule helps. Missing: a named user or decision that the explanation changes, and a supported H8."
       },
       "Negative Results": {
-        "score": 22,
-        "why": "Measured negatives (no transfer to a left-out group, H11 not supported, learned port-Hamiltonian couplings \"add no accuracy\", the pooled LSTNet ahead at two to four quarters) are reported as boundaries, not as the deeper analysis a negative-results paper leads with."
+        "score": 31,
+        "why": "H8 inconclusive, H13 and H15 not supported, no transfer to an unseen group and a port-Hamiltonian reading \"not distinguished from smoothing\" are stated openly. The surrogates analyse one failure in depth, but the title and question still lead with the explained forecaster."
+      },
+      "Concept & Feasibility": {
+        "score": 27,
+        "why": "Placing forecast paths by exact attributions (Ec. 7) in a local biplot is a new use of a published method, but its clusters agree \"only weakly with the groups of economies\", it was declared after the errors were seen, and no result shows that it changes how forecasts are read or made."
+      },
+      "General": {
+        "score": 21,
+        "why": "Ec. 2 is LSTNet's highway and core plus embeddings and a seasonal term, Ec. 7 the standard Shapley formula and the biplot a published method. One panel, one domain and a four-quarter error \"level with the pooled LSTNet\" cannot carry a general-method claim."
       },
       "Theory": {
-        "score": 5,
-        "why": "No theorem or proof: Ec. 7 is the standard Shapley formula and Ec. 8 a fitted linear split whose port-Hamiltonian reading is checked on bootstrap draws, not derived."
+        "score": 4,
+        "why": "No theorem or proof: Ec. 7 is the known Shapley formula over nine groups, and Ec. 8 a fitted linear split whose positive semidefinite condition is checked on bootstrap draws and surrogates, not derived."
       }
     }
   },
-  "title": "Shapley-Explained Seasonal Autoregressive–Neural Hybrid for Pooled Unemployment Forecasting, with Port-Hamiltonian Cycle Readings",
+  "title": "Explainable Pooled Unemployment Forecasting with Shapley Attributions, Local Biplots and Phase-Plane Cycles",
   "target_journal": "Unspecified",
   "authors": "Not assigned",
   "trl": "Phase 4: managed proposal r25 published 2026-12-18 (Pooled title kept; checks C6-C7 recorded; H13 deterministic); development re-runs R1-R8 done on the LSTNet-core hybrid with the data-driven seasonal start (datasets/mixed-panel/Results/final*); configuration frozen; held-out targets from 2023 onward not yet built.",
-  "executive_summary": "One pooled hybrid network, LSTNet's convolutional-recurrent core and autoregressive highway plus country and group embeddings and in-model country seasonal profiles started from the training data, forecasts the change in ILOSTAT unemployment one to four quarters ahead for 28 European and Latin American economies. In development it beats per-country and pooled linear models at three and four quarters and a pooled LSTNet at one quarter; the seasonal start keeps the country profiles stable and helps the most seasonal economies. Exact Shapley values, damped phase-plane cycles and group-conditional conformal intervals explain and qualify its forecasts; no version transfers to an unseen region.",
+  "executive_summary": "One pooled hybrid network, LSTNet's convolutional-recurrent core and autoregressive highway plus a group embedding and in-model country seasonal profiles, forecasts the change in ILOSTAT unemployment one to four quarters ahead for 28 European and Latin American economies. On 2023 to 2025 it is level with per-country SARIMA at one quarter, below a pooled LSTNet at one quarter and below per-country linear models at three and four; the one-quarter gain over LSTNet was not confirmed on 2026. Its forecasts come with three checked layers of explanation: exact group Shapley values, a local biplot of the forecast paths, and Hamiltonian-based phase planes whose rotation smoothed surrogates do not reach, though their dissipative reading is not distinguished from smoothing. No layer is causal.",
   "novelty": {
     "pillars": [
       {
         "id": "P8",
         "name": "A pooled hybrid with in-model seasonality",
         "contribution": "pooled_hybrid",
-        "summary": "One network for all economies, with LSTNet's autoregressive highway and convolutional-recurrent core, country and group embeddings, country seasonal profiles shrunk toward the group and started from the data, a loss scaled by each country's seasonal-naive error and downweighted pandemic targets.",
+        "summary": "One network for all economies, with LSTNet's autoregressive highway and convolutional-recurrent core, a group embedding, country seasonal profiles shrunk toward the group and started from the data, a loss scaled by each country's seasonal-naive error and downweighted pandemic targets.",
         "badge": "Forecaster",
         "color": "#38bdf8"
       },
@@ -45,7 +45,7 @@
         "id": "P9",
         "name": "Post-hoc economic lenses",
         "contribution": "posthoc_lenses",
-        "summary": "Exact group Shapley values over nine input groups, damped phase-plane cycles of observable pairs fitted outside the network, and a relaxation and circulation reading of the labour-market flows.",
+        "summary": "Three checked layers: exact group Shapley values over nine input groups, a local biplot of the forecast paths placed by those values, and Hamiltonian-based phase planes, the damped cycles of observable pairs fitted outside the network, with a flow relaxation reading. None is causal.",
         "badge": "Lenses",
         "color": "#a78bfa"
       },
@@ -53,7 +53,7 @@
         "id": "P10",
         "name": "Calibrated uncertainty and honest evaluation",
         "contribution": "calibrated_intervals",
-        "summary": "Group-conditional conformal intervals, rolling-origin development folds, group-out checks and a single held-out test.",
+        "summary": "Group-conditional conformal intervals, rolling-origin development folds, group-out checks, a single held-out test of the reported hybrid and a single test of its robustness version with GDP growth.",
         "badge": "Uncertainty",
         "color": "#34d399"
       }
@@ -67,7 +67,7 @@
         ],
         "experiments": [],
         "title": "Pooled hybrid accuracy",
-        "status": "Confirmatory, untested on 2023+; supported in development (R2)",
+        "status": "Inconclusive on 2023-2025, reported model: five of seven contrasts cleared both bounds, the two ridge contrasts at three quarters did not",
         "evidence": "Development without 2020-21, pandemic weight included: vs local linear -0.103 and -0.258 at h3-h4 (h2 -0.041, upper bound 0); vs both pooled ridges -0.095 to -0.170 at h3-h4; vs pooled LSTNet h1 -0.025 [-0.047,-0.004], country [-0.051,-0.003]; both bootstraps (Results/final.md, Results/compete_final.md)."
       },
       {
@@ -80,6 +80,17 @@
         "title": "Seasonal start: stable profiles, seasonal economies",
         "status": "Descriptive, restated in r18; profile stability supported, the five-economy gain only under the country bootstrap (R3)",
         "evidence": "Data minus zero start: average h1 -0.001 [-0.012,+0.011]; five most seasonal economies h1 -0.039, country [-0.057,-0.015], quarter upper bound -0.003 to +0.003 over bootstrap seeds; lowest seed-pair profile correlation >= 0.961 in every fold with the data start, 0.899 in fold 2022 with a zero start, where two of three seeds learned amplitudes of 0.60-0.67 pp in the five most seasonal economies (Results/final.md; Results/checks.md C6-C7)."
+      },
+      {
+        "id": "H15",
+        "statement": "On the one-quarter targets of 2026 Q1 to Q3, the paired absolute-error difference of the hybrid with GDP growth minus the pooled LSTNet with GDP growth has a one-sided upper 95% bound below zero.",
+        "pillars": [
+          "P8"
+        ],
+        "experiments": [],
+        "title": "Fresh test with GDP growth",
+        "status": "Robustness version with GDP growth: tested once on 2026 Q1-Q3, not supported",
+        "evidence": "+0.016 pp against the pooled LSTNet with GDP growth, one-sided upper 95% bound +0.081, 73 targets, 27 economies (Results/e21). Without GDP on both sides, exploratory: -0.031 [-0.127, +0.058]."
       },
       {
         "id": "H10",
@@ -122,7 +133,7 @@
         ],
         "experiments": [],
         "title": "Group-conditional coverage",
-        "status": "Confirmatory, untested on 2023+; supported in development (R6)",
+        "status": "Not supported on 2023-2025, reported model: coverage 0.955 to 0.993, above the declared range",
         "evidence": "Development without pandemic targets in scoring: coverage 0.915, groups 0.88-0.94, width 2.68 pp; with them 0.879, groups 0.80-0.92; by horizon only, Balkans 0.67; seed range 0.26, MC dropout 0.50 (Results/final_uncertainty.md)."
       },
       {
@@ -174,7 +185,7 @@
         }
       ]
     },
-    "source_revision": "r25",
+    "source_revision": "r29",
     "retired": {
       "pillars": [
         {

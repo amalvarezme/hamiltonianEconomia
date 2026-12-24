@@ -1,0 +1,33 @@
+fold,model,seed,country,group,origin,h,y,pred
+2013,flow model,0,NLD,Europe,8048,4,7.088,5.1827
+2013,"flow model, linked inflow",0,NLD,Europe,8048,4,7.088,4.4553
+2013,flow model,0,NLD,Europe,8049,3,7.088,5.9234
+2013,"flow model, linked inflow",0,NLD,Europe,8049,3,7.088,4.9132
+2013,flow model,0,NLD,Europe,8049,4,7.094,5.3616
+2013,"flow model, linked inflow",0,NLD,Europe,8049,4,7.094,4.3706
+2013,flow model,0,NLD,Europe,8050,2,7.088,6.4401
+2013,"flow model, linked inflow",0,NLD,Europe,8050,2,7.088,5.4599
+2013,flow model,0,NLD,Europe,8050,3,7.094,5.857
+2013,"flow model, linked inflow",0,NLD,Europe,8050,3,7.094,4.8288
+2013,flow model,0,NLD,Europe,8050,4,7.276,5.3229
+2013,"flow model, linked inflow",0,NLD,Europe,8050,4,7.276,4.321
+2013,flow model,0,NLD,Europe,8051,1,7.088,6.8342
+2013,"flow model, linked inflow",0,NLD,Europe,8051,1,7.088,6.2637
+2013,flow model,0,NLD,Europe,8051,2,7.094,6.3538
+2013,"flow model, linked inflow",0,NLD,Europe,8051,2,7.094,5.5627
+2013,flow model,0,NLD,Europe,8051,3,7.276,5.8591
+2013,"flow model, linked inflow",0,NLD,Europe,8051,3,7.276,4.9706
+2013,flow model,0,NLD,Europe,8051,4,7.513,5.8526
+2013,"flow model, linked inflow",0,NLD,Europe,8051,4,7.513,4.8479
+2013,flow model,0,NLD,Europe,8052,1,7.094,
+2013,"flow model, linked inflow",0,NLD,Europe,8052,1,7.094,
+2013,flow model,0,NLD,Europe,8052,2,7.276,
+2013,"flow model, linked inflow",0,NLD,Europe,8052,2,7.276,
+2013,flow model,0,NLD,Europe,8052,3,7.513,
+2013,"flow model, linked inflow",0,NLD,Europe,8052,3,7.513,
+2013,flow model,0,NLD,Europe,8053,1,7.276,6.8632
+2013,"flow model, linked inflow",0,NLD,Europe,8053,1,7.276,6.5153
+2013,flow model,0,NLD,Europe,8053,2,7.513,6.9838
+2013,"flow model, linked inflow",0,NLD,Europe,8053,2,7.513,6.4119
+2013,flow model,0,NLD,Europe,8054,1,7.513,7.6729
+2013,"flow model, linked inflow",0,NLD,Europe,8054,1,7.513,7.2069

@@ -1,0 +1,2236 @@
+fold,model,seed,country,group,origin,h,y,pred,epochs
+2018,local linear,0,AUT,Europe,8068,4,5.342,5.6489,
+2018,local linear,0,AUT,Europe,8069,3,5.342,5.8838,
+2018,local linear,0,AUT,Europe,8069,4,4.726,5.4364,
+2018,local linear,0,AUT,Europe,8070,2,5.342,5.7891,
+2018,local linear,0,AUT,Europe,8070,3,4.726,5.3278,
+2018,local linear,0,AUT,Europe,8070,4,4.978,5.3602,
+2018,local linear,0,AUT,Europe,8071,1,5.342,5.7343,
+2018,local linear,0,AUT,Europe,8071,2,4.726,5.3424,
+2018,local linear,0,AUT,Europe,8071,3,4.978,5.3285,
+2018,local linear,0,AUT,Europe,8071,4,4.692,5.2507,
+2018,local linear,0,AUT,Europe,8072,1,4.726,5.0673,
+2018,local linear,0,AUT,Europe,8072,2,4.978,5.1156,
+2018,local linear,0,AUT,Europe,8072,3,4.692,5.0808,
+2018,local linear,0,AUT,Europe,8073,1,4.978,4.7526,
+2018,local linear,0,AUT,Europe,8073,2,4.692,4.6991,
+2018,local linear,0,AUT,Europe,8074,1,4.692,4.8641,
+2018,local linear,0,BEL,Europe,8068,4,6.137,7.5193,
+2018,local linear,0,BEL,Europe,8069,3,6.137,7.7475,
+2018,local linear,0,BEL,Europe,8069,4,6.079,7.3427,
+2018,local linear,0,BEL,Europe,8070,2,6.137,7.5794,
+2018,local linear,0,BEL,Europe,8070,3,6.079,7.194,
+2018,local linear,0,BEL,Europe,8070,4,5.892,7.6066,
+2018,local linear,0,BEL,Europe,8071,1,6.137,6.9441,
+2018,local linear,0,BEL,Europe,8071,2,6.079,6.5124,
+2018,local linear,0,BEL,Europe,8071,3,5.892,7.108,
+2018,local linear,0,BEL,Europe,8071,4,5.691,6.8463,
+2018,local linear,0,BEL,Europe,8072,1,6.079,6.1347,
+2018,local linear,0,BEL,Europe,8072,2,5.892,6.7136,
+2018,local linear,0,BEL,Europe,8072,3,5.691,6.576,
+2018,local linear,0,BEL,Europe,8073,1,5.892,6.7653,
+2018,local linear,0,BEL,Europe,8073,2,5.691,6.7121,
+2018,local linear,0,BEL,Europe,8074,1,5.691,6.2655,
+2018,local linear,0,CHE,Europe,8068,4,5.225,5.6251,
+2018,local linear,0,CHE,Europe,8069,3,5.225,5.5011,
+2018,local linear,0,CHE,Europe,8069,4,4.619,4.7254,
+2018,local linear,0,CHE,Europe,8070,2,5.225,5.3225,
+2018,local linear,0,CHE,Europe,8070,3,4.619,4.74,
+2018,local linear,0,CHE,Europe,8070,4,4.416,5.2971,
+2018,local linear,0,CHE,Europe,8071,1,5.225,5.2677,
+2018,local linear,0,CHE,Europe,8071,2,4.619,4.698,
+2018,local linear,0,CHE,Europe,8071,3,4.416,5.2688,
+2018,local linear,0,CHE,Europe,8071,4,4.596,4.5501,
+2018,local linear,0,CHE,Europe,8072,1,4.619,4.5151,
+2018,local linear,0,CHE,Europe,8072,2,4.416,5.0602,
+2018,local linear,0,CHE,Europe,8072,3,4.596,4.452,
+2018,local linear,0,CHE,Europe,8073,1,4.416,5.0204,
+2018,local linear,0,CHE,Europe,8073,2,4.596,4.4138,
+2018,local linear,0,CHE,Europe,8074,1,4.596,4.012,
+2018,local linear,0,CHL,Pacific Alliance,8069,3,7.787,7.6207,
+2018,local linear,0,CHL,Pacific Alliance,8069,4,7.763,7.5533,
+2018,local linear,0,CHL,Pacific Alliance,8070,2,7.787,7.4322,
+2018,local linear,0,CHL,Pacific Alliance,8070,3,7.763,7.4339,
+2018,local linear,0,CHL,Pacific Alliance,8070,4,7.766,7.4401,
+2018,local linear,0,CHL,Pacific Alliance,8071,1,7.787,7.3021,
+2018,local linear,0,CHL,Pacific Alliance,8071,2,7.763,7.2431,
+2018,local linear,0,CHL,Pacific Alliance,8071,3,7.766,7.3024,
+2018,local linear,0,CHL,Pacific Alliance,8071,4,7.381,6.8417,
+2018,local linear,0,CHL,Pacific Alliance,8072,1,7.763,7.5039,
+2018,local linear,0,CHL,Pacific Alliance,8072,2,7.766,7.5726,
+2018,local linear,0,CHL,Pacific Alliance,8072,3,7.381,7.0105,
+2018,local linear,0,CHL,Pacific Alliance,8073,1,7.766,7.726,
+2018,local linear,0,CHL,Pacific Alliance,8073,2,7.381,6.9866,
+2018,local linear,0,CHL,Pacific Alliance,8074,1,7.381,7.1829,
+2018,local linear,0,COL,Pacific Alliance,8068,4,10.454,10.3439,
+2018,local linear,0,COL,Pacific Alliance,8069,3,10.454,10.1184,
+2018,local linear,0,COL,Pacific Alliance,8069,4,9.011,8.7122,
+2018,local linear,0,COL,Pacific Alliance,8070,2,10.454,10.2396,
+2018,local linear,0,COL,Pacific Alliance,8070,3,9.011,8.9856,
+2018,local linear,0,COL,Pacific Alliance,8070,4,9.197,9.0853,
+2018,local linear,0,COL,Pacific Alliance,8071,1,10.454,10.3678,
+2018,local linear,0,COL,Pacific Alliance,8071,2,9.011,9.2064,
+2018,local linear,0,COL,Pacific Alliance,8071,3,9.197,9.2052,
+2018,local linear,0,COL,Pacific Alliance,8071,4,8.803,8.2999,
+2018,local linear,0,COL,Pacific Alliance,8072,1,9.011,9.3046,
+2018,local linear,0,COL,Pacific Alliance,8072,2,9.197,9.2742,
+2018,local linear,0,COL,Pacific Alliance,8072,3,8.803,8.4703,
+2018,local linear,0,COL,Pacific Alliance,8073,1,9.197,9.0707,
+2018,local linear,0,COL,Pacific Alliance,8073,2,8.803,8.1979,
+2018,local linear,0,COL,Pacific Alliance,8074,1,8.803,8.2953,
+2018,local linear,0,CYP,Europe,8068,4,10.79,11.806,
+2018,local linear,0,CYP,Europe,8069,3,10.79,11.4236,
+2018,local linear,0,CYP,Europe,8069,4,7.525,9.3801,
+2018,local linear,0,CYP,Europe,8070,2,10.79,10.9658,
+2018,local linear,0,CYP,Europe,8070,3,7.525,9.3605,
+2018,local linear,0,CYP,Europe,8070,4,8.116,8.7926,
+2018,local linear,0,CYP,Europe,8071,1,10.79,11.3891,
+2018,local linear,0,CYP,Europe,8071,2,7.525,9.8539,
+2018,local linear,0,CYP,Europe,8071,3,8.116,9.657,
+2018,local linear,0,CYP,Europe,8071,4,7.617,9.081,
+2018,local linear,0,CYP,Europe,8072,1,7.525,9.4486,
+2018,local linear,0,CYP,Europe,8072,2,8.116,9.1949,
+2018,local linear,0,CYP,Europe,8072,3,7.617,8.8086,
+2018,local linear,0,CYP,Europe,8073,1,8.116,7.5742,
+2018,local linear,0,CYP,Europe,8073,2,7.617,7.1509,
+2018,local linear,0,CYP,Europe,8074,1,7.617,7.6953,
+2018,local linear,0,CZE,Europe,8068,4,2.408,2.7538,
+2018,local linear,0,CZE,Europe,8069,3,2.408,3.0062,
+2018,local linear,0,CZE,Europe,8069,4,2.186,2.705,
+2018,local linear,0,CZE,Europe,8070,2,2.408,2.6163,
+2018,local linear,0,CZE,Europe,8070,3,2.186,2.2224,
+2018,local linear,0,CZE,Europe,8070,4,2.348,2.4964,
+2018,local linear,0,CZE,Europe,8071,1,2.408,2.3995,
+2018,local linear,0,CZE,Europe,8071,2,2.186,1.8682,
+2018,local linear,0,CZE,Europe,8071,3,2.348,2.0684,
+2018,local linear,0,CZE,Europe,8071,4,2.042,2.144,
+2018,local linear,0,CZE,Europe,8072,1,2.186,1.9486,
+2018,local linear,0,CZE,Europe,8072,2,2.348,2.1649,
+2018,local linear,0,CZE,Europe,8072,3,2.042,2.2443,
+2018,local linear,0,CZE,Europe,8073,1,2.348,2.3815,
+2018,local linear,0,CZE,Europe,8073,2,2.042,2.4592,
+2018,local linear,0,CZE,Europe,8074,1,2.042,2.2601,
+2018,local linear,0,DEU,Europe,8068,4,3.653,3.7065,
+2018,local linear,0,DEU,Europe,8069,3,3.653,4.2293,
+2018,local linear,0,DEU,Europe,8069,4,3.456,4.0892,
+2018,local linear,0,DEU,Europe,8070,2,3.653,3.93,
+2018,local linear,0,DEU,Europe,8070,3,3.456,3.595,
+2018,local linear,0,DEU,Europe,8070,4,3.324,3.4103,
+2018,local linear,0,DEU,Europe,8071,1,3.653,3.8482,
+2018,local linear,0,DEU,Europe,8071,2,3.456,3.477,
+2018,local linear,0,DEU,Europe,8071,3,3.324,3.4066,
+2018,local linear,0,DEU,Europe,8071,4,3.106,3.3687,
+2018,local linear,0,DEU,Europe,8072,1,3.456,3.4068,
+2018,local linear,0,DEU,Europe,8072,2,3.324,3.3737,
+2018,local linear,0,DEU,Europe,8072,3,3.106,3.251,
+2018,local linear,0,DEU,Europe,8073,1,3.324,3.2722,
+2018,local linear,0,DEU,Europe,8073,2,3.106,3.1647,
+2018,local linear,0,DEU,Europe,8074,1,3.106,3.2926,
+2018,local linear,0,DOM,Other Latin America,8068,4,5.474,5.8882,
+2018,local linear,0,DOM,Other Latin America,8069,3,5.474,4.3974,
+2018,local linear,0,DOM,Other Latin America,8069,4,6.065,5.4766,
+2018,local linear,0,DOM,Other Latin America,8070,2,5.474,5.6484,
+2018,local linear,0,DOM,Other Latin America,8070,3,6.065,3.878,
+2018,local linear,0,DOM,Other Latin America,8070,4,5.834,5.4627,
+2018,local linear,0,DOM,Other Latin America,8071,1,5.474,6.5654,
+2018,local linear,0,DOM,Other Latin America,8071,2,6.065,5.4924,
+2018,local linear,0,DOM,Other Latin America,8071,3,5.834,5.6103,
+2018,local linear,0,DOM,Other Latin America,8071,4,6.065,5.8352,
+2018,local linear,0,DOM,Other Latin America,8072,1,6.065,6.1356,
+2018,local linear,0,DOM,Other Latin America,8072,2,5.834,6.1546,
+2018,local linear,0,DOM,Other Latin America,8072,3,6.065,5.3,
+2018,local linear,0,DOM,Other Latin America,8073,1,5.834,6.7154,
+2018,local linear,0,DOM,Other Latin America,8073,2,6.065,6.2674,
+2018,local linear,0,DOM,Other Latin America,8074,1,6.065,5.6927,
+2018,local linear,0,FIN,Europe,8068,4,8.759,9.0256,
+2018,local linear,0,FIN,Europe,8069,3,8.759,9.0515,
+2018,local linear,0,FIN,Europe,8069,4,8.172,9.5857,
+2018,local linear,0,FIN,Europe,8070,2,8.759,8.9861,
+2018,local linear,0,FIN,Europe,8070,3,8.172,9.5961,
+2018,local linear,0,FIN,Europe,8070,4,6.521,7.4434,
+2018,local linear,0,FIN,Europe,8071,1,8.759,8.7178,
+2018,local linear,0,FIN,Europe,8071,2,8.172,9.4003,
+2018,local linear,0,FIN,Europe,8071,3,6.521,7.2462,
+2018,local linear,0,FIN,Europe,8071,4,5.978,7.4101,
+2018,local linear,0,FIN,Europe,8072,1,8.172,9.4678,
+2018,local linear,0,FIN,Europe,8072,2,6.521,7.3533,
+2018,local linear,0,FIN,Europe,8072,3,5.978,7.5607,
+2018,local linear,0,FIN,Europe,8073,1,6.521,6.4668,
+2018,local linear,0,FIN,Europe,8073,2,5.978,7.2036,
+2018,local linear,0,FIN,Europe,8074,1,5.978,7.317,
+2018,local linear,0,GRC,Europe,8068,4,21.068,21.7972,
+2018,local linear,0,GRC,Europe,8069,3,21.068,20.6817,
+2018,local linear,0,GRC,Europe,8069,4,18.939,19.2004,
+2018,local linear,0,GRC,Europe,8070,2,21.068,20.2547,
+2018,local linear,0,GRC,Europe,8070,3,18.939,18.6025,
+2018,local linear,0,GRC,Europe,8070,4,17.881,18.0034,
+2018,local linear,0,GRC,Europe,8071,1,21.068,21.1167,
+2018,local linear,0,GRC,Europe,8071,2,18.939,19.6258,
+2018,local linear,0,GRC,Europe,8071,3,17.881,19.1612,
+2018,local linear,0,GRC,Europe,8071,4,18.617,19.667,
+2018,local linear,0,GRC,Europe,8072,1,18.939,19.7981,
+2018,local linear,0,GRC,Europe,8072,2,17.881,19.3044,
+2018,local linear,0,GRC,Europe,8072,3,18.617,19.6185,
+2018,local linear,0,GRC,Europe,8073,1,17.881,18.4405,
+2018,local linear,0,GRC,Europe,8073,2,18.617,18.8331,
+2018,local linear,0,GRC,Europe,8074,1,18.617,18.3147,
+2018,local linear,0,HUN,Europe,8068,4,3.795,4.1662,
+2018,local linear,0,HUN,Europe,8069,3,3.795,4.7986,
+2018,local linear,0,HUN,Europe,8069,4,3.515,4.5474,
+2018,local linear,0,HUN,Europe,8070,2,3.795,4.7661,
+2018,local linear,0,HUN,Europe,8070,3,3.515,4.4972,
+2018,local linear,0,HUN,Europe,8070,4,3.767,4.6534,
+2018,local linear,0,HUN,Europe,8071,1,3.795,4.3846,
+2018,local linear,0,HUN,Europe,8071,2,3.515,3.9631,
+2018,local linear,0,HUN,Europe,8071,3,3.767,4.0282,
+2018,local linear,0,HUN,Europe,8071,4,3.591,4.1615,
+2018,local linear,0,HUN,Europe,8072,1,3.515,3.3443,
+2018,local linear,0,HUN,Europe,8072,2,3.767,3.3178,
+2018,local linear,0,HUN,Europe,8072,3,3.591,3.3365,
+2018,local linear,0,HUN,Europe,8073,1,3.767,3.3998,
+2018,local linear,0,HUN,Europe,8073,2,3.591,3.3708,
+2018,local linear,0,HUN,Europe,8074,1,3.591,3.676,
+2018,local linear,0,ITA,Europe,8068,4,11.521,11.433,
+2018,local linear,0,ITA,Europe,8069,3,11.521,11.4401,
+2018,local linear,0,ITA,Europe,8069,4,10.614,10.56,
+2018,local linear,0,ITA,Europe,8070,2,11.521,11.5303,
+2018,local linear,0,ITA,Europe,8070,3,10.614,10.7333,
+2018,local linear,0,ITA,Europe,8070,4,9.269,10.2421,
+2018,local linear,0,ITA,Europe,8071,1,11.521,11.2195,
+2018,local linear,0,ITA,Europe,8071,2,10.614,10.4089,
+2018,local linear,0,ITA,Europe,8071,3,9.269,9.8427,
+2018,local linear,0,ITA,Europe,8071,4,10.739,10.6558,
+2018,local linear,0,ITA,Europe,8072,1,10.614,11.065,
+2018,local linear,0,ITA,Europe,8072,2,9.269,10.5748,
+2018,local linear,0,ITA,Europe,8072,3,10.739,11.2538,
+2018,local linear,0,ITA,Europe,8073,1,9.269,9.8702,
+2018,local linear,0,ITA,Europe,8073,2,10.739,10.6985,
+2018,local linear,0,ITA,Europe,8074,1,10.739,10.2856,
+2018,local linear,0,LTU,Europe,8068,4,7.163,8.0668,
+2018,local linear,0,LTU,Europe,8069,3,7.163,7.8755,
+2018,local linear,0,LTU,Europe,8069,4,5.9,7.2541,
+2018,local linear,0,LTU,Europe,8070,2,7.163,8.1409,
+2018,local linear,0,LTU,Europe,8070,3,5.9,7.7003,
+2018,local linear,0,LTU,Europe,8070,4,5.57,7.5893,
+2018,local linear,0,LTU,Europe,8071,1,7.163,7.5393,
+2018,local linear,0,LTU,Europe,8071,2,5.9,6.9257,
+2018,local linear,0,LTU,Europe,8071,3,5.57,6.7381,
+2018,local linear,0,LTU,Europe,8071,4,5.972,7.6297,
+2018,local linear,0,LTU,Europe,8072,1,5.9,6.7131,
+2018,local linear,0,LTU,Europe,8072,2,5.57,6.4479,
+2018,local linear,0,LTU,Europe,8072,3,5.972,7.0289,
+2018,local linear,0,LTU,Europe,8073,1,5.57,5.5628,
+2018,local linear,0,LTU,Europe,8073,2,5.972,6.2454,
+2018,local linear,0,LTU,Europe,8074,1,5.972,6.3592,
+2018,local linear,0,MEX,Pacific Alliance,8068,4,3.108,3.5359,
+2018,local linear,0,MEX,Pacific Alliance,8069,3,3.108,3.7528,
+2018,local linear,0,MEX,Pacific Alliance,8069,4,3.315,3.7762,
+2018,local linear,0,MEX,Pacific Alliance,8070,2,3.108,3.4257,
+2018,local linear,0,MEX,Pacific Alliance,8070,3,3.315,3.4841,
+2018,local linear,0,MEX,Pacific Alliance,8070,4,3.425,3.8233,
+2018,local linear,0,MEX,Pacific Alliance,8071,1,3.108,3.4359,
+2018,local linear,0,MEX,Pacific Alliance,8071,2,3.315,3.4977,
+2018,local linear,0,MEX,Pacific Alliance,8071,3,3.425,3.8582,
+2018,local linear,0,MEX,Pacific Alliance,8071,4,3.246,3.5901,
+2018,local linear,0,MEX,Pacific Alliance,8072,1,3.315,3.0634,
+2018,local linear,0,MEX,Pacific Alliance,8072,2,3.425,3.3313,
+2018,local linear,0,MEX,Pacific Alliance,8072,3,3.246,3.1294,
+2018,local linear,0,MEX,Pacific Alliance,8073,1,3.425,3.6801,
+2018,local linear,0,MEX,Pacific Alliance,8073,2,3.246,3.5364,
+2018,local linear,0,MEX,Pacific Alliance,8074,1,3.246,3.146,
+2018,local linear,0,MKD,Balkans,8068,4,22.346,22.0902,
+2018,local linear,0,MKD,Balkans,8069,3,22.346,22.4865,
+2018,local linear,0,MKD,Balkans,8069,4,21.513,21.626,
+2018,local linear,0,MKD,Balkans,8070,2,22.346,22.44,
+2018,local linear,0,MKD,Balkans,8070,3,21.513,21.629,
+2018,local linear,0,MKD,Balkans,8070,4,21.024,20.6623,
+2018,local linear,0,MKD,Balkans,8071,1,22.346,22.0511,
+2018,local linear,0,MKD,Balkans,8071,2,21.513,21.3317,
+2018,local linear,0,MKD,Balkans,8071,3,21.024,20.3999,
+2018,local linear,0,MKD,Balkans,8071,4,19.962,20.4235,
+2018,local linear,0,MKD,Balkans,8072,1,21.513,21.5777,
+2018,local linear,0,MKD,Balkans,8072,2,21.024,21.0112,
+2018,local linear,0,MKD,Balkans,8072,3,19.962,20.9782,
+2018,local linear,0,MKD,Balkans,8073,1,21.024,21.0433,
+2018,local linear,0,MKD,Balkans,8073,2,19.962,21.081,
+2018,local linear,0,MKD,Balkans,8074,1,19.962,21.1683,
+2018,local linear,0,MNE,Balkans,8068,4,16.161,17.9262,
+2018,local linear,0,MNE,Balkans,8069,3,16.161,17.5435,
+2018,local linear,0,MNE,Balkans,8069,4,14.474,15.6304,
+2018,local linear,0,MNE,Balkans,8070,2,16.161,17.2194,
+2018,local linear,0,MNE,Balkans,8070,3,14.474,15.734,
+2018,local linear,0,MNE,Balkans,8070,4,14.118,14.7063,
+2018,local linear,0,MNE,Balkans,8071,1,16.161,17.8841,
+2018,local linear,0,MNE,Balkans,8071,2,14.474,15.9133,
+2018,local linear,0,MNE,Balkans,8071,3,14.118,14.599,
+2018,local linear,0,MNE,Balkans,8071,4,16.071,15.6165,
+2018,local linear,0,MNE,Balkans,8072,1,14.474,15.0853,
+2018,local linear,0,MNE,Balkans,8072,2,14.118,14.0112,
+2018,local linear,0,MNE,Balkans,8072,3,16.071,15.6843,
+2018,local linear,0,MNE,Balkans,8073,1,14.118,13.6261,
+2018,local linear,0,MNE,Balkans,8073,2,16.071,15.2532,
+2018,local linear,0,MNE,Balkans,8074,1,16.071,15.7026,
+2018,local linear,0,NLD,Europe,8068,4,4.368,4.818,
+2018,local linear,0,NLD,Europe,8069,3,4.368,4.9938,
+2018,local linear,0,NLD,Europe,8069,4,3.876,4.5632,
+2018,local linear,0,NLD,Europe,8070,2,4.368,4.9351,
+2018,local linear,0,NLD,Europe,8070,3,3.876,4.4894,
+2018,local linear,0,NLD,Europe,8070,4,3.58,4.1952,
+2018,local linear,0,NLD,Europe,8071,1,4.368,4.6834,
+2018,local linear,0,NLD,Europe,8071,2,3.876,4.2536,
+2018,local linear,0,NLD,Europe,8071,3,3.58,3.9259,
+2018,local linear,0,NLD,Europe,8071,4,3.507,4.0063,
+2018,local linear,0,NLD,Europe,8072,1,3.876,3.958,
+2018,local linear,0,NLD,Europe,8072,2,3.58,3.7016,
+2018,local linear,0,NLD,Europe,8072,3,3.507,3.745,
+2018,local linear,0,NLD,Europe,8073,1,3.58,3.6181,
+2018,local linear,0,NLD,Europe,8073,2,3.507,3.6821,
+2018,local linear,0,NLD,Europe,8074,1,3.507,3.6911,
+2018,local linear,0,NOR,Europe,8068,4,3.899,3.8558,
+2018,local linear,0,NOR,Europe,8069,3,3.899,3.7413,
+2018,local linear,0,NOR,Europe,8069,4,3.825,3.6257,
+2018,local linear,0,NOR,Europe,8070,2,3.899,3.8388,
+2018,local linear,0,NOR,Europe,8070,3,3.825,3.7068,
+2018,local linear,0,NOR,Europe,8070,4,3.991,3.4326,
+2018,local linear,0,NOR,Europe,8071,1,3.899,4.1365,
+2018,local linear,0,NOR,Europe,8071,2,3.825,4.0057,
+2018,local linear,0,NOR,Europe,8071,3,3.991,3.7108,
+2018,local linear,0,NOR,Europe,8071,4,3.484,3.3539,
+2018,local linear,0,NOR,Europe,8072,1,3.825,3.9212,
+2018,local linear,0,NOR,Europe,8072,2,3.991,3.6468,
+2018,local linear,0,NOR,Europe,8072,3,3.484,3.3019,
+2018,local linear,0,NOR,Europe,8073,1,3.991,3.6641,
+2018,local linear,0,NOR,Europe,8073,2,3.484,3.2729,
+2018,local linear,0,NOR,Europe,8074,1,3.484,3.6709,
+2018,local linear,0,PER,Pacific Alliance,8068,4,4.642,5.0227,
+2018,local linear,0,PER,Pacific Alliance,8069,3,4.642,5.1166,
+2018,local linear,0,PER,Pacific Alliance,8069,4,3.51,4.0849,
+2018,local linear,0,PER,Pacific Alliance,8070,2,4.642,4.9428,
+2018,local linear,0,PER,Pacific Alliance,8070,3,3.51,3.8851,
+2018,local linear,0,PER,Pacific Alliance,8070,4,3.686,3.6934,
+2018,local linear,0,PER,Pacific Alliance,8071,1,4.642,4.871,
+2018,local linear,0,PER,Pacific Alliance,8071,2,3.51,3.897,
+2018,local linear,0,PER,Pacific Alliance,8071,3,3.686,3.6913,
+2018,local linear,0,PER,Pacific Alliance,8071,4,2.951,3.3228,
+2018,local linear,0,PER,Pacific Alliance,8072,1,3.51,3.7659,
+2018,local linear,0,PER,Pacific Alliance,8072,2,3.686,3.5554,
+2018,local linear,0,PER,Pacific Alliance,8072,3,2.951,3.1526,
+2018,local linear,0,PER,Pacific Alliance,8073,1,3.686,3.3294,
+2018,local linear,0,PER,Pacific Alliance,8073,2,2.951,2.8706,
+2018,local linear,0,PER,Pacific Alliance,8074,1,2.951,3.1896,
+2018,local linear,0,POL,Europe,8068,4,4.15,3.8842,
+2018,local linear,0,POL,Europe,8069,3,4.15,4.5093,
+2018,local linear,0,POL,Europe,8069,4,3.594,3.8474,
+2018,local linear,0,POL,Europe,8070,2,4.15,5.1063,
+2018,local linear,0,POL,Europe,8070,3,3.594,4.5524,
+2018,local linear,0,POL,Europe,8070,4,3.817,4.6349,
+2018,local linear,0,POL,Europe,8071,1,4.15,5.3857,
+2018,local linear,0,POL,Europe,8071,2,3.594,5.0066,
+2018,local linear,0,POL,Europe,8071,3,3.817,5.1741,
+2018,local linear,0,POL,Europe,8071,4,3.779,5.5929,
+2018,local linear,0,POL,Europe,8072,1,3.594,3.2174,
+2018,local linear,0,POL,Europe,8072,2,3.817,2.9732,
+2018,local linear,0,POL,Europe,8072,3,3.779,2.9491,
+2018,local linear,0,POL,Europe,8073,1,3.817,3.0548,
+2018,local linear,0,POL,Europe,8073,2,3.779,2.8337,
+2018,local linear,0,POL,Europe,8074,1,3.779,3.4969,
+2018,local linear,0,PRT,Europe,8068,4,7.846,9.4261,
+2018,local linear,0,PRT,Europe,8069,3,7.846,8.8538,
+2018,local linear,0,PRT,Europe,8069,4,6.733,8.2379,
+2018,local linear,0,PRT,Europe,8070,2,7.846,8.6076,
+2018,local linear,0,PRT,Europe,8070,3,6.733,7.9286,
+2018,local linear,0,PRT,Europe,8070,4,6.704,8.0425,
+2018,local linear,0,PRT,Europe,8071,1,7.846,8.0378,
+2018,local linear,0,PRT,Europe,8071,2,6.733,7.2671,
+2018,local linear,0,PRT,Europe,8071,3,6.704,7.2771,
+2018,local linear,0,PRT,Europe,8071,4,6.587,7.573,
+2018,local linear,0,PRT,Europe,8072,1,6.733,7.1939,
+2018,local linear,0,PRT,Europe,8072,2,6.704,7.1566,
+2018,local linear,0,PRT,Europe,8072,3,6.587,7.3813,
+2018,local linear,0,PRT,Europe,8073,1,6.704,6.5895,
+2018,local linear,0,PRT,Europe,8073,2,6.587,6.7164,
+2018,local linear,0,PRT,Europe,8074,1,6.587,6.8345,
+2018,local linear,0,ROU,Europe,8068,4,4.654,6.2331,
+2018,local linear,0,ROU,Europe,8069,3,4.654,6.1509,
+2018,local linear,0,ROU,Europe,8069,4,4.122,5.6962,
+2018,local linear,0,ROU,Europe,8070,2,4.654,5.9331,
+2018,local linear,0,ROU,Europe,8070,3,4.122,5.4645,
+2018,local linear,0,ROU,Europe,8070,4,3.872,5.4675,
+2018,local linear,0,ROU,Europe,8071,1,4.654,5.4726,
+2018,local linear,0,ROU,Europe,8071,2,4.122,5.1107,
+2018,local linear,0,ROU,Europe,8071,3,3.872,5.142,
+2018,local linear,0,ROU,Europe,8071,4,4.114,5.2893,
+2018,local linear,0,ROU,Europe,8072,1,4.122,4.2724,
+2018,local linear,0,ROU,Europe,8072,2,3.872,4.6512,
+2018,local linear,0,ROU,Europe,8072,3,4.114,5.2532,
+2018,local linear,0,ROU,Europe,8073,1,3.872,4.308,
+2018,local linear,0,ROU,Europe,8073,2,4.114,5.0866,
+2018,local linear,0,ROU,Europe,8074,1,4.114,4.5603,
+2018,local linear,0,SRB,Balkans,8068,4,14.852,14.4839,
+2018,local linear,0,SRB,Balkans,8069,3,14.852,15.6687,
+2018,local linear,0,SRB,Balkans,8069,4,11.977,14.9531,
+2018,local linear,0,SRB,Balkans,8070,2,14.852,16.2254,
+2018,local linear,0,SRB,Balkans,8070,3,11.977,13.9794,
+2018,local linear,0,SRB,Balkans,8070,4,11.267,15.5239,
+2018,local linear,0,SRB,Balkans,8071,1,14.852,17.1342,
+2018,local linear,0,SRB,Balkans,8071,2,11.977,17.2036,
+2018,local linear,0,SRB,Balkans,8071,3,11.267,13.6838,
+2018,local linear,0,SRB,Balkans,8071,4,12.929,18.9509,
+2018,local linear,0,SRB,Balkans,8072,1,11.977,12.8179,
+2018,local linear,0,SRB,Balkans,8072,2,11.267,15.2359,
+2018,local linear,0,SRB,Balkans,8072,3,12.929,11.8743,
+2018,local linear,0,SRB,Balkans,8073,1,11.267,10.7502,
+2018,local linear,0,SRB,Balkans,8073,2,12.929,12.3131,
+2018,local linear,0,SRB,Balkans,8074,1,12.929,11.9633,
+2018,local linear,0,SVN,Europe,8068,4,5.933,6.9366,
+2018,local linear,0,SVN,Europe,8069,3,5.933,7.1022,
+2018,local linear,0,SVN,Europe,8069,4,5.19,6.3752,
+2018,local linear,0,SVN,Europe,8070,2,5.933,6.9926,
+2018,local linear,0,SVN,Europe,8070,3,5.19,6.2058,
+2018,local linear,0,SVN,Europe,8070,4,4.979,6.0151,
+2018,local linear,0,SVN,Europe,8071,1,5.933,5.9008,
+2018,local linear,0,SVN,Europe,8071,2,5.19,5.2003,
+2018,local linear,0,SVN,Europe,8071,3,4.979,4.9915,
+2018,local linear,0,SVN,Europe,8071,4,4.335,5.1312,
+2018,local linear,0,SVN,Europe,8072,1,5.19,5.4874,
+2018,local linear,0,SVN,Europe,8072,2,4.979,5.503,
+2018,local linear,0,SVN,Europe,8072,3,4.335,5.7893,
+2018,local linear,0,SVN,Europe,8073,1,4.979,5.1846,
+2018,local linear,0,SVN,Europe,8073,2,4.335,5.5806,
+2018,local linear,0,SVN,Europe,8074,1,4.335,5.0984,
+2018,local linear,0,SWE,Europe,8068,4,6.665,6.8685,
+2018,local linear,0,SWE,Europe,8069,3,6.665,7.6913,
+2018,local linear,0,SWE,Europe,8069,4,6.871,7.8592,
+2018,local linear,0,SWE,Europe,8070,2,6.665,7.4325,
+2018,local linear,0,SWE,Europe,8070,3,6.871,7.4959,
+2018,local linear,0,SWE,Europe,8070,4,6.028,6.7031,
+2018,local linear,0,SWE,Europe,8071,1,6.665,7.1614,
+2018,local linear,0,SWE,Europe,8071,2,6.871,7.2269,
+2018,local linear,0,SWE,Europe,8071,3,6.028,6.2514,
+2018,local linear,0,SWE,Europe,8071,4,5.894,6.0818,
+2018,local linear,0,SWE,Europe,8072,1,6.871,7.0623,
+2018,local linear,0,SWE,Europe,8072,2,6.028,6.1608,
+2018,local linear,0,SWE,Europe,8072,3,5.894,6.0781,
+2018,local linear,0,SWE,Europe,8073,1,6.028,5.9597,
+2018,local linear,0,SWE,Europe,8073,2,5.894,5.8554,
+2018,local linear,0,SWE,Europe,8074,1,5.894,6.1089,
+2018,local linear,0,TUR,Europe,8068,4,10.6,11.79,
+2018,local linear,0,TUR,Europe,8069,3,10.6,11.7801,
+2018,local linear,0,TUR,Europe,8069,4,9.7,9.1382,
+2018,local linear,0,TUR,Europe,8070,2,10.6,10.3978,
+2018,local linear,0,TUR,Europe,8070,3,9.7,7.9779,
+2018,local linear,0,TUR,Europe,8070,4,11.1,8.5134,
+2018,local linear,0,TUR,Europe,8071,1,10.6,11.0461,
+2018,local linear,0,TUR,Europe,8071,2,9.7,9.0299,
+2018,local linear,0,TUR,Europe,8071,3,11.1,9.4468,
+2018,local linear,0,TUR,Europe,8071,4,12.3,9.4341,
+2018,local linear,0,TUR,Europe,8072,1,9.7,8.906,
+2018,local linear,0,TUR,Europe,8072,2,11.1,9.5737,
+2018,local linear,0,TUR,Europe,8072,3,12.3,9.7711,
+2018,local linear,0,TUR,Europe,8073,1,11.1,10.2743,
+2018,local linear,0,TUR,Europe,8073,2,12.3,10.24,
+2018,local linear,0,TUR,Europe,8074,1,12.3,11.0023,
+2018,local linear,0,URY,Other Latin America,8068,4,8.781,8.8643,
+2018,local linear,0,URY,Other Latin America,8069,3,8.781,8.6263,
+2018,local linear,0,URY,Other Latin America,8069,4,8.049,8.5019,
+2018,local linear,0,URY,Other Latin America,8070,2,8.781,8.1498,
+2018,local linear,0,URY,Other Latin America,8070,3,8.049,8.4308,
+2018,local linear,0,URY,Other Latin America,8070,4,8.478,8.6475,
+2018,local linear,0,URY,Other Latin America,8071,1,8.781,8.2076,
+2018,local linear,0,URY,Other Latin America,8071,2,8.049,8.6503,
+2018,local linear,0,URY,Other Latin America,8071,3,8.478,8.6941,
+2018,local linear,0,URY,Other Latin America,8071,4,8.149,8.0478,
+2018,local linear,0,URY,Other Latin America,8072,1,8.049,9.2753,
+2018,local linear,0,URY,Other Latin America,8072,2,8.478,9.3241,
+2018,local linear,0,URY,Other Latin America,8072,3,8.149,8.9575,
+2018,local linear,0,URY,Other Latin America,8073,1,8.478,8.0161,
+2018,local linear,0,URY,Other Latin America,8073,2,8.149,7.9333,
+2018,local linear,0,URY,Other Latin America,8074,1,8.149,8.3939,
+2018,ridge,0,AUT,Europe,8068,4,5.342,5.6986,
+2018,ridge,0,AUT,Europe,8069,3,5.342,5.7849,
+2018,ridge,0,AUT,Europe,8069,4,4.726,5.2933,
+2018,ridge,0,AUT,Europe,8070,2,5.342,5.965,
+2018,ridge,0,AUT,Europe,8070,3,4.726,5.4758,
+2018,ridge,0,AUT,Europe,8070,4,4.978,5.3471,
+2018,ridge,0,AUT,Europe,8071,1,5.342,5.8482,
+2018,ridge,0,AUT,Europe,8071,2,4.726,5.3522,
+2018,ridge,0,AUT,Europe,8071,3,4.978,5.2824,
+2018,ridge,0,AUT,Europe,8071,4,4.692,5.0973,
+2018,ridge,0,AUT,Europe,8072,1,4.726,4.8399,
+2018,ridge,0,AUT,Europe,8072,2,4.978,4.7595,
+2018,ridge,0,AUT,Europe,8072,3,4.692,4.6389,
+2018,ridge,0,AUT,Europe,8073,1,4.978,4.6986,
+2018,ridge,0,AUT,Europe,8073,2,4.692,4.5822,
+2018,ridge,0,AUT,Europe,8074,1,4.692,4.8363,
+2018,ridge,0,BEL,Europe,8068,4,6.137,7.5797,
+2018,ridge,0,BEL,Europe,8069,3,6.137,7.4504,
+2018,ridge,0,BEL,Europe,8069,4,6.079,7.1055,
+2018,ridge,0,BEL,Europe,8070,2,6.137,7.6789,
+2018,ridge,0,BEL,Europe,8070,3,6.079,7.3183,
+2018,ridge,0,BEL,Europe,8070,4,5.892,7.5518,
+2018,ridge,0,BEL,Europe,8071,1,6.137,6.858,
+2018,ridge,0,BEL,Europe,8071,2,6.079,6.5901,
+2018,ridge,0,BEL,Europe,8071,3,5.892,6.745,
+2018,ridge,0,BEL,Europe,8071,4,5.691,6.8522,
+2018,ridge,0,BEL,Europe,8072,1,6.079,5.9187,
+2018,ridge,0,BEL,Europe,8072,2,5.892,6.1345,
+2018,ridge,0,BEL,Europe,8072,3,5.691,6.179,
+2018,ridge,0,BEL,Europe,8073,1,5.892,6.3279,
+2018,ridge,0,BEL,Europe,8073,2,5.691,6.325,
+2018,ridge,0,BEL,Europe,8074,1,5.691,5.8561,
+2018,ridge,0,CHE,Europe,8068,4,5.225,5.5356,
+2018,ridge,0,CHE,Europe,8069,3,5.225,5.1746,
+2018,ridge,0,CHE,Europe,8069,4,4.619,4.6475,
+2018,ridge,0,CHE,Europe,8070,2,5.225,5.2562,
+2018,ridge,0,CHE,Europe,8070,3,4.619,4.6581,
+2018,ridge,0,CHE,Europe,8070,4,4.416,4.9574,
+2018,ridge,0,CHE,Europe,8071,1,5.225,4.9488,
+2018,ridge,0,CHE,Europe,8071,2,4.619,4.356,
+2018,ridge,0,CHE,Europe,8071,3,4.416,4.5527,
+2018,ridge,0,CHE,Europe,8071,4,4.596,4.3733,
+2018,ridge,0,CHE,Europe,8072,1,4.619,4.4666,
+2018,ridge,0,CHE,Europe,8072,2,4.416,4.5713,
+2018,ridge,0,CHE,Europe,8072,3,4.596,4.3338,
+2018,ridge,0,CHE,Europe,8073,1,4.416,4.6432,
+2018,ridge,0,CHE,Europe,8073,2,4.596,4.3584,
+2018,ridge,0,CHE,Europe,8074,1,4.596,4.1047,
+2018,ridge,0,CHL,Pacific Alliance,8069,3,7.787,7.9272,
+2018,ridge,0,CHL,Pacific Alliance,8069,4,7.763,7.8607,
+2018,ridge,0,CHL,Pacific Alliance,8070,2,7.787,7.6905,
+2018,ridge,0,CHL,Pacific Alliance,8070,3,7.763,7.5911,
+2018,ridge,0,CHL,Pacific Alliance,8070,4,7.766,7.3893,
+2018,ridge,0,CHL,Pacific Alliance,8071,1,7.787,7.2201,
+2018,ridge,0,CHL,Pacific Alliance,8071,2,7.763,7.0711,
+2018,ridge,0,CHL,Pacific Alliance,8071,3,7.766,6.8641,
+2018,ridge,0,CHL,Pacific Alliance,8071,4,7.381,6.7419,
+2018,ridge,0,CHL,Pacific Alliance,8072,1,7.763,7.4915,
+2018,ridge,0,CHL,Pacific Alliance,8072,2,7.766,7.1967,
+2018,ridge,0,CHL,Pacific Alliance,8072,3,7.381,7.0337,
+2018,ridge,0,CHL,Pacific Alliance,8073,1,7.766,7.4899,
+2018,ridge,0,CHL,Pacific Alliance,8073,2,7.381,7.2694,
+2018,ridge,0,CHL,Pacific Alliance,8074,1,7.381,7.6033,
+2018,ridge,0,COL,Pacific Alliance,8068,4,10.454,10.5638,
+2018,ridge,0,COL,Pacific Alliance,8069,3,10.454,9.4552,
+2018,ridge,0,COL,Pacific Alliance,8069,4,9.011,8.9931,
+2018,ridge,0,COL,Pacific Alliance,8070,2,10.454,9.7375,
+2018,ridge,0,COL,Pacific Alliance,8070,3,9.011,9.2844,
+2018,ridge,0,COL,Pacific Alliance,8070,4,9.197,9.1729,
+2018,ridge,0,COL,Pacific Alliance,8071,1,10.454,9.0911,
+2018,ridge,0,COL,Pacific Alliance,8071,2,9.011,8.6337,
+2018,ridge,0,COL,Pacific Alliance,8071,3,9.197,8.5201,
+2018,ridge,0,COL,Pacific Alliance,8071,4,8.803,8.4449,
+2018,ridge,0,COL,Pacific Alliance,8072,1,9.011,9.964,
+2018,ridge,0,COL,Pacific Alliance,8072,2,9.197,9.819,
+2018,ridge,0,COL,Pacific Alliance,8072,3,8.803,9.6878,
+2018,ridge,0,COL,Pacific Alliance,8073,1,9.197,8.9174,
+2018,ridge,0,COL,Pacific Alliance,8073,2,8.803,8.7482,
+2018,ridge,0,COL,Pacific Alliance,8074,1,8.803,9.0255,
+2018,ridge,0,CYP,Europe,8068,4,10.79,12.9331,
+2018,ridge,0,CYP,Europe,8069,3,10.79,11.2508,
+2018,ridge,0,CYP,Europe,8069,4,7.525,10.1314,
+2018,ridge,0,CYP,Europe,8070,2,10.79,10.7471,
+2018,ridge,0,CYP,Europe,8070,3,7.525,9.6187,
+2018,ridge,0,CYP,Europe,8070,4,8.116,9.6413,
+2018,ridge,0,CYP,Europe,8071,1,10.79,10.7665,
+2018,ridge,0,CYP,Europe,8071,2,7.525,9.6148,
+2018,ridge,0,CYP,Europe,8071,3,8.116,9.6997,
+2018,ridge,0,CYP,Europe,8071,4,7.617,9.8508,
+2018,ridge,0,CYP,Europe,8072,1,7.525,9.544,
+2018,ridge,0,CYP,Europe,8072,2,8.116,9.5993,
+2018,ridge,0,CYP,Europe,8072,3,7.617,9.867,
+2018,ridge,0,CYP,Europe,8073,1,8.116,7.3515,
+2018,ridge,0,CYP,Europe,8073,2,7.617,7.3133,
+2018,ridge,0,CYP,Europe,8074,1,7.617,8.1016,
+2018,ridge,0,CZE,Europe,8068,4,2.408,3.0053,
+2018,ridge,0,CZE,Europe,8069,3,2.408,2.8639,
+2018,ridge,0,CZE,Europe,8069,4,2.186,2.4529,
+2018,ridge,0,CZE,Europe,8070,2,2.408,2.6721,
+2018,ridge,0,CZE,Europe,8070,3,2.186,2.2363,
+2018,ridge,0,CZE,Europe,8070,4,2.348,2.1812,
+2018,ridge,0,CZE,Europe,8071,1,2.408,2.5556,
+2018,ridge,0,CZE,Europe,8071,2,2.186,2.0669,
+2018,ridge,0,CZE,Europe,8071,3,2.348,1.984,
+2018,ridge,0,CZE,Europe,8071,4,2.042,1.8933,
+2018,ridge,0,CZE,Europe,8072,1,2.186,1.9266,
+2018,ridge,0,CZE,Europe,8072,2,2.348,1.864,
+2018,ridge,0,CZE,Europe,8072,3,2.042,1.8087,
+2018,ridge,0,CZE,Europe,8073,1,2.348,2.127,
+2018,ridge,0,CZE,Europe,8073,2,2.042,2.0779,
+2018,ridge,0,CZE,Europe,8074,1,2.042,2.3697,
+2018,ridge,0,DEU,Europe,8068,4,3.653,4.0314,
+2018,ridge,0,DEU,Europe,8069,3,3.653,4.1529,
+2018,ridge,0,DEU,Europe,8069,4,3.456,3.9109,
+2018,ridge,0,DEU,Europe,8070,2,3.653,4.0915,
+2018,ridge,0,DEU,Europe,8070,3,3.456,3.8248,
+2018,ridge,0,DEU,Europe,8070,4,3.324,3.7558,
+2018,ridge,0,DEU,Europe,8071,1,3.653,3.9536,
+2018,ridge,0,DEU,Europe,8071,2,3.456,3.6308,
+2018,ridge,0,DEU,Europe,8071,3,3.324,3.555,
+2018,ridge,0,DEU,Europe,8071,4,3.106,3.5834,
+2018,ridge,0,DEU,Europe,8072,1,3.456,3.376,
+2018,ridge,0,DEU,Europe,8072,2,3.324,3.3219,
+2018,ridge,0,DEU,Europe,8072,3,3.106,3.3567,
+2018,ridge,0,DEU,Europe,8073,1,3.324,3.418,
+2018,ridge,0,DEU,Europe,8073,2,3.106,3.419,
+2018,ridge,0,DEU,Europe,8074,1,3.106,3.3922,
+2018,ridge,0,DOM,Other Latin America,8068,4,5.474,5.6045,
+2018,ridge,0,DOM,Other Latin America,8069,3,5.474,5.2983,
+2018,ridge,0,DOM,Other Latin America,8069,4,6.065,4.8823,
+2018,ridge,0,DOM,Other Latin America,8070,2,5.474,5.9798,
+2018,ridge,0,DOM,Other Latin America,8070,3,6.065,5.4744,
+2018,ridge,0,DOM,Other Latin America,8070,4,5.834,5.203,
+2018,ridge,0,DOM,Other Latin America,8071,1,5.474,5.6895,
+2018,ridge,0,DOM,Other Latin America,8071,2,6.065,5.2642,
+2018,ridge,0,DOM,Other Latin America,8071,3,5.834,4.9173,
+2018,ridge,0,DOM,Other Latin America,8071,4,6.065,4.6453,
+2018,ridge,0,DOM,Other Latin America,8072,1,6.065,5.0739,
+2018,ridge,0,DOM,Other Latin America,8072,2,5.834,4.8444,
+2018,ridge,0,DOM,Other Latin America,8072,3,6.065,4.5195,
+2018,ridge,0,DOM,Other Latin America,8073,1,5.834,5.9003,
+2018,ridge,0,DOM,Other Latin America,8073,2,6.065,5.66,
+2018,ridge,0,DOM,Other Latin America,8074,1,6.065,5.6326,
+2018,ridge,0,FIN,Europe,8068,4,8.759,8.8248,
+2018,ridge,0,FIN,Europe,8069,3,8.759,9.5699,
+2018,ridge,0,FIN,Europe,8069,4,8.172,9.4022,
+2018,ridge,0,FIN,Europe,8070,2,8.759,8.4997,
+2018,ridge,0,FIN,Europe,8070,3,8.172,8.2941,
+2018,ridge,0,FIN,Europe,8070,4,6.521,6.9136,
+2018,ridge,0,FIN,Europe,8071,1,8.759,8.4905,
+2018,ridge,0,FIN,Europe,8071,2,8.172,8.302,
+2018,ridge,0,FIN,Europe,8071,3,6.521,6.9675,
+2018,ridge,0,FIN,Europe,8071,4,5.978,6.8639,
+2018,ridge,0,FIN,Europe,8072,1,8.172,8.6108,
+2018,ridge,0,FIN,Europe,8072,2,6.521,7.34,
+2018,ridge,0,FIN,Europe,8072,3,5.978,7.2968,
+2018,ridge,0,FIN,Europe,8073,1,6.521,7.0485,
+2018,ridge,0,FIN,Europe,8073,2,5.978,7.0395,
+2018,ridge,0,FIN,Europe,8074,1,5.978,6.4551,
+2018,ridge,0,GRC,Europe,8068,4,21.068,21.9867,
+2018,ridge,0,GRC,Europe,8069,3,21.068,20.6591,
+2018,ridge,0,GRC,Europe,8069,4,18.939,19.5162,
+2018,ridge,0,GRC,Europe,8070,2,21.068,20.2488,
+2018,ridge,0,GRC,Europe,8070,3,18.939,18.9867,
+2018,ridge,0,GRC,Europe,8070,4,17.881,18.3775,
+2018,ridge,0,GRC,Europe,8071,1,21.068,21.479,
+2018,ridge,0,GRC,Europe,8071,2,18.939,20.2897,
+2018,ridge,0,GRC,Europe,8071,3,17.881,19.7316,
+2018,ridge,0,GRC,Europe,8071,4,18.617,20.1477,
+2018,ridge,0,GRC,Europe,8072,1,18.939,19.9481,
+2018,ridge,0,GRC,Europe,8072,2,17.881,19.3548,
+2018,ridge,0,GRC,Europe,8072,3,18.617,19.6536,
+2018,ridge,0,GRC,Europe,8073,1,17.881,18.4375,
+2018,ridge,0,GRC,Europe,8073,2,18.617,18.7315,
+2018,ridge,0,GRC,Europe,8074,1,18.617,18.2153,
+2018,ridge,0,HUN,Europe,8068,4,3.795,4.221,
+2018,ridge,0,HUN,Europe,8069,3,3.795,4.4245,
+2018,ridge,0,HUN,Europe,8069,4,3.515,4.0862,
+2018,ridge,0,HUN,Europe,8070,2,3.795,4.3511,
+2018,ridge,0,HUN,Europe,8070,3,3.515,3.9862,
+2018,ridge,0,HUN,Europe,8070,4,3.767,3.9443,
+2018,ridge,0,HUN,Europe,8071,1,3.795,4.2217,
+2018,ridge,0,HUN,Europe,8071,2,3.515,3.8202,
+2018,ridge,0,HUN,Europe,8071,3,3.767,3.7528,
+2018,ridge,0,HUN,Europe,8071,4,3.591,3.7396,
+2018,ridge,0,HUN,Europe,8072,1,3.515,3.1965,
+2018,ridge,0,HUN,Europe,8072,2,3.767,2.8628,
+2018,ridge,0,HUN,Europe,8072,3,3.591,2.7989,
+2018,ridge,0,HUN,Europe,8073,1,3.767,3.1478,
+2018,ridge,0,HUN,Europe,8073,2,3.591,3.1199,
+2018,ridge,0,HUN,Europe,8074,1,3.591,3.6587,
+2018,ridge,0,ITA,Europe,8068,4,11.521,11.5048,
+2018,ridge,0,ITA,Europe,8069,3,11.521,11.2966,
+2018,ridge,0,ITA,Europe,8069,4,10.614,10.4309,
+2018,ridge,0,ITA,Europe,8070,2,11.521,11.2466,
+2018,ridge,0,ITA,Europe,8070,3,10.614,10.4146,
+2018,ridge,0,ITA,Europe,8070,4,9.269,10.075,
+2018,ridge,0,ITA,Europe,8071,1,11.521,11.4478,
+2018,ridge,0,ITA,Europe,8071,2,10.614,10.5723,
+2018,ridge,0,ITA,Europe,8071,3,9.269,10.2352,
+2018,ridge,0,ITA,Europe,8071,4,10.739,10.5483,
+2018,ridge,0,ITA,Europe,8072,1,10.614,10.8743,
+2018,ridge,0,ITA,Europe,8072,2,9.269,10.6731,
+2018,ridge,0,ITA,Europe,8072,3,10.739,10.972,
+2018,ridge,0,ITA,Europe,8073,1,9.269,10.4132,
+2018,ridge,0,ITA,Europe,8073,2,10.739,10.7158,
+2018,ridge,0,ITA,Europe,8074,1,10.739,9.6381,
+2018,ridge,0,LTU,Europe,8068,4,7.163,6.8699,
+2018,ridge,0,LTU,Europe,8069,3,7.163,6.6742,
+2018,ridge,0,LTU,Europe,8069,4,5.9,5.9782,
+2018,ridge,0,LTU,Europe,8070,2,7.163,6.89,
+2018,ridge,0,LTU,Europe,8070,3,5.9,6.217,
+2018,ridge,0,LTU,Europe,8070,4,5.57,5.8136,
+2018,ridge,0,LTU,Europe,8071,1,7.163,7.0315,
+2018,ridge,0,LTU,Europe,8071,2,5.9,6.3591,
+2018,ridge,0,LTU,Europe,8071,3,5.57,5.9681,
+2018,ridge,0,LTU,Europe,8071,4,5.972,6.1434,
+2018,ridge,0,LTU,Europe,8072,1,5.9,6.3184,
+2018,ridge,0,LTU,Europe,8072,2,5.57,5.9863,
+2018,ridge,0,LTU,Europe,8072,3,5.972,6.2663,
+2018,ridge,0,LTU,Europe,8073,1,5.57,5.3396,
+2018,ridge,0,LTU,Europe,8073,2,5.972,5.1725,
+2018,ridge,0,LTU,Europe,8074,1,5.972,5.231,
+2018,ridge,0,MEX,Pacific Alliance,8068,4,3.108,3.5134,
+2018,ridge,0,MEX,Pacific Alliance,8069,3,3.108,3.8312,
+2018,ridge,0,MEX,Pacific Alliance,8069,4,3.315,3.6833,
+2018,ridge,0,MEX,Pacific Alliance,8070,2,3.108,4.0524,
+2018,ridge,0,MEX,Pacific Alliance,8070,3,3.315,3.9293,
+2018,ridge,0,MEX,Pacific Alliance,8070,4,3.425,3.9916,
+2018,ridge,0,MEX,Pacific Alliance,8071,1,3.108,3.7943,
+2018,ridge,0,MEX,Pacific Alliance,8071,2,3.315,3.6589,
+2018,ridge,0,MEX,Pacific Alliance,8071,3,3.425,3.7345,
+2018,ridge,0,MEX,Pacific Alliance,8071,4,3.246,3.7679,
+2018,ridge,0,MEX,Pacific Alliance,8072,1,3.315,2.9273,
+2018,ridge,0,MEX,Pacific Alliance,8072,2,3.425,2.9724,
+2018,ridge,0,MEX,Pacific Alliance,8072,3,3.246,3.0349,
+2018,ridge,0,MEX,Pacific Alliance,8073,1,3.425,3.3745,
+2018,ridge,0,MEX,Pacific Alliance,8073,2,3.246,3.4211,
+2018,ridge,0,MEX,Pacific Alliance,8074,1,3.246,3.4702,
+2018,ridge,0,MKD,Balkans,8068,4,22.346,23.2523,
+2018,ridge,0,MKD,Balkans,8069,3,22.346,23.3905,
+2018,ridge,0,MKD,Balkans,8069,4,21.513,22.9972,
+2018,ridge,0,MKD,Balkans,8070,2,22.346,22.8508,
+2018,ridge,0,MKD,Balkans,8070,3,21.513,22.3984,
+2018,ridge,0,MKD,Balkans,8070,4,21.024,22.1745,
+2018,ridge,0,MKD,Balkans,8071,1,22.346,22.7466,
+2018,ridge,0,MKD,Balkans,8071,2,21.513,22.433,
+2018,ridge,0,MKD,Balkans,8071,3,21.024,22.3088,
+2018,ridge,0,MKD,Balkans,8071,4,19.962,22.2968,
+2018,ridge,0,MKD,Balkans,8072,1,21.513,22.0072,
+2018,ridge,0,MKD,Balkans,8072,2,21.024,21.8486,
+2018,ridge,0,MKD,Balkans,8072,3,19.962,21.7004,
+2018,ridge,0,MKD,Balkans,8073,1,21.024,21.0823,
+2018,ridge,0,MKD,Balkans,8073,2,19.962,20.6144,
+2018,ridge,0,MKD,Balkans,8074,1,19.962,20.7746,
+2018,ridge,0,MNE,Balkans,8068,4,16.161,16.5496,
+2018,ridge,0,MNE,Balkans,8069,3,16.161,15.2111,
+2018,ridge,0,MNE,Balkans,8069,4,14.474,13.9843,
+2018,ridge,0,MNE,Balkans,8070,2,16.161,15.0874,
+2018,ridge,0,MNE,Balkans,8070,3,14.474,13.8364,
+2018,ridge,0,MNE,Balkans,8070,4,14.118,13.6194,
+2018,ridge,0,MNE,Balkans,8071,1,16.161,17.0824,
+2018,ridge,0,MNE,Balkans,8071,2,14.474,15.7558,
+2018,ridge,0,MNE,Balkans,8071,3,14.118,15.3341,
+2018,ridge,0,MNE,Balkans,8071,4,16.071,16.2278,
+2018,ridge,0,MNE,Balkans,8072,1,14.474,15.1037,
+2018,ridge,0,MNE,Balkans,8072,2,14.118,14.8446,
+2018,ridge,0,MNE,Balkans,8072,3,16.071,15.5962,
+2018,ridge,0,MNE,Balkans,8073,1,14.118,14.2707,
+2018,ridge,0,MNE,Balkans,8073,2,16.071,14.9764,
+2018,ridge,0,MNE,Balkans,8074,1,16.071,14.7669,
+2018,ridge,0,NLD,Europe,8068,4,4.368,5.083,
+2018,ridge,0,NLD,Europe,8069,3,4.368,5.0721,
+2018,ridge,0,NLD,Europe,8069,4,3.876,4.5768,
+2018,ridge,0,NLD,Europe,8070,2,4.368,4.8469,
+2018,ridge,0,NLD,Europe,8070,3,3.876,4.3489,
+2018,ridge,0,NLD,Europe,8070,4,3.58,4.0695,
+2018,ridge,0,NLD,Europe,8071,1,4.368,4.7713,
+2018,ridge,0,NLD,Europe,8071,2,3.876,4.2672,
+2018,ridge,0,NLD,Europe,8071,3,3.58,3.9952,
+2018,ridge,0,NLD,Europe,8071,4,3.507,3.9676,
+2018,ridge,0,NLD,Europe,8072,1,3.876,3.9435,
+2018,ridge,0,NLD,Europe,8072,2,3.58,3.6791,
+2018,ridge,0,NLD,Europe,8072,3,3.507,3.6599,
+2018,ridge,0,NLD,Europe,8073,1,3.58,3.6971,
+2018,ridge,0,NLD,Europe,8073,2,3.507,3.6654,
+2018,ridge,0,NLD,Europe,8074,1,3.507,3.5849,
+2018,ridge,0,NOR,Europe,8068,4,3.899,4.1181,
+2018,ridge,0,NOR,Europe,8069,3,3.899,4.7128,
+2018,ridge,0,NOR,Europe,8069,4,3.825,4.4817,
+2018,ridge,0,NOR,Europe,8070,2,3.899,4.3507,
+2018,ridge,0,NOR,Europe,8070,3,3.825,4.0556,
+2018,ridge,0,NOR,Europe,8070,4,3.991,3.8438,
+2018,ridge,0,NOR,Europe,8071,1,3.899,4.2956,
+2018,ridge,0,NOR,Europe,8071,2,3.825,4.0884,
+2018,ridge,0,NOR,Europe,8071,3,3.991,3.9183,
+2018,ridge,0,NOR,Europe,8071,4,3.484,3.7672,
+2018,ridge,0,NOR,Europe,8072,1,3.825,3.8166,
+2018,ridge,0,NOR,Europe,8072,2,3.991,3.7331,
+2018,ridge,0,NOR,Europe,8072,3,3.484,3.6002,
+2018,ridge,0,NOR,Europe,8073,1,3.991,3.7133,
+2018,ridge,0,NOR,Europe,8073,2,3.484,3.5509,
+2018,ridge,0,NOR,Europe,8074,1,3.484,3.8342,
+2018,ridge,0,PER,Pacific Alliance,8068,4,4.642,5.1678,
+2018,ridge,0,PER,Pacific Alliance,8069,3,4.642,4.6934,
+2018,ridge,0,PER,Pacific Alliance,8069,4,3.51,4.3927,
+2018,ridge,0,PER,Pacific Alliance,8070,2,4.642,4.3382,
+2018,ridge,0,PER,Pacific Alliance,8070,3,3.51,4.0027,
+2018,ridge,0,PER,Pacific Alliance,8070,4,3.686,3.6572,
+2018,ridge,0,PER,Pacific Alliance,8071,1,4.642,3.9668,
+2018,ridge,0,PER,Pacific Alliance,8071,2,3.51,3.7308,
+2018,ridge,0,PER,Pacific Alliance,8071,3,3.686,3.4315,
+2018,ridge,0,PER,Pacific Alliance,8071,4,2.951,3.5274,
+2018,ridge,0,PER,Pacific Alliance,8072,1,3.51,4.301,
+2018,ridge,0,PER,Pacific Alliance,8072,2,3.686,3.9853,
+2018,ridge,0,PER,Pacific Alliance,8072,3,2.951,3.9679,
+2018,ridge,0,PER,Pacific Alliance,8073,1,3.686,3.1023,
+2018,ridge,0,PER,Pacific Alliance,8073,2,2.951,2.969,
+2018,ridge,0,PER,Pacific Alliance,8074,1,2.951,3.5656,
+2018,ridge,0,POL,Europe,8068,4,4.15,5.0679,
+2018,ridge,0,POL,Europe,8069,3,4.15,5.1781,
+2018,ridge,0,POL,Europe,8069,4,3.594,4.8083,
+2018,ridge,0,POL,Europe,8070,2,4.15,4.9433,
+2018,ridge,0,POL,Europe,8070,3,3.594,4.5622,
+2018,ridge,0,POL,Europe,8070,4,3.817,4.5968,
+2018,ridge,0,POL,Europe,8071,1,4.15,4.9092,
+2018,ridge,0,POL,Europe,8071,2,3.594,4.5152,
+2018,ridge,0,POL,Europe,8071,3,3.817,4.5481,
+2018,ridge,0,POL,Europe,8071,4,3.779,4.5382,
+2018,ridge,0,POL,Europe,8072,1,3.594,3.6905,
+2018,ridge,0,POL,Europe,8072,2,3.817,3.637,
+2018,ridge,0,POL,Europe,8072,3,3.779,3.6339,
+2018,ridge,0,POL,Europe,8073,1,3.817,3.4463,
+2018,ridge,0,POL,Europe,8073,2,3.779,3.4065,
+2018,ridge,0,POL,Europe,8074,1,3.779,3.7116,
+2018,ridge,0,PRT,Europe,8068,4,7.846,9.2916,
+2018,ridge,0,PRT,Europe,8069,3,7.846,8.9385,
+2018,ridge,0,PRT,Europe,8069,4,6.733,8.1467,
+2018,ridge,0,PRT,Europe,8070,2,7.846,8.7854,
+2018,ridge,0,PRT,Europe,8070,3,6.733,7.9932,
+2018,ridge,0,PRT,Europe,8070,4,6.704,7.8827,
+2018,ridge,0,PRT,Europe,8071,1,7.846,8.3241,
+2018,ridge,0,PRT,Europe,8071,2,6.733,7.5263,
+2018,ridge,0,PRT,Europe,8071,3,6.704,7.4175,
+2018,ridge,0,PRT,Europe,8071,4,6.587,7.4153,
+2018,ridge,0,PRT,Europe,8072,1,6.733,7.2087,
+2018,ridge,0,PRT,Europe,8072,2,6.704,7.1715,
+2018,ridge,0,PRT,Europe,8072,3,6.587,7.1549,
+2018,ridge,0,PRT,Europe,8073,1,6.704,6.7247,
+2018,ridge,0,PRT,Europe,8073,2,6.587,6.709,
+2018,ridge,0,PRT,Europe,8074,1,6.587,6.7183,
+2018,ridge,0,ROU,Europe,8068,4,4.654,5.5398,
+2018,ridge,0,ROU,Europe,8069,3,4.654,5.1447,
+2018,ridge,0,ROU,Europe,8069,4,4.122,4.5552,
+2018,ridge,0,ROU,Europe,8070,2,4.654,4.8945,
+2018,ridge,0,ROU,Europe,8070,3,4.122,4.1004,
+2018,ridge,0,ROU,Europe,8070,4,3.872,4.0406,
+2018,ridge,0,ROU,Europe,8071,1,4.654,4.9421,
+2018,ridge,0,ROU,Europe,8071,2,4.122,4.026,
+2018,ridge,0,ROU,Europe,8071,3,3.872,3.9462,
+2018,ridge,0,ROU,Europe,8071,4,4.114,4.1231,
+2018,ridge,0,ROU,Europe,8072,1,4.122,3.7695,
+2018,ridge,0,ROU,Europe,8072,2,3.872,3.7963,
+2018,ridge,0,ROU,Europe,8072,3,4.114,4.0476,
+2018,ridge,0,ROU,Europe,8073,1,3.872,4.0786,
+2018,ridge,0,ROU,Europe,8073,2,4.114,4.3405,
+2018,ridge,0,ROU,Europe,8074,1,4.114,4.1146,
+2018,ridge,0,SRB,Balkans,8068,4,14.852,13.7197,
+2018,ridge,0,SRB,Balkans,8069,3,14.852,12.2822,
+2018,ridge,0,SRB,Balkans,8069,4,11.977,10.8456,
+2018,ridge,0,SRB,Balkans,8070,2,14.852,13.9779,
+2018,ridge,0,SRB,Balkans,8070,3,11.977,12.4491,
+2018,ridge,0,SRB,Balkans,8070,4,11.267,12.278,
+2018,ridge,0,SRB,Balkans,8071,1,14.852,15.6384,
+2018,ridge,0,SRB,Balkans,8071,2,11.977,14.0933,
+2018,ridge,0,SRB,Balkans,8071,3,11.267,13.7645,
+2018,ridge,0,SRB,Balkans,8071,4,12.929,14.3505,
+2018,ridge,0,SRB,Balkans,8072,1,11.977,13.5141,
+2018,ridge,0,SRB,Balkans,8072,2,11.267,13.1952,
+2018,ridge,0,SRB,Balkans,8072,3,12.929,13.5577,
+2018,ridge,0,SRB,Balkans,8073,1,11.267,11.7966,
+2018,ridge,0,SRB,Balkans,8073,2,12.929,12.2504,
+2018,ridge,0,SRB,Balkans,8074,1,12.929,11.78,
+2018,ridge,0,SVN,Europe,8068,4,5.933,7.2501,
+2018,ridge,0,SVN,Europe,8069,3,5.933,6.8382,
+2018,ridge,0,SVN,Europe,8069,4,5.19,6.1521,
+2018,ridge,0,SVN,Europe,8070,2,5.933,6.9355,
+2018,ridge,0,SVN,Europe,8070,3,5.19,6.1709,
+2018,ridge,0,SVN,Europe,8070,4,4.979,5.9633,
+2018,ridge,0,SVN,Europe,8071,1,5.933,5.9901,
+2018,ridge,0,SVN,Europe,8071,2,5.19,5.113,
+2018,ridge,0,SVN,Europe,8071,3,4.979,4.906,
+2018,ridge,0,SVN,Europe,8071,4,4.335,5.0311,
+2018,ridge,0,SVN,Europe,8072,1,5.19,5.176,
+2018,ridge,0,SVN,Europe,8072,2,4.979,5.0366,
+2018,ridge,0,SVN,Europe,8072,3,4.335,5.2224,
+2018,ridge,0,SVN,Europe,8073,1,4.979,5.0511,
+2018,ridge,0,SVN,Europe,8073,2,4.335,5.208,
+2018,ridge,0,SVN,Europe,8074,1,4.335,5.0278,
+2018,ridge,0,SWE,Europe,8068,4,6.665,6.6239,
+2018,ridge,0,SWE,Europe,8069,3,6.665,7.4258,
+2018,ridge,0,SWE,Europe,8069,4,6.871,7.1812,
+2018,ridge,0,SWE,Europe,8070,2,6.665,7.0316,
+2018,ridge,0,SWE,Europe,8070,3,6.871,6.7821,
+2018,ridge,0,SWE,Europe,8070,4,6.028,5.9006,
+2018,ridge,0,SWE,Europe,8071,1,6.665,6.8019,
+2018,ridge,0,SWE,Europe,8071,2,6.871,6.5068,
+2018,ridge,0,SWE,Europe,8071,3,6.028,5.6762,
+2018,ridge,0,SWE,Europe,8071,4,5.894,5.6009,
+2018,ridge,0,SWE,Europe,8072,1,6.871,6.3746,
+2018,ridge,0,SWE,Europe,8072,2,6.028,5.5359,
+2018,ridge,0,SWE,Europe,8072,3,5.894,5.4904,
+2018,ridge,0,SWE,Europe,8073,1,6.028,5.9272,
+2018,ridge,0,SWE,Europe,8073,2,5.894,5.793,
+2018,ridge,0,SWE,Europe,8074,1,5.894,5.7913,
+2018,ridge,0,TUR,Europe,8068,4,10.6,13.097,
+2018,ridge,0,TUR,Europe,8069,3,10.6,11.3569,
+2018,ridge,0,TUR,Europe,8069,4,9.7,10.3768,
+2018,ridge,0,TUR,Europe,8070,2,10.6,10.8799,
+2018,ridge,0,TUR,Europe,8070,3,9.7,9.8212,
+2018,ridge,0,TUR,Europe,8070,4,11.1,10.009,
+2018,ridge,0,TUR,Europe,8071,1,10.6,10.54,
+2018,ridge,0,TUR,Europe,8071,2,9.7,9.5367,
+2018,ridge,0,TUR,Europe,8071,3,11.1,9.6663,
+2018,ridge,0,TUR,Europe,8071,4,12.3,9.8504,
+2018,ridge,0,TUR,Europe,8072,1,9.7,9.4928,
+2018,ridge,0,TUR,Europe,8072,2,11.1,9.6971,
+2018,ridge,0,TUR,Europe,8072,3,12.3,9.8692,
+2018,ridge,0,TUR,Europe,8073,1,11.1,9.6604,
+2018,ridge,0,TUR,Europe,8073,2,12.3,9.9018,
+2018,ridge,0,TUR,Europe,8074,1,12.3,11.2157,
+2018,ridge,0,URY,Other Latin America,8068,4,8.781,8.3494,
+2018,ridge,0,URY,Other Latin America,8069,3,8.781,8.1952,
+2018,ridge,0,URY,Other Latin America,8069,4,8.049,7.9031,
+2018,ridge,0,URY,Other Latin America,8070,2,8.781,7.8799,
+2018,ridge,0,URY,Other Latin America,8070,3,8.049,7.7839,
+2018,ridge,0,URY,Other Latin America,8070,4,8.478,7.8999,
+2018,ridge,0,URY,Other Latin America,8071,1,8.781,7.6588,
+2018,ridge,0,URY,Other Latin America,8071,2,8.049,7.6349,
+2018,ridge,0,URY,Other Latin America,8071,3,8.478,7.7215,
+2018,ridge,0,URY,Other Latin America,8071,4,8.149,7.7616,
+2018,ridge,0,URY,Other Latin America,8072,1,8.049,8.7578,
+2018,ridge,0,URY,Other Latin America,8072,2,8.478,8.8974,
+2018,ridge,0,URY,Other Latin America,8072,3,8.149,8.9582,
+2018,ridge,0,URY,Other Latin America,8073,1,8.478,8.3494,
+2018,ridge,0,URY,Other Latin America,8073,2,8.149,8.5108,
+2018,ridge,0,URY,Other Latin America,8074,1,8.149,8.6578,
+2018,final,801,AUT,Europe,8068,4,5.342,5.5484,279
+2018,final,801,AUT,Europe,8069,3,5.342,5.452,279
+2018,final,801,AUT,Europe,8069,4,4.726,5.0108,279
+2018,final,801,AUT,Europe,8070,2,5.342,5.6636,279
+2018,final,801,AUT,Europe,8070,3,4.726,5.1564,279
+2018,final,801,AUT,Europe,8070,4,4.978,5.049,279
+2018,final,801,AUT,Europe,8071,1,5.342,5.6491,279
+2018,final,801,AUT,Europe,8071,2,4.726,5.1251,279
+2018,final,801,AUT,Europe,8071,3,4.978,4.8993,279
+2018,final,801,AUT,Europe,8071,4,4.692,4.8262,279
+2018,final,801,AUT,Europe,8072,1,4.726,4.8224,279
+2018,final,801,AUT,Europe,8072,2,4.978,4.6273,279
+2018,final,801,AUT,Europe,8072,3,4.692,4.5166,279
+2018,final,801,AUT,Europe,8073,1,4.978,4.5956,279
+2018,final,801,AUT,Europe,8073,2,4.692,4.4374,279
+2018,final,801,AUT,Europe,8074,1,4.692,4.7823,279
+2018,final,801,BEL,Europe,8068,4,6.137,6.7505,279
+2018,final,801,BEL,Europe,8069,3,6.137,6.7487,279
+2018,final,801,BEL,Europe,8069,4,6.079,6.0788,279
+2018,final,801,BEL,Europe,8070,2,6.137,6.62,279
+2018,final,801,BEL,Europe,8070,3,6.079,6.0331,279
+2018,final,801,BEL,Europe,8070,4,5.892,6.2608,279
+2018,final,801,BEL,Europe,8071,1,6.137,6.2564,279
+2018,final,801,BEL,Europe,8071,2,6.079,5.6941,279
+2018,final,801,BEL,Europe,8071,3,5.892,5.9119,279
+2018,final,801,BEL,Europe,8071,4,5.691,5.5543,279
+2018,final,801,BEL,Europe,8072,1,6.079,5.5516,279
+2018,final,801,BEL,Europe,8072,2,5.892,5.7649,279
+2018,final,801,BEL,Europe,8072,3,5.691,5.4213,279
+2018,final,801,BEL,Europe,8073,1,5.892,6.3586,279
+2018,final,801,BEL,Europe,8073,2,5.691,6.0611,279
+2018,final,801,BEL,Europe,8074,1,5.691,5.5928,279
+2018,final,801,CHE,Europe,8068,4,5.225,5.2629,279
+2018,final,801,CHE,Europe,8069,3,5.225,5.2162,279
+2018,final,801,CHE,Europe,8069,4,4.619,4.6516,279
+2018,final,801,CHE,Europe,8070,2,5.225,5.0953,279
+2018,final,801,CHE,Europe,8070,3,4.619,4.4473,279
+2018,final,801,CHE,Europe,8070,4,4.416,4.7996,279
+2018,final,801,CHE,Europe,8071,1,5.225,5.0242,279
+2018,final,801,CHE,Europe,8071,2,4.619,4.3766,279
+2018,final,801,CHE,Europe,8071,3,4.416,4.7784,279
+2018,final,801,CHE,Europe,8071,4,4.596,4.3625,279
+2018,final,801,CHE,Europe,8072,1,4.619,4.4742,279
+2018,final,801,CHE,Europe,8072,2,4.416,4.8524,279
+2018,final,801,CHE,Europe,8072,3,4.596,4.5235,279
+2018,final,801,CHE,Europe,8073,1,4.416,4.9886,279
+2018,final,801,CHE,Europe,8073,2,4.596,4.7014,279
+2018,final,801,CHE,Europe,8074,1,4.596,4.0246,279
+2018,final,801,CHL,Pacific Alliance,8069,3,7.787,6.9521,279
+2018,final,801,CHL,Pacific Alliance,8069,4,7.763,6.8041,279
+2018,final,801,CHL,Pacific Alliance,8070,2,7.787,7.0101,279
+2018,final,801,CHL,Pacific Alliance,8070,3,7.763,6.8318,279
+2018,final,801,CHL,Pacific Alliance,8070,4,7.766,6.6254,279
+2018,final,801,CHL,Pacific Alliance,8071,1,7.787,7.1604,279
+2018,final,801,CHL,Pacific Alliance,8071,2,7.763,6.9872,279
+2018,final,801,CHL,Pacific Alliance,8071,3,7.766,6.911,279
+2018,final,801,CHL,Pacific Alliance,8071,4,7.381,6.3754,279
+2018,final,801,CHL,Pacific Alliance,8072,1,7.763,7.5655,279
+2018,final,801,CHL,Pacific Alliance,8072,2,7.766,7.4087,279
+2018,final,801,CHL,Pacific Alliance,8072,3,7.381,6.9238,279
+2018,final,801,CHL,Pacific Alliance,8073,1,7.766,7.6729,279
+2018,final,801,CHL,Pacific Alliance,8073,2,7.381,7.2279,279
+2018,final,801,CHL,Pacific Alliance,8074,1,7.381,7.4694,279
+2018,final,801,COL,Pacific Alliance,8068,4,10.454,10.1252,279
+2018,final,801,COL,Pacific Alliance,8069,3,10.454,10.015,279
+2018,final,801,COL,Pacific Alliance,8069,4,9.011,8.7463,279
+2018,final,801,COL,Pacific Alliance,8070,2,10.454,10.2513,279
+2018,final,801,COL,Pacific Alliance,8070,3,9.011,9.1164,279
+2018,final,801,COL,Pacific Alliance,8070,4,9.197,8.9727,279
+2018,final,801,COL,Pacific Alliance,8071,1,10.454,10.3954,279
+2018,final,801,COL,Pacific Alliance,8071,2,9.011,9.3056,279
+2018,final,801,COL,Pacific Alliance,8071,3,9.197,9.0662,279
+2018,final,801,COL,Pacific Alliance,8071,4,8.803,8.201,279
+2018,final,801,COL,Pacific Alliance,8072,1,9.011,9.2757,279
+2018,final,801,COL,Pacific Alliance,8072,2,9.197,9.1274,279
+2018,final,801,COL,Pacific Alliance,8072,3,8.803,8.2167,279
+2018,final,801,COL,Pacific Alliance,8073,1,9.197,9.0455,279
+2018,final,801,COL,Pacific Alliance,8073,2,8.803,8.2933,279
+2018,final,801,COL,Pacific Alliance,8074,1,8.803,8.5211,279
+2018,final,801,CYP,Europe,8068,4,10.79,11.187,279
+2018,final,801,CYP,Europe,8069,3,10.79,10.2913,279
+2018,final,801,CYP,Europe,8069,4,7.525,8.2885,279
+2018,final,801,CYP,Europe,8070,2,10.79,10.069,279
+2018,final,801,CYP,Europe,8070,3,7.525,8.237,279
+2018,final,801,CYP,Europe,8070,4,8.116,7.5785,279
+2018,final,801,CYP,Europe,8071,1,10.79,10.6225,279
+2018,final,801,CYP,Europe,8071,2,7.525,8.7281,279
+2018,final,801,CYP,Europe,8071,3,8.116,8.2648,279
+2018,final,801,CYP,Europe,8071,4,7.617,7.9109,279
+2018,final,801,CYP,Europe,8072,1,7.525,9.1228,279
+2018,final,801,CYP,Europe,8072,2,8.116,8.6242,279
+2018,final,801,CYP,Europe,8072,3,7.617,8.3193,279
+2018,final,801,CYP,Europe,8073,1,8.116,7.2996,279
+2018,final,801,CYP,Europe,8073,2,7.617,6.9002,279
+2018,final,801,CYP,Europe,8074,1,7.617,7.7237,279
+2018,final,801,CZE,Europe,8068,4,2.408,2.5332,279
+2018,final,801,CZE,Europe,8069,3,2.408,2.7151,279
+2018,final,801,CZE,Europe,8069,4,2.186,2.2397,279
+2018,final,801,CZE,Europe,8070,2,2.408,2.5982,279
+2018,final,801,CZE,Europe,8070,3,2.186,2.1051,279
+2018,final,801,CZE,Europe,8070,4,2.348,2.2026,279
+2018,final,801,CZE,Europe,8071,1,2.408,2.5899,279
+2018,final,801,CZE,Europe,8071,2,2.186,2.0752,279
+2018,final,801,CZE,Europe,8071,3,2.348,2.1821,279
+2018,final,801,CZE,Europe,8071,4,2.042,2.1295,279
+2018,final,801,CZE,Europe,8072,1,2.186,1.9287,279
+2018,final,801,CZE,Europe,8072,2,2.348,2.0234,279
+2018,final,801,CZE,Europe,8072,3,2.042,2.0727,279
+2018,final,801,CZE,Europe,8073,1,2.348,2.3622,279
+2018,final,801,CZE,Europe,8073,2,2.042,2.383,279
+2018,final,801,CZE,Europe,8074,1,2.042,2.4319,279
+2018,final,801,DEU,Europe,8068,4,3.653,3.4345,279
+2018,final,801,DEU,Europe,8069,3,3.653,3.7474,279
+2018,final,801,DEU,Europe,8069,4,3.456,3.25,279
+2018,final,801,DEU,Europe,8070,2,3.653,3.7843,279
+2018,final,801,DEU,Europe,8070,3,3.456,3.2639,279
+2018,final,801,DEU,Europe,8070,4,3.324,3.0554,279
+2018,final,801,DEU,Europe,8071,1,3.653,3.9003,279
+2018,final,801,DEU,Europe,8071,2,3.456,3.3017,279
+2018,final,801,DEU,Europe,8071,3,3.324,3.0437,279
+2018,final,801,DEU,Europe,8071,4,3.106,2.8627,279
+2018,final,801,DEU,Europe,8072,1,3.456,3.17,279
+2018,final,801,DEU,Europe,8072,2,3.324,2.9259,279
+2018,final,801,DEU,Europe,8072,3,3.106,2.7456,279
+2018,final,801,DEU,Europe,8073,1,3.324,3.325,279
+2018,final,801,DEU,Europe,8073,2,3.106,3.1459,279
+2018,final,801,DEU,Europe,8074,1,3.106,3.2859,279
+2018,final,801,DOM,Other Latin America,8068,4,5.474,5.4346,279
+2018,final,801,DOM,Other Latin America,8069,3,5.474,5.1495,279
+2018,final,801,DOM,Other Latin America,8069,4,6.065,4.7417,279
+2018,final,801,DOM,Other Latin America,8070,2,5.474,5.1125,279
+2018,final,801,DOM,Other Latin America,8070,3,6.065,4.4894,279
+2018,final,801,DOM,Other Latin America,8070,4,5.834,4.8659,279
+2018,final,801,DOM,Other Latin America,8071,1,5.474,5.293,279
+2018,final,801,DOM,Other Latin America,8071,2,6.065,4.6883,279
+2018,final,801,DOM,Other Latin America,8071,3,5.834,4.8533,279
+2018,final,801,DOM,Other Latin America,8071,4,6.065,4.3211,279
+2018,final,801,DOM,Other Latin America,8072,1,6.065,4.909,279
+2018,final,801,DOM,Other Latin America,8072,2,5.834,5.0426,279
+2018,final,801,DOM,Other Latin America,8072,3,6.065,4.3789,279
+2018,final,801,DOM,Other Latin America,8073,1,5.834,6.257,279
+2018,final,801,DOM,Other Latin America,8073,2,6.065,5.6079,279
+2018,final,801,DOM,Other Latin America,8074,1,6.065,5.2033,279
+2018,final,801,FIN,Europe,8068,4,8.759,8.8991,279
+2018,final,801,FIN,Europe,8069,3,8.759,9.0508,279
+2018,final,801,FIN,Europe,8069,4,8.172,9.7664,279
+2018,final,801,FIN,Europe,8070,2,8.759,9.0005,279
+2018,final,801,FIN,Europe,8070,3,8.172,9.6264,279
+2018,final,801,FIN,Europe,8070,4,6.521,7.4429,279
+2018,final,801,FIN,Europe,8071,1,8.759,8.6652,279
+2018,final,801,FIN,Europe,8071,2,8.172,9.1294,279
+2018,final,801,FIN,Europe,8071,3,6.521,6.9003,279
+2018,final,801,FIN,Europe,8071,4,5.978,7.0504,279
+2018,final,801,FIN,Europe,8072,1,8.172,9.2368,279
+2018,final,801,FIN,Europe,8072,2,6.521,7.0005,279
+2018,final,801,FIN,Europe,8072,3,5.978,7.1718,279
+2018,final,801,FIN,Europe,8073,1,6.521,5.9495,279
+2018,final,801,FIN,Europe,8073,2,5.978,6.23,279
+2018,final,801,FIN,Europe,8074,1,5.978,6.7782,279
+2018,final,801,GRC,Europe,8068,4,21.068,21.3683,279
+2018,final,801,GRC,Europe,8069,3,21.068,20.5869,279
+2018,final,801,GRC,Europe,8069,4,18.939,18.9727,279
+2018,final,801,GRC,Europe,8070,2,21.068,20.1495,279
+2018,final,801,GRC,Europe,8070,3,18.939,18.748,279
+2018,final,801,GRC,Europe,8070,4,17.881,18.2298,279
+2018,final,801,GRC,Europe,8071,1,21.068,21.0058,279
+2018,final,801,GRC,Europe,8071,2,18.939,19.427,279
+2018,final,801,GRC,Europe,8071,3,17.881,18.8356,279
+2018,final,801,GRC,Europe,8071,4,18.617,19.517,279
+2018,final,801,GRC,Europe,8072,1,18.939,19.4521,279
+2018,final,801,GRC,Europe,8072,2,17.881,18.8854,279
+2018,final,801,GRC,Europe,8072,3,18.617,19.3717,279
+2018,final,801,GRC,Europe,8073,1,17.881,18.25,279
+2018,final,801,GRC,Europe,8073,2,18.617,18.4864,279
+2018,final,801,GRC,Europe,8074,1,18.617,18.0619,279
+2018,final,801,HUN,Europe,8068,4,3.795,4.0887,279
+2018,final,801,HUN,Europe,8069,3,3.795,4.3855,279
+2018,final,801,HUN,Europe,8069,4,3.515,3.9051,279
+2018,final,801,HUN,Europe,8070,2,3.795,4.2266,279
+2018,final,801,HUN,Europe,8070,3,3.515,3.8107,279
+2018,final,801,HUN,Europe,8070,4,3.767,3.7869,279
+2018,final,801,HUN,Europe,8071,1,3.795,4.2608,279
+2018,final,801,HUN,Europe,8071,2,3.515,3.7989,279
+2018,final,801,HUN,Europe,8071,3,3.767,3.8216,279
+2018,final,801,HUN,Europe,8071,4,3.591,3.7692,279
+2018,final,801,HUN,Europe,8072,1,3.515,3.3561,279
+2018,final,801,HUN,Europe,8072,2,3.767,3.3591,279
+2018,final,801,HUN,Europe,8072,3,3.591,3.3137,279
+2018,final,801,HUN,Europe,8073,1,3.767,3.4948,279
+2018,final,801,HUN,Europe,8073,2,3.591,3.3851,279
+2018,final,801,HUN,Europe,8074,1,3.591,3.7517,279
+2018,final,801,ITA,Europe,8068,4,11.521,11.6692,279
+2018,final,801,ITA,Europe,8069,3,11.521,11.3975,279
+2018,final,801,ITA,Europe,8069,4,10.614,10.5301,279
+2018,final,801,ITA,Europe,8070,2,11.521,11.6986,279
+2018,final,801,ITA,Europe,8070,3,10.614,10.8079,279
+2018,final,801,ITA,Europe,8070,4,9.269,10.2514,279
+2018,final,801,ITA,Europe,8071,1,11.521,11.3011,279
+2018,final,801,ITA,Europe,8071,2,10.614,10.3253,279
+2018,final,801,ITA,Europe,8071,3,9.269,9.844,279
+2018,final,801,ITA,Europe,8071,4,10.739,10.8345,279
+2018,final,801,ITA,Europe,8072,1,10.614,10.7419,279
+2018,final,801,ITA,Europe,8072,2,9.269,10.1987,279
+2018,final,801,ITA,Europe,8072,3,10.739,11.0351,279
+2018,final,801,ITA,Europe,8073,1,9.269,10.0441,279
+2018,final,801,ITA,Europe,8073,2,10.739,10.8776,279
+2018,final,801,ITA,Europe,8074,1,10.739,10.342,279
+2018,final,801,LTU,Europe,8068,4,7.163,6.4614,279
+2018,final,801,LTU,Europe,8069,3,7.163,6.7365,279
+2018,final,801,LTU,Europe,8069,4,5.9,5.3614,279
+2018,final,801,LTU,Europe,8070,2,7.163,7.1404,279
+2018,final,801,LTU,Europe,8070,3,5.9,5.9227,279
+2018,final,801,LTU,Europe,8070,4,5.57,5.0466,279
+2018,final,801,LTU,Europe,8071,1,7.163,7.0842,279
+2018,final,801,LTU,Europe,8071,2,5.9,5.9756,279
+2018,final,801,LTU,Europe,8071,3,5.57,5.1931,279
+2018,final,801,LTU,Europe,8071,4,5.972,5.0733,279
+2018,final,801,LTU,Europe,8072,1,5.9,6.0139,279
+2018,final,801,LTU,Europe,8072,2,5.57,5.4296,279
+2018,final,801,LTU,Europe,8072,3,5.972,5.4357,279
+2018,final,801,LTU,Europe,8073,1,5.57,5.219,279
+2018,final,801,LTU,Europe,8073,2,5.972,5.4465,279
+2018,final,801,LTU,Europe,8074,1,5.972,5.7831,279
+2018,final,801,MEX,Pacific Alliance,8068,4,3.108,3.1947,279
+2018,final,801,MEX,Pacific Alliance,8069,3,3.108,3.475,279
+2018,final,801,MEX,Pacific Alliance,8069,4,3.315,3.3673,279
+2018,final,801,MEX,Pacific Alliance,8070,2,3.108,3.3728,279
+2018,final,801,MEX,Pacific Alliance,8070,3,3.315,3.2382,279
+2018,final,801,MEX,Pacific Alliance,8070,4,3.425,3.6957,279
+2018,final,801,MEX,Pacific Alliance,8071,1,3.108,3.6367,279
+2018,final,801,MEX,Pacific Alliance,8071,2,3.315,3.5381,279
+2018,final,801,MEX,Pacific Alliance,8071,3,3.425,4.0482,279
+2018,final,801,MEX,Pacific Alliance,8071,4,3.246,3.7035,279
+2018,final,801,MEX,Pacific Alliance,8072,1,3.315,3.1399,279
+2018,final,801,MEX,Pacific Alliance,8072,2,3.425,3.6274,279
+2018,final,801,MEX,Pacific Alliance,8072,3,3.246,3.37,279
+2018,final,801,MEX,Pacific Alliance,8073,1,3.425,3.9431,279
+2018,final,801,MEX,Pacific Alliance,8073,2,3.246,3.6905,279
+2018,final,801,MEX,Pacific Alliance,8074,1,3.246,3.2664,279
+2018,final,801,MKD,Balkans,8068,4,22.346,22.2269,279
+2018,final,801,MKD,Balkans,8069,3,22.346,22.3077,279
+2018,final,801,MKD,Balkans,8069,4,21.513,21.2928,279
+2018,final,801,MKD,Balkans,8070,2,22.346,22.14,279
+2018,final,801,MKD,Balkans,8070,3,21.513,21.0384,279
+2018,final,801,MKD,Balkans,8070,4,21.024,20.2469,279
+2018,final,801,MKD,Balkans,8071,1,22.346,22.0292,279
+2018,final,801,MKD,Balkans,8071,2,21.513,20.9243,279
+2018,final,801,MKD,Balkans,8071,3,21.024,20.0736,279
+2018,final,801,MKD,Balkans,8071,4,19.962,20.3274,279
+2018,final,801,MKD,Balkans,8072,1,21.513,21.1708,279
+2018,final,801,MKD,Balkans,8072,2,21.024,20.2239,279
+2018,final,801,MKD,Balkans,8072,3,19.962,20.2591,279
+2018,final,801,MKD,Balkans,8073,1,21.024,20.6805,279
+2018,final,801,MKD,Balkans,8073,2,19.962,20.4198,279
+2018,final,801,MKD,Balkans,8074,1,19.962,20.6625,279
+2018,final,801,MNE,Balkans,8068,4,16.161,16.8248,279
+2018,final,801,MNE,Balkans,8069,3,16.161,15.8913,279
+2018,final,801,MNE,Balkans,8069,4,14.474,14.4756,279
+2018,final,801,MNE,Balkans,8070,2,16.161,16.1615,279
+2018,final,801,MNE,Balkans,8070,3,14.474,14.5855,279
+2018,final,801,MNE,Balkans,8070,4,14.118,13.6621,279
+2018,final,801,MNE,Balkans,8071,1,16.161,17.1721,279
+2018,final,801,MNE,Balkans,8071,2,14.474,15.819,279
+2018,final,801,MNE,Balkans,8071,3,14.118,14.886,279
+2018,final,801,MNE,Balkans,8071,4,16.071,16.0314,279
+2018,final,801,MNE,Balkans,8072,1,14.474,15.084,279
+2018,final,801,MNE,Balkans,8072,2,14.118,14.448,279
+2018,final,801,MNE,Balkans,8072,3,16.071,15.2026,279
+2018,final,801,MNE,Balkans,8073,1,14.118,14.4235,279
+2018,final,801,MNE,Balkans,8073,2,16.071,15.2459,279
+2018,final,801,MNE,Balkans,8074,1,16.071,15.4153,279
+2018,final,801,NLD,Europe,8068,4,4.368,4.5903,279
+2018,final,801,NLD,Europe,8069,3,4.368,4.6409,279
+2018,final,801,NLD,Europe,8069,4,3.876,4.0752,279
+2018,final,801,NLD,Europe,8070,2,4.368,4.6047,279
+2018,final,801,NLD,Europe,8070,3,3.876,4.0209,279
+2018,final,801,NLD,Europe,8070,4,3.58,3.6167,279
+2018,final,801,NLD,Europe,8071,1,4.368,4.565,279
+2018,final,801,NLD,Europe,8071,2,3.876,3.9466,279
+2018,final,801,NLD,Europe,8071,3,3.58,3.4825,279
+2018,final,801,NLD,Europe,8071,4,3.507,3.4934,279
+2018,final,801,NLD,Europe,8072,1,3.876,3.7883,279
+2018,final,801,NLD,Europe,8072,2,3.58,3.3403,279
+2018,final,801,NLD,Europe,8072,3,3.507,3.2504,279
+2018,final,801,NLD,Europe,8073,1,3.58,3.4691,279
+2018,final,801,NLD,Europe,8073,2,3.507,3.3559,279
+2018,final,801,NLD,Europe,8074,1,3.507,3.5144,279
+2018,final,801,NOR,Europe,8068,4,3.899,3.9891,279
+2018,final,801,NOR,Europe,8069,3,3.899,4.031,279
+2018,final,801,NOR,Europe,8069,4,3.825,4.1416,279
+2018,final,801,NOR,Europe,8070,2,3.899,3.9608,279
+2018,final,801,NOR,Europe,8070,3,3.825,4.0843,279
+2018,final,801,NOR,Europe,8070,4,3.991,3.9639,279
+2018,final,801,NOR,Europe,8071,1,3.899,4.1991,279
+2018,final,801,NOR,Europe,8071,2,3.825,4.346,279
+2018,final,801,NOR,Europe,8071,3,3.991,4.3326,279
+2018,final,801,NOR,Europe,8071,4,3.484,4.1761,279
+2018,final,801,NOR,Europe,8072,1,3.825,4.2334,279
+2018,final,801,NOR,Europe,8072,2,3.991,4.3851,279
+2018,final,801,NOR,Europe,8072,3,3.484,4.3697,279
+2018,final,801,NOR,Europe,8073,1,3.991,3.9827,279
+2018,final,801,NOR,Europe,8073,2,3.484,3.9678,279
+2018,final,801,NOR,Europe,8074,1,3.484,3.9572,279
+2018,final,801,PER,Pacific Alliance,8068,4,4.642,5.0678,279
+2018,final,801,PER,Pacific Alliance,8069,3,4.642,5.3111,279
+2018,final,801,PER,Pacific Alliance,8069,4,3.51,4.2682,279
+2018,final,801,PER,Pacific Alliance,8070,2,4.642,4.7587,279
+2018,final,801,PER,Pacific Alliance,8070,3,3.51,3.9233,279
+2018,final,801,PER,Pacific Alliance,8070,4,3.686,3.7676,279
+2018,final,801,PER,Pacific Alliance,8071,1,4.642,4.7675,279
+2018,final,801,PER,Pacific Alliance,8071,2,3.51,3.8163,279
+2018,final,801,PER,Pacific Alliance,8071,3,3.686,3.7294,279
+2018,final,801,PER,Pacific Alliance,8071,4,2.951,3.4504,279
+2018,final,801,PER,Pacific Alliance,8072,1,3.51,3.5605,279
+2018,final,801,PER,Pacific Alliance,8072,2,3.686,3.525,279
+2018,final,801,PER,Pacific Alliance,8072,3,2.951,3.1893,279
+2018,final,801,PER,Pacific Alliance,8073,1,3.686,3.3898,279
+2018,final,801,PER,Pacific Alliance,8073,2,2.951,3.1006,279
+2018,final,801,PER,Pacific Alliance,8074,1,2.951,3.3981,279
+2018,final,801,POL,Europe,8068,4,4.15,4.8501,279
+2018,final,801,POL,Europe,8069,3,4.15,5.226,279
+2018,final,801,POL,Europe,8069,4,3.594,4.6062,279
+2018,final,801,POL,Europe,8070,2,4.15,5.3369,279
+2018,final,801,POL,Europe,8070,3,3.594,4.7286,279
+2018,final,801,POL,Europe,8070,4,3.817,4.5179,279
+2018,final,801,POL,Europe,8071,1,4.15,5.1698,279
+2018,final,801,POL,Europe,8071,2,3.594,4.5558,279
+2018,final,801,POL,Europe,8071,3,3.817,4.2985,279
+2018,final,801,POL,Europe,8071,4,3.779,4.3156,279
+2018,final,801,POL,Europe,8072,1,3.594,3.4807,279
+2018,final,801,POL,Europe,8072,2,3.817,3.202,279
+2018,final,801,POL,Europe,8072,3,3.779,3.3125,279
+2018,final,801,POL,Europe,8073,1,3.817,3.266,279
+2018,final,801,POL,Europe,8073,2,3.779,3.2154,279
+2018,final,801,POL,Europe,8074,1,3.779,3.7486,279
+2018,final,801,PRT,Europe,8068,4,7.846,8.4287,279
+2018,final,801,PRT,Europe,8069,3,7.846,8.2455,279
+2018,final,801,PRT,Europe,8069,4,6.733,7.4125,279
+2018,final,801,PRT,Europe,8070,2,7.846,8.2956,279
+2018,final,801,PRT,Europe,8070,3,6.733,7.4253,279
+2018,final,801,PRT,Europe,8070,4,6.704,7.178,279
+2018,final,801,PRT,Europe,8071,1,7.846,8.0245,279
+2018,final,801,PRT,Europe,8071,2,6.733,7.1858,279
+2018,final,801,PRT,Europe,8071,3,6.704,6.7953,279
+2018,final,801,PRT,Europe,8071,4,6.587,6.7633,279
+2018,final,801,PRT,Europe,8072,1,6.733,6.9364,279
+2018,final,801,PRT,Europe,8072,2,6.704,6.6082,279
+2018,final,801,PRT,Europe,8072,3,6.587,6.5305,279
+2018,final,801,PRT,Europe,8073,1,6.704,6.437,279
+2018,final,801,PRT,Europe,8073,2,6.587,6.3428,279
+2018,final,801,PRT,Europe,8074,1,6.587,6.5695,279
+2018,final,801,ROU,Europe,8068,4,4.654,4.8075,279
+2018,final,801,ROU,Europe,8069,3,4.654,5.107,279
+2018,final,801,ROU,Europe,8069,4,4.122,4.3641,279
+2018,final,801,ROU,Europe,8070,2,4.654,5.048,279
+2018,final,801,ROU,Europe,8070,3,4.122,4.394,279
+2018,final,801,ROU,Europe,8070,4,3.872,4.4909,279
+2018,final,801,ROU,Europe,8071,1,4.654,4.9879,279
+2018,final,801,ROU,Europe,8071,2,4.122,4.2539,279
+2018,final,801,ROU,Europe,8071,3,3.872,4.3206,279
+2018,final,801,ROU,Europe,8071,4,4.114,4.9751,279
+2018,final,801,ROU,Europe,8072,1,4.122,3.8254,279
+2018,final,801,ROU,Europe,8072,2,3.872,3.9607,279
+2018,final,801,ROU,Europe,8072,3,4.114,4.5366,279
+2018,final,801,ROU,Europe,8073,1,3.872,4.0147,279
+2018,final,801,ROU,Europe,8073,2,4.114,4.4681,279
+2018,final,801,ROU,Europe,8074,1,4.114,4.3835,279
+2018,final,801,SRB,Balkans,8068,4,14.852,14.0968,279
+2018,final,801,SRB,Balkans,8069,3,14.852,12.6331,279
+2018,final,801,SRB,Balkans,8069,4,11.977,11.4,279
+2018,final,801,SRB,Balkans,8070,2,14.852,13.9422,279
+2018,final,801,SRB,Balkans,8070,3,11.977,12.3371,279
+2018,final,801,SRB,Balkans,8070,4,11.267,11.6171,279
+2018,final,801,SRB,Balkans,8071,1,14.852,14.8584,279
+2018,final,801,SRB,Balkans,8071,2,11.977,13.1573,279
+2018,final,801,SRB,Balkans,8071,3,11.267,11.9547,279
+2018,final,801,SRB,Balkans,8071,4,12.929,12.4113,279
+2018,final,801,SRB,Balkans,8072,1,11.977,12.9162,279
+2018,final,801,SRB,Balkans,8072,2,11.267,11.5575,279
+2018,final,801,SRB,Balkans,8072,3,12.929,11.6899,279
+2018,final,801,SRB,Balkans,8073,1,11.267,11.1686,279
+2018,final,801,SRB,Balkans,8073,2,12.929,11.2708,279
+2018,final,801,SRB,Balkans,8074,1,12.929,11.9275,279
+2018,final,801,SVN,Europe,8068,4,5.933,6.0702,279
+2018,final,801,SVN,Europe,8069,3,5.933,6.059,279
+2018,final,801,SVN,Europe,8069,4,5.19,5.0458,279
+2018,final,801,SVN,Europe,8070,2,5.933,6.3957,279
+2018,final,801,SVN,Europe,8070,3,5.19,5.3717,279
+2018,final,801,SVN,Europe,8070,4,4.979,5.053,279
+2018,final,801,SVN,Europe,8071,1,5.933,5.7468,279
+2018,final,801,SVN,Europe,8071,2,5.19,4.7917,279
+2018,final,801,SVN,Europe,8071,3,4.979,4.2989,279
+2018,final,801,SVN,Europe,8071,4,4.335,4.3169,279
+2018,final,801,SVN,Europe,8072,1,5.19,4.9492,279
+2018,final,801,SVN,Europe,8072,2,4.979,4.5688,279
+2018,final,801,SVN,Europe,8072,3,4.335,4.5224,279
+2018,final,801,SVN,Europe,8073,1,4.979,4.8355,279
+2018,final,801,SVN,Europe,8073,2,4.335,4.8771,279
+2018,final,801,SVN,Europe,8074,1,4.335,4.9524,279
+2018,final,801,SWE,Europe,8068,4,6.665,6.7555,279
+2018,final,801,SWE,Europe,8069,3,6.665,6.8586,279
+2018,final,801,SWE,Europe,8069,4,6.871,6.9216,279
+2018,final,801,SWE,Europe,8070,2,6.665,6.9576,279
+2018,final,801,SWE,Europe,8070,3,6.871,7.1147,279
+2018,final,801,SWE,Europe,8070,4,6.028,5.9413,279
+2018,final,801,SWE,Europe,8071,1,6.665,6.8808,279
+2018,final,801,SWE,Europe,8071,2,6.871,6.9623,279
+2018,final,801,SWE,Europe,8071,3,6.028,5.8381,279
+2018,final,801,SWE,Europe,8071,4,5.894,5.6098,279
+2018,final,801,SWE,Europe,8072,1,6.871,6.7755,279
+2018,final,801,SWE,Europe,8072,2,6.028,5.7499,279
+2018,final,801,SWE,Europe,8072,3,5.894,5.4575,279
+2018,final,801,SWE,Europe,8073,1,6.028,5.7844,279
+2018,final,801,SWE,Europe,8073,2,5.894,5.5554,279
+2018,final,801,SWE,Europe,8074,1,5.894,5.8868,279
+2018,final,801,TUR,Europe,8068,4,10.6,11.5344,279
+2018,final,801,TUR,Europe,8069,3,10.6,11.5784,279
+2018,final,801,TUR,Europe,8069,4,9.7,9.4996,279
+2018,final,801,TUR,Europe,8070,2,10.6,11.1085,279
+2018,final,801,TUR,Europe,8070,3,9.7,9.3474,279
+2018,final,801,TUR,Europe,8070,4,11.1,10.0339,279
+2018,final,801,TUR,Europe,8071,1,10.6,10.8956,279
+2018,final,801,TUR,Europe,8071,2,9.7,8.7272,279
+2018,final,801,TUR,Europe,8071,3,11.1,9.3259,279
+2018,final,801,TUR,Europe,8071,4,12.3,9.7723,279
+2018,final,801,TUR,Europe,8072,1,9.7,8.3558,279
+2018,final,801,TUR,Europe,8072,2,11.1,9.1248,279
+2018,final,801,TUR,Europe,8072,3,12.3,9.4932,279
+2018,final,801,TUR,Europe,8073,1,11.1,10.1475,279
+2018,final,801,TUR,Europe,8073,2,12.3,10.6396,279
+2018,final,801,TUR,Europe,8074,1,12.3,11.2894,279
+2018,final,801,URY,Other Latin America,8068,4,8.781,8.4055,279
+2018,final,801,URY,Other Latin America,8069,3,8.781,8.2904,279
+2018,final,801,URY,Other Latin America,8069,4,8.049,8.3635,279
+2018,final,801,URY,Other Latin America,8070,2,8.781,7.6417,279
+2018,final,801,URY,Other Latin America,8070,3,8.049,7.7063,279
+2018,final,801,URY,Other Latin America,8070,4,8.478,7.6329,279
+2018,final,801,URY,Other Latin America,8071,1,8.781,8.0661,279
+2018,final,801,URY,Other Latin America,8071,2,8.049,8.1605,279
+2018,final,801,URY,Other Latin America,8071,3,8.478,8.0736,279
+2018,final,801,URY,Other Latin America,8071,4,8.149,7.7428,279
+2018,final,801,URY,Other Latin America,8072,1,8.049,8.8241,279
+2018,final,801,URY,Other Latin America,8072,2,8.478,8.8893,279
+2018,final,801,URY,Other Latin America,8072,3,8.149,8.4432,279
+2018,final,801,URY,Other Latin America,8073,1,8.478,8.2679,279
+2018,final,801,URY,Other Latin America,8073,2,8.149,8.1276,279
+2018,final,801,URY,Other Latin America,8074,1,8.149,8.3708,279
+2018,final,802,AUT,Europe,8068,4,5.342,5.1098,275
+2018,final,802,AUT,Europe,8069,3,5.342,5.2337,275
+2018,final,802,AUT,Europe,8069,4,4.726,4.5884,275
+2018,final,802,AUT,Europe,8070,2,5.342,5.4898,275
+2018,final,802,AUT,Europe,8070,3,4.726,4.7984,275
+2018,final,802,AUT,Europe,8070,4,4.978,4.6089,275
+2018,final,802,AUT,Europe,8071,1,5.342,5.5897,275
+2018,final,802,AUT,Europe,8071,2,4.726,4.8981,275
+2018,final,802,AUT,Europe,8071,3,4.978,4.6943,275
+2018,final,802,AUT,Europe,8071,4,4.692,4.5357,275
+2018,final,802,AUT,Europe,8072,1,4.726,4.6924,275
+2018,final,802,AUT,Europe,8072,2,4.978,4.4651,275
+2018,final,802,AUT,Europe,8072,3,4.692,4.2873,275
+2018,final,802,AUT,Europe,8073,1,4.978,4.5205,275
+2018,final,802,AUT,Europe,8073,2,4.692,4.308,275
+2018,final,802,AUT,Europe,8074,1,4.692,4.7596,275
+2018,final,802,BEL,Europe,8068,4,6.137,7.0176,275
+2018,final,802,BEL,Europe,8069,3,6.137,6.87,275
+2018,final,802,BEL,Europe,8069,4,6.079,6.1846,275
+2018,final,802,BEL,Europe,8070,2,6.137,6.8077,275
+2018,final,802,BEL,Europe,8070,3,6.079,6.2127,275
+2018,final,802,BEL,Europe,8070,4,5.892,6.4289,275
+2018,final,802,BEL,Europe,8071,1,6.137,6.2931,275
+2018,final,802,BEL,Europe,8071,2,6.079,5.6345,275
+2018,final,802,BEL,Europe,8071,3,5.892,5.9983,275
+2018,final,802,BEL,Europe,8071,4,5.691,5.582,275
+2018,final,802,BEL,Europe,8072,1,6.079,5.3803,275
+2018,final,802,BEL,Europe,8072,2,5.892,5.6763,275
+2018,final,802,BEL,Europe,8072,3,5.691,5.3695,275
+2018,final,802,BEL,Europe,8073,1,5.892,6.2871,275
+2018,final,802,BEL,Europe,8073,2,5.691,5.9171,275
+2018,final,802,BEL,Europe,8074,1,5.691,5.4554,275
+2018,final,802,CHE,Europe,8068,4,5.225,4.9974,275
+2018,final,802,CHE,Europe,8069,3,5.225,5.0719,275
+2018,final,802,CHE,Europe,8069,4,4.619,4.3958,275
+2018,final,802,CHE,Europe,8070,2,5.225,4.9844,275
+2018,final,802,CHE,Europe,8070,3,4.619,4.2313,275
+2018,final,802,CHE,Europe,8070,4,4.416,4.5634,275
+2018,final,802,CHE,Europe,8071,1,5.225,4.997,275
+2018,final,802,CHE,Europe,8071,2,4.619,4.2282,275
+2018,final,802,CHE,Europe,8071,3,4.416,4.571,275
+2018,final,802,CHE,Europe,8071,4,4.596,4.1734,275
+2018,final,802,CHE,Europe,8072,1,4.619,4.4423,275
+2018,final,802,CHE,Europe,8072,2,4.416,4.7393,275
+2018,final,802,CHE,Europe,8072,3,4.596,4.2285,275
+2018,final,802,CHE,Europe,8073,1,4.416,4.8484,275
+2018,final,802,CHE,Europe,8073,2,4.596,4.2871,275
+2018,final,802,CHE,Europe,8074,1,4.596,3.8116,275
+2018,final,802,CHL,Pacific Alliance,8069,3,7.787,7.8095,275
+2018,final,802,CHL,Pacific Alliance,8069,4,7.763,7.7822,275
+2018,final,802,CHL,Pacific Alliance,8070,2,7.787,7.3625,275
+2018,final,802,CHL,Pacific Alliance,8070,3,7.763,7.384,275
+2018,final,802,CHL,Pacific Alliance,8070,4,7.766,7.2579,275
+2018,final,802,CHL,Pacific Alliance,8071,1,7.787,7.2662,275
+2018,final,802,CHL,Pacific Alliance,8071,2,7.763,7.1776,275
+2018,final,802,CHL,Pacific Alliance,8071,3,7.766,7.1743,275
+2018,final,802,CHL,Pacific Alliance,8071,4,7.381,6.6084,275
+2018,final,802,CHL,Pacific Alliance,8072,1,7.763,7.4887,275
+2018,final,802,CHL,Pacific Alliance,8072,2,7.766,7.2815,275
+2018,final,802,CHL,Pacific Alliance,8072,3,7.381,6.7712,275
+2018,final,802,CHL,Pacific Alliance,8073,1,7.766,7.468,275
+2018,final,802,CHL,Pacific Alliance,8073,2,7.381,6.8403,275
+2018,final,802,CHL,Pacific Alliance,8074,1,7.381,7.1335,275
+2018,final,802,COL,Pacific Alliance,8068,4,10.454,10.4206,275
+2018,final,802,COL,Pacific Alliance,8069,3,10.454,10.236,275
+2018,final,802,COL,Pacific Alliance,8069,4,9.011,9.0661,275
+2018,final,802,COL,Pacific Alliance,8070,2,10.454,10.5036,275
+2018,final,802,COL,Pacific Alliance,8070,3,9.011,9.5063,275
+2018,final,802,COL,Pacific Alliance,8070,4,9.197,9.4116,275
+2018,final,802,COL,Pacific Alliance,8071,1,10.454,10.5247,275
+2018,final,802,COL,Pacific Alliance,8071,2,9.011,9.6428,275
+2018,final,802,COL,Pacific Alliance,8071,3,9.197,9.7194,275
+2018,final,802,COL,Pacific Alliance,8071,4,8.803,9.1081,275
+2018,final,802,COL,Pacific Alliance,8072,1,9.011,9.4576,275
+2018,final,802,COL,Pacific Alliance,8072,2,9.197,9.5378,275
+2018,final,802,COL,Pacific Alliance,8072,3,8.803,8.8981,275
+2018,final,802,COL,Pacific Alliance,8073,1,9.197,9.1073,275
+2018,final,802,COL,Pacific Alliance,8073,2,8.803,8.5351,275
+2018,final,802,COL,Pacific Alliance,8074,1,8.803,8.6341,275
+2018,final,802,CYP,Europe,8068,4,10.79,11.0948,275
+2018,final,802,CYP,Europe,8069,3,10.79,10.8295,275
+2018,final,802,CYP,Europe,8069,4,7.525,9.0668,275
+2018,final,802,CYP,Europe,8070,2,10.79,10.3693,275
+2018,final,802,CYP,Europe,8070,3,7.525,8.9964,275
+2018,final,802,CYP,Europe,8070,4,8.116,8.6869,275
+2018,final,802,CYP,Europe,8071,1,10.79,10.8207,275
+2018,final,802,CYP,Europe,8071,2,7.525,9.3517,275
+2018,final,802,CYP,Europe,8071,3,8.116,9.3008,275
+2018,final,802,CYP,Europe,8071,4,7.617,9.2298,275
+2018,final,802,CYP,Europe,8072,1,7.525,9.3191,275
+2018,final,802,CYP,Europe,8072,2,8.116,9.1218,275
+2018,final,802,CYP,Europe,8072,3,7.617,9.1385,275
+2018,final,802,CYP,Europe,8073,1,8.116,7.3392,275
+2018,final,802,CYP,Europe,8073,2,7.617,7.235,275
+2018,final,802,CYP,Europe,8074,1,7.617,7.999,275
+2018,final,802,CZE,Europe,8068,4,2.408,2.2884,275
+2018,final,802,CZE,Europe,8069,3,2.408,2.8375,275
+2018,final,802,CZE,Europe,8069,4,2.186,2.1959,275
+2018,final,802,CZE,Europe,8070,2,2.408,2.7985,275
+2018,final,802,CZE,Europe,8070,3,2.186,2.4099,275
+2018,final,802,CZE,Europe,8070,4,2.348,2.4177,275
+2018,final,802,CZE,Europe,8071,1,2.408,2.6714,275
+2018,final,802,CZE,Europe,8071,2,2.186,2.323,275
+2018,final,802,CZE,Europe,8071,3,2.348,2.6529,275
+2018,final,802,CZE,Europe,8071,4,2.042,2.5685,275
+2018,final,802,CZE,Europe,8072,1,2.186,2.0687,275
+2018,final,802,CZE,Europe,8072,2,2.348,2.395,275
+2018,final,802,CZE,Europe,8072,3,2.042,2.5785,275
+2018,final,802,CZE,Europe,8073,1,2.348,2.4591,275
+2018,final,802,CZE,Europe,8073,2,2.042,2.6173,275
+2018,final,802,CZE,Europe,8074,1,2.042,2.4399,275
+2018,final,802,DEU,Europe,8068,4,3.653,3.8579,275
+2018,final,802,DEU,Europe,8069,3,3.653,4.2104,275
+2018,final,802,DEU,Europe,8069,4,3.456,3.7205,275
+2018,final,802,DEU,Europe,8070,2,3.653,4.0686,275
+2018,final,802,DEU,Europe,8070,3,3.456,3.6622,275
+2018,final,802,DEU,Europe,8070,4,3.324,3.5606,275
+2018,final,802,DEU,Europe,8071,1,3.653,3.9477,275
+2018,final,802,DEU,Europe,8071,2,3.456,3.4782,275
+2018,final,802,DEU,Europe,8071,3,3.324,3.4511,275
+2018,final,802,DEU,Europe,8071,4,3.106,3.3963,275
+2018,final,802,DEU,Europe,8072,1,3.456,3.2007,275
+2018,final,802,DEU,Europe,8072,2,3.324,3.181,275
+2018,final,802,DEU,Europe,8072,3,3.106,3.2093,275
+2018,final,802,DEU,Europe,8073,1,3.324,3.4107,275
+2018,final,802,DEU,Europe,8073,2,3.106,3.4237,275
+2018,final,802,DEU,Europe,8074,1,3.106,3.3249,275
+2018,final,802,DOM,Other Latin America,8068,4,5.474,5.5097,275
+2018,final,802,DOM,Other Latin America,8069,3,5.474,5.3015,275
+2018,final,802,DOM,Other Latin America,8069,4,6.065,4.8671,275
+2018,final,802,DOM,Other Latin America,8070,2,5.474,5.2735,275
+2018,final,802,DOM,Other Latin America,8070,3,6.065,4.7525,275
+2018,final,802,DOM,Other Latin America,8070,4,5.834,5.0852,275
+2018,final,802,DOM,Other Latin America,8071,1,5.474,5.3469,275
+2018,final,802,DOM,Other Latin America,8071,2,6.065,4.8208,275
+2018,final,802,DOM,Other Latin America,8071,3,5.834,5.1003,275
+2018,final,802,DOM,Other Latin America,8071,4,6.065,4.5559,275
+2018,final,802,DOM,Other Latin America,8072,1,6.065,4.8982,275
+2018,final,802,DOM,Other Latin America,8072,2,5.834,5.1524,275
+2018,final,802,DOM,Other Latin America,8072,3,6.065,4.6106,275
+2018,final,802,DOM,Other Latin America,8073,1,5.834,6.2452,275
+2018,final,802,DOM,Other Latin America,8073,2,6.065,5.6528,275
+2018,final,802,DOM,Other Latin America,8074,1,6.065,5.1837,275
+2018,final,802,FIN,Europe,8068,4,8.759,8.6031,275
+2018,final,802,FIN,Europe,8069,3,8.759,8.632,275
+2018,final,802,FIN,Europe,8069,4,8.172,9.026,275
+2018,final,802,FIN,Europe,8070,2,8.759,8.8276,275
+2018,final,802,FIN,Europe,8070,3,8.172,9.4349,275
+2018,final,802,FIN,Europe,8070,4,6.521,7.178,275
+2018,final,802,FIN,Europe,8071,1,8.759,8.5936,275
+2018,final,802,FIN,Europe,8071,2,8.172,9.2029,275
+2018,final,802,FIN,Europe,8071,3,6.521,7.0405,275
+2018,final,802,FIN,Europe,8071,4,5.978,7.2386,275
+2018,final,802,FIN,Europe,8072,1,8.172,9.23,275
+2018,final,802,FIN,Europe,8072,2,6.521,7.054,275
+2018,final,802,FIN,Europe,8072,3,5.978,7.2086,275
+2018,final,802,FIN,Europe,8073,1,6.521,6.0761,275
+2018,final,802,FIN,Europe,8073,2,5.978,6.3831,275
+2018,final,802,FIN,Europe,8074,1,5.978,6.9351,275
+2018,final,802,GRC,Europe,8068,4,21.068,20.6703,275
+2018,final,802,GRC,Europe,8069,3,21.068,20.4207,275
+2018,final,802,GRC,Europe,8069,4,18.939,18.726,275
+2018,final,802,GRC,Europe,8070,2,21.068,19.9547,275
+2018,final,802,GRC,Europe,8070,3,18.939,18.7078,275
+2018,final,802,GRC,Europe,8070,4,17.881,18.0806,275
+2018,final,802,GRC,Europe,8071,1,21.068,20.979,275
+2018,final,802,GRC,Europe,8071,2,18.939,19.4927,275
+2018,final,802,GRC,Europe,8071,3,17.881,19.0356,275
+2018,final,802,GRC,Europe,8071,4,18.617,19.2193,275
+2018,final,802,GRC,Europe,8072,1,18.939,19.5999,275
+2018,final,802,GRC,Europe,8072,2,17.881,18.9272,275
+2018,final,802,GRC,Europe,8072,3,18.617,19.2822,275
+2018,final,802,GRC,Europe,8073,1,17.881,18.3355,275
+2018,final,802,GRC,Europe,8073,2,18.617,18.4882,275
+2018,final,802,GRC,Europe,8074,1,18.617,17.9644,275
+2018,final,802,HUN,Europe,8068,4,3.795,3.6351,275
+2018,final,802,HUN,Europe,8069,3,3.795,4.108,275
+2018,final,802,HUN,Europe,8069,4,3.515,3.3755,275
+2018,final,802,HUN,Europe,8070,2,3.795,4.0811,275
+2018,final,802,HUN,Europe,8070,3,3.515,3.4679,275
+2018,final,802,HUN,Europe,8070,4,3.767,3.1841,275
+2018,final,802,HUN,Europe,8071,1,3.795,4.0915,275
+2018,final,802,HUN,Europe,8071,2,3.515,3.4919,275
+2018,final,802,HUN,Europe,8071,3,3.767,3.3311,275
+2018,final,802,HUN,Europe,8071,4,3.591,3.0621,275
+2018,final,802,HUN,Europe,8072,1,3.515,3.2652,275
+2018,final,802,HUN,Europe,8072,2,3.767,3.079,275
+2018,final,802,HUN,Europe,8072,3,3.591,2.8422,275
+2018,final,802,HUN,Europe,8073,1,3.767,3.3404,275
+2018,final,802,HUN,Europe,8073,2,3.591,3.0732,275
+2018,final,802,HUN,Europe,8074,1,3.591,3.5223,275
+2018,final,802,ITA,Europe,8068,4,11.521,11.4155,275
+2018,final,802,ITA,Europe,8069,3,11.521,11.3209,275
+2018,final,802,ITA,Europe,8069,4,10.614,10.5235,275
+2018,final,802,ITA,Europe,8070,2,11.521,11.5993,275
+2018,final,802,ITA,Europe,8070,3,10.614,10.7634,275
+2018,final,802,ITA,Europe,8070,4,9.269,10.1535,275
+2018,final,802,ITA,Europe,8071,1,11.521,11.265,275
+2018,final,802,ITA,Europe,8071,2,10.614,10.4849,275
+2018,final,802,ITA,Europe,8071,3,9.269,9.782,275
+2018,final,802,ITA,Europe,8071,4,10.739,10.5619,275
+2018,final,802,ITA,Europe,8072,1,10.614,10.9067,275
+2018,final,802,ITA,Europe,8072,2,9.269,10.37,275
+2018,final,802,ITA,Europe,8072,3,10.739,11.2706,275
+2018,final,802,ITA,Europe,8073,1,9.269,10.1396,275
+2018,final,802,ITA,Europe,8073,2,10.739,10.9665,275
+2018,final,802,ITA,Europe,8074,1,10.739,10.2052,275
+2018,final,802,LTU,Europe,8068,4,7.163,6.6918,275
+2018,final,802,LTU,Europe,8069,3,7.163,6.8914,275
+2018,final,802,LTU,Europe,8069,4,5.9,5.9644,275
+2018,final,802,LTU,Europe,8070,2,7.163,6.9725,275
+2018,final,802,LTU,Europe,8070,3,5.9,6.167,275
+2018,final,802,LTU,Europe,8070,4,5.57,5.5529,275
+2018,final,802,LTU,Europe,8071,1,7.163,6.9737,275
+2018,final,802,LTU,Europe,8071,2,5.9,6.0532,275
+2018,final,802,LTU,Europe,8071,3,5.57,5.4207,275
+2018,final,802,LTU,Europe,8071,4,5.972,5.4875,275
+2018,final,802,LTU,Europe,8072,1,5.9,6.1827,275
+2018,final,802,LTU,Europe,8072,2,5.57,5.4338,275
+2018,final,802,LTU,Europe,8072,3,5.972,5.4956,275
+2018,final,802,LTU,Europe,8073,1,5.57,5.0955,275
+2018,final,802,LTU,Europe,8073,2,5.972,5.0172,275
+2018,final,802,LTU,Europe,8074,1,5.972,5.3525,275
+2018,final,802,MEX,Pacific Alliance,8068,4,3.108,3.222,275
+2018,final,802,MEX,Pacific Alliance,8069,3,3.108,3.4426,275
+2018,final,802,MEX,Pacific Alliance,8069,4,3.315,3.3427,275
+2018,final,802,MEX,Pacific Alliance,8070,2,3.108,3.1647,275
+2018,final,802,MEX,Pacific Alliance,8070,3,3.315,3.0772,275
+2018,final,802,MEX,Pacific Alliance,8070,4,3.425,3.4696,275
+2018,final,802,MEX,Pacific Alliance,8071,1,3.108,3.5195,275
+2018,final,802,MEX,Pacific Alliance,8071,2,3.315,3.4166,275
+2018,final,802,MEX,Pacific Alliance,8071,3,3.425,3.8666,275
+2018,final,802,MEX,Pacific Alliance,8071,4,3.246,3.3558,275
+2018,final,802,MEX,Pacific Alliance,8072,1,3.315,3.0373,275
+2018,final,802,MEX,Pacific Alliance,8072,2,3.425,3.4698,275
+2018,final,802,MEX,Pacific Alliance,8072,3,3.246,3.0255,275
+2018,final,802,MEX,Pacific Alliance,8073,1,3.425,3.7581,275
+2018,final,802,MEX,Pacific Alliance,8073,2,3.246,3.2943,275
+2018,final,802,MEX,Pacific Alliance,8074,1,3.246,2.9849,275
+2018,final,802,MKD,Balkans,8068,4,22.346,21.8284,275
+2018,final,802,MKD,Balkans,8069,3,22.346,22.7774,275
+2018,final,802,MKD,Balkans,8069,4,21.513,21.7099,275
+2018,final,802,MKD,Balkans,8070,2,22.346,22.9647,275
+2018,final,802,MKD,Balkans,8070,3,21.513,21.9632,275
+2018,final,802,MKD,Balkans,8070,4,21.024,20.9021,275
+2018,final,802,MKD,Balkans,8071,1,22.346,22.385,275
+2018,final,802,MKD,Balkans,8071,2,21.513,21.5208,275
+2018,final,802,MKD,Balkans,8071,3,21.024,20.6791,275
+2018,final,802,MKD,Balkans,8071,4,19.962,20.473,275
+2018,final,802,MKD,Balkans,8072,1,21.513,21.5329,275
+2018,final,802,MKD,Balkans,8072,2,21.024,20.8971,275
+2018,final,802,MKD,Balkans,8072,3,19.962,20.7173,275
+2018,final,802,MKD,Balkans,8073,1,21.024,20.5796,275
+2018,final,802,MKD,Balkans,8073,2,19.962,20.3833,275
+2018,final,802,MKD,Balkans,8074,1,19.962,20.8309,275
+2018,final,802,MNE,Balkans,8068,4,16.161,16.8926,275
+2018,final,802,MNE,Balkans,8069,3,16.161,16.3542,275
+2018,final,802,MNE,Balkans,8069,4,14.474,14.9709,275
+2018,final,802,MNE,Balkans,8070,2,16.161,16.0745,275
+2018,final,802,MNE,Balkans,8070,3,14.474,14.5447,275
+2018,final,802,MNE,Balkans,8070,4,14.118,13.774,275
+2018,final,802,MNE,Balkans,8071,1,16.161,16.877,275
+2018,final,802,MNE,Balkans,8071,2,14.474,15.2192,275
+2018,final,802,MNE,Balkans,8071,3,14.118,14.0836,275
+2018,final,802,MNE,Balkans,8071,4,16.071,14.6131,275
+2018,final,802,MNE,Balkans,8072,1,14.474,14.8774,275
+2018,final,802,MNE,Balkans,8072,2,14.118,14.1025,275
+2018,final,802,MNE,Balkans,8072,3,16.071,14.5087,275
+2018,final,802,MNE,Balkans,8073,1,14.118,13.8074,275
+2018,final,802,MNE,Balkans,8073,2,16.071,14.4053,275
+2018,final,802,MNE,Balkans,8074,1,16.071,14.7944,275
+2018,final,802,NLD,Europe,8068,4,4.368,4.3461,275
+2018,final,802,NLD,Europe,8069,3,4.368,4.4985,275
+2018,final,802,NLD,Europe,8069,4,3.876,3.7075,275
+2018,final,802,NLD,Europe,8070,2,4.368,4.4774,275
+2018,final,802,NLD,Europe,8070,3,3.876,3.7949,275
+2018,final,802,NLD,Europe,8070,4,3.58,3.186,275
+2018,final,802,NLD,Europe,8071,1,4.368,4.4828,275
+2018,final,802,NLD,Europe,8071,2,3.876,3.7543,275
+2018,final,802,NLD,Europe,8071,3,3.58,3.2379,275
+2018,final,802,NLD,Europe,8071,4,3.507,3.0621,275
+2018,final,802,NLD,Europe,8072,1,3.876,3.6572,275
+2018,final,802,NLD,Europe,8072,2,3.58,3.1051,275
+2018,final,802,NLD,Europe,8072,3,3.507,3.0029,275
+2018,final,802,NLD,Europe,8073,1,3.58,3.3363,275
+2018,final,802,NLD,Europe,8073,2,3.507,3.1629,275
+2018,final,802,NLD,Europe,8074,1,3.507,3.4134,275
+2018,final,802,NOR,Europe,8068,4,3.899,3.5888,275
+2018,final,802,NOR,Europe,8069,3,3.899,3.6291,275
+2018,final,802,NOR,Europe,8069,4,3.825,3.5651,275
+2018,final,802,NOR,Europe,8070,2,3.899,3.6008,275
+2018,final,802,NOR,Europe,8070,3,3.825,3.5595,275
+2018,final,802,NOR,Europe,8070,4,3.991,3.3297,275
+2018,final,802,NOR,Europe,8071,1,3.899,3.885,275
+2018,final,802,NOR,Europe,8071,2,3.825,3.8352,275
+2018,final,802,NOR,Europe,8071,3,3.991,3.7324,275
+2018,final,802,NOR,Europe,8071,4,3.484,3.4258,275
+2018,final,802,NOR,Europe,8072,1,3.825,3.7767,275
+2018,final,802,NOR,Europe,8072,2,3.991,3.6138,275
+2018,final,802,NOR,Europe,8072,3,3.484,3.3838,275
+2018,final,802,NOR,Europe,8073,1,3.991,3.5802,275
+2018,final,802,NOR,Europe,8073,2,3.484,3.2975,275
+2018,final,802,NOR,Europe,8074,1,3.484,3.7179,275
+2018,final,802,PER,Pacific Alliance,8068,4,4.642,5.0945,275
+2018,final,802,PER,Pacific Alliance,8069,3,4.642,5.4587,275
+2018,final,802,PER,Pacific Alliance,8069,4,3.51,4.3538,275
+2018,final,802,PER,Pacific Alliance,8070,2,4.642,5.0323,275
+2018,final,802,PER,Pacific Alliance,8070,3,3.51,4.0473,275
+2018,final,802,PER,Pacific Alliance,8070,4,3.686,3.8317,275
+2018,final,802,PER,Pacific Alliance,8071,1,4.642,4.9656,275
+2018,final,802,PER,Pacific Alliance,8071,2,3.51,4.0241,275
+2018,final,802,PER,Pacific Alliance,8071,3,3.686,3.824,275
+2018,final,802,PER,Pacific Alliance,8071,4,2.951,3.5821,275
+2018,final,802,PER,Pacific Alliance,8072,1,3.51,3.7305,275
+2018,final,802,PER,Pacific Alliance,8072,2,3.686,3.6126,275
+2018,final,802,PER,Pacific Alliance,8072,3,2.951,3.1823,275
+2018,final,802,PER,Pacific Alliance,8073,1,3.686,3.4603,275
+2018,final,802,PER,Pacific Alliance,8073,2,2.951,3.1385,275
+2018,final,802,PER,Pacific Alliance,8074,1,2.951,3.4123,275
+2018,final,802,POL,Europe,8068,4,4.15,4.6113,275
+2018,final,802,POL,Europe,8069,3,4.15,5.0029,275
+2018,final,802,POL,Europe,8069,4,3.594,4.2908,275
+2018,final,802,POL,Europe,8070,2,4.15,5.0938,275
+2018,final,802,POL,Europe,8070,3,3.594,4.3599,275
+2018,final,802,POL,Europe,8070,4,3.817,4.1014,275
+2018,final,802,POL,Europe,8071,1,4.15,5.0251,275
+2018,final,802,POL,Europe,8071,2,3.594,4.2567,275
+2018,final,802,POL,Europe,8071,3,3.817,4.0408,275
+2018,final,802,POL,Europe,8071,4,3.779,4.1153,275
+2018,final,802,POL,Europe,8072,1,3.594,3.4361,275
+2018,final,802,POL,Europe,8072,2,3.817,3.1729,275
+2018,final,802,POL,Europe,8072,3,3.779,3.2679,275
+2018,final,802,POL,Europe,8073,1,3.817,3.4191,275
+2018,final,802,POL,Europe,8073,2,3.779,3.4298,275
+2018,final,802,POL,Europe,8074,1,3.779,3.8872,275
+2018,final,802,PRT,Europe,8068,4,7.846,8.4215,275
+2018,final,802,PRT,Europe,8069,3,7.846,8.3062,275
+2018,final,802,PRT,Europe,8069,4,6.733,7.3404,275
+2018,final,802,PRT,Europe,8070,2,7.846,8.3181,275
+2018,final,802,PRT,Europe,8070,3,6.733,7.3024,275
+2018,final,802,PRT,Europe,8070,4,6.704,6.958,275
+2018,final,802,PRT,Europe,8071,1,7.846,8.0494,275
+2018,final,802,PRT,Europe,8071,2,6.733,7.0831,275
+2018,final,802,PRT,Europe,8071,3,6.704,6.7532,275
+2018,final,802,PRT,Europe,8071,4,6.587,6.7405,275
+2018,final,802,PRT,Europe,8072,1,6.733,6.9659,275
+2018,final,802,PRT,Europe,8072,2,6.704,6.6863,275
+2018,final,802,PRT,Europe,8072,3,6.587,6.6074,275
+2018,final,802,PRT,Europe,8073,1,6.704,6.4818,275
+2018,final,802,PRT,Europe,8073,2,6.587,6.385,275
+2018,final,802,PRT,Europe,8074,1,6.587,6.5944,275
+2018,final,802,ROU,Europe,8068,4,4.654,4.7684,275
+2018,final,802,ROU,Europe,8069,3,4.654,5.1305,275
+2018,final,802,ROU,Europe,8069,4,4.122,4.2302,275
+2018,final,802,ROU,Europe,8070,2,4.654,5.2296,275
+2018,final,802,ROU,Europe,8070,3,4.122,4.4194,275
+2018,final,802,ROU,Europe,8070,4,3.872,4.2321,275
+2018,final,802,ROU,Europe,8071,1,4.654,5.2254,275
+2018,final,802,ROU,Europe,8071,2,4.122,4.3804,275
+2018,final,802,ROU,Europe,8071,3,3.872,4.2241,275
+2018,final,802,ROU,Europe,8071,4,4.114,4.5394,275
+2018,final,802,ROU,Europe,8072,1,4.122,3.8973,275
+2018,final,802,ROU,Europe,8072,2,3.872,3.673,275
+2018,final,802,ROU,Europe,8072,3,4.114,4.0585,275
+2018,final,802,ROU,Europe,8073,1,3.872,3.9475,275
+2018,final,802,ROU,Europe,8073,2,4.114,4.2109,275
+2018,final,802,ROU,Europe,8074,1,4.114,4.1471,275
+2018,final,802,SRB,Balkans,8068,4,14.852,13.3626,275
+2018,final,802,SRB,Balkans,8069,3,14.852,12.1504,275
+2018,final,802,SRB,Balkans,8069,4,11.977,10.6863,275
+2018,final,802,SRB,Balkans,8070,2,14.852,12.8621,275
+2018,final,802,SRB,Balkans,8070,3,11.977,10.9659,275
+2018,final,802,SRB,Balkans,8070,4,11.267,10.1394,275
+2018,final,802,SRB,Balkans,8071,1,14.852,14.6868,275
+2018,final,802,SRB,Balkans,8071,2,11.977,12.9047,275
+2018,final,802,SRB,Balkans,8071,3,11.267,11.8586,275
+2018,final,802,SRB,Balkans,8071,4,12.929,11.7538,275
+2018,final,802,SRB,Balkans,8072,1,11.977,13.2114,275
+2018,final,802,SRB,Balkans,8072,2,11.267,12.4601,275
+2018,final,802,SRB,Balkans,8072,3,12.929,12.5856,275
+2018,final,802,SRB,Balkans,8073,1,11.267,11.5662,275
+2018,final,802,SRB,Balkans,8073,2,12.929,11.9034,275
+2018,final,802,SRB,Balkans,8074,1,12.929,11.4729,275
+2018,final,802,SVN,Europe,8068,4,5.933,6.1577,275
+2018,final,802,SVN,Europe,8069,3,5.933,6.1713,275
+2018,final,802,SVN,Europe,8069,4,5.19,5.043,275
+2018,final,802,SVN,Europe,8070,2,5.933,6.3435,275
+2018,final,802,SVN,Europe,8070,3,5.19,5.212,275
+2018,final,802,SVN,Europe,8070,4,4.979,4.8397,275
+2018,final,802,SVN,Europe,8071,1,5.933,5.8018,275
+2018,final,802,SVN,Europe,8071,2,5.19,4.6834,275
+2018,final,802,SVN,Europe,8071,3,4.979,4.2505,275
+2018,final,802,SVN,Europe,8071,4,4.335,4.24,275
+2018,final,802,SVN,Europe,8072,1,5.19,4.9139,275
+2018,final,802,SVN,Europe,8072,2,4.979,4.5263,275
+2018,final,802,SVN,Europe,8072,3,4.335,4.4718,275
+2018,final,802,SVN,Europe,8073,1,4.979,4.9175,275
+2018,final,802,SVN,Europe,8073,2,4.335,4.9167,275
+2018,final,802,SVN,Europe,8074,1,4.335,5.0441,275
+2018,final,802,SWE,Europe,8068,4,6.665,6.6327,275
+2018,final,802,SWE,Europe,8069,3,6.665,7.0028,275
+2018,final,802,SWE,Europe,8069,4,6.871,7.0206,275
+2018,final,802,SWE,Europe,8070,2,6.665,7.0943,275
+2018,final,802,SWE,Europe,8070,3,6.871,7.1856,275
+2018,final,802,SWE,Europe,8070,4,6.028,5.991,275
+2018,final,802,SWE,Europe,8071,1,6.665,6.9097,275
+2018,final,802,SWE,Europe,8071,2,6.871,6.99,275
+2018,final,802,SWE,Europe,8071,3,6.028,5.8741,275
+2018,final,802,SWE,Europe,8071,4,5.894,5.7219,275
+2018,final,802,SWE,Europe,8072,1,6.871,6.6217,275
+2018,final,802,SWE,Europe,8072,2,6.028,5.5462,275
+2018,final,802,SWE,Europe,8072,3,5.894,5.4209,275
+2018,final,802,SWE,Europe,8073,1,6.028,5.688,275
+2018,final,802,SWE,Europe,8073,2,5.894,5.5885,275
+2018,final,802,SWE,Europe,8074,1,5.894,5.9761,275
+2018,final,802,TUR,Europe,8068,4,10.6,11.0547,275
+2018,final,802,TUR,Europe,8069,3,10.6,11.3026,275
+2018,final,802,TUR,Europe,8069,4,9.7,9.2377,275
+2018,final,802,TUR,Europe,8070,2,10.6,10.8442,275
+2018,final,802,TUR,Europe,8070,3,9.7,8.7695,275
+2018,final,802,TUR,Europe,8070,4,11.1,9.3049,275
+2018,final,802,TUR,Europe,8071,1,10.6,10.9793,275
+2018,final,802,TUR,Europe,8071,2,9.7,9.0001,275
+2018,final,802,TUR,Europe,8071,3,11.1,9.3904,275
+2018,final,802,TUR,Europe,8071,4,12.3,9.6575,275
+2018,final,802,TUR,Europe,8072,1,9.7,8.7389,275
+2018,final,802,TUR,Europe,8072,2,11.1,9.0909,275
+2018,final,802,TUR,Europe,8072,3,12.3,9.3105,275
+2018,final,802,TUR,Europe,8073,1,11.1,10.2593,275
+2018,final,802,TUR,Europe,8073,2,12.3,10.3518,275
+2018,final,802,TUR,Europe,8074,1,12.3,11.2363,275
+2018,final,802,URY,Other Latin America,8068,4,8.781,8.4734,275
+2018,final,802,URY,Other Latin America,8069,3,8.781,8.1761,275
+2018,final,802,URY,Other Latin America,8069,4,8.049,8.0641,275
+2018,final,802,URY,Other Latin America,8070,2,8.781,7.7504,275
+2018,final,802,URY,Other Latin America,8070,3,8.049,7.663,275
+2018,final,802,URY,Other Latin America,8070,4,8.478,7.4709,275
+2018,final,802,URY,Other Latin America,8071,1,8.781,7.9363,275
+2018,final,802,URY,Other Latin America,8071,2,8.049,7.9032,275
+2018,final,802,URY,Other Latin America,8071,3,8.478,7.6979,275
+2018,final,802,URY,Other Latin America,8071,4,8.149,7.3545,275
+2018,final,802,URY,Other Latin America,8072,1,8.049,8.8464,275
+2018,final,802,URY,Other Latin America,8072,2,8.478,8.7675,275
+2018,final,802,URY,Other Latin America,8072,3,8.149,8.2972,275
+2018,final,802,URY,Other Latin America,8073,1,8.478,8.0549,275
+2018,final,802,URY,Other Latin America,8073,2,8.149,7.6962,275
+2018,final,802,URY,Other Latin America,8074,1,8.149,8.2214,275
+2018,final,803,AUT,Europe,8068,4,5.342,5.6546,263
+2018,final,803,AUT,Europe,8069,3,5.342,5.5968,263
+2018,final,803,AUT,Europe,8069,4,4.726,5.1631,263
+2018,final,803,AUT,Europe,8070,2,5.342,5.5449,263
+2018,final,803,AUT,Europe,8070,3,4.726,4.9846,263
+2018,final,803,AUT,Europe,8070,4,4.978,4.9084,263
+2018,final,803,AUT,Europe,8071,1,5.342,5.6092,263
+2018,final,803,AUT,Europe,8071,2,4.726,5.0563,263
+2018,final,803,AUT,Europe,8071,3,4.978,4.9445,263
+2018,final,803,AUT,Europe,8071,4,4.692,4.8183,263
+2018,final,803,AUT,Europe,8072,1,4.726,4.799,263
+2018,final,803,AUT,Europe,8072,2,4.978,4.7179,263
+2018,final,803,AUT,Europe,8072,3,4.692,4.5793,263
+2018,final,803,AUT,Europe,8073,1,4.978,4.7632,263
+2018,final,803,AUT,Europe,8073,2,4.692,4.6614,263
+2018,final,803,AUT,Europe,8074,1,4.692,4.913,263
+2018,final,803,BEL,Europe,8068,4,6.137,6.9373,263
+2018,final,803,BEL,Europe,8069,3,6.137,6.5489,263
+2018,final,803,BEL,Europe,8069,4,6.079,5.8488,263
+2018,final,803,BEL,Europe,8070,2,6.137,6.8191,263
+2018,final,803,BEL,Europe,8070,3,6.079,6.0798,263
+2018,final,803,BEL,Europe,8070,4,5.892,6.2534,263
+2018,final,803,BEL,Europe,8071,1,6.137,6.3594,263
+2018,final,803,BEL,Europe,8071,2,6.079,5.7034,263
+2018,final,803,BEL,Europe,8071,3,5.892,5.8575,263
+2018,final,803,BEL,Europe,8071,4,5.691,5.7092,263
+2018,final,803,BEL,Europe,8072,1,6.079,5.4241,263
+2018,final,803,BEL,Europe,8072,2,5.892,5.5322,263
+2018,final,803,BEL,Europe,8072,3,5.691,5.191,263
+2018,final,803,BEL,Europe,8073,1,5.892,6.4068,263
+2018,final,803,BEL,Europe,8073,2,5.691,6.0376,263
+2018,final,803,BEL,Europe,8074,1,5.691,5.615,263
+2018,final,803,CHE,Europe,8068,4,5.225,5.3201,263
+2018,final,803,CHE,Europe,8069,3,5.225,5.2591,263
+2018,final,803,CHE,Europe,8069,4,4.619,4.8565,263
+2018,final,803,CHE,Europe,8070,2,5.225,5.1286,263
+2018,final,803,CHE,Europe,8070,3,4.619,4.4598,263
+2018,final,803,CHE,Europe,8070,4,4.416,4.8816,263
+2018,final,803,CHE,Europe,8071,1,5.225,5.0009,263
+2018,final,803,CHE,Europe,8071,2,4.619,4.2957,263
+2018,final,803,CHE,Europe,8071,3,4.416,4.6454,263
+2018,final,803,CHE,Europe,8071,4,4.596,4.264,263
+2018,final,803,CHE,Europe,8072,1,4.619,4.4485,263
+2018,final,803,CHE,Europe,8072,2,4.416,4.7763,263
+2018,final,803,CHE,Europe,8072,3,4.596,4.2908,263
+2018,final,803,CHE,Europe,8073,1,4.416,4.9132,263
+2018,final,803,CHE,Europe,8073,2,4.596,4.4012,263
+2018,final,803,CHE,Europe,8074,1,4.596,3.8369,263
+2018,final,803,CHL,Pacific Alliance,8069,3,7.787,7.4707,263
+2018,final,803,CHL,Pacific Alliance,8069,4,7.763,7.5869,263
+2018,final,803,CHL,Pacific Alliance,8070,2,7.787,7.4198,263
+2018,final,803,CHL,Pacific Alliance,8070,3,7.763,7.5504,263
+2018,final,803,CHL,Pacific Alliance,8070,4,7.766,7.5802,263
+2018,final,803,CHL,Pacific Alliance,8071,1,7.787,7.4107,263
+2018,final,803,CHL,Pacific Alliance,8071,2,7.763,7.5304,263
+2018,final,803,CHL,Pacific Alliance,8071,3,7.766,7.6433,263
+2018,final,803,CHL,Pacific Alliance,8071,4,7.381,7.2683,263
+2018,final,803,CHL,Pacific Alliance,8072,1,7.763,7.9138,263
+2018,final,803,CHL,Pacific Alliance,8072,2,7.766,8.0052,263
+2018,final,803,CHL,Pacific Alliance,8072,3,7.381,7.6405,263
+2018,final,803,CHL,Pacific Alliance,8073,1,7.766,7.7915,263
+2018,final,803,CHL,Pacific Alliance,8073,2,7.381,7.3807,263
+2018,final,803,CHL,Pacific Alliance,8074,1,7.381,7.4069,263
+2018,final,803,COL,Pacific Alliance,8068,4,10.454,10.5517,263
+2018,final,803,COL,Pacific Alliance,8069,3,10.454,10.3018,263
+2018,final,803,COL,Pacific Alliance,8069,4,9.011,9.283,263
+2018,final,803,COL,Pacific Alliance,8070,2,10.454,10.4822,263
+2018,final,803,COL,Pacific Alliance,8070,3,9.011,9.4665,263
+2018,final,803,COL,Pacific Alliance,8070,4,9.197,9.4676,263
+2018,final,803,COL,Pacific Alliance,8071,1,10.454,10.4635,263
+2018,final,803,COL,Pacific Alliance,8071,2,9.011,9.4653,263
+2018,final,803,COL,Pacific Alliance,8071,3,9.197,9.4589,263
+2018,final,803,COL,Pacific Alliance,8071,4,8.803,8.7493,263
+2018,final,803,COL,Pacific Alliance,8072,1,9.011,9.34,263
+2018,final,803,COL,Pacific Alliance,8072,2,9.197,9.3625,263
+2018,final,803,COL,Pacific Alliance,8072,3,8.803,8.6589,263
+2018,final,803,COL,Pacific Alliance,8073,1,9.197,9.0489,263
+2018,final,803,COL,Pacific Alliance,8073,2,8.803,8.4272,263
+2018,final,803,COL,Pacific Alliance,8074,1,8.803,8.4708,263
+2018,final,803,CYP,Europe,8068,4,10.79,10.6304,263
+2018,final,803,CYP,Europe,8069,3,10.79,10.1837,263
+2018,final,803,CYP,Europe,8069,4,7.525,8.3618,263
+2018,final,803,CYP,Europe,8070,2,10.79,9.7692,263
+2018,final,803,CYP,Europe,8070,3,7.525,8.1798,263
+2018,final,803,CYP,Europe,8070,4,8.116,7.7925,263
+2018,final,803,CYP,Europe,8071,1,10.79,10.6561,263
+2018,final,803,CYP,Europe,8071,2,7.525,8.8525,263
+2018,final,803,CYP,Europe,8071,3,8.116,8.5397,263
+2018,final,803,CYP,Europe,8071,4,7.617,7.9618,263
+2018,final,803,CYP,Europe,8072,1,7.525,9.3211,263
+2018,final,803,CYP,Europe,8072,2,8.116,9.0424,263
+2018,final,803,CYP,Europe,8072,3,7.617,8.8115,263
+2018,final,803,CYP,Europe,8073,1,8.116,7.3654,263
+2018,final,803,CYP,Europe,8073,2,7.617,7.0078,263
+2018,final,803,CYP,Europe,8074,1,7.617,7.8661,263
+2018,final,803,CZE,Europe,8068,4,2.408,2.1423,263
+2018,final,803,CZE,Europe,8069,3,2.408,2.6135,263
+2018,final,803,CZE,Europe,8069,4,2.186,2.0322,263
+2018,final,803,CZE,Europe,8070,2,2.408,2.6168,263
+2018,final,803,CZE,Europe,8070,3,2.186,2.0438,263
+2018,final,803,CZE,Europe,8070,4,2.348,2.0349,263
+2018,final,803,CZE,Europe,8071,1,2.408,2.7891,263
+2018,final,803,CZE,Europe,8071,2,2.186,2.3743,263
+2018,final,803,CZE,Europe,8071,3,2.348,2.4453,263
+2018,final,803,CZE,Europe,8071,4,2.042,2.3777,263
+2018,final,803,CZE,Europe,8072,1,2.186,2.1422,263
+2018,final,803,CZE,Europe,8072,2,2.348,2.4915,263
+2018,final,803,CZE,Europe,8072,3,2.042,2.5814,263
+2018,final,803,CZE,Europe,8073,1,2.348,2.6823,263
+2018,final,803,CZE,Europe,8073,2,2.042,2.9916,263
+2018,final,803,CZE,Europe,8074,1,2.042,2.8265,263
+2018,final,803,DEU,Europe,8068,4,3.653,3.8716,263
+2018,final,803,DEU,Europe,8069,3,3.653,4.154,263
+2018,final,803,DEU,Europe,8069,4,3.456,3.6896,263
+2018,final,803,DEU,Europe,8070,2,3.653,4.1398,263
+2018,final,803,DEU,Europe,8070,3,3.456,3.631,263
+2018,final,803,DEU,Europe,8070,4,3.324,3.5499,263
+2018,final,803,DEU,Europe,8071,1,3.653,4.0538,263
+2018,final,803,DEU,Europe,8071,2,3.456,3.4787,263
+2018,final,803,DEU,Europe,8071,3,3.324,3.3184,263
+2018,final,803,DEU,Europe,8071,4,3.106,3.2522,263
+2018,final,803,DEU,Europe,8072,1,3.456,3.1924,263
+2018,final,803,DEU,Europe,8072,2,3.324,3.0541,263
+2018,final,803,DEU,Europe,8072,3,3.106,2.9967,263
+2018,final,803,DEU,Europe,8073,1,3.324,3.4004,263
+2018,final,803,DEU,Europe,8073,2,3.106,3.3506,263
+2018,final,803,DEU,Europe,8074,1,3.106,3.3931,263
+2018,final,803,DOM,Other Latin America,8068,4,5.474,5.4555,263
+2018,final,803,DOM,Other Latin America,8069,3,5.474,5.1502,263
+2018,final,803,DOM,Other Latin America,8069,4,6.065,4.8876,263
+2018,final,803,DOM,Other Latin America,8070,2,5.474,5.2271,263
+2018,final,803,DOM,Other Latin America,8070,3,6.065,4.697,263
+2018,final,803,DOM,Other Latin America,8070,4,5.834,5.2042,263
+2018,final,803,DOM,Other Latin America,8071,1,5.474,5.3928,263
+2018,final,803,DOM,Other Latin America,8071,2,6.065,4.9209,263
+2018,final,803,DOM,Other Latin America,8071,3,5.834,5.1977,263
+2018,final,803,DOM,Other Latin America,8071,4,6.065,4.8118,263
+2018,final,803,DOM,Other Latin America,8072,1,6.065,4.994,263
+2018,final,803,DOM,Other Latin America,8072,2,5.834,5.3213,263
+2018,final,803,DOM,Other Latin America,8072,3,6.065,4.6881,263
+2018,final,803,DOM,Other Latin America,8073,1,5.834,6.3729,263
+2018,final,803,DOM,Other Latin America,8073,2,6.065,5.856,263
+2018,final,803,DOM,Other Latin America,8074,1,6.065,5.2792,263
+2018,final,803,FIN,Europe,8068,4,8.759,8.7985,263
+2018,final,803,FIN,Europe,8069,3,8.759,8.6956,263
+2018,final,803,FIN,Europe,8069,4,8.172,9.2176,263
+2018,final,803,FIN,Europe,8070,2,8.759,9.1916,263
+2018,final,803,FIN,Europe,8070,3,8.172,9.6314,263
+2018,final,803,FIN,Europe,8070,4,6.521,7.4285,263
+2018,final,803,FIN,Europe,8071,1,8.759,8.9473,263
+2018,final,803,FIN,Europe,8071,2,8.172,9.5252,263
+2018,final,803,FIN,Europe,8071,3,6.521,7.3423,263
+2018,final,803,FIN,Europe,8071,4,5.978,7.6789,263
+2018,final,803,FIN,Europe,8072,1,8.172,9.1742,263
+2018,final,803,FIN,Europe,8072,2,6.521,7.0234,263
+2018,final,803,FIN,Europe,8072,3,5.978,7.3932,263
+2018,final,803,FIN,Europe,8073,1,6.521,6.1069,263
+2018,final,803,FIN,Europe,8073,2,5.978,6.519,263
+2018,final,803,FIN,Europe,8074,1,5.978,7.0979,263
+2018,final,803,GRC,Europe,8068,4,21.068,21.2197,263
+2018,final,803,GRC,Europe,8069,3,21.068,20.4746,263
+2018,final,803,GRC,Europe,8069,4,18.939,19.2,263
+2018,final,803,GRC,Europe,8070,2,21.068,20.2027,263
+2018,final,803,GRC,Europe,8070,3,18.939,19.0522,263
+2018,final,803,GRC,Europe,8070,4,17.881,18.3998,263
+2018,final,803,GRC,Europe,8071,1,21.068,21.2113,263
+2018,final,803,GRC,Europe,8071,2,18.939,19.8935,263
+2018,final,803,GRC,Europe,8071,3,17.881,19.4095,263
+2018,final,803,GRC,Europe,8071,4,18.617,19.5038,263
+2018,final,803,GRC,Europe,8072,1,18.939,19.7263,263
+2018,final,803,GRC,Europe,8072,2,17.881,19.2001,263
+2018,final,803,GRC,Europe,8072,3,18.617,19.6203,263
+2018,final,803,GRC,Europe,8073,1,17.881,18.472,263
+2018,final,803,GRC,Europe,8073,2,18.617,18.6633,263
+2018,final,803,GRC,Europe,8074,1,18.617,18.269,263
+2018,final,803,HUN,Europe,8068,4,3.795,4.0158,263
+2018,final,803,HUN,Europe,8069,3,3.795,4.4356,263
+2018,final,803,HUN,Europe,8069,4,3.515,3.9874,263
+2018,final,803,HUN,Europe,8070,2,3.795,4.4922,263
+2018,final,803,HUN,Europe,8070,3,3.515,4.0828,263
+2018,final,803,HUN,Europe,8070,4,3.767,4.1641,263
+2018,final,803,HUN,Europe,8071,1,3.795,4.4322,263
+2018,final,803,HUN,Europe,8071,2,3.515,4.137,263
+2018,final,803,HUN,Europe,8071,3,3.767,4.2506,263
+2018,final,803,HUN,Europe,8071,4,3.591,4.4204,263
+2018,final,803,HUN,Europe,8072,1,3.515,3.5222,263
+2018,final,803,HUN,Europe,8072,2,3.767,3.5744,263
+2018,final,803,HUN,Europe,8072,3,3.591,3.5551,263
+2018,final,803,HUN,Europe,8073,1,3.767,3.6393,263
+2018,final,803,HUN,Europe,8073,2,3.591,3.6423,263
+2018,final,803,HUN,Europe,8074,1,3.591,3.6772,263
+2018,final,803,ITA,Europe,8068,4,11.521,11.5839,263
+2018,final,803,ITA,Europe,8069,3,11.521,11.5443,263
+2018,final,803,ITA,Europe,8069,4,10.614,10.6653,263
+2018,final,803,ITA,Europe,8070,2,11.521,11.7997,263
+2018,final,803,ITA,Europe,8070,3,10.614,10.9162,263
+2018,final,803,ITA,Europe,8070,4,9.269,10.4249,263
+2018,final,803,ITA,Europe,8071,1,11.521,11.4215,263
+2018,final,803,ITA,Europe,8071,2,10.614,10.5259,263
+2018,final,803,ITA,Europe,8071,3,9.269,9.9736,263
+2018,final,803,ITA,Europe,8071,4,10.739,10.967,263
+2018,final,803,ITA,Europe,8072,1,10.614,10.8901,263
+2018,final,803,ITA,Europe,8072,2,9.269,10.547,263
+2018,final,803,ITA,Europe,8072,3,10.739,11.47,263
+2018,final,803,ITA,Europe,8073,1,9.269,10.172,263
+2018,final,803,ITA,Europe,8073,2,10.739,11.0739,263
+2018,final,803,ITA,Europe,8074,1,10.739,10.3246,263
+2018,final,803,LTU,Europe,8068,4,7.163,6.7254,263
+2018,final,803,LTU,Europe,8069,3,7.163,6.6905,263
+2018,final,803,LTU,Europe,8069,4,5.9,5.7154,263
+2018,final,803,LTU,Europe,8070,2,7.163,6.8827,263
+2018,final,803,LTU,Europe,8070,3,5.9,5.8684,263
+2018,final,803,LTU,Europe,8070,4,5.57,5.3128,263
+2018,final,803,LTU,Europe,8071,1,7.163,6.8627,263
+2018,final,803,LTU,Europe,8071,2,5.9,5.8188,263
+2018,final,803,LTU,Europe,8071,3,5.57,5.2337,263
+2018,final,803,LTU,Europe,8071,4,5.972,5.3217,263
+2018,final,803,LTU,Europe,8072,1,5.9,6.0,263
+2018,final,803,LTU,Europe,8072,2,5.57,5.4117,263
+2018,final,803,LTU,Europe,8072,3,5.972,5.4901,263
+2018,final,803,LTU,Europe,8073,1,5.57,5.2133,263
+2018,final,803,LTU,Europe,8073,2,5.972,5.3641,263
+2018,final,803,LTU,Europe,8074,1,5.972,5.7333,263
+2018,final,803,MEX,Pacific Alliance,8068,4,3.108,3.2945,263
+2018,final,803,MEX,Pacific Alliance,8069,3,3.108,3.5167,263
+2018,final,803,MEX,Pacific Alliance,8069,4,3.315,3.4021,263
+2018,final,803,MEX,Pacific Alliance,8070,2,3.108,3.2771,263
+2018,final,803,MEX,Pacific Alliance,8070,3,3.315,3.1467,263
+2018,final,803,MEX,Pacific Alliance,8070,4,3.425,3.5683,263
+2018,final,803,MEX,Pacific Alliance,8071,1,3.108,3.5755,263
+2018,final,803,MEX,Pacific Alliance,8071,2,3.315,3.4603,263
+2018,final,803,MEX,Pacific Alliance,8071,3,3.425,3.8783,263
+2018,final,803,MEX,Pacific Alliance,8071,4,3.246,3.4865,263
+2018,final,803,MEX,Pacific Alliance,8072,1,3.315,3.0184,263
+2018,final,803,MEX,Pacific Alliance,8072,2,3.425,3.4238,263
+2018,final,803,MEX,Pacific Alliance,8072,3,3.246,3.0338,263
+2018,final,803,MEX,Pacific Alliance,8073,1,3.425,3.7488,263
+2018,final,803,MEX,Pacific Alliance,8073,2,3.246,3.3527,263
+2018,final,803,MEX,Pacific Alliance,8074,1,3.246,3.0098,263
+2018,final,803,MKD,Balkans,8068,4,22.346,21.9765,263
+2018,final,803,MKD,Balkans,8069,3,22.346,22.6331,263
+2018,final,803,MKD,Balkans,8069,4,21.513,21.9689,263
+2018,final,803,MKD,Balkans,8070,2,22.346,22.4126,263
+2018,final,803,MKD,Balkans,8070,3,21.513,21.5261,263
+2018,final,803,MKD,Balkans,8070,4,21.024,20.695,263
+2018,final,803,MKD,Balkans,8071,1,22.346,22.2388,263
+2018,final,803,MKD,Balkans,8071,2,21.513,21.4636,263
+2018,final,803,MKD,Balkans,8071,3,21.024,20.7639,263
+2018,final,803,MKD,Balkans,8071,4,19.962,20.352,263
+2018,final,803,MKD,Balkans,8072,1,21.513,21.344,263
+2018,final,803,MKD,Balkans,8072,2,21.024,20.4167,263
+2018,final,803,MKD,Balkans,8072,3,19.962,20.0473,263
+2018,final,803,MKD,Balkans,8073,1,21.024,20.4709,263
+2018,final,803,MKD,Balkans,8073,2,19.962,19.7461,263
+2018,final,803,MKD,Balkans,8074,1,19.962,20.5648,263
+2018,final,803,MNE,Balkans,8068,4,16.161,16.9944,263
+2018,final,803,MNE,Balkans,8069,3,16.161,16.5484,263
+2018,final,803,MNE,Balkans,8069,4,14.474,15.2509,263
+2018,final,803,MNE,Balkans,8070,2,16.161,16.5184,263
+2018,final,803,MNE,Balkans,8070,3,14.474,15.069,263
+2018,final,803,MNE,Balkans,8070,4,14.118,14.2335,263
+2018,final,803,MNE,Balkans,8071,1,16.161,16.9326,263
+2018,final,803,MNE,Balkans,8071,2,14.474,15.6002,263
+2018,final,803,MNE,Balkans,8071,3,14.118,14.7323,263
+2018,final,803,MNE,Balkans,8071,4,16.071,15.2444,263
+2018,final,803,MNE,Balkans,8072,1,14.474,14.7307,263
+2018,final,803,MNE,Balkans,8072,2,14.118,14.3318,263
+2018,final,803,MNE,Balkans,8072,3,16.071,14.6538,263
+2018,final,803,MNE,Balkans,8073,1,14.118,14.3354,263
+2018,final,803,MNE,Balkans,8073,2,16.071,15.0367,263
+2018,final,803,MNE,Balkans,8074,1,16.071,14.8507,263
+2018,final,803,NLD,Europe,8068,4,4.368,4.3831,263
+2018,final,803,NLD,Europe,8069,3,4.368,4.6082,263
+2018,final,803,NLD,Europe,8069,4,3.876,3.8714,263
+2018,final,803,NLD,Europe,8070,2,4.368,4.6455,263
+2018,final,803,NLD,Europe,8070,3,3.876,3.9656,263
+2018,final,803,NLD,Europe,8070,4,3.58,3.4467,263
+2018,final,803,NLD,Europe,8071,1,4.368,4.5866,263
+2018,final,803,NLD,Europe,8071,2,3.876,3.8984,263
+2018,final,803,NLD,Europe,8071,3,3.58,3.4152,263
+2018,final,803,NLD,Europe,8071,4,3.507,3.312,263
+2018,final,803,NLD,Europe,8072,1,3.876,3.7223,263
+2018,final,803,NLD,Europe,8072,2,3.58,3.2377,263
+2018,final,803,NLD,Europe,8072,3,3.507,3.1459,263
+2018,final,803,NLD,Europe,8073,1,3.58,3.4413,263
+2018,final,803,NLD,Europe,8073,2,3.507,3.3707,263
+2018,final,803,NLD,Europe,8074,1,3.507,3.5465,263
+2018,final,803,NOR,Europe,8068,4,3.899,4.2004,263
+2018,final,803,NOR,Europe,8069,3,3.899,4.2235,263
+2018,final,803,NOR,Europe,8069,4,3.825,4.2076,263
+2018,final,803,NOR,Europe,8070,2,3.899,4.1042,263
+2018,final,803,NOR,Europe,8070,3,3.825,4.1476,263
+2018,final,803,NOR,Europe,8070,4,3.991,3.9834,263
+2018,final,803,NOR,Europe,8071,1,3.899,4.2267,263
+2018,final,803,NOR,Europe,8071,2,3.825,4.3715,263
+2018,final,803,NOR,Europe,8071,3,3.991,4.2973,263
+2018,final,803,NOR,Europe,8071,4,3.484,4.0069,263
+2018,final,803,NOR,Europe,8072,1,3.825,4.1581,263
+2018,final,803,NOR,Europe,8072,2,3.991,4.0932,263
+2018,final,803,NOR,Europe,8072,3,3.484,3.7139,263
+2018,final,803,NOR,Europe,8073,1,3.991,3.6919,263
+2018,final,803,NOR,Europe,8073,2,3.484,3.2293,263
+2018,final,803,NOR,Europe,8074,1,3.484,3.5144,263
+2018,final,803,PER,Pacific Alliance,8068,4,4.642,5.0754,263
+2018,final,803,PER,Pacific Alliance,8069,3,4.642,5.33,263
+2018,final,803,PER,Pacific Alliance,8069,4,3.51,4.406,263
+2018,final,803,PER,Pacific Alliance,8070,2,4.642,4.9461,263
+2018,final,803,PER,Pacific Alliance,8070,3,3.51,3.9804,263
+2018,final,803,PER,Pacific Alliance,8070,4,3.686,3.9508,263
+2018,final,803,PER,Pacific Alliance,8071,1,4.642,4.916,263
+2018,final,803,PER,Pacific Alliance,8071,2,3.51,3.9094,263
+2018,final,803,PER,Pacific Alliance,8071,3,3.686,3.8281,263
+2018,final,803,PER,Pacific Alliance,8071,4,2.951,3.5099,263
+2018,final,803,PER,Pacific Alliance,8072,1,3.51,3.6626,263
+2018,final,803,PER,Pacific Alliance,8072,2,3.686,3.5763,263
+2018,final,803,PER,Pacific Alliance,8072,3,2.951,3.2674,263
+2018,final,803,PER,Pacific Alliance,8073,1,3.686,3.4335,263
+2018,final,803,PER,Pacific Alliance,8073,2,2.951,3.1488,263
+2018,final,803,PER,Pacific Alliance,8074,1,2.951,3.4397,263
+2018,final,803,POL,Europe,8068,4,4.15,4.2302,263
+2018,final,803,POL,Europe,8069,3,4.15,4.6441,263
+2018,final,803,POL,Europe,8069,4,3.594,3.7448,263
+2018,final,803,POL,Europe,8070,2,4.15,4.7866,263
+2018,final,803,POL,Europe,8070,3,3.594,4.0201,263
+2018,final,803,POL,Europe,8070,4,3.817,3.71,263
+2018,final,803,POL,Europe,8071,1,4.15,5.0393,263
+2018,final,803,POL,Europe,8071,2,3.594,4.3394,263
+2018,final,803,POL,Europe,8071,3,3.817,3.9933,263
+2018,final,803,POL,Europe,8071,4,3.779,3.8489,263
+2018,final,803,POL,Europe,8072,1,3.594,3.3206,263
+2018,final,803,POL,Europe,8072,2,3.817,2.9389,263
+2018,final,803,POL,Europe,8072,3,3.779,2.848,263
+2018,final,803,POL,Europe,8073,1,3.817,3.1352,263
+2018,final,803,POL,Europe,8073,2,3.779,2.9328,263
+2018,final,803,POL,Europe,8074,1,3.779,3.5608,263
+2018,final,803,PRT,Europe,8068,4,7.846,8.3722,263
+2018,final,803,PRT,Europe,8069,3,7.846,8.1611,263
+2018,final,803,PRT,Europe,8069,4,6.733,7.322,263
+2018,final,803,PRT,Europe,8070,2,7.846,8.3979,263
+2018,final,803,PRT,Europe,8070,3,6.733,7.4688,263
+2018,final,803,PRT,Europe,8070,4,6.704,7.2213,263
+2018,final,803,PRT,Europe,8071,1,7.846,7.9712,263
+2018,final,803,PRT,Europe,8071,2,6.733,7.1651,263
+2018,final,803,PRT,Europe,8071,3,6.704,6.8394,263
+2018,final,803,PRT,Europe,8071,4,6.587,6.749,263
+2018,final,803,PRT,Europe,8072,1,6.733,6.9371,263
+2018,final,803,PRT,Europe,8072,2,6.704,6.7264,263
+2018,final,803,PRT,Europe,8072,3,6.587,6.6479,263
+2018,final,803,PRT,Europe,8073,1,6.704,6.5186,263
+2018,final,803,PRT,Europe,8073,2,6.587,6.4607,263
+2018,final,803,PRT,Europe,8074,1,6.587,6.6998,263
+2018,final,803,ROU,Europe,8068,4,4.654,5.2422,263
+2018,final,803,ROU,Europe,8069,3,4.654,5.2785,263
+2018,final,803,ROU,Europe,8069,4,4.122,4.4322,263
+2018,final,803,ROU,Europe,8070,2,4.654,5.2917,263
+2018,final,803,ROU,Europe,8070,3,4.122,4.5154,263
+2018,final,803,ROU,Europe,8070,4,3.872,4.3294,263
+2018,final,803,ROU,Europe,8071,1,4.654,5.2281,263
+2018,final,803,ROU,Europe,8071,2,4.122,4.5002,263
+2018,final,803,ROU,Europe,8071,3,3.872,4.296,263
+2018,final,803,ROU,Europe,8071,4,4.114,4.5232,263
+2018,final,803,ROU,Europe,8072,1,4.122,4.0786,263
+2018,final,803,ROU,Europe,8072,2,3.872,4.0235,263
+2018,final,803,ROU,Europe,8072,3,4.114,4.2163,263
+2018,final,803,ROU,Europe,8073,1,3.872,4.1251,263
+2018,final,803,ROU,Europe,8073,2,4.114,4.3942,263
+2018,final,803,ROU,Europe,8074,1,4.114,4.1665,263
+2018,final,803,SRB,Balkans,8068,4,14.852,14.1228,263
+2018,final,803,SRB,Balkans,8069,3,14.852,12.7291,263
+2018,final,803,SRB,Balkans,8069,4,11.977,11.3713,263
+2018,final,803,SRB,Balkans,8070,2,14.852,14.1336,263
+2018,final,803,SRB,Balkans,8070,3,11.977,12.3519,263
+2018,final,803,SRB,Balkans,8070,4,11.267,11.7504,263
+2018,final,803,SRB,Balkans,8071,1,14.852,15.01,263
+2018,final,803,SRB,Balkans,8071,2,11.977,13.3364,263
+2018,final,803,SRB,Balkans,8071,3,11.267,12.3438,263
+2018,final,803,SRB,Balkans,8071,4,12.929,12.4943,263
+2018,final,803,SRB,Balkans,8072,1,11.977,13.0564,263
+2018,final,803,SRB,Balkans,8072,2,11.267,12.5228,263
+2018,final,803,SRB,Balkans,8072,3,12.929,12.4504,263
+2018,final,803,SRB,Balkans,8073,1,11.267,11.7853,263
+2018,final,803,SRB,Balkans,8073,2,12.929,12.2626,263
+2018,final,803,SRB,Balkans,8074,1,12.929,11.9098,263
+2018,final,803,SVN,Europe,8068,4,5.933,6.4782,263
+2018,final,803,SVN,Europe,8069,3,5.933,6.1662,263
+2018,final,803,SVN,Europe,8069,4,5.19,5.3737,263
+2018,final,803,SVN,Europe,8070,2,5.933,6.1962,263
+2018,final,803,SVN,Europe,8070,3,5.19,5.2632,263
+2018,final,803,SVN,Europe,8070,4,4.979,4.9857,263
+2018,final,803,SVN,Europe,8071,1,5.933,5.6533,263
+2018,final,803,SVN,Europe,8071,2,5.19,4.591,263
+2018,final,803,SVN,Europe,8071,3,4.979,4.2871,263
+2018,final,803,SVN,Europe,8071,4,4.335,4.3273,263
+2018,final,803,SVN,Europe,8072,1,5.19,4.8665,263
+2018,final,803,SVN,Europe,8072,2,4.979,4.5309,263
+2018,final,803,SVN,Europe,8072,3,4.335,4.5594,263
+2018,final,803,SVN,Europe,8073,1,4.979,4.894,263
+2018,final,803,SVN,Europe,8073,2,4.335,4.9795,263
+2018,final,803,SVN,Europe,8074,1,4.335,4.9884,263
+2018,final,803,SWE,Europe,8068,4,6.665,6.8522,263
+2018,final,803,SWE,Europe,8069,3,6.665,7.0495,263
+2018,final,803,SWE,Europe,8069,4,6.871,6.9983,263
+2018,final,803,SWE,Europe,8070,2,6.665,7.1413,263
+2018,final,803,SWE,Europe,8070,3,6.871,7.0653,263
+2018,final,803,SWE,Europe,8070,4,6.028,5.7674,263
+2018,final,803,SWE,Europe,8071,1,6.665,6.9426,263
+2018,final,803,SWE,Europe,8071,2,6.871,6.9124,263
+2018,final,803,SWE,Europe,8071,3,6.028,5.6651,263
+2018,final,803,SWE,Europe,8071,4,5.894,5.5005,263
+2018,final,803,SWE,Europe,8072,1,6.871,6.61,263
+2018,final,803,SWE,Europe,8072,2,6.028,5.4498,263
+2018,final,803,SWE,Europe,8072,3,5.894,5.2607,263
+2018,final,803,SWE,Europe,8073,1,6.028,5.623,263
+2018,final,803,SWE,Europe,8073,2,5.894,5.4467,263
+2018,final,803,SWE,Europe,8074,1,5.894,5.8337,263
+2018,final,803,TUR,Europe,8068,4,10.6,11.6035,263
+2018,final,803,TUR,Europe,8069,3,10.6,11.2405,263
+2018,final,803,TUR,Europe,8069,4,9.7,8.9096,263
+2018,final,803,TUR,Europe,8070,2,10.6,10.8173,263
+2018,final,803,TUR,Europe,8070,3,9.7,8.3105,263
+2018,final,803,TUR,Europe,8070,4,11.1,8.6435,263
+2018,final,803,TUR,Europe,8071,1,10.6,10.845,263
+2018,final,803,TUR,Europe,8071,2,9.7,8.3052,263
+2018,final,803,TUR,Europe,8071,3,11.1,8.5115,263
+2018,final,803,TUR,Europe,8071,4,12.3,8.7518,263
+2018,final,803,TUR,Europe,8072,1,9.7,8.2671,263
+2018,final,803,TUR,Europe,8072,2,11.1,8.4937,263
+2018,final,803,TUR,Europe,8072,3,12.3,8.7502,263
+2018,final,803,TUR,Europe,8073,1,11.1,10.0442,263
+2018,final,803,TUR,Europe,8073,2,12.3,10.4301,263
+2018,final,803,TUR,Europe,8074,1,12.3,11.3162,263
+2018,final,803,URY,Other Latin America,8068,4,8.781,8.5679,263
+2018,final,803,URY,Other Latin America,8069,3,8.781,8.5249,263
+2018,final,803,URY,Other Latin America,8069,4,8.049,8.7215,263
+2018,final,803,URY,Other Latin America,8070,2,8.781,7.8001,263
+2018,final,803,URY,Other Latin America,8070,3,8.049,7.6873,263
+2018,final,803,URY,Other Latin America,8070,4,8.478,7.8356,263
+2018,final,803,URY,Other Latin America,8071,1,8.781,7.893,263
+2018,final,803,URY,Other Latin America,8071,2,8.049,7.9404,263
+2018,final,803,URY,Other Latin America,8071,3,8.478,7.9142,263
+2018,final,803,URY,Other Latin America,8071,4,8.149,7.5106,263
+2018,final,803,URY,Other Latin America,8072,1,8.049,8.9375,263
+2018,final,803,URY,Other Latin America,8072,2,8.478,9.2773,263
+2018,final,803,URY,Other Latin America,8072,3,8.149,8.6944,263
+2018,final,803,URY,Other Latin America,8073,1,8.478,8.3746,263
+2018,final,803,URY,Other Latin America,8073,2,8.149,8.1399,263
+2018,final,803,URY,Other Latin America,8074,1,8.149,8.4959,263

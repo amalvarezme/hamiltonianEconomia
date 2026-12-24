@@ -1,0 +1,2 @@
+cells 1643; psanh: one quarter 0.540, four-horizon mean 0.793
+recency                    h1 0.534 (-0.006, econ [-0.016, 0.006], qtr [-0.02, 0.01], Wilcoxon 0.086 better 18/28) | mean 0.770 (-0.024, econ [-0.04, -0.006], qtr [-0.046, -0.003], Wilcoxon 0.056 better 15) | score -2.02% CANDIDATE by h [0.534, 0.766, 0.861, 0.918]
