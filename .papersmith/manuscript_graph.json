@@ -302,10 +302,10 @@
     "implementations/unemployment-forecast/Unemployment-Forecast-Heldout/Results/discussion.json": "6b3514738d501f4f61839331bccde03499236d1742b1b78ef2c1613715aac2eb",
     "implementations/unemployment-forecast/Unemployment-Forecast-R25-Dev/Results/discussion.json": "3dfea1994e717b1ee0dd8638ce3fe8ec4267e1eed3992850b28925c4b25a194d",
     "implementations/unemployment-forecast/Unemployment-Forecast/Results/discussion.json": "2c58abdd06c060572ceaf83d3865910d64e9797db0e06f8e2a7094d5eac189c4",
-    "paper/.paper-writing/evidence": "8aff640c4fe89df506c97d9550b93b6114e6eb55b809eba22d299788a15d8e5a",
+    "paper/.paper-writing/evidence": "d5dcab1e143b50ed91b5e2a9e181ba9bedb590aa90deba5fe8ef1c3a063d243e",
     "paper/couplings.json": "45aba02c854941bcc64224de9f52e049939d15e4a1797ed04c3a120d3f2275ab",
-    "paper/main.tex": "e44651056d8766d688efbcb99cf97ca346ddff23f3aa6360aa1d5e2f028a5e56",
-    "paper/refs.bib": "688d3343e30637395f23e5c768e0179c99aa99f33bd9a571a43f039c4e2d465a",
+    "paper/main.tex": "efe10fabe846b9f45b8b8acddb5732ad38792e63016e1ab777d6137f2074d5c0",
+    "paper/refs.bib": "ecde7c247327848092bfb9edeb10e02a92c7ebc30ecf2c8ef2db0e3f5f1bb215",
     "papersmith.yaml": "c0e496b04e3ba531f033439b0f37ff772f2d4570514f78c3441a10fb83f15b7a",
     "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.md": "c060bddcb496598146a3bc18a0cce1ea57ac8625736d3489378cd0876372d27d",
     "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.sky.json": "c45ebb0f737e54ad9de7edbdd46fa6f0b927064f560542006798f7db09096f2f",
@@ -1629,17 +1629,17 @@
     },
     {
       "cite_keys": [
-        "strohsal2020revisions"
+        "smyl2020hybrid"
       ],
-      "detail": "Revisions to German national accounts are biased, large, and predictable.",
-      "id": "sota:cite:strohsal2020revisions",
-      "label": "Data revisions to German national accounts: Are initial releases good nowcasts?",
+      "detail": "The initial seasonal components belong to each series and are fitted together with the network weights.; The network weights are learned across many series.; The winner of the M4 forecasting competition mixed exponential smoothing with recurrent networks.",
+      "id": "sota:cite:smyl2020hybrid",
+      "label": "A hybrid method of exponential smoothing and recurrent neural networks for time series forecasting",
       "outside_pool": true,
       "paper_blocks": [
         "related-work.rw-problem-blocks"
       ],
       "source": {
-        "locator": "strohsal2020revisions",
+        "locator": "smyl2020hybrid",
         "path": "paper/refs.bib"
       },
       "status": {
