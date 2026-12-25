@@ -1,0 +1,13 @@
+regime,diagnostic,incompatible,inconclusive,informative_non_rejection
+feedback,hamiltonian,200,0,0
+feedback,myopic,164,0,36
+flat,hamiltonian,0,200,0
+flat,myopic,0,200,0
+myopic,hamiltonian,122,0,78
+myopic,myopic,0,193,7
+optimal,hamiltonian,2,5,193
+optimal,myopic,0,138,62
+replay,hamiltonian,2,5,193
+replay,myopic,0,138,62
+swapped,hamiltonian,196,0,4
+swapped,myopic,2,78,120

@@ -1,0 +1,247 @@
+<!-- proposal-workspace:artifact:v1 -->
+# Group-Coupled Deep Port-Hamiltonian Networks for Colombian Unemployment Forecasting with Checkable Group Explanations
+
+**Proposal constellation:** [View this proposal in the SOTA atlas](research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r11.graph.html).
+
+**Scope:** prospective study design. Building on [r10](research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r10.md), which separated the port-Hamiltonian dynamics from the aggregation readout with a two-by-two design of arms and added reconciled statistical group comparators with a formal non-inferiority test, this revision reads the learned return rate from the decoded forecast so that it does not depend on the latent representation, gives the non-inferiority test a margin per series and the variance estimator its small-sample correction assumes, and gives the neural-ODE control the same group blocks, coupling pattern and boundedness guarantee as the proposed model. Colombia is the focal country; Chile, Uruguay, the Dominican Republic, Serbia, Montenegro and North Macedonia are transfer cases. No source in the panel gives first-release vintages, so every evaluation is retrospective. No group model has been fitted for this revision.
+
+## Research question and provisional contribution
+
+Can a deep port-Hamiltonian network built from coupled sex-by-age subsystems, whose labor-force-weighted readout reproduces Colombia's monthly unemployment rate, use that structure as a regularizer that keeps forecasts competitive while making group-level explanations checkable against measured labor-market flows?
+
+The Hamiltonian enters the architecture, not the loss. Local synthetic pilots found that a Pontryagin-residual penalty and post-forecast cost corrections selected zero strength on development data ([flow gate](../datasets/hamiltonian-forecast-pilot/FLOW_GATE_REPORT.md), [cost uncertainty](../datasets/hamiltonian-forecast-pilot/COST_UNCERTAINTY_REPORT.md)); this revision does not revisit that penalty. The stable v03 replay of a fixed port-Hamiltonian hybrid on 84 Colombian origins missed a 5% MAE margin against the best fixed statistical control at every horizon, by 23.14%, 18.11%, 14.97%, 16.39% and 21.77% at 1, 3, 6, 9 and 12 months. This revision therefore claims non-inferiority rather than superiority, and moves the explanatory claim to quantities with measured counterparts.
+
+[Stable port-Hamiltonian networks](https://arxiv.org/abs/2502.02480), [SHAP for neural ODEs](https://proceedings.mlr.press/v233/dinh24a.html) and [attribution through internal structures](https://proceedings.mlr.press/v130/wang21b.html) are precedents. [Compositional port-Hamiltonian networks](https://arxiv.org/abs/2212.00893) and [subsystem identification](https://arxiv.org/abs/2411.05730) compose and identify interconnected physical subsystems, [coherent hierarchical forecasting](https://arxiv.org/abs/2110.13179) enforces aggregation constraints, and [trace-minimization reconciliation](https://doi.org/10.1080/01621459.2018.1448825) gives the statistical reference for coherent group forecasts. We compose labor-market groups instead of physical components and test whether their learned dissipation matches flows measured from published data. SHAP is part of the method, not a rival to beat.
+
+## Problem tree
+
+- **Central problem.** Unverifiable group-level explanations from neural forecasts of Colombian monthly unemployment.
+  - **DC1 — Unconstrained group dynamics.** Forecasters trained on the aggregate rate leave group dynamics free to disagree with the observed total.
+  - **DC2 — Unmeasured mechanisms.** Latent dissipation and coupling are never compared with measured counterparts, although group return rates can be computed from published duration counts.
+  - **DC3 — Ignored measurement structure.** Group sampling noise and survey redesign breaks are ignored, so group intervals have no calibration basis.
+- **EF1 (DC1, DC2).** Group explanations cannot be falsified.
+- **EF2 (DC3).** Intervals are overconfident for small groups and around survey breaks.
+
+## Pillars and hypotheses
+
+| Pillar | Testable hypothesis | Falsifier or limiting result |
+| --- | --- | --- |
+| **P1 — Group-coupled structure.** Four sex-by-age port-Hamiltonian subsystems with energy-conserving coupling and a labor-force-weighted readout that reproduces the aggregate rate by construction; education enters as nested readouts of the adult subsystems. | **H1.** At 1, 3, 6, 9 and 12 months, the group-coupled network has lower aggregate and group MAE than a group-blocked neural ODE with the same weighted readout, and is non-inferior to every statistical comparator under (Ec. 12). | Failing the first condition means the port-Hamiltonian dynamics do not regularize beyond the readout; beating control (c) but not control (b) attributes the gain to the aggregation constraint. Passing it while failing (Ec. 12) limits the claim to regularization without demonstrated competitiveness. |
+| **P2 — Dissipation checked against measured flows.** Read each subsystem's learned return rate, the decay rate of its own decoded forecast under constant inputs, and compare it with the return rate computed from published unemployment-duration counts, which never enter the model. | **H2.** In every ensemble member, the order of the four time-averaged learned return rates matches the order of the measured rates, the within-group out-of-sample correlation is positive, and both beat a permuted-label placebo. | An inverted order or no gain over the placebo falsifies it. Agreement in only some members is reported as unstable, not as support. With four groups an exact order matches by chance with probability 1/24, so the order alone is not sufficient. |
+| **P3 — Measurement-aware uncertainty.** Group noise scales with the sampling variance of a proportion and with a learned level per survey segment between breaks. | **H3.** Group 90% intervals cover between 85% and 95% and have a lower interval score than the same model with a single noise level, especially for youth groups and origins in 2020–2022. | Coverage outside that band, or no gain over the single-level model, falsifies it. |
+
+**Evaluation layers.** H1–H3 are repeated as transfer evidence in Chile, Uruguay and the Dominican Republic (monthly) and in Serbia, Montenegro and North Macedonia (quarterly). The selective reporting of (Ec. 9) and (Ec. 10) governs which driver explanations are released. Neither layer is a primary hypothesis.
+
+## Model
+
+A shared deep encoder with one head per group maps released histories of group unemployment rates, labor-force shares and drivers to the initial group states. Group decoders map the propagated states to group forecasts, and a fixed weighted readout turns them into the aggregate forecast. The neural dynamics in (Ec. 1) are learned jointly with the observation model in (Ec. 4); (Ec. 5) calibrates the resulting intervals. Let $\mathcal G$ be the four groups formed by sex (female, male) and age (15–24 years, 25 years and over), indexed by $\ell$. The latent state is $x_t=(x_{\ell,t})_{\ell\in\mathcal G}$ with $x_{\ell,t}\in\mathbb R^{d_\ell}$, $y_{\ell,t}$ is the observed unemployment rate of group $\ell$, $y_t$ the aggregate rate and $w_t\in\mathbb R^{K}$ the prespecified scenario inputs selected from inflation, policy rate, industrial production and exchange rate, centred as $\tilde w_t=w_t-\bar w$ with $\bar w$ the training mean. The continuous-time structure is
+
+$$
+\begin{aligned}
+&\dot x=\bigl(J_\theta(x)-R_\theta(x)\bigr)\nabla H_\theta(x)+G_\theta(x)\,\tilde w,\qquad
+H_\theta(x)=\sum_{\ell\in\mathcal G}H_{\theta,\ell}(x_\ell),\quad
+H_{\theta,\ell}(x_\ell)=\tfrac12 x_\ell^{\top}M_\ell x_\ell+\psi_{\theta,\ell}(x_\ell),\\
+&R_\theta=\operatorname{blkdiag}\bigl(R_{\theta,\ell}\bigr)_{\ell\in\mathcal G},\quad
+R_{\theta,\ell}=L_{\theta,\ell}L_{\theta,\ell}^{\top}+\epsilon I,\quad
+[J_\theta]_{\ell\ell}=A_{\theta,\ell}-A_{\theta,\ell}^{\top},\quad
+[J_\theta]_{\ell\ell'}=C_{\theta,\ell\ell'}=-C_{\theta,\ell'\ell}^{\top}\ (\ell\neq\ell').
+\end{aligned}
+\tag{1}
+$$
+
+This is the dynamics of r08 with $M=\operatorname{blkdiag}(M_\ell)$, $\psi_\theta=\sum_{\ell}\psi_{\theta,\ell}$, a block-diagonal resistance and a skew-symmetric $J_\theta$ whose off-diagonal blocks couple the groups. $G_\theta$ has one block row per group, so each driver can act differently on each group.
+
+**Assumption A1.** $M$ is symmetric with $M\succ 0$, $\epsilon>0$, $\psi_\theta\geq 0$ is continuously differentiable with $\|\nabla\psi_\theta\|\leq L_\psi$, and every column $g_k$ of $G_\theta$ satisfies $\|g_k\|\leq g_{\max}$. Because $J_\theta$ is skew-symmetric, $\nabla H^{\top}J_\theta\nabla H=0$ and the energy balance holds exactly:
+
+$$
+\begin{aligned}
+\dot H&=-\nabla H^{\top}R_\theta\nabla H+\sum_{k=1}^{K}\nabla H^{\top}g_k\,\tilde w_k
+=-D(t)+\sum_{k=1}^{K}P_k(t),\\
+\dot H_\ell&=-D_\ell(t)+\sum_{\ell'\neq\ell}\nabla_{x_\ell}H_\ell^{\top}C_{\theta,\ell\ell'}\nabla_{x_{\ell'}}H_{\ell'}+\sum_{k=1}^{K}\nabla_{x_\ell}H_\ell^{\top}g_{\ell,k}\,\tilde w_k,\qquad
+D_\ell(t)=\nabla_{x_\ell}H_\ell^{\top}R_{\theta,\ell}\nabla_{x_\ell}H_\ell,
+\end{aligned}
+\tag{2}
+$$
+
+where $D\geq\epsilon\|\nabla H\|^{2}$ is dissipation and $P_k$ is the power supplied by driver $k$. Hence $\dot H\leq-\epsilon\|\nabla H\|^{2}+\sqrt{K}\,g_{\max}\|\nabla H\|\,\|\tilde w\|$, which is negative whenever $\|\nabla H\|>\sqrt{K}\,g_{\max}\|\tilde w\|/\epsilon$. Since $\|\nabla H\|\geq\lambda_{\min}(M)\|x\|-L_\psi$, the energy decreases outside a ball for any bounded input, so latent trajectories are ultimately bounded: with $W=\sup_t\|\tilde w_t\|$ they enter and remain in a sublevel set of $H_\theta$ containing the ball $\|x\|\leq\bigl(\sqrt{K}\,g_{\max}W/\epsilon+L_\psi\bigr)/\lambda_{\min}(M)$. H1 tests whether this mechanism improves forecasts; it is not assumed to hold for real labor markets.
+
+In the second line of (Ec. 2), $H_\ell$ abbreviates $H_{\theta,\ell}$, $\nabla_{x_\ell}$ is the gradient with respect to the block $x_\ell$ and $g_{\ell,k}$ is the block of $g_k$ acting on group $\ell$. Because $C_{\theta,\ell\ell'}=-C_{\theta,\ell'\ell}^{\top}$, the coupling powers of each pair of groups cancel, so summing the second line over $\ell$ gives the first with $D=\sum_{\ell}D_\ell$. Coupling moves energy between groups without creating or dissipating it, and each group's dissipation is its own. This attribution rests on the block-diagonal resistance in (Ec. 1); a full $R_\theta$ would mix dissipation across groups.
+
+Monthly data require a discrete step. With the midpoint discrete gradient, $\bar x=\tfrac12(x+x')$ and $\Delta x=x'-x$,
+
+$$
+\overline{\nabla}H(x,x')=\nabla H(\bar x)+\frac{H(x')-H(x)-\nabla H(\bar x)^{\top}\Delta x}{\|\Delta x\|^{2}}\,\Delta x,\qquad
+x_{t+1}-x_t=\Delta t\Bigl[\bigl(J_\theta-R_\theta\bigr)\overline{\nabla}H(x_t,x_{t+1})+G_\theta\,\tilde w_t\Bigr],
+\tag{3}
+$$
+
+so $H(x')-H(x)=\overline{\nabla}H(x,x')^{\top}\Delta x$ and, at the exact solution of the implicit step, the discrete analogue of (Ec. 2) holds without integration residual: $H(x_{t+1})-H(x_t)=\Delta t\bigl[-\overline{\nabla}H^{\top}R_\theta\overline{\nabla}H+\sum_{k}\overline{\nabla}H^{\top}g_k\tilde w_{k,t}\bigr]$. When $\|\Delta x\|$ falls below a declared threshold $\varrho$, the correction term is numerically unstable and the discrete gradient is replaced by $\nabla H(\bar x)$; the resulting balance error is included in the reported solver residual.
+
+**Assumption A2.** $J_\theta$, $R_\theta$ and $G_\theta$ are evaluated at $\bar x$. The monthly step is split into $S$ substeps of length $\Delta t/S$, with $S$ chosen so that the fixed-point map of each implicit substep is a contraction given the Lipschitz constants of $\overline{\nabla}H$, $R_\theta$ and $G_\theta$; the discrete balance holds per substep and sums over the month. The iteration stops at a declared tolerance and the balance error $\overline{\nabla}H^{\top}r_t$ of the step residual $r_t$ is reported.
+
+**Assumption A3.** Over the forecast horizon every arm using external drivers receives the same driver path: each driver's last released value carried forward. No arm sees information released after the forecast origin.
+
+**Matched controls.** The arms form a two-by-two design of dynamics and aggregate readout. Every arm has the same group inputs, encoder heads, group decoders and loss, and the observation model of (Ec. 4) except for the aggregate line; parameter counts match within 5% and all arms share the tuning budget.
+
+| Dynamics | Labor-force-weighted readout of (Ec. 4) | Separate aggregate head |
+| --- | --- | --- |
+| Port-Hamiltonian, (Ec. 1) | proposed model | control (c) |
+| Group-blocked neural ODE | control (b) | control (a) |
+
+The group-blocked neural ODE is $\dot x_\ell=-\kappa_\ell x_\ell+f_{\theta,\ell}(x_\ell)+\sum_{\ell'\neq\ell}h_{\theta,\ell\ell'}(x_{\ell'})+G_{\theta,\ell}\tilde w$ with $\kappa_\ell>0$ and $\|f_{\theta,\ell}(x_\ell)\|+\sum_{\ell'\neq\ell}\|h_{\theta,\ell\ell'}(x_{\ell'})\|\leq F$ for every state, the outputs being bounded by scaled hyperbolic tangents. It keeps the latent dimension of each group, couples every pair of groups as the off-diagonal blocks of $J_\theta$ do, and gives each group its own block row $G_{\theta,\ell}$ under the column bound of A1. Since $\tfrac{d}{dt}\tfrac12\|x_\ell\|^{2}\leq-\kappa_\ell\|x_\ell\|^{2}+\|x_\ell\|\bigl(F+\sqrt{K}\,g_{\max}W\bigr)$, each block is ultimately bounded with radius $(F+\sqrt{K}\,g_{\max}W)/\kappa_\ell$, the same class of guarantee as (Ec. 1); neither arm is assumed contractive. It is integrated by the same implicit midpoint scheme. The proposed model against control (b) isolates the port-Hamiltonian dynamics and is the primary contrast of H1. The proposed model against control (c) isolates the aggregation constraint and is reported, not tested as a hypothesis. Control (a) changes both factors and anchors the design.
+
+Measurement uncertainty is part of P3, not a separate superiority claim. The observation model reads each group through its own decoder, rebuilds the aggregate as a labor-force-weighted sum and scales the noise with group size and survey segment:
+
+$$
+\begin{aligned}
+y_{\ell,t}&=c_{\phi,\ell}(x_{\ell,t})+\eta_{\ell,t},\qquad \eta_{\ell,t}\sim\mathcal N\bigl(0,\sigma^2_{\ell,t}\bigr),\qquad
+\sigma^2_{\ell,t}=\tau^2_{m(t)}\,\frac{\bar u_\ell(1-\bar u_\ell)}{\omega_{\ell,t}},\\
+\hat y_t&=\sum_{\ell\in\mathcal G}\omega_{\ell,t}\,c_{\phi,\ell}(x_{\ell,t}),\qquad
+c_{\phi,\ell}(x_\ell)=\sum_{\xi\in\Xi}\omega_{\ell,\xi,t}\,c_{\phi,\ell,\xi}(x_\ell)\quad(\ell\ \text{adult}),\\
+\mathcal L&=\sum_{t\in\mathcal T_{\mathrm{obs}}}\sum_{(\ell,\xi)\in\mathcal S_t}\left[\frac{\bigl(y_{\ell,\xi,t}-c_{\phi,\ell,\xi}(x_{\ell,t})\bigr)^2}{2\sigma^2_{\ell,\xi,t}}+\log\sigma_{\ell,\xi,t}\right],
+\end{aligned}
+\tag{4}
+$$
+
+where $\omega_{\ell,t}$ is group $\ell$'s share of the released labor force, $\omega_{\ell,\xi,t}$ the share of education level $\xi$ within an adult group, $\Xi$ the published levels including not stated (a level without a released count has zero share), $\bar u_\ell$ the training mean of the group rate and $m(t)$ the survey segment of month $t$, the span between consecutive break flags. $\mathcal S_t$ holds the group series and the adult education series released at $t$; the group series uses $\xi=\mathrm{total}$ with $c_{\phi,\ell,\mathrm{total}}=c_{\phi,\ell}$, and an education cell uses the same variance formula with its own mean rate and labor-force share $\omega_{\ell,t}\omega_{\ell,\xi,t}$. The aggregate is not a free output: it is the weighted sum of the group decoders, so the forecast respects the accounting identity by construction. The published aggregate equals the weighted group rates up to rounding; report that residual. Variance $\bar u_\ell(1-\bar u_\ell)/\omega_{\ell,t}$ is the sampling variance of a proportion in a group of relative size $\omega_{\ell,t}$, so small groups are noisier, and $\tau_m$ absorbs sample size and design effect per segment. The single-level ablation ties all $\tau_m$ and drops the share scaling.
+
+Each arm is an ensemble of $E$ members. Its predictive spread for group $\ell$ at origin $t$ and horizon $h$ is $\hat\sigma^{2}_{\ell,t,h}=\mathrm{Var}_{e}\bigl(\hat y^{(e)}_{\ell,t,h}\bigr)+\sigma^{2}_{\ell,t+h}$ and for the aggregate $\hat\sigma^{2}_{t,h}=\mathrm{Var}_{e}\bigl(\hat y^{(e)}_{t,h}\bigr)+\sum_{\ell}\omega_{\ell,t}^{2}\sigma^{2}_{\ell,t+h}$. The target month uses the segment current at the origin.
+
+**Assumption A4.** Over the forecast horizon the shares $\omega_{\ell}$ and $\omega_{\ell,\xi}$ are carried forward from their last released values, as the drivers are in A3.
+
+**Assumption A5.** Group measurement errors are independent of each other. This ignores the correlation induced by the survey design, which the aggregate variance above therefore understates.
+
+Predictive intervals use adaptive conformal inference per horizon on normalized scores, separately for each group and for the aggregate with the corresponding spread, updated once the outcome $h$ months ahead is observed:
+
+$$
+s_{t,h}=\frac{|y_{t+h}-\hat y_{t,h}|}{\hat\sigma_{t,h}},\qquad
+\mathcal I_{t,h}=\Bigl[\hat y_{t,h}-\hat q_{1-\alpha_{t,h}}\hat\sigma_{t,h},\;\hat y_{t,h}+\hat q_{1-\alpha_{t,h}}\hat\sigma_{t,h}\Bigr],\qquad
+\alpha_{t+1,h}=\alpha_{t,h}+\gamma\bigl(\alpha^{\star}-\mathrm{err}_{t-h+1,h}\bigr),
+\tag{5}
+$$
+
+where $\hat q_{1-\alpha_{t,h}}$ is the empirical quantile of past scores at horizon $h$, $\mathrm{err}_{t-h+1,h}$ indicates whether the latest resolved interval missed, and $\alpha^{\star}$ is the nominal miscoverage. Following adaptive conformal inference, $\alpha_{t,h}$ is not clipped: $\alpha_{t,h}\leq 0$ yields the whole real line and $\alpha_{t,h}\geq 1$ an empty interval, which preserves its long-run coverage guarantee. All arms use the same step $\gamma>0$ and calibration window.
+
+For a forecast origin $o$ and horizon $h$, the accumulated absolute power of driver $k$ and the effects of deleting it over the horizon ($\tilde w_{k,t}\leftarrow 0$ for $t\geq o$, history unchanged) are
+
+$$
+\Pi_k(o,h)=\sum_{t=o}^{o+h-1}\Delta t\,\bigl|\overline{\nabla}H^{\top}g_k\,\tilde w_{k,t}\bigr|,\qquad
+\delta_k^{\mathrm{faith}}=\frac1h\sum_{j=1}^{h}\bigl|\hat y^{(-k)}_{o,j}-\hat y_{o,j}\bigr|,\qquad
+\delta_k^{\mathrm{MASE}}=\mathrm{MASE}^{(-k)}-\mathrm{MASE},
+\tag{6}
+$$
+
+where $\hat y^{(-k)}$ and $\mathrm{MASE}^{(-k)}$ are the forecast and error with driver $k$ deleted. Setting the centred driver to zero is replacing it by its training mean. Different $(J_\theta,R_\theta,H_\theta)$ can generate the same vector field. Treat $\Pi_k$ and the deletion tests in (Ec. 6) as diagnostics only. Accumulate absolute power over all actual substeps using their durations; neither this magnitude nor deletion error is the reference for mechanism recovery.
+
+**Output decomposition.** Fix the released history, encoded initial state, trained weights and reference at origin $o$. Each player is one driver's entire future input path, not its history. For coalition $U$ retain the paths in $U$ under A3 and set all other centred inputs to zero. Use the same reference for every component. Write $Y_h(U)=c_\phi(x_{o+h}(U))$ in percentage points of unemployment, undoing any standardization. The differentiable decoder has no direct time or input dependence. For the aggregate, $c_\phi$ is the weighted readout of (Ec. 4) with shares fixed at the origin under A4; for a group explanation it is that group's decoder $c_{\phi,\ell}$.
+
+For substep $s$ of length $\tau_s$, take $q_s$ to be the discrete gradient from (Ec. 3) applied to the decoder instead of the Hamiltonian. At zero increment use its ordinary gradient. Let $b_s$ be the Hamiltonian gradient actually used by the integrator, including any fallback. With matrices evaluated as in A2, define
+
+$$
+\begin{aligned}
+v_{J,s}&=J_s b_s,\quad v_{-R,s}=-R_s b_s,\quad v_{G,s}=G_s\tilde w_s,\qquad
+r_s=\Delta x_s-\tau_s\sum_{a\in\{J,-R,G\}}v_{a,s},\\
+C_{a,h}(U)&=\sum_{s< hS}\tau_s q_s^\top v_{a,s},\qquad
+E_h(U)=\sum_{s< hS}\left(q_s^\top r_s+\Delta c_{\phi,s}-q_s^\top\Delta x_s\right),\\
+Y_h(U)-c_\phi(x_o)&=C_{J,h}(U)+C_{-R,h}(U)+C_{G,h}(U)+E_h(U).
+\end{aligned}
+\tag{7}
+$$
+
+Here $\Delta c_{\phi,s}$ is the decoder increment across that substep. Index substeps from zero; for adaptive subdivision sum over all accepted substeps through horizon $h$ instead. The residual distinguishes imperfect state solves from decoder chain-rule error. Report both terms and energy-balance errors before accepting an explanation. Dissipation removes latent energy but need not lower predicted unemployment.
+
+**Shapley accounting.** Let $N$ contain all $K$ drivers. For any coalition value $V$, use exact baseline Shapley values with the reference above, not a conditional distribution over missing inputs:
+
+$$
+\begin{aligned}
+\Phi_k(V)&=\sum_{U\subseteq N\setminus\{k\}}\frac{|U|!\,(K-|U|-1)!}{K!}
+\left[V(U\cup\{k\})-V(U)\right],\\
+\Phi_k(Y_h)&=\Phi_k(C_{J,h})+\Phi_k(C_{-R,h})+\Phi_k(C_{G,h})+\Phi_k(E_h),\\
+\sum_{k\in N}\Phi_k(Y_h)&=Y_h(N)-Y_h(\varnothing).
+\end{aligned}
+\tag{8}
+$$
+
+Summing substep increments gives (Ec. 7). Linearity cancels the fixed initial output in (Ec. 8). Evaluate all $2^K$ coalitions (16 for four drivers), retaining each horizon and member before aggregation. Check closure against the independently computed output difference. This accounts for future input scenarios conditional on history, not the entire forecast level or a causal intervention.
+
+**Counterexample and reporting rule.** Non-unique [port-Hamiltonian representations](https://www.sciencedirect.com/science/article/pii/S0005109818305454) motivate the following test. In two dimensions take $A=\left(\begin{smallmatrix}-1&1\\0&-1\end{smallmatrix}\right)$, $M_m=\mathrm{diag}(1,m)$, $H_m=x^\top M_m x/2$, $J_m=\mathrm{skew}(AM_m^{-1})$ and $R_m=-\mathrm{sym}(AM_m^{-1})$ for $m\in\{1,2\}$. Both resistance matrices are positive definite (first minor one and determinant $1/m-1/(4m^2)>0$), and $(J_m-R_m)M_m=A$. Use zero initial state, decoder $x_1+x_2$, constant port columns $(1,1)^\top,(1,0)^\top,(0,-1)^\top,(-1,2)^\top$ and unit inputs versus zero. One unit midpoint step for the first driver alone gives $(8/9,2/3)^\top$. By linearity in inputs, its output attribution is $14/9$ in both systems, but its interaction attribution changes from $-1/18$ to $1/18$. The signed dissipation term changes from $-7/18$ to $-1/2$; the port term stays at $2$.
+
+For equal coalition trajectories, readout gradients, substep grids, port increments and state residuals, (Ec. 7) fixes the combined internal contribution even if its two terms differ. Equal forecast accuracy alone does not imply these conditions. Report output SHAP first. Where the split disagrees across admissible representations, withhold it; show the combined internal and external terms only if separately supported. Label agreement across a finite ensemble as empirical stability, not proof of uniqueness. [Consensus over near-optimal models](https://www.jmlr.org/beta/papers/v24/23-0149.html) motivates this distinction.
+
+**Hierarchical reporting.** For each fixed driver, origin and horizon, keep the output attribution from (Ec. 8). Let $\mathcal A$ denote the declared alternatives, including fitted members. For a channel $a$, write $b_a(r)=\Phi_k(C_{a,h}^{(r)})$ for representation $r$. Define the fine interaction interval and the coarser internal interval by
+
+$$
+\begin{aligned}
+I_J &= [\inf_{r\in\mathcal A} b_J(r),\ \sup_{r\in\mathcal A} b_J(r)],\\
+B(r)&=b_J(r)+b_{-R}(r),\qquad I_B=[\inf_{r\in\mathcal A} B(r),\ \sup_{r\in\mathcal A} B(r)].
+\end{aligned}
+\tag{9}
+$$
+
+Sum within each representation before taking extrema. Adding separate interval endpoints can combine incompatible states. These ranges are not confidence intervals. A fine sign requires the whole interval to lie above the materiality threshold or below its negative. Test the signed resistance separately if reported. If the interaction sign is withheld, report a coarser sign only under the prespecified policy. A reported internal sum is not a recovered interaction sign. Withhold internal detail when neither rule qualifies. Never suppress output SHAP or the forecast for this reason.
+
+**Risk calibration.** In a synthetic evaluation group $g$ of eligible fine abstentions, let $n_g$ be its size and $m_g$ the number of internal signs released. Count $u_g$ unsupported releases: wrong signs and claims on immaterial reference values, reported separately. Reference signs must be stable over the declared alternatives; any release on an unresolved reference is unsupported. Define
+
+$$
+\mathrm{Coverage}_g=\frac{m_g}{n_g},\qquad
+\mathrm{Recovery}_g=\frac{m_g-u_g}{n_g},\qquad
+\mathrm{Risk}_g=\frac{u_g}{m_g}.
+\tag{10}
+$$
+
+Zero denominators yield undefined metrics. A silent nonempty group has zero recovery and unknown risk. Fit models, rank them on source validation, select a vote quorum and materiality margin on independent calibration systems, then freeze before evaluation. Separate strict interval agreement from empirical voting: a majority sign is not a representation-invariant sign. Report fine, fallback and combined outcomes separately. On real series, report stability under references and fits, never synthetic risk as observed economic truth.
+
+**Dissipation check.** In the flow model $\dot u=s(1-u)-fu$ with separation rate $s$ and exit rate $f$, deviations of $u$ from its steady state decay at rate $s+f$, the negative eigenvalue of its linearization. The learned counterpart is read from the model's forecast of the same observed rate, not from its latent coordinates. From the state at origin $t$, propagate each arm with the drivers held at their last released values, the path of A3, and the shares held as in A4. Let $\hat y^{\circ}_{\ell,t}(j)$ be the decoded rate of group $\ell$ after $j$ steps of this constant-input path, with $\hat y^{\circ}_{\ell,t}(0)$ the decoded rate at the origin, and $\hat y^{\circ}_{\ell,t}(Q)$ its value after a preregistered long horizon of $Q=60$ months, which serves as the steady state. In a scalar subsystem with $H=\tfrac12 mx^{2}$, resistance $r$ and a linear decoder, $\dot x=-rmx+\text{const}$, so the decoded gap decays at rate $rm=D/(2H)$, up to the discretization error of (Ec. 3), which vanishes as the substeps shrink. H2 therefore compares a measured and a learned return rate for each group:
+
+$$
+\begin{aligned}
+p^{\mathrm f}_{\ell,t}&=1-\frac{N^{\mathrm u}_{\ell,t+1}-N^{\mathrm u,<1}_{\ell,t+1}}{N^{\mathrm u}_{\ell,t}},\qquad
+p^{\mathrm s}_{\ell,t}=\frac{N^{\mathrm u,<1}_{\ell,t+1}}{N^{\mathrm{lf}}_{\ell,t}-N^{\mathrm u}_{\ell,t}},\\
+\rho_{\ell,t}&=-\ln\bigl(1-p^{\mathrm f}_{\ell,t}\bigr)-\ln\bigl(1-p^{\mathrm s}_{\ell,t}\bigr),\qquad
+\hat\rho_{\ell,t}=-\ln\frac{\bigl|\hat y^{\circ}_{\ell,t}(1)-\hat y^{\circ}_{\ell,t}(Q)\bigr|}{\bigl|\hat y^{\circ}_{\ell,t}(0)-\hat y^{\circ}_{\ell,t}(Q)\bigr|},
+\end{aligned}
+\tag{11}
+$$
+
+where $N^{\mathrm u}_{\ell,t}$ counts the unemployed in group $\ell$, $N^{\mathrm u,<1}_{\ell,t}$ those unemployed for less than one month and $N^{\mathrm{lf}}_{\ell,t}$ the labor force, all published counts. $p^{\mathrm f}$ is the share of last month's unemployed who left unemployment and $p^{\mathrm s}$ the inflow into short-term unemployment relative to employment; $\rho_{\ell,t}$ is the sum of the implied exit and separation hazards. A quarterly series uses the band below three months and a three-month step in both rates. Months with $p^{\mathrm f}_{\ell,t}$ or $p^{\mathrm s}_{\ell,t}$ outside $(0,1)$, with $\hat\rho_{\ell,t}\leq 0$, or with $|\hat y^{\circ}_{\ell,t}(0)-\hat y^{\circ}_{\ell,t}(Q)|$ below a preregistered threshold $\vartheta$, where the ratio is numerically unstable, are reported and excluded. Duration counts never enter the model; they are used only for this check.
+
+**Assumption A6.** $N^{\mathrm u,<1}$ includes entrants from outside the labor force, so $p^{\mathrm s}$ overstates separations. $\hat\rho_{\ell,t}$ is a one-step rate of the decoded forecast at the current state; H2 tests whether it orders and tracks the measured rate, not whether the two are equal.
+
+**Assumption A7.** The constant-input decoded rate settles: an origin enters H2 only if $\max_{Q-12\leq j\leq Q}|\hat y^{\circ}_{\ell,t}(j)-\hat y^{\circ}_{\ell,t}(Q)|<\nu$ for a preregistered tolerance $\nu$; other origins are reported and excluded. Because $\hat\rho_{\ell,t}$ depends only on decoded forecasts, two representations that produce the same forecasts give the same rate, whether they differ by a linear or a nonlinear change of latent coordinates, and latent modes the decoder cannot see do not enter it. In the counterexample above both representations produce the same trajectories and forecasts, so they give the same $\hat\rho$, while $D/(2H)$ at $x=(1,1)^\top$ is $1/2$ for $m=1$ and $2/3$ for $m=2$. Ensemble members are different fits, not representations, so H2 is required in each member and agreement across members is labeled empirical stability.
+
+**Non-inferiority test.** For a statistical comparator $\beta\in\mathcal B$, a series $\ell\in\mathcal G\cup\{0\}$ with $\ell=0$ the aggregate, a horizon $h$ and its $T_h$ test origins $t$, compare absolute errors under the margin $\mu_{\ell,h}$:
+
+$$
+\begin{aligned}
+\zeta^{(\beta)}_{\ell,t,h}&=\bigl|y_{\ell,t+h}-\hat y_{\ell,t,h}\bigr|-(1+\mu_{\ell,h})\bigl|y_{\ell,t+h}-\hat y^{(\beta)}_{\ell,t,h}\bigr|,\qquad
+\mu_{\ell,h}=\min\Bigl\{0.05,\ \tfrac12\,\frac{\mathrm{MAE}^{\mathrm{sn}}_{\ell,h}-\mathrm{MAE}^{\mathrm{best}}_{\ell,h}}{\mathrm{MAE}^{\mathrm{best}}_{\ell,h}}\Bigr\},\qquad
+\hat V^{(\beta)}_{\ell,h}=\hat\Gamma^{(\beta)}_{\ell,h}(0)+2\sum_{k=1}^{h-1}\hat\Gamma^{(\beta)}_{\ell,h}(k),\\
+Z^{(\beta)}_{\ell,h}&=\sqrt{\frac{T_h+1-2h+h(h-1)/T_h}{T_h}}\;\frac{\bar\zeta^{(\beta)}_{\ell,h}}{\sqrt{\hat V^{(\beta)}_{\ell,h}/T_h}},\qquad
+\text{non-inferior at }(\ell,h)\iff\max_{\beta\in\mathcal B}Z^{(\beta)}_{\ell,h}<-t_{T_h-1,\,0.95}.
+\end{aligned}
+\tag{12}
+$$
+
+Here $\bar\zeta^{(\beta)}_{\ell,h}$ is the mean differential, $\hat\Gamma^{(\beta)}_{\ell,h}(k)$ the sample autocovariance of the differential at lag $k$, and $\hat V^{(\beta)}_{\ell,h}$ its long-run variance with uniform weights up to lag $h-1$. The first factor is the [small-sample correction](https://doi.org/10.1016/S0169-2070(96)00719-4) of the Diebold–Mariano statistic, derived for this uniformly weighted estimator, and the statistic is compared with Student's $t$. Uniform weights can give $\hat V^{(\beta)}_{\ell,h}\leq 0$; then $\hat\Gamma^{(\beta)}_{\ell,h}(0)$ alone is used and the cell is flagged. The null hypothesis is $\mathbb E\,\zeta^{(\beta)}_{\ell,t,h}\geq 0$. Requiring every comparator to reject is an intersection–union test: it holds level 0.05 without a multiplicity adjustment, and no comparator is chosen after inspection. $\mathrm{MAE}^{\mathrm{sn}}_{\ell,h}$ and $\mathrm{MAE}^{\mathrm{best}}_{\ell,h}$ are the MAE on series $\ell$ of the seasonal naïve forecast and of the best statistical comparator for that series on preregistered expanding-window origins before January 2014, which are never test origins. The margin keeps at least half of the best comparator's gain over the seasonal naïve forecast on each series, following the [fixed-margin approach](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/non-inferiority-clinical-trials) of non-inferiority trials, and never exceeds the 5% ceiling of r09. If the seasonal naïve forecast is best for a series, $\mu_{\ell,h}=0$ and that cell becomes a superiority test. With 84 overlapping origins the test has low power at long horizons; a failure there is reported as not demonstrated, not as inferiority.
+
+## Data and evaluation
+
+- **Panel.** The [Colombia contrast panel](../datasets/colombia-contrast-panel/README.md) holds published ILOSTAT and Eurostat values only, never interpolated or spliced. For Colombia it gives monthly unemployment rates and labor force by sex and age, rates and labor force by education level for adults, unemployed counts by duration band by sex and age, informality and survey break flags, from 2001 to 2026. Chile, Uruguay and the Dominican Republic are monthly; Serbia, Montenegro and North Macedonia are quarterly, with Eurostat cross-checks; North Macedonia also has a job vacancy rate.
+- **Gaps and breaks.** Colombian duration and education series miss March–May 2020 and informality misses March–July 2020. Missing months stay unobserved and are never filled. The union of ILOSTAT and Eurostat break flags defines the segments $m(t)$ of (Ec. 4).
+- **Availability.** Rebuild inputs at each origin from values dated up to that origin. No source in the panel gives first-release vintages, so every evaluation is retrospective and is labeled so, not real-time.
+- **Drivers.** Take the drivers of (Ec. 1) only after verifying their definitions and availability for each country; do not substitute lending rates or fill unavailable production with zeros.
+- **H1.** Use the 84 Colombian origins of the stable v03 replay with expanding windows, horizons of 1, 3, 6, 9 and 12 months and equal tuning budgets. Compare the proposed model with control (b) for the primary contrast and report controls (a) and (c). The statistical comparators $\mathcal B$ are the fixed controls of that replay (persistence, seasonal naïve, automatic ARIMA and OLS) and group ETS and automatic ARIMA forecasts selected by AICc on training data only, reconciled bottom-up through the weighted readout and by trace-minimization shrinkage with the weighted aggregation as the only constraint. Report MAE in percentage points for each group and the aggregate, and decide non-inferiority with (Ec. 12).
+- **H2.** Compute $\rho_{\ell,t}$ from (Ec. 11) for the four groups and compare it with $\hat\rho_{\ell,t}$ out of sample in each ensemble member. Test the order of time averages across groups, the within-group rank correlation over time and a placebo retrained with permuted group labels under the same budget. Report the share of duration counts in the not classified band as a sensitivity.
+- **H3.** Score group and aggregate 90% intervals from (Ec. 5) for coverage and interval score against the single-level ablation of (Ec. 4). Report youth groups and origins in 2020–2022 separately.
+- **Transfer.** Repeat H1–H3 in the six other countries with their own frequency. Chile publishes the below-one-month band in 90 of its 199 monthly duration observations, so H2 there is limited to those months. A country where a check cannot be computed is reported as not testable, not as a failure.
+- **Selective reporting.** Calibrate the reporting policy of (Ec. 9) and (Ec. 10) on independent synthetic systems as in r08. There is no signed mechanism ground truth for driver contributions in the observed panel.
+- **Sequence.** Keep earlier pilots as development evidence only. Preregister origins, horizons, seeds, the margin rule and its development origins, the placebo, the coverage band and the segment definitions before any new fit.
+
+## Evidence and boundaries
+
+- [Thesis regularization audit](../datasets/hamiltonian-forecast-pilot/THESIS-REGULARIZATION-BRIDGE.md) and the archived synthetic pilots motivate moving the Hamiltonian from the loss to the architecture; they do not establish H1–H3.
+- The [v3 synthetic comparison](../datasets/ph-forecast-toy-poc/results_v3/aggregate.md) is diagnostic only. A gain over AR(6) in extrapolation did not beat persistence. Interpolation using later endpoints and an unchanging dominant reference driver preclude using those results to confirm this design.
+- The [transfer audit](../datasets/ph-forecast-toy-poc/REPORT_v4b3.md) and [partial identification study](../datasets/ph-forecast-toy-poc/REPORT_v4b4.md) motivate declaring the representation family. The [fallback pilot](../datasets/ph-forecast-toy-poc/REPORT_v4b5.md) and [nonlinear controls](../datasets/ph-forecast-toy-poc/REPORT_v4b6.md) motivate a coarser resolution. The [calibration pilot](../datasets/ph-forecast-toy-poc/REPORT_v4b7.md) failed its second-port reliability criterion. These are not panel results or independent confirmation of this revision.
+- The stable v03 replay is development evidence for the margin rule in H1, not a test of this revision: it fitted no group structure, and its 5% margin was a descriptive ceiling without a test.
+- A favorable result shows a useful inductive bias for forecasting; it does not identify a labor-market Hamiltonian, policy effects or causal driver effects. Agreement in H2 shows that learned group return rates track measured flows; it does not make the latent energy a measured quantity.
+

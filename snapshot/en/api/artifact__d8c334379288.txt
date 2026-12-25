@@ -1,0 +1,271 @@
+# Jury response audit · IA-HLN v4
+
+Local companion to [the managed r13 proposal](research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r13.md). This is a review and a retrospective calculation, not a replacement proposal, a registered protocol, an authorization to run full experiments or a journal submission.
+
+## Decision
+
+The old optimal-control residual is no longer defended. The new contribution concerns the stability of a **signed explanation** as a richer table is released. The jury's **accounting-coherence** criterion is a separate test. Formula (6) alone does not demonstrate an advantage of constraining training. The following comparisons preserve the negative results.
+
+## Traceability
+
+| Jury concern | Where answered | What remains |
+|---|---|---|
+| Eq. 168 duplicates prediction; unrestricted costates can make the adjoint term vanish. | In the old formulation the momentum derivative returns the learned transition. At the common point 1 both x and 2x−1 predict 1 but have slopes 1 and 2. R13 (4) is a storage identity, not a residual penalty. (7) is supervised unemployment error plus worst-case error over compatible data. | Do not interpret the storage as utility, causal labour behaviour or a solution to the original identification failure. The archived [thesis source](../inputs/tesis-phd/thesis-proposal.tex) still contains the old equation and specific objective 2. |
+| Equal fit but different economically checkable penalties. | [Serbia, 2025 Q4](../datasets/flow-value-poc/BOUNDS.md): observed and perturbed transitions match both margins and gross mobility (409 thousand). The signed contrast changes from 25 to 55 thousand. The historical imbalance penalty is 0 versus 0.00997. | A calibrated prior is not a law: 3 of 26 later Serbian quarters breached its threshold. This is not the v4 loss. |
+| Does the v4 penalty discriminate? | [Two witnesses](../datasets/ia-hln-v4/JOINT.md): under the narrow release, gains 1 and 2 fit the zero-cycle observation but give worst **squared** losses 0.27376 and 0.73366. At weight 0.25, before the country penalty, these contribute 0.06844 and 0.18342. | With the wide box the same gains tie. State the measurements justifying the box. This distinguishes a robustness preference, not a universal economic ranking of mechanisms. |
+| State the actual supervision and objective. | R13 explicitly reformulates the general objective; the trained neural correction targets U. The observable anchor regresses the triplet; the exact E identity closes the output. See [v4 training](../datasets/ia-hln-v4/joint.py) and [decoder](../datasets/ia-hln-v3/model_v3.py). | Do not call r13 a test of train-time triplet constraints or pure multivariate neural supervision. |
+| Less incoherence plus non-inferiority. | Monthly and national studies below; a supplementary matched calculation follows. Use absolute E−P(1−U/100) above 0.002 pp. Compare upper 95% bounds of paired U MAE differences with δ=0.020 pp, strictly. | The margin is a pilot choice, not justified as a policy loss or newly preregistered. A post-projection with zero violations cannot be strictly beaten on that measure. Count fewer violations against the free network; assess errors against both. |
+| Code, configuration and seeds. | [Monthly program](../datasets/flow-value-poc/monthly.py), [pilot settings](../datasets/flow-value-poc/settings.json), [v4 settings](../datasets/ia-hln-v4/plan.json), [source](../datasets/ia-hln-v4/experiment.py), [replay](../datasets/ia-hln-v4/PLAN.md), and appendix below. | No current first-release archive. Earlier protocol v03 is bound to r08; its gates cannot be inherited by r13. |
+
+## Direct national test requested by the jury
+
+[Colombia monthly](../datasets/flow-value-poc/MONTHLY.md): 228 months of directly reported ILOSTAT observations, 2007–25; 24 one-step targets in 2024–25, seeds 801–805, 40 epochs. Errors in percentage points. Upper means the paired one-sided upper bound, exact-training loss minus comparator loss. [Scores](../datasets/flow-value-poc/MonthlyResults/scores.csv) · [paired differences](../datasets/flow-value-poc/MonthlyResults/paired.csv).
+
+| Comparator | U MAE | Identity violations | Upper vs comparator |
+|---|---:|---:|---:|
+| Same month last year | 0.85433 | 0% | −0.22149 |
+| Dynamic regression, SARIMA errors | 0.28602 | 100% | Same U as next row |
+| Same regression, fixed-U reconciliation | 0.28602 | 0% | [PHONE] |
+| Free network | 0.33904 | 90% | −0.00065 |
+| Its nonlinear post-projection | 0.33773 | 0% | [PHONE] |
+| Exact training | 0.33719 | 0% | — |
+
+The exploratory criterion clears free and post on U MAE, not the protected regression. Exact training does not reduce violations below post; its P and E errors are slightly higher. Only two annual blocks. The [19-economy national quarterly pilot](../datasets/flow-value-poc/FORECAST.md) is consistent with this caution: exact 0.3608 versus free 0.3613, post 0.3533 and B2 0.3244. The upper bound versus B2 is [PHONE]. Never pool these errors with a linked-cohort forecast.
+
+## Additional linked-table check after r13 was approved
+
+Use the exact v4 primary panel (20 economies × 12 target quarters × 28 historical masks), seeds 801–803. The 28 masks are scenarios, not independent samples. The comparison keeps the neural architecture, OLS anchor, optimizer, initialization, robust-loss coefficient, tuning budget and validation U MAE fixed. No future label enters a feature. The new sensitivity calculation changes **only** whether the neural correction receives an employment-error gradient through the identity. P and raw E remain the fitted regression channels; this is not a separate fully neural three-head network.
+
+- Unclosed: raw anchor P and E with the neural U correction. Because the original v4 training loss only optimizes U, removing deterministic closure leaves U unchanged by algebra. Six matched replay fits recover the archived U forecasts to 1e−8 pp.
+- Post: nonlinear joint projection applied to those exact same unclosed predictions.
+- V4: unchanged published decoder recomputes E while preserving P and U.
+- Training sensitivity: six additional fits add squared employment error through E=P(1−U/100), in both the selected and worst-endpoint losses. In the raw version squared raw E and P errors are constant in the neural parameters. All results are exploratory and **not** evidence registered under H6.
+
+| Method, 240 origins | GRU MAE | Transformer MAE | Violations, GRU / Transformer |
+|---|---:|---:|---:|
+| Same quarter last year | 0.48177 | 0.48177 | 0% / 0% |
+| Unclosed output | 0.36412 | 0.36352 | 97.32% / 97.24% |
+| Post-projection | 0.36127 | 0.36066 | 0% / 0% |
+| Published v4 | 0.36412 | 0.36352 | 0% / 0% |
+| Training sensitivity | 0.36492 | 0.36428 | 0% / 0% |
+
+For the training sensitivity, upper differences versus unclosed are [PHONE] / [PHONE]; versus post, [PHONE] / [PHONE]. They are below δ but **post has the lower point MAE**. P is 0.41035 for training versus 0.40836 / 0.40842 for post. E is 0.38797 / 0.38745 versus 0.38127 / 0.38110. The controls that close the identity eliminate inconsistencies by construction. The results do not support training superiority.
+
+**Statistical reference on comparable windows only.** Apply the inherited [conditional regression with SARIMA errors](../datasets/peer-coherence-pilot/CONTROLS.md), lag 4, last uninterrupted history, minimum 8 quarters. Use the same masked latest-cell carry as the anchor. Exclude 2023 Q1 from the balanced comparison because 19 peers have only seven available observations then. Never compare this subset against the 240-origin average.
+
+| Panel | N | B2 | v4 GRU / attention | Training GRU / attention |
+|---|---:|---:|---:|---:|
+| 2023 Q2–2025 Q4 | 220 | 0.42525 | 0.36672 / 0.36635 | 0.36731 / 0.36676 |
+| 2026 Q1–Q3 | 59 | 0.32310 | 0.41547 / 0.41360 | 0.41653 / 0.41355 |
+
+For training vs B2 on the 11 primary dates, upper differences are −0.01916 / −0.01993 pp. In the later cases B2 clearly wins on point loss. Only three dates; no inferential extrapolation. Only two of the five natural cases admit this B2 specification. The seasonal rate, OLS and B2 are different controls.
+
+**H6 is not the jury test.** It deals with retractions under re-encoding vs v3 and a U comparison vs OLS. At matched quotas the Transformer improved (145 to 30), while GRU worsened (0 to 30) in 2023–25. The new 30 per encoder are erasures on three Czech targets. The favourable later stress is not prospective replication. [Revision audit](../datasets/ia-hln-v4/Revision.csv).
+
+**Editorial decision.** Present accounting coherence as a separate benchmark and necessary safeguard. Retain the joint disclosure certificate as the main methodological claim. For confirmation freeze new dates, margin justification, denominators, availability rules and the matched training control before evaluation. Report both original tasks instead of changing comparators after observing a winner.
+
+## Reproduce the supplemental diagnostic
+
+From the repository root, use the existing pilot environment. Run the following block as Python on standard input from `datasets/ia-hln-v4`, with the interpreter at `implementations/peer-coherence-pilot/.venv/bin/python -B` relative to the root and OMP, MKL and OpenBLAS thread counts set to one. This reads the frozen inputs and forecasts without modifying them. The linked statistical reference uses the original conditional grid, not automated order selection. All numerical output below the code is from a local run.
+
+```python
+import csv, gzip
+from collections import defaultdict
+import numpy as np
+import torch as t
+import experiment as ex
+from experiment import audit, releases, v3
+
+t.set_default_dtype(t.float64)
+t.set_num_threads(1)
+a, p = releases.load()
+windows = releases.windows(a, p)
+d = ex.build(a, p, windows["train"], v3.bank(p), "mixed")
+v3.anchor(d, d["y"])
+beta = d["beta"]
+controls = audit.old.rates.controls
+reconcile = audit.old.rates.networks.reconcile
+
+def rates(table):
+    return np.asarray(audit.old.composition(table.ravel()))
+
+import joint
+t.use_deterministic_algorithms(True)
+parts, _, replay_beta = ex.prepare()
+t.testing.assert_close(replay_beta,beta)
+tr,val = parts["train"],parts["val"]
+def fit_linked(enc, seed, close):
+    t.manual_seed(seed)
+    net = joint.Head(enc,"joint")
+    opt = t.optim.AdamW(net.parameters(),lr=ex.CFG["lr"],weight_decay=.01)
+    best = float("inf")
+    alpha = ex.CFG["robust"]
+    def squared(change):
+        u=tr["base"][:,2]+change
+        assert ((u>=0)&(u<=100)).all()
+        # P and raw E are fixed regression outputs. Their common squared
+        # errors are constant in the neural parameters and cancel.
+        err=(u-tr["y"][:,2]).square()
+        if close:
+            e=tr["base"][:,0]*(1-u/100)
+            err=err+(e-tr["y"][:,1]).square()
+        return err
+    for epoch in range(1,ex.CFG["epochs"]+1):
+        net.train()
+        opt.zero_grad()
+        l,h=net(tr)
+        point=squared(joint.decision(tr,l,h))
+        worst=t.maximum(squared(l),squared(h))
+        risk=((1-alpha)*point+alpha*worst).mean()+.01*net.deviation.weight.square().mean()
+        risk.backward()
+        opt.step()
+        net.eval()
+        with t.no_grad():
+            pred=val["base"][:,2]+joint.decision(val,*net(val))
+            score=(pred-val["y"][:,2]).abs().mean().item()
+            if score<best:
+                best=score
+                chosen=epoch
+                state={k:v.clone() for k,v in net.state_dict().items()}
+    net.load_state_dict(state)
+    print("fit",enc,seed,close,chosen)
+    return net
+models={(enc,seed,close):fit_linked(enc,seed,close)
+        for enc in ex.CFG["families"] for seed in ex.CFG["seeds"] for close in [False,True]}
+
+for split in ("test", "later", "natural"):
+    keys = windows[split]
+    mode = "partial" if split != "natural" else "natural"
+    part = ex.build(a,p,keys,v3.bank(p),mode,beta)
+    raw = (part["ref"] + part["design"] @ beta).numpy()
+    assert raw.min() >= 0 and raw.max() <= 100
+    target = part["y"].numpy()
+    s = np.array([rates(a[c,q-4]) for c,q in part["keys"]])
+    # Balanced common cutoff: drop Q1 2023 for all peers, not just the 19 short series.
+    keep = np.array([q >= 2023*4+1 for c,q in part["keys"]])
+    histories = {}
+    b2 = np.full(len(s),np.nan)
+    for i,(c,q) in enumerate(part["keys"]):
+        if not keep[i]:
+            continue
+        if (c,q) not in histories:
+            start = q-2
+            while (c,start-1) in a:
+                start -= 1
+            histories[c,q] = [rates(a[c,k]) for k in range(start,q-1)]
+        past = histories[c,q]
+        if len(past)<7:
+            keep[i] = False
+            continue
+        x = part["visible"][i].numpy()
+        fill = np.where(np.isnan(x),a[c,q-2],x) if part["active"][i] else a[c,q-2]
+        last = rates(fill)
+        history = np.array([*past,last])
+        b2[i] = np.clip(controls._regression_forecast([history],1),0,100)
+    rows = defaultdict(list)
+    with gzip.open("Results/"+split+".csv.gz","rt") as f:
+        for r in csv.DictReader(f):
+            if r["arm"]=="joint":
+                rows[r["encoder"],r["seed"]].append(r)
+    print(split,"windows",len(keys),"B2 common",int(keep.sum()/(len(s)//len(keys))))
+    for enc in ["gru","attention"]:
+        reports=defaultdict(list)
+        for seed in ex.CFG["seeds"]:
+            series=rows[enc,str(seed)]
+            assert len(series)==len(s)
+            for i,((c,q),r) in enumerate(zip(part["keys"],series)):
+                assert (c,f"{q//4}Q{q%4+1}")== (r["country"],r["target"])
+                assert int(r["mask"]) == (i%28+1 if mode=="partial" else 0)
+            np.testing.assert_allclose([float(r["actual"]) for r in series],target[:,2],atol=1e-8,rtol=0)
+            np.testing.assert_allclose([float(r["ols"]) for r in series],raw[:,2],atol=1e-8,rtol=0)
+            free=raw.copy()
+            free[:,2]=[float(r["forecast"]) for r in series]
+            with t.no_grad():
+                bare=ex.evaluate(models[enc,seed,False],parts[split])["forecast"]
+                constrained=ex.evaluate(models[enc,seed,True],parts[split])["forecast"]
+            np.testing.assert_allclose(bare,free[:,2],atol=1e-8,rtol=0)
+            free[:,2]=bare
+            trained=free.copy()
+            trained[:,2]=constrained
+            trained[:,1]=trained[:,0]*(1-trained[:,2]/100)
+            closed=free.copy()
+            closed[:,1]=closed[:,0]*(1-closed[:,2]/100)
+            post=reconcile(free)
+            for label,x in [("training",trained),("v4",closed),("seasonal",s),("uncoupled_output",free),("post",post)]:
+                gap=np.abs(x[:,1]-x[:,0]*(1-x[:,2]/100))
+                reports[label].append(np.column_stack((np.abs(x-target),gap>0.002)))
+        print(enc)
+        loss=np.mean(reports["training"],axis=0)[:,2]
+        for name,all_seeds in reports.items():
+            values=np.mean(all_seeds,axis=0)
+            upper=ex.assess(part["keys"],loss,values[:,2])[1] if split=="test" else None
+            print(name,"P E U violation",values.mean(0).round(7),"upper",upper)
+        if keep.any():
+            eligible = [k for k, use in zip(part["keys"],keep) if use]
+            errors=abs(b2[keep]-target[keep,2])
+            upper=ex.assess(eligible,loss[keep],errors)[1] if split=="test" else None
+            fixed=np.mean(reports["v4"],axis=0)[keep,2]
+            fixed_u=ex.assess(eligible,fixed,errors)[1] if split=="test" else None
+            print("B2",errors.mean(),"training",loss[keep].mean(),"upper",upper,
+                  "v4",fixed.mean(),"v4 upper",fixed_u)
+```
+
+```text
+fit gru 801 False 24
+fit gru 801 True 13
+fit gru 802 False 24
+fit gru 802 True 4
+fit gru 803 False 24
+fit gru 803 True 16
+fit attention 801 False 24
+fit attention 801 True 24
+fit attention 802 False 1
+fit attention 802 True 1
+fit attention 803 False 24
+fit attention 803 True 24
+test windows 240 B2 common 220
+gru
+training P E U violation [0.4103461 0.3879684 0.3649175 0.       ] upper 0.0
+v4 P E U violation [0.4103461 0.3880297 0.3641247 0.       ] upper 0.0011058053148363018
+seasonal P E U violation [0.5185103 0.5530895 0.4817724 0.       ] upper -0.09769104188442983
+uncoupled_output P E U violation [0.4103461 0.3780082 0.3641247 0.9732143] upper 0.0011058053148363018
+post P E U violation [0.4083641 0.3812673 0.3612722 0.       ] upper 0.0042225636083034574
+B2 0.4252461455568047 training 0.3673111933753609 upper -0.01916264911857797 v4 0.36671782078189014 v4 upper -0.019527332131968726
+attention
+training P E U violation [0.4103461 0.3874467 0.3642774 0.       ] upper 0.0
+v4 P E U violation [0.4103461 0.3877882 0.36352   0.       ] upper 0.0013400475223414542
+seasonal P E U violation [0.5185103 0.5530895 0.4817724 0.       ] upper -0.09835294723206432
+uncoupled_output P E U violation [0.4103461 0.3780082 0.36352   0.9724206] upper 0.0013400475223414542
+post P E U violation [0.4084189 0.3810993 0.3606574 0.       ] upper 0.0040731780064187
+B2 0.4252461455568047 training 0.36676175764738933 upper -0.019931418651791002 v4 0.3663506970503029 v4 upper -0.019978928007918725
+later windows 59 B2 common 59
+gru
+training P E U violation [0.3606551 0.3542369 0.4165344 0.       ] upper None
+v4 P E U violation [0.3606551 0.354707  0.4154701 0.       ] upper None
+seasonal P E U violation [0.4694424 0.4489151 0.4374812 0.       ] upper None
+uncoupled_output P E U violation [0.3606551 0.3436424 0.4154701 0.9665052] upper None
+post P E U violation [0.3548381 0.3478726 0.4130045 0.       ] upper None
+B2 0.32310043951565726 training 0.41653437786602804 upper None v4 0.4154700882158366 v4 upper None
+attention
+training P E U violation [0.3606551 0.3552437 0.4135535 0.       ] upper None
+v4 P E U violation [0.3606551 0.3552704 0.4135995 0.       ] upper None
+seasonal P E U violation [0.4694424 0.4489151 0.4374812 0.       ] upper None
+uncoupled_output P E U violation [0.3606551 0.3436424 0.4135995 0.9679177] upper None
+post P E U violation [0.3543169 0.3480235 0.4114696 0.       ] upper None
+B2 0.32310043951565726 training 0.4135534644548561 upper None v4 0.413599483646833 v4 upper None
+natural windows 5 B2 common 2
+gru
+training P E U violation [0.5363563 0.3385336 0.5353388 0.       ] upper None
+v4 P E U violation [0.5363563 0.3385336 0.5353388 0.       ] upper None
+seasonal P E U violation [0.5208626 0.319963  0.5710464 0.       ] upper None
+uncoupled_output P E U violation [0.5363563 0.3726812 0.5353388 1.       ] upper None
+post P E U violation [0.5452919 0.3521573 0.5292709 0.       ] upper None
+B2 0.9560606588826053 training 0.7257237576006754 upper None v4 0.7257237576006754 v4 upper None
+attention
+training P E U violation [0.5363563 0.3385336 0.5353388 0.       ] upper None
+v4 P E U violation [0.5363563 0.3385336 0.5353388 0.       ] upper None
+seasonal P E U violation [0.5208626 0.319963  0.5710464 0.       ] upper None
+uncoupled_output P E U violation [0.5363563 0.3726812 0.5353388 1.       ] upper None
+post P E U violation [0.5452919 0.3521573 0.5292709 0.       ] upper None
+B2 0.9560606588826053 training 0.7257237576006754 upper None v4 0.7257237576006754 v4 upper None
+```

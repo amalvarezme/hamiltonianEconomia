@@ -1,0 +1,3487 @@
+{
+ "version": 1,
+ "generated": "2026-12-25T22:52:38Z",
+ "workspace": "hamiltonianEconomia",
+ "languages": [
+  "en",
+  "es"
+ ],
+ "ai_history": false,
+ "entries": {
+  "/api/agents": {
+   "file": "snapshot/en/api/agents.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/agents?lang=es": {
+   "file": "snapshot/es/api/agents__0a4d7d9d82bd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=datasets%2Fsearch-2026-12-12.json": {
+   "file": "snapshot/en/api/artifact__0055acc5128b.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2FCAMPAIGN_STATUS.md": {
+   "file": "snapshot/en/api/artifact__5c6ae87cee31.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fdiscussion-draft-r13-v04.md": {
+   "file": "snapshot/en/api/artifact__031b30804be4.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v01.md": {
+   "file": "snapshot/en/api/artifact__855cc156fe8c.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v02.md": {
+   "file": "snapshot/en/api/artifact__796a0800aa09.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v03.md": {
+   "file": "snapshot/en/api/artifact__ff69bbdf99e8.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v04.md": {
+   "file": "snapshot/en/api/artifact__992131fbb5f6.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v05.md": {
+   "file": "snapshot/en/api/artifact__a27f1cdb8a8e.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v06.md": {
+   "file": "snapshot/en/api/artifact__c130c12d71de.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v07.md": {
+   "file": "snapshot/en/api/artifact__34758e1a995b.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v08.md": {
+   "file": "snapshot/en/api/artifact__587639ff7984.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v09.md": {
+   "file": "snapshot/en/api/artifact__e647904c8eab.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v10.md": {
+   "file": "snapshot/en/api/artifact__dcf24c13b8c7.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v11.md": {
+   "file": "snapshot/en/api/artifact__35b62f5753f8.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v12.md": {
+   "file": "snapshot/en/api/artifact__897ea772cafa.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v13.md": {
+   "file": "snapshot/en/api/artifact__4ade0a486c0a.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v14.md": {
+   "file": "snapshot/en/api/artifact__8b55ea88cf9f.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v15.md": {
+   "file": "snapshot/en/api/artifact__7a079b9bb0ce.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v16.md": {
+   "file": "snapshot/en/api/artifact__5ebdef813937.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v17.md": {
+   "file": "snapshot/en/api/artifact__1b5db54de8e5.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v18.md": {
+   "file": "snapshot/en/api/artifact__86b3b061ae40.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v19.md": {
+   "file": "snapshot/en/api/artifact__052050361333.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v20.md": {
+   "file": "snapshot/en/api/artifact__7b6d2056d93d.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v21.md": {
+   "file": "snapshot/en/api/artifact__2bcddc46a79a.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md": {
+   "file": "snapshot/en/api/artifact__b4c63f7a9fa7.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Fhamiltonian-labor-poc%2FHamiltonian-Labor-Pilot%2FResults%2Fcompatibility%2Ftables%2Fdiagnostic.csv": {
+   "file": "snapshot/en/api/artifact__27b84897daa1.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Fhamiltonian-labor-poc%2FHamiltonian-Labor-Pilot%2FResults%2Fduration-neural%2Ftables%2Fneural-duration.csv": {
+   "file": "snapshot/en/api/artifact__fe90e75c92f0.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Fhamiltonian-labor-poc%2FHamiltonian-Labor-Pilot%2FResults%2Fduration-reachability%2Ftables%2Fcoverage-width.csv": {
+   "file": "snapshot/en/api/artifact__2306cb69d2b9.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Fhamiltonian-labor-poc%2FHamiltonian-Labor-Pilot%2FResults%2Fduration-study-design%2Ftables%2Fcountry-support.csv": {
+   "file": "snapshot/en/api/artifact__3754d040c694.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Fhamiltonian-labor-poc%2FHamiltonian-Labor-Pilot%2FResults%2Fh2-release-mask%2Ftables%2Fh2-forecast.csv": {
+   "file": "snapshot/en/api/artifact__c10f832f168d.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Fhamiltonian-labor-poc%2FHamiltonian-Labor-Pilot%2FResults%2Fh3-v2%2Ftables%2Fh3-cohort-gate.csv": {
+   "file": "snapshot/en/api/artifact__2e3257dea610.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Fhamiltonian-labor-poc%2FHamiltonian-Labor-Pilot%2FResults%2Fmeasurement-stress%2Ftables%2Fmeasurement-stress.csv": {
+   "file": "snapshot/en/api/artifact__bfe401b450de.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Fhamiltonian-labor-poc%2FHamiltonian-Labor-Pilot%2FResults%2Ftables%2Fh3-pilot.csv": {
+   "file": "snapshot/en/api/artifact__fca77c382c0b.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Fpeer-coherence-pilot%2FPilot%2FResults%2Fhistory.csv": {
+   "file": "snapshot/en/api/artifact__2e5c86405057.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fdiscussion.json": {
+   "file": "snapshot/en/api/artifact__a3aeb036e18e.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fe5%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__af606fe77aea.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fe5%2Ftables%2Fcases.json": {
+   "file": "snapshot/en/api/artifact__70d58b9a69a8.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fe6%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__09ab72148f35.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fe6%2Ftables%2Faudit.json": {
+   "file": "snapshot/en/api/artifact__2060385e97b5.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fe7%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__c444fb7d8214.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fe7%2Ftables%2Fcounts.json": {
+   "file": "snapshot/en/api/artifact__8ba826cbaf44.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fe7%2Ftables%2Finference.json": {
+   "file": "snapshot/en/api/artifact__80bbddbd6ca4.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fe8%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__e3b286d40116.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fe8%2Ftables%2Finference.json": {
+   "file": "snapshot/en/api/artifact__4583e732ab93.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fe8%2Ftables%2Flogs.json": {
+   "file": "snapshot/en/api/artifact__7e109d3b1546.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fe9%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__15bd398a822c.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fe9%2Ftables%2Finference.json": {
+   "file": "snapshot/en/api/artifact__80a167cd1642.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fe9%2Ftables%2Flogs.json": {
+   "file": "snapshot/en/api/artifact__acff27d7cadd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fe9%2Ftables%2Fscores.json": {
+   "file": "snapshot/en/api/artifact__e32813b8b9a0.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Ftiming.json": {
+   "file": "snapshot/en/api/artifact__4671b3497b80.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2Fdiagrams%2Fpoc.png": {
+   "file": "snapshot/en/api/artifact__0a0ade8894d3.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fdiscussion.json": {
+   "file": "snapshot/en/api/artifact__b304f18eb7e0.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe5%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__49acd72d64c0.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe5%2Ftables%2Fcases.json": {
+   "file": "snapshot/en/api/artifact__8b897f6c04fb.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe5%2Ftables%2Fexclusions.json": {
+   "file": "snapshot/en/api/artifact__5ae1fd93a68e.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe5%2Ftables%2Fpublished.json": {
+   "file": "snapshot/en/api/artifact__db96d46b5ac2.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe5%2Ftables%2Fstocks.json": {
+   "file": "snapshot/en/api/artifact__434beec47a7c.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe5%2Ftables%2Fstrata.json": {
+   "file": "snapshot/en/api/artifact__3d6217c0b782.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe6%2Fhistory-e6.json": {
+   "file": "snapshot/en/api/artifact__2aa65c8eab24.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe6%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__9eedfecfa9d1.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe6%2Ftables%2Faudit.json": {
+   "file": "snapshot/en/api/artifact__e9a49d4dc99d.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe6%2Ftables%2Fexclusions.json": {
+   "file": "snapshot/en/api/artifact__5ae1fd93a68e.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe6%2Ftables%2Floss-trajectory.json": {
+   "file": "snapshot/en/api/artifact__1b7538a27f14.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe6%2Ftables%2Freport.json": {
+   "file": "snapshot/en/api/artifact__73db5e15cece.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe6%2Ftables%2Fstrata.json": {
+   "file": "snapshot/en/api/artifact__752b93f90755.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe6%2Ftables%2Fwitnesses.json": {
+   "file": "snapshot/en/api/artifact__5ed94fc71a39.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe7%2Fhistory-e7.json": {
+   "file": "snapshot/en/api/artifact__1c675b12d921.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe7%2Fsignificance-doubled-block.json": {
+   "file": "snapshot/en/api/artifact__d2e35374675a.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe7%2Fsignificance-supplementary.json": {
+   "file": "snapshot/en/api/artifact__3fc7c870df9d.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe7%2Fsignificance.json": {
+   "file": "snapshot/en/api/artifact__a08655158132.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe7%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__4be2c0325de2.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe7%2Ftables%2Fcounts.json": {
+   "file": "snapshot/en/api/artifact__31ce67124e0f.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe7%2Ftables%2Fcoverage.json": {
+   "file": "snapshot/en/api/artifact__e4ca8fb2bbe0.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe7%2Ftables%2Fexclusions.json": {
+   "file": "snapshot/en/api/artifact__5ae1fd93a68e.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe7%2Ftables%2Floss-trajectory.json": {
+   "file": "snapshot/en/api/artifact__e41f9e66a0a7.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe7%2Ftables%2Frolling-ols.json": {
+   "file": "snapshot/en/api/artifact__5959ca106aa2.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe7%2Ftables%2Fsensitivities.json": {
+   "file": "snapshot/en/api/artifact__8b074a1d6dcc.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe7%2Ftables%2Fstrata.json": {
+   "file": "snapshot/en/api/artifact__8449f08ea03d.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe8%2Fhistory-e8.json": {
+   "file": "snapshot/en/api/artifact__ee2d19ad53b8.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe8%2Fsignificance-supplementary.json": {
+   "file": "snapshot/en/api/artifact__68ec73ed00ff.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe8%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__fde37f1697ae.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe8%2Ftables%2Farms.json": {
+   "file": "snapshot/en/api/artifact__fa084cb46f88.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe8%2Ftables%2Fexclusions.json": {
+   "file": "snapshot/en/api/artifact__5ae1fd93a68e.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe8%2Ftables%2Floss-trajectory.json": {
+   "file": "snapshot/en/api/artifact__08cad60d5070.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe8%2Ftables%2Fsensitivities.json": {
+   "file": "snapshot/en/api/artifact__e7e26a279d0f.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe8%2Ftables%2Fstrata.json": {
+   "file": "snapshot/en/api/artifact__8449f08ea03d.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe9%2Fhistory-e9.json": {
+   "file": "snapshot/en/api/artifact__1d183a9802a9.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe9%2Fsignificance-doubled-block.json": {
+   "file": "snapshot/en/api/artifact__6624ce51cefe.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe9%2Fsignificance-family-J.json": {
+   "file": "snapshot/en/api/artifact__807858ff5bee.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe9%2Fsignificance-supplementary.json": {
+   "file": "snapshot/en/api/artifact__f8186b80bdc8.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe9%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__2209b7502187.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe9%2Ftables%2Fbreakdown.json": {
+   "file": "snapshot/en/api/artifact__cf8c27f4bb1e.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe9%2Ftables%2Floss-trajectory.json": {
+   "file": "snapshot/en/api/artifact__962bf8d77eaf.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe9%2Ftables%2Fmethods.json": {
+   "file": "snapshot/en/api/artifact__66613df53673.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Freviewer_report.json": {
+   "file": "snapshot/en/api/artifact__46417c0d46d3.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Ftiming.json": {
+   "file": "snapshot/en/api/artifact__332f3263acb4.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2Fdiagrams%2Fexperiments.png": {
+   "file": "snapshot/en/api/artifact__0b1059a61712.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fdiscussion.json": {
+   "file": "snapshot/en/api/artifact__90299c57afe0.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe13-psd%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__4268779c077f.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe13-psd%2Ftables%2Fe13-psd.md": {
+   "file": "snapshot/en/api/artifact__320f743391cb.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe16%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__7857951c5145.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe16%2Ftables%2Fe16-contrasts.csv": {
+   "file": "snapshot/en/api/artifact__1a54d7dadd06.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe16%2Ftables%2Fe16-contrasts.md": {
+   "file": "snapshot/en/api/artifact__827eb3505bc0.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe16%2Ftables%2Fe16-coverage.csv": {
+   "file": "snapshot/en/api/artifact__e318aa80c6be.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe16%2Ftables%2Fe16-coverage.md": {
+   "file": "snapshot/en/api/artifact__c121418fbd79.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe16%2Ftables%2Fe16-refits.csv": {
+   "file": "snapshot/en/api/artifact__928772ffbafd.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe16%2Ftables%2Fe16-refits.md": {
+   "file": "snapshot/en/api/artifact__753a7372c0be.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe16%2Ftables%2Fe16-significance.csv": {
+   "file": "snapshot/en/api/artifact__320710236625.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe16%2Ftables%2Fe16-significance.md": {
+   "file": "snapshot/en/api/artifact__a232b9a008f4.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__d311531834f9.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-a2.csv": {
+   "file": "snapshot/en/api/artifact__d23d23a51ac1.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-a2.md": {
+   "file": "snapshot/en/api/artifact__49074d79ac6f.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-checks.csv": {
+   "file": "snapshot/en/api/artifact__dfa904e67575.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-checks.md": {
+   "file": "snapshot/en/api/artifact__eaa4f3f22716.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-clusters.csv": {
+   "file": "snapshot/en/api/artifact__61b2174a24a0.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-clusters.md": {
+   "file": "snapshot/en/api/artifact__8589e6dce7ba.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-e14-reference-groups.csv": {
+   "file": "snapshot/en/api/artifact__0fe5bd913835.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-e14-reference-groups.md": {
+   "file": "snapshot/en/api/artifact__bbcefd6e9251.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-e14-reference.csv": {
+   "file": "snapshot/en/api/artifact__7f02ef988476.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-e14-reference.md": {
+   "file": "snapshot/en/api/artifact__1877835d5a5a.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-parameters.csv": {
+   "file": "snapshot/en/api/artifact__ecb1e6edbcc2.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-parameters.md": {
+   "file": "snapshot/en/api/artifact__218b2337f238.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-shares.csv": {
+   "file": "snapshot/en/api/artifact__a58059f0c941.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-shares.md": {
+   "file": "snapshot/en/api/artifact__4715b303cd2a.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-significance.csv": {
+   "file": "snapshot/en/api/artifact__e0e3b0aeb3b8.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-significance.md": {
+   "file": "snapshot/en/api/artifact__4232446810c3.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-stability.csv": {
+   "file": "snapshot/en/api/artifact__6d08d5950938.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-stability.md": {
+   "file": "snapshot/en/api/artifact__9108a54ddcba.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe21%2Fsignificance.json": {
+   "file": "snapshot/en/api/artifact__87911571824f.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe21%2Ftables%2Fe21.md": {
+   "file": "snapshot/en/api/artifact__58bf84a0fa26.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe22%2Fsignificance.json": {
+   "file": "snapshot/en/api/artifact__d6bdee6fd964.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe22%2Ftables%2Fe22-coverage.md": {
+   "file": "snapshot/en/api/artifact__c58bb909613b.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe22%2Ftables%2Fe22-mae.md": {
+   "file": "snapshot/en/api/artifact__738b14240609.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe22%2Ftables%2Fe22-paired.md": {
+   "file": "snapshot/en/api/artifact__b90f9e75a3c4.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe23%2Fgdp%2Fsignificance-e16.json": {
+   "file": "snapshot/en/api/artifact__18b432b8a01b.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe23%2Fgdp%2Fsignificance-e17.json": {
+   "file": "snapshot/en/api/artifact__111bb590abd0.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe23%2Fgdp%2Fsignificance.json": {
+   "file": "snapshot/en/api/artifact__7ae5d18a41c2.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe23%2Fgdp%2Fsignificance_no_claim.json": {
+   "file": "snapshot/en/api/artifact__005219dbe64c.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe23%2Fsignificance.json": {
+   "file": "snapshot/en/api/artifact__04013106664a.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe23%2Ftables%2Fe12.md": {
+   "file": "snapshot/en/api/artifact__a255a4b9ebfe.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe23%2Ftables%2Fe23-channels.md": {
+   "file": "snapshot/en/api/artifact__ae717485dd32.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe23%2Ftables%2Fe23-mae.md": {
+   "file": "snapshot/en/api/artifact__6728db807ab5.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe23%2Ftables%2Fe23-paired.md": {
+   "file": "snapshot/en/api/artifact__8963364481bf.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe24%2Ftables%2Fe24-mae.md": {
+   "file": "snapshot/en/api/artifact__15e35d676be4.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe24%2Ftables%2Fe24-paired.md": {
+   "file": "snapshot/en/api/artifact__c14affd2c381.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe25%2Ftables%2Fe25-mae.md": {
+   "file": "snapshot/en/api/artifact__3a1158afde9c.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe25%2Ftables%2Fe25-paired.md": {
+   "file": "snapshot/en/api/artifact__d197c9185fef.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Ffigures%2Fe12-profiles.png": {
+   "file": "snapshot/en/api/artifact__b36bb0030c10.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Ffigures%2Fe13-planes.png": {
+   "file": "snapshot/en/api/artifact__826b0cd3c8b9.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Ffigures%2Fe14-shares.png": {
+   "file": "snapshot/en/api/artifact__a43ca0fbaeb4.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Ffigures%2Fe15-lenses.png": {
+   "file": "snapshot/en/api/artifact__3f6efd390154.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Ffigures%2Fe16-coverage.png": {
+   "file": "snapshot/en/api/artifact__ea529c6fa254.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fsignificance-e16.json": {
+   "file": "snapshot/en/api/artifact__c6b251b0c745.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fsignificance-e17.json": {
+   "file": "snapshot/en/api/artifact__9f601fc5960e.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fsignificance.json": {
+   "file": "snapshot/en/api/artifact__cec9ba377769.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fsignificance_no_claim.json": {
+   "file": "snapshot/en/api/artifact__b81513d2e326.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__4128795a4620.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Ftables%2Fe10.md": {
+   "file": "snapshot/en/api/artifact__1713380532ea.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Ftables%2Fe11.md": {
+   "file": "snapshot/en/api/artifact__994839ed827a.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Ftables%2Fe12.md": {
+   "file": "snapshot/en/api/artifact__65fb01a6eb14.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Ftables%2Fe13.md": {
+   "file": "snapshot/en/api/artifact__ebd144075d33.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Ftables%2Fe14.md": {
+   "file": "snapshot/en/api/artifact__5ed32817cfd1.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Ftables%2Fe15.md": {
+   "file": "snapshot/en/api/artifact__1a351d997899.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2Fdiagrams%2Fexperiments.png": {
+   "file": "snapshot/en/api/artifact__6402d73e62d5.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-R25-Dev%2FResults%2Fdiscussion.json": {
+   "file": "snapshot/en/api/artifact__25921ab40194.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-R25-Dev%2FResults%2Fsignificance_dev.json": {
+   "file": "snapshot/en/api/artifact__248e2edeb679.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-R25-Dev%2FResults%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__3e071edcceb4.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-R25-Dev%2FResults%2Ftables%2Farch.md": {
+   "file": "snapshot/en/api/artifact__b7af1b7c8c11.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-R25-Dev%2FResults%2Ftables%2Fchecks.md": {
+   "file": "snapshot/en/api/artifact__2880840d60b9.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-R25-Dev%2FResults%2Ftables%2Fdissipation.md": {
+   "file": "snapshot/en/api/artifact__e2966707ac56.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-R25-Dev%2FResults%2Ftables%2Ffinal.md": {
+   "file": "snapshot/en/api/artifact__57abb48d6d0d.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-R25-Dev%2FResults%2Ftables%2Ffinal_explain.md": {
+   "file": "snapshot/en/api/artifact__76d3cc1121ab.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-R25-Dev%2FResults%2Ftables%2Ffinal_explain3.md": {
+   "file": "snapshot/en/api/artifact__02c9321f9f9b.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-R25-Dev%2FResults%2Ftables%2Ffinal_uncertainty.md": {
+   "file": "snapshot/en/api/artifact__1a87d0efdb4f.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=paper%2Fjournal-candidates.md": {
+   "file": "snapshot/en/api/artifact__479df8f9ba40.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=paper%2Fmain.tex": {
+   "file": "snapshot/en/api/artifact__1ef44ebe2108.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fdiscussion-draft-ia-hln-v4.md": {
+   "file": "snapshot/en/api/artifact__2dc5c242e838.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fdiscussion-draft-jury-audit-r13.md": {
+   "file": "snapshot/en/api/artifact__d8c334379288.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fdiscussion-draft-two-clocks-shared-history.md": {
+   "file": "snapshot/en/api/artifact__5788d884bdd2.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r01.md": {
+   "file": "snapshot/en/api/artifact__ddd42b3b288b.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r02.md": {
+   "file": "snapshot/en/api/artifact__4b60a068794a.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r03.md": {
+   "file": "snapshot/en/api/artifact__35bcda13eeff.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r04.md": {
+   "file": "snapshot/en/api/artifact__4fdaddfe8b3a.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r05.md": {
+   "file": "snapshot/en/api/artifact__aae9de431735.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r06.md": {
+   "file": "snapshot/en/api/artifact__17ca2fbd8c38.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r07.md": {
+   "file": "snapshot/en/api/artifact__516ea6fd57e6.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r08.md": {
+   "file": "snapshot/en/api/artifact__5ae5832f1a14.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r09.md": {
+   "file": "snapshot/en/api/artifact__6953999d74f2.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r10.md": {
+   "file": "snapshot/en/api/artifact__c0ec9b14be86.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r11.md": {
+   "file": "snapshot/en/api/artifact__2b06a188f9c1.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r12.md": {
+   "file": "snapshot/en/api/artifact__923238053ecc.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r13.md": {
+   "file": "snapshot/en/api/artifact__75409405063f.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r14.md": {
+   "file": "snapshot/en/api/artifact__b15e782fc63c.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r15.md": {
+   "file": "snapshot/en/api/artifact__f555e0926c87.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r16.md": {
+   "file": "snapshot/en/api/artifact__465427bc5fd3.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r17.md": {
+   "file": "snapshot/en/api/artifact__de6be087a464.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r18.md": {
+   "file": "snapshot/en/api/artifact__305eb3bfef31.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r19.md": {
+   "file": "snapshot/en/api/artifact__e67907d3547b.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r20.md": {
+   "file": "snapshot/en/api/artifact__2e57e409e99f.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r21.md": {
+   "file": "snapshot/en/api/artifact__f594a811d206.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r22.md": {
+   "file": "snapshot/en/api/artifact__b9ee44351e7b.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r23.md": {
+   "file": "snapshot/en/api/artifact__2798afbfd5eb.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r24.md": {
+   "file": "snapshot/en/api/artifact__6532b3121c6d.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.md": {
+   "file": "snapshot/en/api/artifact__966a4e98e949.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r26.md": {
+   "file": "snapshot/en/api/artifact__a123ccda5970.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r27.md": {
+   "file": "snapshot/en/api/artifact__9957e23e72a7.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r28.md": {
+   "file": "snapshot/en/api/artifact__6a4c80fe4bc5.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.md": {
+   "file": "snapshot/en/api/artifact__5482f46a14a9.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F01-materials-and-methods.md": {
+   "file": "snapshot/en/api/artifact__4975c549cc90.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F02-experimental-setup.md": {
+   "file": "snapshot/en/api/artifact__af9fba9ce514.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F03-results-and-discussion.md": {
+   "file": "snapshot/en/api/artifact__2e3e0781f5d5.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F04-limitations.md": {
+   "file": "snapshot/en/api/artifact__bbd17d5e9c19.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F05-related-work.md": {
+   "file": "snapshot/en/api/artifact__0c3e4d8ecff7.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F06-introduction.md": {
+   "file": "snapshot/en/api/artifact__723a6e0d1f87.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F07-conclusions.md": {
+   "file": "snapshot/en/api/artifact__43c58f9e7765.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F08-abstract.md": {
+   "file": "snapshot/en/api/artifact__da7003ea9733.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F09-title-and-keywords.md": {
+   "file": "snapshot/en/api/artifact__49a05f806313.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sections%2F10-back-matter.md": {
+   "file": "snapshot/en/api/artifact__335eb307b2af.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?lang=es&path=sota-pool%2Fatlas.json": {
+   "file": "snapshot/en/api/artifact__8c3a94cfe6e5.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=datasets%2Fsearch-2026-12-12.json": {
+   "file": "snapshot/en/api/artifact__0055acc5128b.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2FCAMPAIGN_STATUS.md": {
+   "file": "snapshot/en/api/artifact__5c6ae87cee31.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fdiscussion-draft-r13-v04.md": {
+   "file": "snapshot/en/api/artifact__031b30804be4.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v01.md": {
+   "file": "snapshot/en/api/artifact__855cc156fe8c.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v02.md": {
+   "file": "snapshot/en/api/artifact__796a0800aa09.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v03.md": {
+   "file": "snapshot/en/api/artifact__ff69bbdf99e8.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v04.md": {
+   "file": "snapshot/en/api/artifact__992131fbb5f6.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v05.md": {
+   "file": "snapshot/en/api/artifact__a27f1cdb8a8e.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v06.md": {
+   "file": "snapshot/en/api/artifact__c130c12d71de.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v07.md": {
+   "file": "snapshot/en/api/artifact__34758e1a995b.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v08.md": {
+   "file": "snapshot/en/api/artifact__587639ff7984.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v09.md": {
+   "file": "snapshot/en/api/artifact__e647904c8eab.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v10.md": {
+   "file": "snapshot/en/api/artifact__dcf24c13b8c7.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v11.md": {
+   "file": "snapshot/en/api/artifact__35b62f5753f8.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v12.md": {
+   "file": "snapshot/en/api/artifact__897ea772cafa.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v13.md": {
+   "file": "snapshot/en/api/artifact__4ade0a486c0a.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v14.md": {
+   "file": "snapshot/en/api/artifact__8b55ea88cf9f.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v15.md": {
+   "file": "snapshot/en/api/artifact__7a079b9bb0ce.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v16.md": {
+   "file": "snapshot/en/api/artifact__5ebdef813937.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v17.md": {
+   "file": "snapshot/en/api/artifact__1b5db54de8e5.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v18.md": {
+   "file": "snapshot/en/api/artifact__86b3b061ae40.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v19.md": {
+   "file": "snapshot/en/api/artifact__052050361333.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v20.md": {
+   "file": "snapshot/en/api/artifact__7b6d2056d93d.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v21.md": {
+   "file": "snapshot/en/api/artifact__2bcddc46a79a.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=experiments%2Fexperiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md": {
+   "file": "snapshot/en/api/artifact__b4c63f7a9fa7.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Fhamiltonian-labor-poc%2FHamiltonian-Labor-Pilot%2FResults%2Fcompatibility%2Ftables%2Fdiagnostic.csv": {
+   "file": "snapshot/en/api/artifact__27b84897daa1.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Fhamiltonian-labor-poc%2FHamiltonian-Labor-Pilot%2FResults%2Fduration-neural%2Ftables%2Fneural-duration.csv": {
+   "file": "snapshot/en/api/artifact__fe90e75c92f0.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Fhamiltonian-labor-poc%2FHamiltonian-Labor-Pilot%2FResults%2Fduration-reachability%2Ftables%2Fcoverage-width.csv": {
+   "file": "snapshot/en/api/artifact__2306cb69d2b9.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Fhamiltonian-labor-poc%2FHamiltonian-Labor-Pilot%2FResults%2Fduration-study-design%2Ftables%2Fcountry-support.csv": {
+   "file": "snapshot/en/api/artifact__3754d040c694.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Fhamiltonian-labor-poc%2FHamiltonian-Labor-Pilot%2FResults%2Fh2-release-mask%2Ftables%2Fh2-forecast.csv": {
+   "file": "snapshot/en/api/artifact__c10f832f168d.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Fhamiltonian-labor-poc%2FHamiltonian-Labor-Pilot%2FResults%2Fh3-v2%2Ftables%2Fh3-cohort-gate.csv": {
+   "file": "snapshot/en/api/artifact__2e3257dea610.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Fhamiltonian-labor-poc%2FHamiltonian-Labor-Pilot%2FResults%2Fmeasurement-stress%2Ftables%2Fmeasurement-stress.csv": {
+   "file": "snapshot/en/api/artifact__bfe401b450de.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Fhamiltonian-labor-poc%2FHamiltonian-Labor-Pilot%2FResults%2Ftables%2Fh3-pilot.csv": {
+   "file": "snapshot/en/api/artifact__fca77c382c0b.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Fpeer-coherence-pilot%2FPilot%2FResults%2Fhistory.csv": {
+   "file": "snapshot/en/api/artifact__2e5c86405057.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fdiscussion.json": {
+   "file": "snapshot/en/api/artifact__a3aeb036e18e.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fe5%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__af606fe77aea.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fe5%2Ftables%2Fcases.json": {
+   "file": "snapshot/en/api/artifact__70d58b9a69a8.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fe6%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__09ab72148f35.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fe6%2Ftables%2Faudit.json": {
+   "file": "snapshot/en/api/artifact__2060385e97b5.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fe7%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__c444fb7d8214.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fe7%2Ftables%2Fcounts.json": {
+   "file": "snapshot/en/api/artifact__8ba826cbaf44.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fe7%2Ftables%2Finference.json": {
+   "file": "snapshot/en/api/artifact__80bbddbd6ca4.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fe8%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__e3b286d40116.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fe8%2Ftables%2Finference.json": {
+   "file": "snapshot/en/api/artifact__4583e732ab93.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fe8%2Ftables%2Flogs.json": {
+   "file": "snapshot/en/api/artifact__7e109d3b1546.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fe9%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__15bd398a822c.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fe9%2Ftables%2Finference.json": {
+   "file": "snapshot/en/api/artifact__80a167cd1642.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fe9%2Ftables%2Flogs.json": {
+   "file": "snapshot/en/api/artifact__acff27d7cadd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Fe9%2Ftables%2Fscores.json": {
+   "file": "snapshot/en/api/artifact__e32813b8b9a0.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2FResults%2Ftiming.json": {
+   "file": "snapshot/en/api/artifact__4671b3497b80.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast%2Fdiagrams%2Fpoc.png": {
+   "file": "snapshot/en/api/artifact__0a0ade8894d3.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fdiscussion.json": {
+   "file": "snapshot/en/api/artifact__b304f18eb7e0.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe5%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__49acd72d64c0.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe5%2Ftables%2Fcases.json": {
+   "file": "snapshot/en/api/artifact__8b897f6c04fb.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe5%2Ftables%2Fexclusions.json": {
+   "file": "snapshot/en/api/artifact__5ae1fd93a68e.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe5%2Ftables%2Fpublished.json": {
+   "file": "snapshot/en/api/artifact__db96d46b5ac2.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe5%2Ftables%2Fstocks.json": {
+   "file": "snapshot/en/api/artifact__434beec47a7c.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe5%2Ftables%2Fstrata.json": {
+   "file": "snapshot/en/api/artifact__3d6217c0b782.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe6%2Fhistory-e6.json": {
+   "file": "snapshot/en/api/artifact__2aa65c8eab24.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe6%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__9eedfecfa9d1.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe6%2Ftables%2Faudit.json": {
+   "file": "snapshot/en/api/artifact__e9a49d4dc99d.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe6%2Ftables%2Fexclusions.json": {
+   "file": "snapshot/en/api/artifact__5ae1fd93a68e.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe6%2Ftables%2Floss-trajectory.json": {
+   "file": "snapshot/en/api/artifact__1b7538a27f14.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe6%2Ftables%2Freport.json": {
+   "file": "snapshot/en/api/artifact__73db5e15cece.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe6%2Ftables%2Fstrata.json": {
+   "file": "snapshot/en/api/artifact__752b93f90755.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe6%2Ftables%2Fwitnesses.json": {
+   "file": "snapshot/en/api/artifact__5ed94fc71a39.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe7%2Fhistory-e7.json": {
+   "file": "snapshot/en/api/artifact__1c675b12d921.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe7%2Fsignificance-doubled-block.json": {
+   "file": "snapshot/en/api/artifact__d2e35374675a.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe7%2Fsignificance-supplementary.json": {
+   "file": "snapshot/en/api/artifact__3fc7c870df9d.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe7%2Fsignificance.json": {
+   "file": "snapshot/en/api/artifact__a08655158132.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe7%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__4be2c0325de2.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe7%2Ftables%2Fcounts.json": {
+   "file": "snapshot/en/api/artifact__31ce67124e0f.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe7%2Ftables%2Fcoverage.json": {
+   "file": "snapshot/en/api/artifact__e4ca8fb2bbe0.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe7%2Ftables%2Fexclusions.json": {
+   "file": "snapshot/en/api/artifact__5ae1fd93a68e.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe7%2Ftables%2Floss-trajectory.json": {
+   "file": "snapshot/en/api/artifact__e41f9e66a0a7.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe7%2Ftables%2Frolling-ols.json": {
+   "file": "snapshot/en/api/artifact__5959ca106aa2.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe7%2Ftables%2Fsensitivities.json": {
+   "file": "snapshot/en/api/artifact__8b074a1d6dcc.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe7%2Ftables%2Fstrata.json": {
+   "file": "snapshot/en/api/artifact__8449f08ea03d.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe8%2Fhistory-e8.json": {
+   "file": "snapshot/en/api/artifact__ee2d19ad53b8.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe8%2Fsignificance-supplementary.json": {
+   "file": "snapshot/en/api/artifact__68ec73ed00ff.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe8%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__fde37f1697ae.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe8%2Ftables%2Farms.json": {
+   "file": "snapshot/en/api/artifact__fa084cb46f88.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe8%2Ftables%2Fexclusions.json": {
+   "file": "snapshot/en/api/artifact__5ae1fd93a68e.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe8%2Ftables%2Floss-trajectory.json": {
+   "file": "snapshot/en/api/artifact__08cad60d5070.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe8%2Ftables%2Fsensitivities.json": {
+   "file": "snapshot/en/api/artifact__e7e26a279d0f.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe8%2Ftables%2Fstrata.json": {
+   "file": "snapshot/en/api/artifact__8449f08ea03d.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe9%2Fhistory-e9.json": {
+   "file": "snapshot/en/api/artifact__1d183a9802a9.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe9%2Fsignificance-doubled-block.json": {
+   "file": "snapshot/en/api/artifact__6624ce51cefe.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe9%2Fsignificance-family-J.json": {
+   "file": "snapshot/en/api/artifact__807858ff5bee.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe9%2Fsignificance-supplementary.json": {
+   "file": "snapshot/en/api/artifact__f8186b80bdc8.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe9%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__2209b7502187.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe9%2Ftables%2Fbreakdown.json": {
+   "file": "snapshot/en/api/artifact__cf8c27f4bb1e.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe9%2Ftables%2Floss-trajectory.json": {
+   "file": "snapshot/en/api/artifact__962bf8d77eaf.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Fe9%2Ftables%2Fmethods.json": {
+   "file": "snapshot/en/api/artifact__66613df53673.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Freviewer_report.json": {
+   "file": "snapshot/en/api/artifact__46417c0d46d3.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2FResults%2Ftiming.json": {
+   "file": "snapshot/en/api/artifact__332f3263acb4.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Full%2Fdiagrams%2Fexperiments.png": {
+   "file": "snapshot/en/api/artifact__0b1059a61712.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fdiscussion.json": {
+   "file": "snapshot/en/api/artifact__90299c57afe0.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe13-psd%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__4268779c077f.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe13-psd%2Ftables%2Fe13-psd.md": {
+   "file": "snapshot/en/api/artifact__320f743391cb.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe16%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__7857951c5145.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe16%2Ftables%2Fe16-contrasts.csv": {
+   "file": "snapshot/en/api/artifact__1a54d7dadd06.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe16%2Ftables%2Fe16-contrasts.md": {
+   "file": "snapshot/en/api/artifact__827eb3505bc0.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe16%2Ftables%2Fe16-coverage.csv": {
+   "file": "snapshot/en/api/artifact__e318aa80c6be.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe16%2Ftables%2Fe16-coverage.md": {
+   "file": "snapshot/en/api/artifact__c121418fbd79.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe16%2Ftables%2Fe16-refits.csv": {
+   "file": "snapshot/en/api/artifact__928772ffbafd.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe16%2Ftables%2Fe16-refits.md": {
+   "file": "snapshot/en/api/artifact__753a7372c0be.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe16%2Ftables%2Fe16-significance.csv": {
+   "file": "snapshot/en/api/artifact__320710236625.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe16%2Ftables%2Fe16-significance.md": {
+   "file": "snapshot/en/api/artifact__a232b9a008f4.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__d311531834f9.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-a2.csv": {
+   "file": "snapshot/en/api/artifact__d23d23a51ac1.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-a2.md": {
+   "file": "snapshot/en/api/artifact__49074d79ac6f.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-checks.csv": {
+   "file": "snapshot/en/api/artifact__dfa904e67575.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-checks.md": {
+   "file": "snapshot/en/api/artifact__eaa4f3f22716.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-clusters.csv": {
+   "file": "snapshot/en/api/artifact__61b2174a24a0.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-clusters.md": {
+   "file": "snapshot/en/api/artifact__8589e6dce7ba.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-e14-reference-groups.csv": {
+   "file": "snapshot/en/api/artifact__0fe5bd913835.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-e14-reference-groups.md": {
+   "file": "snapshot/en/api/artifact__bbcefd6e9251.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-e14-reference.csv": {
+   "file": "snapshot/en/api/artifact__7f02ef988476.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-e14-reference.md": {
+   "file": "snapshot/en/api/artifact__1877835d5a5a.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-parameters.csv": {
+   "file": "snapshot/en/api/artifact__ecb1e6edbcc2.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-parameters.md": {
+   "file": "snapshot/en/api/artifact__218b2337f238.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-shares.csv": {
+   "file": "snapshot/en/api/artifact__a58059f0c941.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-shares.md": {
+   "file": "snapshot/en/api/artifact__4715b303cd2a.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-significance.csv": {
+   "file": "snapshot/en/api/artifact__e0e3b0aeb3b8.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-significance.md": {
+   "file": "snapshot/en/api/artifact__4232446810c3.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-stability.csv": {
+   "file": "snapshot/en/api/artifact__6d08d5950938.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe17%2Ftables%2Fe17-stability.md": {
+   "file": "snapshot/en/api/artifact__9108a54ddcba.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe21%2Fsignificance.json": {
+   "file": "snapshot/en/api/artifact__87911571824f.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe21%2Ftables%2Fe21.md": {
+   "file": "snapshot/en/api/artifact__58bf84a0fa26.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe22%2Fsignificance.json": {
+   "file": "snapshot/en/api/artifact__d6bdee6fd964.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe22%2Ftables%2Fe22-coverage.md": {
+   "file": "snapshot/en/api/artifact__c58bb909613b.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe22%2Ftables%2Fe22-mae.md": {
+   "file": "snapshot/en/api/artifact__738b14240609.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe22%2Ftables%2Fe22-paired.md": {
+   "file": "snapshot/en/api/artifact__b90f9e75a3c4.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe23%2Fgdp%2Fsignificance-e16.json": {
+   "file": "snapshot/en/api/artifact__18b432b8a01b.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe23%2Fgdp%2Fsignificance-e17.json": {
+   "file": "snapshot/en/api/artifact__111bb590abd0.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe23%2Fgdp%2Fsignificance.json": {
+   "file": "snapshot/en/api/artifact__7ae5d18a41c2.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe23%2Fgdp%2Fsignificance_no_claim.json": {
+   "file": "snapshot/en/api/artifact__005219dbe64c.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe23%2Fsignificance.json": {
+   "file": "snapshot/en/api/artifact__04013106664a.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe23%2Ftables%2Fe12.md": {
+   "file": "snapshot/en/api/artifact__a255a4b9ebfe.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe23%2Ftables%2Fe23-channels.md": {
+   "file": "snapshot/en/api/artifact__ae717485dd32.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe23%2Ftables%2Fe23-mae.md": {
+   "file": "snapshot/en/api/artifact__6728db807ab5.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe23%2Ftables%2Fe23-paired.md": {
+   "file": "snapshot/en/api/artifact__8963364481bf.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe24%2Ftables%2Fe24-mae.md": {
+   "file": "snapshot/en/api/artifact__15e35d676be4.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe24%2Ftables%2Fe24-paired.md": {
+   "file": "snapshot/en/api/artifact__c14affd2c381.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe25%2Ftables%2Fe25-mae.md": {
+   "file": "snapshot/en/api/artifact__3a1158afde9c.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fe25%2Ftables%2Fe25-paired.md": {
+   "file": "snapshot/en/api/artifact__d197c9185fef.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Ffigures%2Fe12-profiles.png": {
+   "file": "snapshot/en/api/artifact__b36bb0030c10.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Ffigures%2Fe13-planes.png": {
+   "file": "snapshot/en/api/artifact__826b0cd3c8b9.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Ffigures%2Fe14-shares.png": {
+   "file": "snapshot/en/api/artifact__a43ca0fbaeb4.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Ffigures%2Fe15-lenses.png": {
+   "file": "snapshot/en/api/artifact__3f6efd390154.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Ffigures%2Fe16-coverage.png": {
+   "file": "snapshot/en/api/artifact__ea529c6fa254.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fsignificance-e16.json": {
+   "file": "snapshot/en/api/artifact__c6b251b0c745.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fsignificance-e17.json": {
+   "file": "snapshot/en/api/artifact__9f601fc5960e.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fsignificance.json": {
+   "file": "snapshot/en/api/artifact__cec9ba377769.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fsignificance_no_claim.json": {
+   "file": "snapshot/en/api/artifact__b81513d2e326.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__4128795a4620.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Ftables%2Fe10.md": {
+   "file": "snapshot/en/api/artifact__1713380532ea.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Ftables%2Fe11.md": {
+   "file": "snapshot/en/api/artifact__994839ed827a.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Ftables%2Fe12.md": {
+   "file": "snapshot/en/api/artifact__65fb01a6eb14.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Ftables%2Fe13.md": {
+   "file": "snapshot/en/api/artifact__ebd144075d33.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Ftables%2Fe14.md": {
+   "file": "snapshot/en/api/artifact__5ed32817cfd1.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2FResults%2Ftables%2Fe15.md": {
+   "file": "snapshot/en/api/artifact__1a351d997899.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-Heldout%2Fdiagrams%2Fexperiments.png": {
+   "file": "snapshot/en/api/artifact__6402d73e62d5.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-R25-Dev%2FResults%2Fdiscussion.json": {
+   "file": "snapshot/en/api/artifact__25921ab40194.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-R25-Dev%2FResults%2Fsignificance_dev.json": {
+   "file": "snapshot/en/api/artifact__248e2edeb679.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-R25-Dev%2FResults%2Fsummary.json": {
+   "file": "snapshot/en/api/artifact__3e071edcceb4.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-R25-Dev%2FResults%2Ftables%2Farch.md": {
+   "file": "snapshot/en/api/artifact__b7af1b7c8c11.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-R25-Dev%2FResults%2Ftables%2Fchecks.md": {
+   "file": "snapshot/en/api/artifact__2880840d60b9.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-R25-Dev%2FResults%2Ftables%2Fdissipation.md": {
+   "file": "snapshot/en/api/artifact__e2966707ac56.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-R25-Dev%2FResults%2Ftables%2Ffinal.md": {
+   "file": "snapshot/en/api/artifact__57abb48d6d0d.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-R25-Dev%2FResults%2Ftables%2Ffinal_explain.md": {
+   "file": "snapshot/en/api/artifact__76d3cc1121ab.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-R25-Dev%2FResults%2Ftables%2Ffinal_explain3.md": {
+   "file": "snapshot/en/api/artifact__02c9321f9f9b.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=implementations%2Funemployment-forecast%2FUnemployment-Forecast-R25-Dev%2FResults%2Ftables%2Ffinal_uncertainty.md": {
+   "file": "snapshot/en/api/artifact__1a87d0efdb4f.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=paper%2Fjournal-candidates.md": {
+   "file": "snapshot/en/api/artifact__479df8f9ba40.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=paper%2Fmain.tex": {
+   "file": "snapshot/en/api/artifact__1ef44ebe2108.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fdiscussion-draft-ia-hln-v4.md": {
+   "file": "snapshot/en/api/artifact__2dc5c242e838.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fdiscussion-draft-jury-audit-r13.md": {
+   "file": "snapshot/en/api/artifact__d8c334379288.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fdiscussion-draft-two-clocks-shared-history.md": {
+   "file": "snapshot/en/api/artifact__5788d884bdd2.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r01.md": {
+   "file": "snapshot/en/api/artifact__ddd42b3b288b.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r02.md": {
+   "file": "snapshot/en/api/artifact__4b60a068794a.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r03.md": {
+   "file": "snapshot/en/api/artifact__35bcda13eeff.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r04.md": {
+   "file": "snapshot/en/api/artifact__4fdaddfe8b3a.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r05.md": {
+   "file": "snapshot/en/api/artifact__aae9de431735.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r06.md": {
+   "file": "snapshot/en/api/artifact__17ca2fbd8c38.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r07.md": {
+   "file": "snapshot/en/api/artifact__516ea6fd57e6.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r08.md": {
+   "file": "snapshot/en/api/artifact__5ae5832f1a14.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r09.md": {
+   "file": "snapshot/en/api/artifact__6953999d74f2.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r10.md": {
+   "file": "snapshot/en/api/artifact__c0ec9b14be86.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r11.md": {
+   "file": "snapshot/en/api/artifact__2b06a188f9c1.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r12.md": {
+   "file": "snapshot/en/api/artifact__923238053ecc.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r13.md": {
+   "file": "snapshot/en/api/artifact__75409405063f.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r14.md": {
+   "file": "snapshot/en/api/artifact__b15e782fc63c.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r15.md": {
+   "file": "snapshot/en/api/artifact__f555e0926c87.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r16.md": {
+   "file": "snapshot/en/api/artifact__465427bc5fd3.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r17.md": {
+   "file": "snapshot/en/api/artifact__de6be087a464.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r18.md": {
+   "file": "snapshot/en/api/artifact__305eb3bfef31.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r19.md": {
+   "file": "snapshot/en/api/artifact__e67907d3547b.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r20.md": {
+   "file": "snapshot/en/api/artifact__2e57e409e99f.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r21.md": {
+   "file": "snapshot/en/api/artifact__f594a811d206.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r22.md": {
+   "file": "snapshot/en/api/artifact__b9ee44351e7b.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r23.md": {
+   "file": "snapshot/en/api/artifact__2798afbfd5eb.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r24.md": {
+   "file": "snapshot/en/api/artifact__6532b3121c6d.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r25.md": {
+   "file": "snapshot/en/api/artifact__966a4e98e949.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r26.md": {
+   "file": "snapshot/en/api/artifact__a123ccda5970.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r27.md": {
+   "file": "snapshot/en/api/artifact__9957e23e72a7.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r28.md": {
+   "file": "snapshot/en/api/artifact__6a4c80fe4bc5.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=proposals%2Fresearch-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.md": {
+   "file": "snapshot/en/api/artifact__5482f46a14a9.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F01-materials-and-methods.md": {
+   "file": "snapshot/en/api/artifact__4975c549cc90.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F02-experimental-setup.md": {
+   "file": "snapshot/en/api/artifact__af9fba9ce514.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F03-results-and-discussion.md": {
+   "file": "snapshot/en/api/artifact__2e3e0781f5d5.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F04-limitations.md": {
+   "file": "snapshot/en/api/artifact__bbd17d5e9c19.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F05-related-work.md": {
+   "file": "snapshot/en/api/artifact__0c3e4d8ecff7.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F06-introduction.md": {
+   "file": "snapshot/en/api/artifact__723a6e0d1f87.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F07-conclusions.md": {
+   "file": "snapshot/en/api/artifact__43c58f9e7765.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F08-abstract.md": {
+   "file": "snapshot/en/api/artifact__da7003ea9733.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F09-title-and-keywords.md": {
+   "file": "snapshot/en/api/artifact__49a05f806313.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sections%2F10-back-matter.md": {
+   "file": "snapshot/en/api/artifact__335eb307b2af.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/artifact?path=sota-pool%2Fatlas.json": {
+   "file": "snapshot/en/api/artifact__8c3a94cfe6e5.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/candidates/view": {
+   "file": "snapshot/en/api/atlas/candidates/view.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/atlas/candidates/view?lang=es": {
+   "file": "snapshot/es/api/atlas/candidates/view__0a4d7d9d82bd.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/atlas/cited-papers": {
+   "file": "snapshot/en/api/atlas/cited-papers.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/cited-papers?lang=es": {
+   "file": "snapshot/en/api/atlas/cited-papers.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/coverage": {
+   "file": "snapshot/en/api/atlas/coverage.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/coverage?lang=es": {
+   "file": "snapshot/en/api/atlas/coverage.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/manuscript": {
+   "file": "snapshot/en/api/atlas/manuscript.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/manuscript-graph": {
+   "file": "snapshot/en/api/atlas/manuscript-graph.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/manuscript-graph/view": {
+   "file": "snapshot/en/api/atlas/manuscript-graph/view.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/atlas/manuscript-graph/view?lang=es": {
+   "file": "snapshot/es/api/atlas/manuscript-graph/view__0a4d7d9d82bd.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/atlas/manuscript-graph?lang=es": {
+   "file": "snapshot/en/api/atlas/manuscript-graph.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/manuscript?lang=es": {
+   "file": "snapshot/en/api/atlas/manuscript.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/novelty/view": {
+   "file": "snapshot/en/api/atlas/novelty/view.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/atlas/novelty/view?lang=es": {
+   "file": "snapshot/es/api/atlas/novelty/view__0a4d7d9d82bd.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1002%2Ffor.2824": {
+   "file": "snapshot/en/api/atlas/reference__486bfb899b6f.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1002%2Ffor.2824&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__486bfb899b6f.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1002%2Ffor.3125": {
+   "file": "snapshot/en/api/atlas/reference__02b67695de82.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1002%2Ffor.3125&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__02b67695de82.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1002%2Ffor.3276": {
+   "file": "snapshot/en/api/atlas/reference__62eb25f7a819.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1002%2Ffor.3276&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__62eb25f7a819.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1002%2Fjae.2910": {
+   "file": "snapshot/en/api/atlas/reference__1e41cc92d697.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1002%2Fjae.2910&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__1e41cc92d697.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1002%2Fjae.2944": {
+   "file": "snapshot/en/api/atlas/reference__cf8adc6f6695.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1002%2Fjae.2944&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__cf8adc6f6695.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1002%2Fjae.3030": {
+   "file": "snapshot/en/api/atlas/reference__a452f60f1780.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1002%2Fjae.3030&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__a452f60f1780.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1007%2Fs13209-025-00306-z": {
+   "file": "snapshot/en/api/atlas/reference__06f87b5adc88.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1007%2Fs13209-025-00306-z&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__06f87b5adc88.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1016%2Fj.automatica.2018.11.013": {
+   "file": "snapshot/en/api/atlas/reference__6bc4f1e5b842.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1016%2Fj.automatica.2018.11.013&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__6bc4f1e5b842.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1016%2Fj.ijforecast.2019.03.001": {
+   "file": "snapshot/en/api/atlas/reference__69baf084f8a4.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1016%2Fj.ijforecast.2019.03.001&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__69baf084f8a4.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1016%2Fj.ijforecast.2022.10.005": {
+   "file": "snapshot/en/api/atlas/reference__abdd9c10df98.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1016%2Fj.ijforecast.2022.10.005&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__abdd9c10df98.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1016%2Fj.jcp.2023.112738": {
+   "file": "snapshot/en/api/atlas/reference__9e7881f2e5de.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1016%2Fj.jcp.2023.112738&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__9e7881f2e5de.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1016%2Fj.labeco.2022.102304": {
+   "file": "snapshot/en/api/atlas/reference__07b5c57b151b.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1016%2Fj.labeco.2022.102304&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__07b5c57b151b.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1016%2Fj.physd.2023.133673": {
+   "file": "snapshot/en/api/atlas/reference__96b972cc3cfc.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1016%2Fj.physd.2023.133673&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__96b972cc3cfc.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1080%2F01621459.1998.10473696": {
+   "file": "snapshot/en/api/atlas/reference__b3c19819324f.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1080%2F01621459.1998.10473696&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__b3c19819324f.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1080%2F07350015.2019.1620074": {
+   "file": "snapshot/en/api/atlas/reference__506cb2e6e1f0.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1080%2F07350015.2019.1620074&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__506cb2e6e1f0.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1080%2F07350015.2025.2569479": {
+   "file": "snapshot/en/api/atlas/reference__42c344930685.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1080%2F07350015.2025.2569479&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__42c344930685.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1103%2FPhysRevE.104.034312": {
+   "file": "snapshot/en/api/atlas/reference__ad7303ce6567.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1103%2FPhysRevE.104.034312&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__ad7303ce6567.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1109%2FTPAMI.2023.3272339": {
+   "file": "snapshot/en/api/atlas/reference__dd543436a07a.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1109%2FTPAMI.2023.3272339&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__dd543436a07a.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1111%2Fiere.12619": {
+   "file": "snapshot/en/api/atlas/reference__7d554a6c31a4.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1111%2Fiere.12619&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__7d554a6c31a4.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1111%2Fiere.12773": {
+   "file": "snapshot/en/api/atlas/reference__ba8b6d78f019.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1111%2Fiere.12773&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__ba8b6d78f019.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1111%2Fjtsa.12099": {
+   "file": "snapshot/en/api/atlas/reference__e453ce9397c4.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1111%2Fjtsa.12099&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__e453ce9397c4.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1111%2Fobes.12222": {
+   "file": "snapshot/en/api/atlas/reference__337fbfeab660.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1111%2Fobes.12222&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__337fbfeab660.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1111%2Fobes.12677": {
+   "file": "snapshot/en/api/atlas/reference__32acac84e54b.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1111%2Fobes.12677&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__32acac84e54b.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1186%2Fs12651-023-00342-x": {
+   "file": "snapshot/en/api/atlas/reference__6ac4cd674b4c.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.1186%2Fs12651-023-00342-x&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__6ac4cd674b4c.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.15388%2Fomee.2025.16.4": {
+   "file": "snapshot/en/api/atlas/reference__877d587f0302.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.15388%2Fomee.2025.16.4&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__877d587f0302.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.17016%2FIFDP.2024.1396": {
+   "file": "snapshot/en/api/atlas/reference__8369e80ba25a.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.17016%2FIFDP.2024.1396&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__8369e80ba25a.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.3390%2Fcomputation13050116": {
+   "file": "snapshot/en/api/atlas/reference__4c37783fb589.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=10.3390%2Fcomputation13050116&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__4c37783fb589.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=1108.3259": {
+   "file": "snapshot/en/api/atlas/reference__63b108297c99.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=1108.3259&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__63b108297c99.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=1705.07874": {
+   "file": "snapshot/en/api/atlas/reference__b5caa2695aa5.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=1705.07874&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__b5caa2695aa5.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2106.00170": {
+   "file": "snapshot/en/api/atlas/reference__dfb3e21f15a3.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2106.00170&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__dfb3e21f15a3.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2202.04146": {
+   "file": "snapshot/en/api/atlas/reference__bdf6e53cc773.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2202.04146&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__bdf6e53cc773.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2202.07282": {
+   "file": "snapshot/en/api/atlas/reference__941ae4b2a4ca.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2202.07282&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__941ae4b2a4ca.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2208.08401": {
+   "file": "snapshot/en/api/atlas/reference__c1faf697d6f8.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2208.08401&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__c1faf697d6f8.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2301.12967": {
+   "file": "snapshot/en/api/atlas/reference__7d4c6f7fc60f.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2301.12967&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__7d4c6f7fc60f.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2302.08160": {
+   "file": "snapshot/en/api/atlas/reference__c5884fde31b1.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2302.08160&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__c5884fde31b1.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2307.09797": {
+   "file": "snapshot/en/api/atlas/reference__1802149d4793.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2307.09797&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__1802149d4793.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2402.09623": {
+   "file": "snapshot/en/api/atlas/reference__d94a973ba3d8.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2402.09623&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__d94a973ba3d8.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2405.18693": {
+   "file": "snapshot/en/api/atlas/reference__240d602b92c8.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2405.18693&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__240d602b92c8.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2502.02480": {
+   "file": "snapshot/en/api/atlas/reference__a43384bac378.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2502.02480&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__a43384bac378.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2507.01979": {
+   "file": "snapshot/en/api/atlas/reference__a14218783b8d.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2507.01979&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__a14218783b8d.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2602.17998": {
+   "file": "snapshot/en/api/atlas/reference__8332490a7dc8.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/reference?id=2602.17998&lang=es": {
+   "file": "snapshot/en/api/atlas/reference__8332490a7dc8.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/atlas/view": {
+   "file": "snapshot/en/api/atlas/view.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/atlas/view?lang=es": {
+   "file": "snapshot/en/api/atlas/view.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/candidates": {
+   "file": "snapshot/en/api/candidates.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/candidates?lang=es": {
+   "file": "snapshot/en/api/candidates.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/citations": {
+   "file": "snapshot/en/api/citations.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/citations?lang=es": {
+   "file": "snapshot/en/api/citations.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/experiments": {
+   "file": "snapshot/en/api/experiments.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/experiments?lang=es": {
+   "file": "snapshot/es/api/experiments__0a4d7d9d82bd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/flow": {
+   "file": "snapshot/en/api/flow.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/flow?lang=es": {
+   "file": "snapshot/en/api/flow.html",
+   "type": "text/html",
+   "status": 200
+  },
+  "/api/idea": {
+   "file": "snapshot/en/api/idea.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/idea?lang=es": {
+   "file": "snapshot/en/api/idea.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/journals": {
+   "file": "snapshot/en/api/journals.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/journals?lang=es": {
+   "file": "snapshot/en/api/journals.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/model": {
+   "file": "snapshot/en/api/model.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/model/findings": {
+   "file": "snapshot/en/api/model/findings.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/model/findings?lang=es": {
+   "file": "snapshot/en/api/model/findings.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/model/math": {
+   "file": "snapshot/en/api/model/math.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/model/math?lang=es": {
+   "file": "snapshot/en/api/model/math.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/model/steps": {
+   "file": "snapshot/en/api/model/steps.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/model/steps?lang=es": {
+   "file": "snapshot/en/api/model/steps.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/model?lang=es": {
+   "file": "snapshot/es/api/model__0a4d7d9d82bd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/novelty/status": {
+   "file": "snapshot/en/api/novelty/status.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/novelty/status?lang=es": {
+   "file": "snapshot/en/api/novelty/status.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/paper-type": {
+   "file": "snapshot/en/api/paper-type.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/paper-type?lang=es": {
+   "file": "snapshot/en/api/paper-type.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/paper/qa": {
+   "file": "snapshot/en/api/paper/qa.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=1": {
+   "file": "snapshot/en/api/paper/qa/page__a269f7e0d4a2.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=10": {
+   "file": "snapshot/en/api/paper/qa/page__3f2502489c10.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=11": {
+   "file": "snapshot/en/api/paper/qa/page__a6daadde72f5.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=12": {
+   "file": "snapshot/en/api/paper/qa/page__b28e7ae4a8ea.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=13": {
+   "file": "snapshot/en/api/paper/qa/page__b417c604decf.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=14": {
+   "file": "snapshot/en/api/paper/qa/page__820de46676ea.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=15": {
+   "file": "snapshot/en/api/paper/qa/page__c07f07024c9b.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=16": {
+   "file": "snapshot/en/api/paper/qa/page__47e937ac4ccf.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=17": {
+   "file": "snapshot/en/api/paper/qa/page__13b9c23492ca.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=18": {
+   "file": "snapshot/en/api/paper/qa/page__c775b932d888.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=19": {
+   "file": "snapshot/en/api/paper/qa/page__59aadc103a2d.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=2": {
+   "file": "snapshot/en/api/paper/qa/page__2bc7593146fc.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=20": {
+   "file": "snapshot/en/api/paper/qa/page__e2a0cc91e95f.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=21": {
+   "file": "snapshot/en/api/paper/qa/page__a9ce6a959137.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=22": {
+   "file": "snapshot/en/api/paper/qa/page__5bb99982786a.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=23": {
+   "file": "snapshot/en/api/paper/qa/page__7a0538345ded.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=24": {
+   "file": "snapshot/en/api/paper/qa/page__fbe477320a83.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=25": {
+   "file": "snapshot/en/api/paper/qa/page__4e66cd9eb083.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=26": {
+   "file": "snapshot/en/api/paper/qa/page__7e33a80435fa.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=27": {
+   "file": "snapshot/en/api/paper/qa/page__0ebfd92f70b7.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=28": {
+   "file": "snapshot/en/api/paper/qa/page__3d603dfbe489.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=29": {
+   "file": "snapshot/en/api/paper/qa/page__eee6528cb929.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=3": {
+   "file": "snapshot/en/api/paper/qa/page__93a5ba357345.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=30": {
+   "file": "snapshot/en/api/paper/qa/page__4e241c1b43dc.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=31": {
+   "file": "snapshot/en/api/paper/qa/page__f786aded75ad.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=32": {
+   "file": "snapshot/en/api/paper/qa/page__d54d521ad962.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=33": {
+   "file": "snapshot/en/api/paper/qa/page__53e256fa7dfb.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=34": {
+   "file": "snapshot/en/api/paper/qa/page__2acdca2d4f4e.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=35": {
+   "file": "snapshot/en/api/paper/qa/page__396f862df998.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=36": {
+   "file": "snapshot/en/api/paper/qa/page__7d0a5b8ead36.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=37": {
+   "file": "snapshot/en/api/paper/qa/page__47c2f714fd09.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=38": {
+   "file": "snapshot/en/api/paper/qa/page__32c4201e12ce.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=39": {
+   "file": "snapshot/en/api/paper/qa/page__417a93854d89.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=4": {
+   "file": "snapshot/en/api/paper/qa/page__d0345dcbf56b.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=40": {
+   "file": "snapshot/en/api/paper/qa/page__1a83c4c85976.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=41": {
+   "file": "snapshot/en/api/paper/qa/page__2a657c4e7c86.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=42": {
+   "file": "snapshot/en/api/paper/qa/page__0bf627ee4053.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=43": {
+   "file": "snapshot/en/api/paper/qa/page__5fbbb9891c55.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=44": {
+   "file": "snapshot/en/api/paper/qa/page__469240dd2977.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=45": {
+   "file": "snapshot/en/api/paper/qa/page__3dc195da76d4.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=46": {
+   "file": "snapshot/en/api/paper/qa/page__6ca00be0bf29.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=47": {
+   "file": "snapshot/en/api/paper/qa/page__109581cd7902.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=48": {
+   "file": "snapshot/en/api/paper/qa/page__ad81f0b4a112.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=49": {
+   "file": "snapshot/en/api/paper/qa/page__b07f96f6ef0f.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=5": {
+   "file": "snapshot/en/api/paper/qa/page__a01dd16ab61f.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=50": {
+   "file": "snapshot/en/api/paper/qa/page__3d2fd5040d21.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=6": {
+   "file": "snapshot/en/api/paper/qa/page__34d7e3525413.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=7": {
+   "file": "snapshot/en/api/paper/qa/page__11decbdef895.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=8": {
+   "file": "snapshot/en/api/paper/qa/page__4e9853ad08f4.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?lang=es&n=9": {
+   "file": "snapshot/en/api/paper/qa/page__ae941be941d5.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=1": {
+   "file": "snapshot/en/api/paper/qa/page__a269f7e0d4a2.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=10": {
+   "file": "snapshot/en/api/paper/qa/page__3f2502489c10.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=11": {
+   "file": "snapshot/en/api/paper/qa/page__a6daadde72f5.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=12": {
+   "file": "snapshot/en/api/paper/qa/page__b28e7ae4a8ea.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=13": {
+   "file": "snapshot/en/api/paper/qa/page__b417c604decf.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=14": {
+   "file": "snapshot/en/api/paper/qa/page__820de46676ea.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=15": {
+   "file": "snapshot/en/api/paper/qa/page__c07f07024c9b.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=16": {
+   "file": "snapshot/en/api/paper/qa/page__47e937ac4ccf.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=17": {
+   "file": "snapshot/en/api/paper/qa/page__13b9c23492ca.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=18": {
+   "file": "snapshot/en/api/paper/qa/page__c775b932d888.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=19": {
+   "file": "snapshot/en/api/paper/qa/page__59aadc103a2d.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=2": {
+   "file": "snapshot/en/api/paper/qa/page__2bc7593146fc.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=20": {
+   "file": "snapshot/en/api/paper/qa/page__e2a0cc91e95f.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=21": {
+   "file": "snapshot/en/api/paper/qa/page__a9ce6a959137.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=22": {
+   "file": "snapshot/en/api/paper/qa/page__5bb99982786a.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=23": {
+   "file": "snapshot/en/api/paper/qa/page__7a0538345ded.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=24": {
+   "file": "snapshot/en/api/paper/qa/page__fbe477320a83.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=25": {
+   "file": "snapshot/en/api/paper/qa/page__4e66cd9eb083.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=26": {
+   "file": "snapshot/en/api/paper/qa/page__7e33a80435fa.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=27": {
+   "file": "snapshot/en/api/paper/qa/page__0ebfd92f70b7.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=28": {
+   "file": "snapshot/en/api/paper/qa/page__3d603dfbe489.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=29": {
+   "file": "snapshot/en/api/paper/qa/page__eee6528cb929.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=3": {
+   "file": "snapshot/en/api/paper/qa/page__93a5ba357345.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=30": {
+   "file": "snapshot/en/api/paper/qa/page__4e241c1b43dc.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=31": {
+   "file": "snapshot/en/api/paper/qa/page__f786aded75ad.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=32": {
+   "file": "snapshot/en/api/paper/qa/page__d54d521ad962.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=33": {
+   "file": "snapshot/en/api/paper/qa/page__53e256fa7dfb.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=34": {
+   "file": "snapshot/en/api/paper/qa/page__2acdca2d4f4e.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=35": {
+   "file": "snapshot/en/api/paper/qa/page__396f862df998.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=36": {
+   "file": "snapshot/en/api/paper/qa/page__7d0a5b8ead36.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=37": {
+   "file": "snapshot/en/api/paper/qa/page__47c2f714fd09.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=38": {
+   "file": "snapshot/en/api/paper/qa/page__32c4201e12ce.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=39": {
+   "file": "snapshot/en/api/paper/qa/page__417a93854d89.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=4": {
+   "file": "snapshot/en/api/paper/qa/page__d0345dcbf56b.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=40": {
+   "file": "snapshot/en/api/paper/qa/page__1a83c4c85976.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=41": {
+   "file": "snapshot/en/api/paper/qa/page__2a657c4e7c86.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=42": {
+   "file": "snapshot/en/api/paper/qa/page__0bf627ee4053.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=43": {
+   "file": "snapshot/en/api/paper/qa/page__5fbbb9891c55.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=44": {
+   "file": "snapshot/en/api/paper/qa/page__469240dd2977.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=45": {
+   "file": "snapshot/en/api/paper/qa/page__3dc195da76d4.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=46": {
+   "file": "snapshot/en/api/paper/qa/page__6ca00be0bf29.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=47": {
+   "file": "snapshot/en/api/paper/qa/page__109581cd7902.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=48": {
+   "file": "snapshot/en/api/paper/qa/page__ad81f0b4a112.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=49": {
+   "file": "snapshot/en/api/paper/qa/page__b07f96f6ef0f.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=5": {
+   "file": "snapshot/en/api/paper/qa/page__a01dd16ab61f.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=50": {
+   "file": "snapshot/en/api/paper/qa/page__3d2fd5040d21.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=6": {
+   "file": "snapshot/en/api/paper/qa/page__34d7e3525413.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=7": {
+   "file": "snapshot/en/api/paper/qa/page__11decbdef895.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=8": {
+   "file": "snapshot/en/api/paper/qa/page__4e9853ad08f4.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa/page?n=9": {
+   "file": "snapshot/en/api/paper/qa/page__ae941be941d5.png",
+   "type": "image/png",
+   "status": 200
+  },
+  "/api/paper/qa?lang=es": {
+   "file": "snapshot/en/api/paper/qa.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/paper/review": {
+   "file": "snapshot/en/api/paper/review.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/paper/review?lang=es": {
+   "file": "snapshot/en/api/paper/review.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/pdf": {
+   "file": "snapshot/en/api/pdf.pdf",
+   "type": "application/pdf",
+   "status": 200
+  },
+  "/api/pdf/annotations": {
+   "file": "snapshot/en/api/pdf/annotations.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/pdf/annotations?lang=es": {
+   "file": "snapshot/en/api/pdf/annotations.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/pdf?lang=es": {
+   "file": "snapshot/en/api/pdf.pdf",
+   "type": "application/pdf",
+   "status": 200
+  },
+  "/api/pdf?lang=es&venue=ijf": {
+   "file": "snapshot/en/api/pdf__9abe324739fc.json",
+   "type": "application/json",
+   "status": 404
+  },
+  "/api/pdf?venue=ijf": {
+   "file": "snapshot/en/api/pdf__9abe324739fc.json",
+   "type": "application/json",
+   "status": 404
+  },
+  "/api/revisions": {
+   "file": "snapshot/en/api/revisions.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/revisions/draft-evaluation": {
+   "file": "snapshot/en/api/revisions/draft-evaluation.json",
+   "type": "application/json",
+   "status": 422
+  },
+  "/api/revisions/draft-evaluation?lang=es": {
+   "file": "snapshot/en/api/revisions/draft-evaluation.json",
+   "type": "application/json",
+   "status": 422
+  },
+  "/api/revisions/plan": {
+   "file": "snapshot/en/api/revisions/plan.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/revisions/plan?lang=es": {
+   "file": "snapshot/en/api/revisions/plan.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/revisions?lang=es": {
+   "file": "snapshot/en/api/revisions.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/section-translation?file=01-materials-and-methods.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__89dffa3b1b1a.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=02-experimental-setup.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__90124568da6f.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=03-results-and-discussion.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__62078028c72e.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=04-limitations.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__4bf8814d069b.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=05-related-work.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__9ae4580de6ff.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=06-introduction.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__25c8f80062b5.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=07-conclusions.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__c2b4c1be78c4.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=08-abstract.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__0cf9643d8d0a.json",
+   "type": "application/json",
+   "status": 404
+  },
+  "/api/section-translation?file=09-title-and-keywords.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__532e030d5ee3.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/section-translation?file=10-back-matter.md&lang=es": {
+   "file": "snapshot/es/api/section-translation__5858c1cbabe0.txt",
+   "type": "text/plain",
+   "status": 200
+  },
+  "/api/status": {
+   "file": "snapshot/en/api/status.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/status?lang=es": {
+   "file": "snapshot/es/api/status__0a4d7d9d82bd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/translations?lang=es": {
+   "file": "snapshot/es/api/translations__0a4d7d9d82bd.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/venues": {
+   "file": "snapshot/en/api/venues.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/venues/ijf": {
+   "file": "snapshot/en/api/venues/ijf.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/venues/ijf?lang=es": {
+   "file": "snapshot/en/api/venues/ijf.json",
+   "type": "application/json",
+   "status": 200
+  },
+  "/api/venues?lang=es": {
+   "file": "snapshot/en/api/venues.json",
+   "type": "application/json",
+   "status": 200
+  }
+ }
+}

@@ -1,0 +1,1 @@
+{"ok": true, "venues": [{"slug": "ijf", "journal": "International Journal of Forecasting", "quartile": "Q1", "state": "approved", "blockers": 1, "next_action": "re-run `venue diff`: the manuscript or the requirements changed since the audit"}]}

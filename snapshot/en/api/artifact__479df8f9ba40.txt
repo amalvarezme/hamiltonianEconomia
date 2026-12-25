@@ -1,0 +1,116 @@
+# Journal candidates (Q1, publishable without an APC)
+
+Search: `journal_cli.py search --quartiles Q1 --limit 30`, 2026-12-20T18:42:43+00:00. Providers: {"similar_works": ["openalex"], "cited_venues": ["openalex"], "metadata": ["openalex", "sjr"], "quartile": "sjr"}; fallback used: False. Quartiles from SCImago SJR 2025 (imported). The APC filter was not applied: subscription and hybrid journals list the optional open-access fee as their APC, yet publish closed-access articles without a charge.
+
+Review time below is the CLI's estimate, submission to acceptance over recent articles (includes revision rounds; not time to first decision), or `no public data`.
+
+## 1. International Journal of Forecasting
+
+- **Quartile:** Q1 (sjr 2025); h-index 202.
+- **Why it fits:** fit 0.55 = similar works 0.0, cited in paper 1.0 (4 references), topic overlap 1.0. Similar works: none found. Scope: Forecasting across all fields, bridging theory and practice (shop.elsevier.com/journals/international-journal-of-forecasting/0169-2070).
+- **OA and APC:** is_oa False, in DOAJ False, APC 3500 USD (open-access option). Fee-free route: Subscription title; the no-fee closed route is not stated on the pages read (check the Guide for Authors).
+- **Review time (computed):** no public data (n=0). **Declared or reported:** IIF report: mean 26.8 days to first decision in 2023, mixing desk rejections and reviewed papers (forecasters.org/wp-content/uploads/IJFreport2023.pdf; read through a search summary, not declared on the journal page).
+- **arXiv preprint:** Elsevier sharing policy: preprint anywhere at any time; the accepted version may replace it under CC BY-NC-ND with a DOI link (elsevier.com/about/policies-and-standards/sharing). IJF is double-anonymized: check its Guide for Authors on preprints.
+- **Sources:** openalex, sjr.
+
+## 6. Journal of Business and Economic Statistics
+
+- **Quartile:** Q1 (sjr 2025); h-index 234.
+- **Why it fits:** fit 0.2754 = similar works 0.0, cited in paper 0.25 (1 references), topic overlap 0.8017. Similar works: none found. Scope: Methodological work aimed at economic and business applications (tandfonline.com/journals/ubes20/about-this-journal; page returned 403, read through a search summary).
+- **OA and APC:** is_oa False, in DOAJ False, APC not published USD (open-access option). Fee-free route: Unread.
+- **Review time (computed):** 472.0 days median (p25 384.0, p75 608.0, n=21, crossref). **Declared or reported:** 15 days to first decision and 104 days to first post-review decision on the T&F page, through a search summary (older snapshot: 5 and 89 days).
+- **arXiv preprint:** T&F: the original manuscript may be shared on arXiv; a notice and DOI link after publication (authorservices.taylorandfrancis.com/research-impact/sharing-versions-of-journal-articles/).
+- **Sources:** openalex, sjr.
+
+## 7. Machine Learning
+
+- **Quartile:** Q1 (sjr 2025); h-index 272.
+- **Why it fits:** fit 0.2545 = similar works 0.4, cited in paper 0.0 (0 references), topic overlap 0.2978. Similar works: JANET: Joint Adaptive predictioN-region Estimation for Time-series (2025, 10.1007/s10994-025-06812-2); Conformal multistep-ahead multivariate time-series forecasting (2025, 10.1007/s10994-024-06722-9). Scope: "an international forum focusing on computational approaches to learning" (link.springer.com/journal/10994).
+- **OA and APC:** is_oa False, in DOAJ False, APC 3390 USD (open-access option). Fee-free route: Hybrid model declared; the no-fee closed route is not stated on the page.
+- **Review time (computed):** 229.5 days median (p25 189.5, p75 384.8, n=40, crossref). **Declared or reported:** Declared by the journal: median 5 days submission to first decision (link.springer.com/journal/10994).
+- **arXiv preprint:** Springer Nature encourages preprints on preprint servers (springernature.com/gp/policies/editorial-policies).
+- **Sources:** openalex, sjr.
+
+## 4. Journal of Applied Econometrics
+
+- **Quartile:** Q1 (sjr 2025); h-index 204.
+- **Why it fits:** fit 0.3757 = similar works 0.0, cited in paper 0.75 (3 references), topic overlap 0.6028. Similar works: none found. Scope: Quantitative economics research with transferable techniques (archived listing read through a search summary).
+- **OA and APC:** is_oa False, in DOAJ False, APC 4230 USD (open-access option). Fee-free route: Unread.
+- **Review time (computed):** 415.0 days median (p25 324.0, p75 571.2, n=40, crossref). **Declared or reported:** Not found (Wiley page returned 403).
+- **arXiv preprint:** Wiley: the submitted version may go on not-for-profit subject preprint servers with no embargo; it cannot be replaced by the accepted version (authors.wiley.com/.../self-archiving.html).
+- **Sources:** openalex, sjr.
+
+## 9. Expert Systems with Applications
+
+- **Quartile:** Q1 (sjr 2025); h-index 399.
+- **Why it fits:** fit 0.2389 = similar works 0.2, cited in paper 0.25 (1 references), topic overlap 0.2956. Similar works: Conformal prediction of option prices (2024, 10.1016/j.eswa.2023.123087); Uncertainty forecasting system for tropical cyclone tracks based on conformal prediction (2024, 10.1016/j.eswa.2024.123743). Scope: "exchanging information relating to expert and intelligent systems applied in industry, government, and universities worldwide" (shop.elsevier.com/journals/expert-systems-with-applications/0957-4174).
+- **OA and APC:** is_oa False, in DOAJ False, APC 3630 USD (open-access option). Fee-free route: Unread.
+- **Review time (computed):** no public data (n=0). **Declared or reported:** Only third-party figures (Manusights: 147 days submission to acceptance); not declared by the journal.
+- **arXiv preprint:** Elsevier sharing policy, as above.
+- **Sources:** openalex, sjr.
+
+## 30. Labour Economics
+
+- **Quartile:** Q1 (sjr 2025); h-index 179.
+- **Why it fits:** fit 0.1207 = similar works 0.0, cited in paper 0.25 (1 references), topic overlap 0.1826. Similar works: none found. Scope: Empirical, theoretical and econometric labour research (shop.elsevier.com/journals/labour-economics/0927-5371).
+- **OA and APC:** is_oa False, in DOAJ False, APC 3610 USD (open-access option). Fee-free route: Unread.
+- **Review time (computed):** no public data (n=0). **Declared or reported:** 328 days submission to acceptance on the Elsevier page, read through a search summary.
+- **arXiv preprint:** Elsevier sharing policy, as above.
+- **Sources:** openalex, sjr.
+
+## 15. Statistics and Computing
+
+- **Quartile:** Q1 (sjr 2025); h-index 136.
+- **Why it fits:** fit 0.201 = similar works 0.2, cited in paper 0.0 (0 references), topic overlap 0.4438. Similar works: Spilt conformal prediction with missing response (2025, 10.1007/s11222-025-10722-7); Fair conformal prediction for incomplete covariate data (2025, 10.1007/s11222-025-10775-8). Scope: "Addresses the use of statistical concepts in computing science" (link.springer.com/journal/11222).
+- **OA and APC:** is_oa False, in DOAJ False, APC 2990 USD (open-access option). Fee-free route: EXCLUDED: becomes fully open access on 1 January 2027; all submissions from 1 July 2026 carry an article publication charge (link.springer.com/journal/11222).
+- **Review time (computed):** 260.5 days median (p25 195.0, p75 345.5, n=40, crossref). **Declared or reported:** Declared: median 3 days to first decision.
+- **arXiv preprint:** Springer Nature preprint policy.
+- **Sources:** openalex, sjr.
+
+## Hybrid-only shortlist (operator request, 2026-12-20)
+
+Hybrid here means: a subscription journal with a published open-access APC (OpenAlex), so the article can be published closed-access with no charge, or open access for the listed APC. Kept from the CLI output by `is_oa = false` and a published `apc_usd`. Removed: fully open-access titles, Statistics and Computing (APC on every submission from 2026-07-01), and the seven subscription titles that publish no open-access APC (JASA, Annals of Statistics, JBES, Review of Economics and Statistics, Annals of Applied Statistics, ACM Computing Surveys, Bernoulli), whose hybrid option is unconfirmed. The CLI's ranks and numbers are unchanged.
+
+| CLI rank | Journal | Fit | OA APC (USD) | Review time, submission to acceptance (computed) |
+|---|---|---|---|---|
+| 1 | International Journal of Forecasting | 0.55 | 3500 | no public data |
+| 4 | Journal of Applied Econometrics | 0.3757 | 4230 | 415 days (n=40) |
+| 2 | Journal of the Royal Statistical Society Series B | 0.3317 | 3456 | 529.5 days (n=28) |
+| 7 | Machine Learning | 0.2545 | 3390 | 229.5 days (n=40); declared median 5 days to first decision |
+| 9 | Expert Systems with Applications | 0.2389 | 3630 | no public data |
+| 14 | Biometrika | 0.2027 | 3592 | 444.5 days (n=6) |
+| 16 | Neurocomputing | 0.1977 | 2660 | no public data |
+| 17 | Pattern Recognition | 0.1964 | 3120 | no public data |
+| 20 | Computational Statistics & Data Analysis | 0.1687 | 3540 | no public data |
+| 22 | Engineering Applications of Artificial Intelligence | 0.162 | 3040 | no public data |
+| 24 | Journal of Computational Physics | 0.1506 | 4240 | no public data |
+| 25 | Journal of Multivariate Analysis | 0.1474 | 3500 | no public data |
+| 27 | IEEE Transactions on Pattern Analysis and Machine Intelligence | 0.1364 | 2645 | no public data |
+| 28 | International Economic Review | 0.1361 | 3940 | 453 days (n=38) |
+| 29 | Computational Science and Engineering (quartile: openalex-proxy) | 0.1339 | 1690 | 270 days (n=21) |
+| 30 | Labour Economics | 0.1207 | 3610 | no public data |
+
+### Approximate review times for the hybrid shortlist (web search, 2026-12-20)
+
+Labels: **J** declared by the journal, publisher or society; **S** author reports on SciRev (n = reports); **T** another third party; **C** this skill's computed estimate (submission to acceptance, Crossref/PubMed); "via summary" means read through a search snippet, not the page. A first decision includes desk rejections. None of these figures is a promise.
+
+| Journal | First decision | First round of review | Submission to acceptance | Acceptance to online |
+|---|---|---|---|---|
+| International Journal of Forecasting | 26.8 days mean, 2022-23 (J, IIF report, via summary) | 100-150 days for reviewed papers (J, same report, via summary) | no public data | not found |
+| Journal of Applied Econometrics | not found | ~41 weeks (S, n=2) | 415 days median (C, n=40) | not found |
+| JRSS Series B | not found | not found | 529.5 days median (C, n=28) | not found |
+| Machine Learning | 5 days median (J, Springer page) | ~22 weeks (S, n=2) | 229.5 days median (C, n=40) | ~47 days (C: 276 to online minus 229.5) |
+| Expert Systems with Applications | 5 days (T, Manusights citing Elsevier) | ~62 days to post-review decision (T); ~23 weeks (S, n=13) | 147 days (T) | 7 days (T) |
+| Biometrika | not found | not found | 444.5 days median (C, n=6) | not found |
+| Neurocomputing | not found | ~11 weeks (S, n=8) | not found | not found |
+| Pattern Recognition | 37 days (T, Manusights citing Elsevier, via summary) | ~13 weeks (S, n=5) | 289 days (Elsevier page, via summary; label unconfirmed) | 3 days (same) |
+| Computational Statistics & Data Analysis | not found | ~11 weeks (S, n=1 reviewed) | not found | not found |
+| Engineering Applications of AI | 27 days median (T, Manusights citing Elsevier, via summary) | ~22 weeks (S, n=6) | not found | not found |
+| Journal of Computational Physics | not found | ~12 weeks (S, n=2) | 233 days (J, Elsevier page, via summary) | 8 days (J, same) |
+| Journal of Multivariate Analysis | not found | ~3 months (T, LetPub) | not found | not found |
+| IEEE TPAMI | not found | ~27 weeks (S, n=2); 3-6 months (T) | not found | not found |
+| International Economic Review | not found | not found | 453 days median (C, n=38) | not found |
+| Computing in Science & Engineering (IEEE; quartile openalex-proxy) | not found | not found | 270 days median (C, n=21) | ~35 days (C) |
+| Labour Economics | not found | not found | 328 days (J, Elsevier page, via summary); ~11 months to publication (T) | 4 days (J, same) |
+
+Sources: forecasters.org/wp-content/uploads/IJFreport2023.pdf; link.springer.com/journal/10994; manusights.com (expert-systems-with-applications-review-time, pattern-recognition-acceptance-rate, expert-systems-with-applications-acceptance-rate); scirev.org/reviews/<journal>/; elsevier.com/journals/.../0031-3203, 0021-9991, 0927-5371; letpub.com/journal-selector/journal/4860; researcher.life.

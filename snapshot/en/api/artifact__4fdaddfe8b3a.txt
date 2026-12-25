@@ -1,0 +1,111 @@
+<!-- proposal-workspace:artifact:v1 -->
+# Port-Hamiltonian neural forecasting of unemployment: accuracy, calibrated uncertainty and energy-based interpretability
+
+**Proposal constellation:** [View this proposal in the SOTA atlas](research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r04.graph.html).
+
+**Scope:** prospective study design. No model of this revision has been fitted and no predictive gain, calibration result or attribution has been measured yet. The earlier designs are archived as [r02](research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r02.md) (a Pontryagin-residual training penalty) and [r03](research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r03.md) (a two-clock duration compatibility audit); neither is an active claim of this revision.
+
+## Research question and provisional contribution
+
+Can a neural forecaster whose latent dynamics are constrained to a dissipative, input-driven port-Hamiltonian form forecast monthly unemployment in Pacific Alliance and Balkan economies more accurately at medium horizons, with calibrated and narrower predictive intervals, while its exact energy balance explains which drivers move the forecast and its uncertainty?
+
+The Hamiltonian enters the architecture, not the loss. Local synthetic pilots found that a Pontryagin-residual penalty and post-forecast cost corrections selected zero strength on development data ([flow gate](../datasets/hamiltonian-forecast-pilot/FLOW_GATE_REPORT.md), [cost uncertainty](../datasets/hamiltonian-forecast-pilot/COST_UNCERTAINTY_REPORT.md)); this revision does not revisit that penalty. The contribution to test is a matched comparison of a structured latent model against an unstructured network and a generic stable neural ODE, not a first use of Hamiltonian or port-Hamiltonian networks.
+
+## Problem tree
+
+- **Central problem.** Poorly calibrated, mechanism-opaque multi-horizon neural unemployment forecasts in Pacific Alliance and Balkan economies.
+  - **DC1 — Unstructured latent dynamics.** Black-box forecasters ignore stock-flow conservation and dissipative adjustment, so errors compound with the horizon.
+  - **DC2 — Unreliable measurement treated as truth.** Short, revised and interpolated series enter training as exact observations, inflating and miscalibrating predictive uncertainty.
+  - **DC3 — Mechanism-free attributions.** Post-hoc feature attributions are not tied to any labor-market adjustment mechanism.
+- **EF1 (DC1, DC2).** Medium-horizon forecasts drift and their intervals under-cover or over-widen.
+- **EF2 (DC1, DC3).** Forecast changes cannot be explained by drivers in terms a labor economist can audit.
+
+## Pillars and hypotheses
+
+| Pillar | Testable hypothesis | Falsifier or limiting result |
+| --- | --- | --- |
+| **C1 — Port-Hamiltonian latent dynamics.** Constrain the latent state to (Ec. 1), integrated by (Ec. 3). | **H1.** On rolling origins across the nine-country panel, the port-Hamiltonian forecaster lowers MASE at horizons 6 to 12 months relative to (a) a matched unstructured network and (b) a matched generic stable neural ODE, with equal parameter count within 5%, inputs and tuning budget, and also beats ETS and ARIMA. Score only natively observed months. | The 90% model confidence set does not exclude both matched controls. If only (a) is excluded, the gain is attributed to stability, not to the Hamiltonian form. |
+| **C2 — Measurement-aware uncertainty.** Model each month's measurement class (Ec. 4) and calibrate intervals adaptively (Ec. 5). | **H2.** On the same origins, adaptive conformal intervals keep empirical coverage within 3 percentage points of nominal at 80% and 95%, with lower mean interval score and CRPS than the matched unstructured network. | Coverage leaves the tolerance, or interval score and CRPS are not lower. |
+| **C3 — Energy-budget interpretability.** Attribute the forecast change to dissipation and driver ports through the exact discrete balance (Ec. 3) and test it by deletion (Ec. 6). | **H3.** Replacing the driver with the largest accumulated port power by its training mean raises MASE more than replacing the top SHAP driver or a random driver, paired by origin, and the port power ranking correlates positively with each port's effect on interval score. | The deletion effect is not larger than for SHAP or random drivers, and the rank correlation interval includes zero. |
+
+## Model
+
+Let $x_t\in\mathbb R^{d}$ be the latent state, $y_t$ the observed unemployment rate and $w_t\in\mathbb R^{K}$ the exogenous drivers (inflation, policy rate, industrial production, exchange rate). The continuous-time structure is
+
+$$
+\dot x=\bigl(J_\theta(x)-R_\theta(x)\bigr)\nabla H_\theta(x)+G_\theta(x)\,w,\qquad
+J_\theta=A_\theta-A_\theta^{\top},\quad R_\theta=L_\theta L_\theta^{\top}\succeq 0,\quad
+H_\theta(x)=\tfrac12 x^{\top}Mx+h_\theta(x).
+\tag{1}
+$$
+
+**Assumption A1.** $M\succ 0$, $h_\theta\geq 0$ and $H_\theta$ is continuously differentiable, so $H_\theta$ is bounded below and radially unbounded. Because $J_\theta$ is skew-symmetric, $\nabla H^{\top}J_\theta\nabla H=0$ and the energy balance holds exactly:
+
+$$
+\dot H=-\nabla H^{\top}R_\theta\nabla H+\sum_{k=1}^{K}\nabla H^{\top}g_k\,w_k
+=-D(t)+\sum_{k=1}^{K}P_k(t),
+\tag{2}
+$$
+
+where $g_k$ is the $k$-th column of $G_\theta$, $D\geq 0$ is dissipation and $P_k$ is the power supplied by driver $k$. With $w=0$ the energy does not increase, so sublevel sets of $H_\theta$ are invariant and the latent state stays bounded at every horizon. This is the mechanism H1 tests; it is not assumed to hold for real labor markets.
+
+Monthly data require a discrete step that keeps (Ec. 2) exact. With a discrete gradient $\overline{\nabla}H(x,x')$ satisfying $H(x')-H(x)=\overline{\nabla}H(x,x')^{\top}(x'-x)$, the update
+
+$$
+x_{t+1}-x_t=\Delta t\Bigl[\bigl(J_\theta-R_\theta\bigr)\overline{\nabla}H(x_t,x_{t+1})+G_\theta\,w_t\Bigr]
+\;\Longrightarrow\;
+H(x_{t+1})-H(x_t)=\Delta t\Bigl[-\overline{\nabla}H^{\top}R_\theta\overline{\nabla}H+\sum_{k=1}^{K}\overline{\nabla}H^{\top}g_k\,w_{k,t}\Bigr]
+\tag{3}
+$$
+
+preserves the balance without integration residual.
+
+**Assumption A2.** $J_\theta$, $R_\theta$ and $G_\theta$ are evaluated at the midpoint $\tfrac12(x_t+x_{t+1})$, and the implicit step is solved by fixed-point iteration to a declared tolerance; the solver residual is reported.
+
+**Assumption A3.** Over the forecast horizon every compared arm receives the same driver path: each driver's last released value carried forward. No arm sees information released after the forecast origin.
+
+The observation model separates measurement classes, so revised and interpolated months are noisy observations rather than truth:
+
+$$
+y_t=c_\phi(x_t)+\varepsilon_t,\qquad \varepsilon_t\sim\mathcal N\bigl(0,\sigma^2_{m(t)}\bigr),\qquad
+\mathcal L=\sum_{t\in\mathcal T_{\mathrm{obs}}}\left[\frac{\bigl(y_t-c_\phi(x_t)\bigr)^2}{2\sigma^2_{m(t)}}+\log\sigma_{m(t)}\right],
+\tag{4}
+$$
+
+with $m(t)\in\{\text{native},\text{revised},\text{interpolated}\}$ and $\mathcal T_{\mathrm{obs}}$ the months with a released value.
+
+Predictive intervals use adaptive conformal inference with step $\gamma>0$, target miscoverage $\alpha$ and indicator $\mathrm{err}_t$ of a miss at time $t$:
+
+$$
+\alpha_{t+1}=\alpha_t+\gamma\bigl(\alpha-\mathrm{err}_t\bigr),\qquad
+\widehat C_t=\Bigl[\hat y_t-\hat q_{1-\alpha_t},\;\hat y_t+\hat q_{1-\alpha_t}\Bigr],
+\tag{5}
+$$
+
+where $\hat q_{1-\alpha_t}$ is the empirical quantile of past absolute residuals. All matched arms use the same $\gamma$ and calibration window.
+
+For a forecast origin $o$ and horizon $h$, the accumulated power of driver $k$ and its deletion effects are
+
+$$
+\Pi_k(o,h)=\sum_{t=o}^{o+h-1}\Delta t\,\overline{\nabla}H^{\top}g_k\,w_{k,t},\qquad
+\Delta_k^{\mathrm{MASE}}=\mathrm{MASE}\bigl(w_k\leftarrow\bar w_k\bigr)-\mathrm{MASE},\qquad
+\Delta_k^{\mathrm{IS}}=\mathrm{IS}\bigl(w_k\leftarrow\bar w_k\bigr)-\mathrm{IS},
+\tag{6}
+$$
+
+where $\bar w_k$ is the training mean of driver $k$, used instead of zero to keep the deleted input inside the training range, and $\mathrm{IS}$ is the mean interval score. H3 compares $\Delta_k^{\mathrm{MASE}}$ for the driver with the largest $|\Pi_k|$ against the top SHAP and a random driver, and the Spearman correlation of $|\Pi_k|$ with $\Delta_k^{\mathrm{IS}}$.
+
+**Exploratory, outside H1–H3.** In Colombia only, the first two latent coordinates may be read as short- and long-duration unemployment, with a hinge penalty keeping the long-duration coordinate inside the GEIH two-clock bounds archived with r03. North Macedonia's measured quarterly transitions may be compared with the dissipation term out of sample. Neither enters a primary verdict, because each covers one country.
+
+## Data and evaluation
+
+- **Panel.** Nine countries (Colombia, Chile, Mexico, Peru, Albania, Bosnia and Herzegovina, Serbia, North Macedonia, Montenegro), monthly 2005–2026, from [the integrated labor panel](../datasets/labor-panel-pa-balkans/panel_mensual_2005_2026.csv). Native unemployment coverage ranges from 78 to 243 months by country.
+- **Excluded as validation evidence.** The panel's vacancy, separation and Shimer-flow columns are derived proxies, not independent measurements.
+- **Release awareness.** Mexico's first-release vintages ([release audit](../datasets/labor-panel-pa-balkans/mexico-inegi-release-audit-2025.json)) provide the revised measurement class and a release-ordered check.
+- **Protocol.** Expanding-window rolling origins, no tuning on test origins, MASE per country averaged across countries, model confidence set at 90%, interval score and CRPS for H2, paired deletion tests by origin for H3. Seeds, repetitions and the exact origin grid are fixed in the experiments protocol before any test origin is scored.
+
+## Evidence and boundaries
+
+- [Thesis regularization audit](../datasets/hamiltonian-forecast-pilot/THESIS-REGULARIZATION-BRIDGE.md) and the archived synthetic pilots motivate moving the Hamiltonian from the loss to the architecture; they do not establish H1–H3.
+- A favorable result shows a useful inductive bias for forecasting; it does not identify a labor-market Hamiltonian, policy effects or causal driver effects.
+

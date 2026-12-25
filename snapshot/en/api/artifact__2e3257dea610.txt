@@ -1,0 +1,9 @@
+regime,method,cohorts,rejected,ambiguous,point,with_truth,within_tolerance,numerical_failure
+flat,pmp,8,0,8,0,0,0,0
+flat,dp,8,0,8,0,0,0,0
+specified,pmp,8,0,7,1,1,1,0
+specified,dp,8,0,8,0,0,0,0
+misspecified,pmp,8,8,0,0,0,0,0
+misspecified,dp,8,8,0,0,0,0,0
+noisy,pmp,8,0,8,0,0,0,0
+noisy,dp,8,0,8,0,0,0,0

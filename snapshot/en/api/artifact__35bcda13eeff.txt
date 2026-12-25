@@ -1,0 +1,263 @@
+<!-- proposal-workspace:artifact:v1 -->
+# Two clocks, one history: Hamiltonian scenario auditing of prolonged unemployment
+
+**Proposal constellation:** [View this proposal in the SOTA atlas](research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r03.graph.html).
+
+**Scope:** prospective study design. No new model fit, causal effect, or measured predictive gain has been established. The historical r02 equations and forecasting hypotheses are preserved below for traceability; they are not the active hypotheses.
+
+## Research question and provisional contribution
+
+Can a single admissible cohort history explain the four ways of classifying
+prolonged job search in Colombia: search alone versus the shorter of search
+and elapsed time since the last qualifying job, each at 52 weeks or more and
+strictly above 52? Which data or assumptions decide that answer, and how does
+the answer change when only coarser duration counts or aggregate flows are
+observable?
+
+The contribution to test is a joint compatibility check and a reproducible
+explanation of conflicts, not a first use of either duration clock, a new
+solver, or a claim that a Hamiltonian improves forecasts. Keep the Colombian
+measurement result even if the joint check adds no verdict.
+
+## Problem tree
+
+- **Central problem.** Ambiguous compatibility of six-month prolonged-unemployment
+  scenarios across duration definitions in comparable Colombian GEIH samples.
+  - **DC1 — Inconsistent duration classification.** Search can start before
+    the last job ends; exact-52 reports and incomplete dates affect who crosses
+    the cutoff.
+  - **DC2 — Underidentified cohort dynamics.** Separate outcome ranges can use
+    mutually incompatible allocations of ambiguous reports or retention and
+    entry histories.
+  - **DC3 — Uneven external measurement.** Other national sources preserve
+    different information about duration, missing dates and gross flows.
+- **EF1 (DC1, DC2).** A scenario can look compatible under each definition yet
+  fail to explain them together.
+- **EF2 (DC2, DC3).** Differences in data resolution can be mistaken for
+  differences in labor dynamics or forecasting skill.
+
+## Pillars and hypotheses
+
+| Pillar | Testable hypothesis | Falsifier or limiting result |
+| --- | --- | --- |
+| **C4 — Paired measurement.** Keep both clocks, exact boundary counts and timing ambiguity within a common population. | **H4.** In the four archived GEIH cuts, the lower logical bound on search-only minus shorter-clock classification is positive at both cutoffs, and counting exact-52 reports changes the observed stock. | Recomputed matched bounds include zero for a cut or do not reconcile with the boundary counts. This is a descriptive reproduction, not a four-replication inference. |
+| **C5 — Shared trajectory and explanations.** Test one feasible history and explain which restriction separates it from the observed set. | **H5.** A joint test rejects at least one frozen case that both separate ranges and ordering-only checks accept, under agreed assumptions, while retaining the known feasible synthetic controls. | The tests agree on all frozen admissible cases, a purported conflict disappears under reasonable timing sensitivity, or the test excludes a valid synthetic history. Keep the measurement paper; do not claim added discrimination. |
+| **C6 — Value of external information.** Compare native reporting rules and isolate what genuinely observed flows contribute. | **H6.** Adding the destination-dated aggregate unemployment transition restricts the feasible origin-long-duration group in reconciled North Macedonian quarters, beyond stock-only accounting; benchmarks with identical information must agree. | Margins do not reconcile, constraints are redundant after uncertainty is included, or the adjoint and the independent flow formulation disagree. This is information gain conditional on the margins, not predictive superiority. |
+
+## Minimal mathematical object
+
+Let $S$ be reported search duration, $L$ elapsed time since the last
+qualifying job and $B=min(S,L)$. Keep the GEIH population used in the
+original audit (currently unemployed, ages 15–74, with qualifying prior
+work, using the same within-month weights). Let $x_t$ describe cohort masses
+classified on a common support. The four terminal counts are $A x_T$,
+where each row of $A$ projects one clock–cutoff classification. Allow one
+coherent allocation of uncertain dates and reports per cross section and one
+common set of cohort transitions, with entry and exit and without a shared
+aggregate retention probability across different mixtures. Use the same
+origin denominator for both the projected and observed counts.
+
+Let $R$ denote the attainable set for the four counts under fixed assumptions
+and $O$ the joint set allowed by the later survey reports. Compare scalar
+ranges, nested-order inequalities alone, and the existence of a common
+point in $Rcap O$. For the first proof of concept use bounded linear
+cohort flows and verify with an independent linear program. No linking of
+GEIH respondents across months is assumed.
+
+For a signed contrast $w$, a supporting value of the attainable set can be
+evaluated by maximizing $w^	op A x_T$. In the fixed linear recursion
+$x_{t+1}=F_t x_t+B_t v_t$, the terminal co-state is $A^	op w$ and the
+adjoint propagates its contribution backwards. When an independently
+verified separating contrast exists, report which assumption changes the
+separation, with forward replay. Compare to the LP with the same observations,
+including ties or non-unique explanations. An empty intersection is a
+conflict under the stated assumptions, not a statistical rejection or an
+estimated policy effect.
+
+### Joint feasibility and the adjoint
+
+For nonempty attainable and observed sets, use the common-history condition
+
+$$
+R\cap O\ne\varnothing .
+\tag{7}
+$$
+
+For a specified linear recursion and a terminal projection, the discrete
+Hamiltonian and its adjoint for a fixed signed contrast $w$ are
+
+$$
+\mathcal H_t(x_t,v_t,\lambda_{t+1})
+=\lambda_{t+1}^{\top}(F_t x_t+B_t v_t),\qquad
+\lambda_T=A^\top w,\qquad
+\lambda_t=F_t^\top\lambda_{t+1}.
+\tag{8}
+$$
+
+This is a propagation identity for the stated recursion, not an identified
+behavioral optimality condition. When flow bounds bind, verify sensitivity
+with an independent LP and a feasible forward replay before interpreting
+it. For the origin long-duration cohort, write $P_L$ for its unknown
+overlap with the observed total $P$ remaining unemployed at the endpoint:
+
+$$
+\max\{0,P-(U-L_0)\}\leq P_L\leq\min\{P,L_0\}.
+\tag{9}
+$$
+
+The set in (Ec. 7) is not a probability interval. The bounds in (Ec. 9)
+require matching populations and do not identify uninterrupted spells.
+
+## Country roles and observed evidence
+
+| Country | Use | Stop line |
+| --- | --- | --- |
+| **Colombia — main case** | Reuse the four GEIH 2024 cuts. The existing scenario grid has 12 of 30 configurations where all four separate comparisons overlap; all 12 belong to January–July 2024. | Do not count configurations as independent replications. The frozen April–October strict-cutoff cases already fail marginally and cannot establish added joint discrimination. |
+| **Chile — measurement contrast** | Eight native quarters; compare inclusive and strict 12-month cuts and the effect of imputing a missing search-start month. | This is one search clock under different missing-date rules, not a replica of Colombia's two clocks. Do not relabel months as weeks. |
+| **Mexico — external benchmark** | Use the 33 first-release ENOE grouped-duration observations with an unknown category. Preserve the nine overlapping retrospective evaluations: both structured reachability and survival fully contained the outcome ranges, and survival was narrower (13.84 versus 15.74 per 100 initially unemployed). | No tuning on those outcomes; no claim of comparative forecasting superiority. |
+| **North Macedonia — flow-information contrast** | Use national unadjusted Eurostat duration counts and the destination-dated unemployment transition row. The exploratory crosswalk found 52 unflagged candidate quarterly transitions and 35 exact reconciliations of the published origin total. | An endpoint-to-endpoint transition does not observe uninterrupted unemployment. Account for rounding, compatible populations, weighting and survey breaks. Do not transplant transition rates to Colombia. |
+| **Serbia, Montenegro, Bosnia and Herzegovina, Peru, Albania** | Secondary checks only where native coverage fits. Prioritize reconciliation in Serbia; use shorter-duration bins or annual evidence only for corresponding questions. | No pooled frequency, common duration definition, or all-country validation claim. |
+
+For North Macedonia, let $U$ and $L_0$ be the initial unemployed and
+long-duration stocks and $P$ the total initially unemployed who are
+classified unemployed next quarter. With a reconciled population, the
+long-duration subset that also appears in $P$ is bounded by
+$[max(0,P-(U-L_0)),min(P,L_0)]$. The Q3 to Q4 2025 example has
+$U=92{,}000$, $L_0=64{,}000$ and $P=78{,}000$, giving
+$[50{,}000,64{,}000]$ instead of $[0,64{,}000]$. These are conditional
+accounting bounds on endpoint status, not a demonstrated property of the
+Hamiltonian or forecast intervals.
+
+## Proof of concept and decision gates
+
+1. **E0 — synthetic sentinels.** Freeze a valid same-history case, a case
+   with overlapping scalar projections but disjoint joint sets, and a
+   rectangular no-information control. Verify feasible witnesses and
+   conflicts by forward replay and the independent LP before opening any
+   empirical comparison.
+2. **E1 — Colombia.** Reproduce the observed paired classification and carry
+   only aggregate cross-classification constraints into the flow model.
+   Apply the fixed comparison to the January–July configurations; use
+   April–October strict as an already-disjoint control. Keep exact reports
+   separate from the stress that permits an exact-52 response to straddle the
+   cutoff. Preserve all verdicts and do not retune or claim that any
+   transition rate, cause or reporting-error rate was identified.
+3. **E2 — information contrast.** In Chile and Mexico report robustness to
+   each source's native grouping or missingness. In reconciled North
+   Macedonian quarters mask and restore the actual transition margin under
+   unchanged dynamics and report conditional width and verdict differences,
+   with a consistency/rounding audit and the same LP. No mathematical
+   benefit may be credited to the adjoint if an identical-information LP
+   produces it.
+4. **Future forecast gate, not part of this proof.** Only with independent
+   date-stamped flow information and fresh held-out duration targets should
+   a joint-constraint regularizer be tested against no penalty, generic
+   shrinkage and an equal-information projection. Require predictive error
+   or calibrated interval-score evidence before making any gain claim. The
+   thesis's trend shrinkage and the earlier zero band penalty do not
+   establish this hypothesis.
+
+## Evidence and boundaries
+
+- [Colombian proposal and existing evidence](../datasets/duration-adjusted/study-design/REVISED-PROPOSAL.md).
+- [Colombian frozen cases](../datasets/duration-adjusted/decision-poc/public-results/colombia-scenarios.csv)
+  and [native comparison inventory](../datasets/duration-adjusted/REPORT.md).
+- [Mexican release-ordered benchmark](../datasets/duration-adjusted/mexico-transfer/REPORT.md).
+- [Thesis regularization audit](../datasets/hamiltonian-forecast-pilot/THESIS-REGULARIZATION-BRIDGE.md).
+- [Eurostat flow definitions and limits](https://ec.europa.eu/eurostat/cache/metadata/en/lfsi_long_esms.htm)
+  and [long-term unemployment stocks](https://ec.europa.eu/eurostat/databrowser/view/une_ltu_q/default/table?lang=en).
+- [Identification with repeated cross-sections](https://doi.org/10.1016/j.econlet.2024.111650)
+  is prior work; no priority claim and no transfer of its identifying assumptions.
+
+## Historical r02 material — not active claims
+
+### A matched test of the incremental predictive value of labor-market Pontryagin conditions
+
+Hamiltonian-informed neural forecasting of unemployment. A matched test of the incremental predictive value of labor-market Pontryagin conditions. The concept map connects observed labor flows, forecast performance and synthetic parameter recovery without attributing policy effects.
+
+The [original managed r02](research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r02.md) and its artifacts remain archived under their original names.
+
+### Paper Guide Reference
+
+#### guidance/paper-guide/hamiltonian-unemployment-model.md
+
+**Scientific problem and proposed novelty**
+
+Aggregate unemployment forecasts can match the unemployment rate while misrepresenting whether workers are entering unemployment or finding jobs. Gross flows are not determined by the unemployment stock alone, their observed coverage and publication histories are uneven, and rate-only losses do not distinguish the two flows. Errors in explaining a rise in unemployment can persist even when the rate forecast is accurate.
+
+The proposed novelty is a matched test of the incremental forecasting value of enforcing the necessary conditions of a discrete-time labor-market Hamiltonian, beyond shared stock-flow accounting and temporal regularization. This is a hypothesis, not an experimental finding or a claim to be the first use of Hamiltonians in labor economics.
+
+**Pillars and hypotheses**
+
+- **C1: Observed labor flows.** H1: The residual-augmented forecaster reduces joint out-of-sample error on independently measured inflows to and outflows from unemployment relative to the matched no-residual model. Report both errors separately. Test only in eligible panels with comparable independent measurements.
+- **C2: Incremental forecasting value.** H2 (primary): Adding the residual reduces out-of-sample unemployment-rate MAE on the same release-available rolling origins, holding architecture, shared losses and tuning budget fixed. Report a flow-only economic benchmark separately.
+- **C3: Synthetic recovery and failure modes.** H3: In synthetic regimes with distinguishable vacancy policies, the residual-based estimator recovers the relative vacancy cost within a tolerance fixed before evaluation. An inverse dynamic-programming estimator using the same observed actions is the cost-sensitive benchmark; compare recovery error without assuming the residual outperforms the oracle-matched estimate.
+
+**Minimal labor market for the proof of concept**
+
+Normalize the labor force to one and abstract from participation flows in the toy model. Let $u_t$ be the unemployment share, $s_t$ the separation probability among employed workers, $v_t$ bounded vacancy effort, and $a>0$ the job-finding sensitivity. The toy generator records separations and hires separately:
+
+$$
+i_t=s_t(1-u_t),\qquad o_t=(1-e^{-a v_t})u_t,\qquad
+F_t(u_t,v_t)=u_t+i_t-o_t=u_{t+1}.
+\tag{1}
+$$
+
+For $u_t,s_t\in[0,1]$ and $v_t\in[0,\bar v]$, both flows are feasible and the transition preserves the state bounds. A stylized controller balances unemployment and vacancy effort over a finite horizon. This controller is a synthetic reference, not a model of a real policy intervention:
+
+$$
+\ell(u,v)=\tfrac12(u^2+\rho v^2),\qquad
+J=\sum_{t=0}^{T-1}\ell(u_t,v_t)+\tfrac12 u_T^2,
+\qquad \rho>0 .
+\tag{2}
+$$
+
+The unemployment cost is normalized: scaling all running and terminal costs by the same positive factor leaves the minimizing controls unchanged. Parameter recovery therefore targets the relative vacancy cost $\rho$, not both absolute cost weights.
+
+$$
+\mathcal H_t(u_t,v_t,p_{t+1})
+=\ell(u_t,v_t)+p_{t+1}F_t(u_t,v_t).
+\tag{3}
+$$
+
+Here $p_{t+1}$ is the co-state for the next unemployment stock. For the smooth transition and box-constrained control, the model uses the following necessary conditions, not a claim of global sufficiency:
+
+$$
+u_{t+1}=F_t(u_t,v_t),\quad
+p_t=\partial_{u_t}\mathcal H_t,\quad p_T=u_T,\quad
+v_t=\Pi_{[0,\bar v]}\!\left(v_t-\eta\,\partial_{v_t}\mathcal H_t\right),\quad
+\eta>0.
+\tag{4}
+$$
+
+The projection handles boundary controls without requiring an interior zero derivative. The same stock-flow structure or penalty is present in both forecasting variants. The test adds only the weighted adjoint, terminal and projected optimality residuals, with those residuals disabled in the matched ablation:
+
+$$
+\mathcal L_{\lambda}=\mathcal L_{\mathrm{shared}}
++\lambda\mathcal R_{\mathrm{PMP}},\qquad\lambda\geq0.
+\tag{5}
+$$
+
+**Fair synthetic recovery comparison**
+
+The forecast ablation in (Ec. 5) remains the H1–H2 comparator only. The relative vacancy cost enters the objective in (Ec. 2) but does not enter the transition in (Ec. 1); turning off the residual does not by itself define a cost estimator for H3.
+
+For the minimal recovery test, take the simulated transition parameters and horizon as known to both estimators. Give both the same observed vacancy actions, states and decision-time information in the calibration trajectories; neither sees the true cost. The non-PMP comparator first solves the discrete toy control problem by dynamic programming for each candidate cost $r$ in a prespecified grid $\mathcal G\subset(0,\infty)$. For trajectory $j$ at time $t$, let $\xi_{j,t}$ encode only the separation-rate information available when the vacancy action was chosen. The comparator fits its solved policy $\pi^{\mathrm{DP}}_r$ by action error:
+
+$$
+\widehat\rho_{\mathrm{DP}}\in
+\mathop{\arg\min}_{r\in\mathcal G}
+\frac{1}{|\mathcal I_{\mathrm{fit}}|}
+\sum_{(j,t)\in\mathcal I_{\mathrm{fit}}}
+\left(v^{\mathrm{obs}}_{j,t}-
+\pi^{\mathrm{DP}}_r(t,u^{\mathrm{obs}}_{j,t};\xi_{j,t})\right)^2.
+\tag{6}
+$$
+
+The PMP estimator uses the same action observations in its fit and substitutes projected optimality conditions for repeated policy solves. Keep the feasible vacancy domain, cost range and information sets aligned. Refine the state and control grids to check sensitivity to numerical discretization; the oracle solver is separate from the implementation of the learning residual, not assumed infallible.
+
+Use the action-loss profile to identify ties or practically indistinguishable candidate policies, including boundary-heavy and weakly informative cases. Report those runs as inconclusive for point recovery rather than resolving ties using the planted value. Use held-out trajectories for validation, and reveal the synthetic true cost only when scoring recovery. A correctly specified noiseless oracle match is a sanity check, not a setting where the PMP estimator is expected to beat the oracle. Noise and policy misspecification are reported separately.
+
+**Validation limits**
+
+Use dynamic programming, not the forecasting residual implementation, to produce the synthetic optimal reference. Include departures from optimal behavior and distinct holdout trajectories. The optimizer and forecaster may not use realized future shocks that were unavailable at the forecast origin. The toy transition and controller do not establish the structure of any real labor market. For empirical tests, audit flow coverage, definitions and release histories first; derived flow proxies and future-informed interpolation do not qualify as independent validation. Recovery on synthetic data does not establish causal effects or identify empirical shadow values.
