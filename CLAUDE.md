@@ -1,6 +1,6 @@
 # Hamiltonian-Informed Neural Forecasting of Unemployment — Claude Code Entrypoint
 
-This standalone paper workspace is managed by `papersmith` 0.92.12.
+This standalone paper workspace is managed by `papersmith` 0.92.13.
 
 ## Canonical context
 

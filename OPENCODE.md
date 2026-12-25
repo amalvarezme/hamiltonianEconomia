@@ -1,7 +1,7 @@
 # Hamiltonian-Informed Neural Forecasting of Unemployment — OpenCode Entrypoint
 
 Generated from the canonical `.claude/` agent definitions by `papersmith`
-0.92.12. Read the workspace configuration and the relevant skill before
+0.92.13. Read the workspace configuration and the relevant skill before
 changing research artifacts.
 
 ## Canonical context
