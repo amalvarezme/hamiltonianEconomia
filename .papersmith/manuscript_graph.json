@@ -304,8 +304,8 @@
     "implementations/unemployment-forecast/Unemployment-Forecast/Results/discussion.json": "2c58abdd06c060572ceaf83d3865910d64e9797db0e06f8e2a7094d5eac189c4",
     "paper/.paper-writing/evidence": "d5dcab1e143b50ed91b5e2a9e181ba9bedb590aa90deba5fe8ef1c3a063d243e",
     "paper/couplings.json": "45aba02c854941bcc64224de9f52e049939d15e4a1797ed04c3a120d3f2275ab",
-    "paper/main.tex": "efe10fabe846b9f45b8b8acddb5732ad38792e63016e1ab777d6137f2074d5c0",
-    "paper/refs.bib": "ecde7c247327848092bfb9edeb10e02a92c7ebc30ecf2c8ef2db0e3f5f1bb215",
+    "paper/main.tex": "971dfdf3bfb263b32bb8a0abcd686f603bc227a74c10eb742dab4b80cea65c7f",
+    "paper/refs.bib": "274d0c411f5bb4664b0afac4a6c2110e7306735503f303e6e849a1e67bf004a7",
     "papersmith.yaml": "c0e496b04e3ba531f033439b0f37ff772f2d4570514f78c3441a10fb83f15b7a",
     "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.md": "c060bddcb496598146a3bc18a0cce1ea57ac8625736d3489378cd0876372d27d",
     "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.sky.json": "c45ebb0f737e54ad9de7edbdd46fa6f0b927064f560542006798f7db09096f2f",
@@ -1516,6 +1516,24 @@
       ],
       "source": {
         "locator": "lai2017lstnet",
+        "path": "paper/refs.bib"
+      },
+      "status": {
+        "state": "present"
+      },
+      "type": "sota"
+    },
+    {
+      "cite_keys": [
+        "manrique2026ptah"
+      ],
+      "detail": "",
+      "id": "sota:cite:manrique2026ptah",
+      "label": "Hybrid Unemployment Forecasting and Explainability with Evidence from Public Reports",
+      "outside_pool": true,
+      "paper_blocks": [],
+      "source": {
+        "locator": "manrique2026ptah",
         "path": "paper/refs.bib"
       },
       "status": {
@@ -2883,7 +2901,7 @@
       "novelty_concept": 16,
       "pillar": 3,
       "problem": 1,
-      "sota": 56,
+      "sota": 57,
       "topic": 1
     },
     "edges": 55,
