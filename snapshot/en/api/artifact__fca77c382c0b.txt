@@ -1,0 +1,9 @@
+regime,arm,trajectories,resolved,inconclusive,with_truth,within_10_percent,mean_relative_error,mean_suffix_action_rmse,jointly_resolved,paired_mean_pmp_minus_dp_suffix_rmse
+specified,pmp,4,2,2,2,2,0.0,0.0027633789591662516,1,0.0028956460150975625
+specified,dp,4,1,3,1,1,0.0,0.0,1,0.0028956460150975625
+noisy,pmp,4,0,4,0,0,,,0,
+noisy,dp,4,0,4,0,0,,,0,
+misspecified,pmp,4,4,0,0,0,,0.04131952588812086,4,0.00204656190588123
+misspecified,dp,4,4,0,0,0,,0.03927296398223963,4,0.00204656190588123
+flat,pmp,4,0,4,0,0,,,0,
+flat,dp,4,0,4,0,0,,,0,

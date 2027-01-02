@@ -1,0 +1,213 @@
+# Revision-stable unemployment forecasts: identification, predictive cost and accounting coherence
+
+## Scope, design and claim boundaries
+
+This plan tests [proposal r13](../proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r13.md). It separates a mathematical certificate, a forecast and a decision to state a mechanism. Forecast unemployment even when the model cannot defend a signed correction. Do not infer welfare, causal hiring effects or individual round trips from a net triangle.
+
+**Dataset:** One versioned evaluation bundle with non-poolable strata: Eurostat lfsi_long_q linked quarterly E/U/I tables (2015–20 training, 2021–22 validation, 2023–25 development evaluation, 2026 Q1–Q3 stress), Colombian national monthly ILOSTAT BA:358 (through 2018 training, 2019–21 validation, 2024–25 development evaluation), separate synthetic release fixtures and a future locked release stream defined below. No transformation of national stocks into observed flows.
+
+**Validation scheme:** Paired circular moving-block bootstrap test on target dates with 10000 repetitions and resampling seed 1732; linked neural arms use 3 seeds (801, 802, 803), national arms use 5 seeds (801 through 805), one fit per seed and arm. Deterministic oracles run once per fixture. Use alpha 0.05, one-sided 95% upper bounds for smaller-is-better contrasts and Holm correction within each declared family. Date blocks, not seeds, masks or countries within date, supply resampling units.
+
+### Questions and dependencies
+
+- H4 [tests:E5]: are the normalized circulation endpoints sharp for the common uncertain population?
+- H5 [tests:E6]: do strict signs remain valid when additional compatible entries are processed by the network?
+- H6 [tests:E7]: at matched reporting counts, do both encoders retract less often than v3 on new releases while remaining non-inferior to the observable regression?
+- Jury requirement J1 [tests:E8]: does adding the accounting identity during learning matter on the linked target, as opposed to changing the final decoder?
+- Jury requirement J2 [tests:E9]: on Colombian national rates, does exact training limit violations without an unacceptable unemployment cost against the same free network and its post-projection?
+
+J1 and J2 interrogate the forecasting decision and the scope of H6. They cannot substitute for the two release-stability tests. H4 and H5 are conditional statements. Examples can refute them but cannot prove universal validity. Keep the algebraic proof, implementation audit, synthetic stress and observational study in different evidence columns.
+
+## Data lock and time conventions
+
+**Quarterly.** Read the archived [release rules](../datasets/ia-hln-v3/RELEASES.md) and [v4 plan](../datasets/ia-hln-v4/PLAN.md). Freeze the 20-country list in [the release adapter](../datasets/ia-hln-v3/releases.py). For target q require three unflagged complete linked histories ending at q−2. Treat the release into q−1 as the object of masking. The table into q is used for scoring only. Keep lag order, units in thousands and break flags. The linked target is the U share of E plus U in the destination margin of that table, in percent; it is not the national headline. Treat these as survey-weighted real masses. Retain all 28 pre-2015 publication templates with their multiplicity. Publish separate equally weighted distinct-template sensitivity results. In the real-gap stratum a missing cell must have only the low-reliability flag and every observed entry must be unflagged. Keep observed zeros. Search no other survey to complete a disclosure.
+
+**Monthly.** Use [Colombia input manifest](../datasets/flow-value-poc/monthly_raw/manifest.json), age 15+, total sex, national, not seasonally adjusted. Reset histories in 2007, 2010 and 2022; require 24 uninterrupted prior months. A date not meeting eligibility is absent, not a zero. Retain CPI, FX, industrial production and education only at their available lag and include masks. Use the last eight quarterly tokens ending before the origin quarter, without interpolating to monthly frequency. Do not fabricate vacancies. Identify revisions to historical inputs separately.
+
+**Two evidence lanes.** D is retrospective development only, including all masks, later dates, natural gaps and previously examined tables. A reproduced historical screen is never a prospective verdict. F starts only after a timestamped protocol lock and archived first input vintage. No forecast may use a target whose first release has already been observed. Use the first 24 consecutive quarterly target dates after lock and the first 72 consecutive national monthly target dates after lock, with an immutable calendar and no outcome-based stopping. These are proposed design horizons, not currently available data, power guarantees or requirements for describing the methods paper. Never silently restart after a poor quarter. Before the first target, evaluate design power at the planned length using development date blocks, freeze the assumptions and publish a precision budget. Require at least 80% simulated power under the specified design alternatives or return inconclusive for the affected inferential claim.
+
+**Genuine revision vs simulation.** For F, record provider, country, period, publication timestamp, retrieval time, hash, unchanged survey definition, flags and exact mask at each vintage. Timestamp the prediction and declaration before seeing q. A partial-to-full event counts for H6 only if the first compatible full vintage of q−1 arrives within four quarterly releases. Freeze the original history, parameters and preprocessing on replay. If a previously observed entry changes, keep a non-nested stratum, not a proof violation. Record unresolved follow-ups and missing targets. No artificial masks replace a missing real disclosure pair for F. Score U at the first admissible q vintage, irrespective of subsequent retraction, using the common eligible forecast roster. Retain incomplete outcomes as attrition, not silent exclusions. If timestamps, sufficient matched quotas or target labels are absent, the confirmatory question remains open. This protocol does not schedule downloads or authorize any external execution.
+
+**Development fallback.** The [jury comparison](../proposals/discussion-draft-jury-audit-r13.md) is the replay specification, not new validation. D uses revised snapshots and period order. The 2026 stress and natural partial cases remain descriptive. A methodological article may report D with that label, the proofs and counterexamples, while explicitly withholding any unsupported prospective H6 claim.
+
+**Timing and feasibility.** The proposed six-year F horizon is a design horizon, not a waiting period for a methods manuscript. No such stream is assumed to exist. In D score all 240 linked primary windows, 59 later windows, five genuine partial windows and 24 monthly windows, reporting each stratum separately. For statistically eligible linked B2 comparisons use the 220 common primary windows from 2023 Q2 through 2025 Q4. Reproduce on all 59 later windows and disclose that only two natural windows meet the minimum-history condition. A subsequent independent data source may shorten the calendar only by a new prospective design amendment, never by declaring a previously viewed sample untouched. For F preserve complete tables as the no-gap stratum; they cannot swell the quota of partial-release disclosures. If a target appears publicly before its intended inputs, label it unusable for the prospective forecast rather than backdating a forecast.
+
+## Experiment [exp:E5] — Sharp identification before interpretation
+
+**Claim and priority.** Core H4, [claims:1], [claims:2], [claims:3]. Change visible cells and tolerance bands, not the underlying population or normalization between methods. Measure sharpness, not forecast accuracy. Budget: up to 10 minutes local CPU for the proof-of-concept subset, including exact checks; measure the full cost before expansion.
+
+**Procedure.** Reproduce the [seven-direction reduction](../datasets/ia-hln-v4/BOTTLENECK.md) on nonempty real-valued sets with positive lower total, row limits and no destination restrictions. Compute a separate oracle by partitioning each sign and minimum-edge region, using Charnes–Cooper scaling, solving rational linear programs for both extremes and retaining feasible original-scale witnesses and dual bounds. Independently validate empty-set flags. Use the same visible values, row limits and total range for separate edge extrema; combine them conservatively without pretending the separate optimizers are jointly feasible. Compare also to holding the total at its endpoints and to optimizing each ratio before taking the minimum.
+
+Fixtures: all three clockwise cells hidden with competing mass, one free edge with an interior maximizing total, transpose, exact zero, all missing, impossible box, and a tied optimum. Add 100 feasible and 100 intentionally incompatible boxes per generator seed 9101, 9102 and 9103. On the latter, set a declared row ceiling below an observed positive entry. Freeze the case order and checksum. Benchmark the first eligible case by ISO and date for every distinct mask, plus every disagreement. For the separate Colombian stock problem, compare the analytic range with exhaustive small-table enumeration; do not import the row-only theorem into a problem with known destination totals.
+
+**Primary measure and test.** Maximum absolute endpoint discrepancy in pp against the independent optimum, with feasibility and containment as hard gates. A deterministic falsification, not a p-value. Report signed outer minus sharp width and solver runtime as secondary outcomes. No significance claim from the number of enumerated cases.
+
+**Success criterion:** Exact rational witnesses must agree with dual bounds; numerical endpoints must agree within 1e−9 pp, never exceed the independent outer box beyond tolerance, and give a strict improvement on the shared-mass fixture. No false feasibility decision is allowed.
+
+**Decision matrix.** Support the implementation only with proof review and all gates. Partial support denotes a verified restricted domain without the wider theorem. A genuine admissible contradiction means not supported. Missing oracle, timeout or unresolved precision means inconclusive. A single counterexample cannot be averaged away.
+
+**Novelty and illustration.** Compare the shared denominator with the two shortcut rules. Plot the lower envelope and optimizer in the interior-total fixture and the first real matched table, showing the interval, not a probability band. No learned loss, classifier embedding or predictive trajectory applies. Discussion type: sensitivity, failure-analysis and cost. Expected report: fixture plots first, then endpoint witnesses and the following table.
+
+| Case | Feasible | Oracle low | Oracle high | Solver low | Solver high | Outer width | Joint width | Residual | Runtime |
+|---|---|---|---|---|---|---|---|---|---|
+| Interior total | | | | | | | | | |
+| Competing edges | | | | | | | | | |
+| Published masks | | | | | | | | | |
+
+**Comparison.** The independent rational oracle uses the exact LP reference in the methods table. The analytic shortcuts are internal negative controls, not published forecasting systems.
+
+## Experiment [exp:E6] — Nested disclosure and re-encoding
+
+**Claim and priority.** Core H5, [claims:2], [claims:4], [claims:5], [claims:6]. Vary the mask and whether history is frozen, while keeping origin, seed, measured table and fitted coefficients fixed. Budget: 5 minutes local CPU using the same fits as the next experiment.
+
+**Procedure.** On every feasible D and F table use the known entries only. Compare the initial certificate against each admissible single-cell refinement, a fixed row-major sequence, its reverse, and full disclosure. Use a separate direct midpoint solve on the same latent state, evaluating the stationary roots as well as a diagnostic grid. Compare an endpoint-only evaluator for magnitude, not as an assumed sign failure. Check storage balance including supply, cycle bounds and response bounds. Replay v3 both with the original masked weights and by actually recomputing the encoder; v4 must be re-encoded too. Do not use the hidden table to choose an assertion. Retain incompatible cases with reason codes. The numerical sign tolerance is 1e−9 pp. A strict correction becoming zero counts as an erasure, not a successful abstention. The moving statistical anchor is not part of this sign test.
+
+**Primary measure and test.** Count any violation of interval nesting, structural-map invariance or either retained strict sign within the verified set. Deterministic test against exact identities; no inferential p-value. Measure magnitude error and frequency of incompatible disclosures separately. Use complete cases for the observable reference, not the naturally missing entries.
+
+**Success criterion:** Zero violations on eligible nested cases, a nonempty set of strict assertions and absolute response and storage discrepancies at most 1e−9 in normalized test units. Include the identity case, the interior-extremum witness and the equal-fit gain examples in [the joint proof](../datasets/ia-hln-v4/JOINT.md). Require the narrow box to distinguish the gains and the wide box to tie them. These model costs are not economic laws.
+
+**Decision matrix.** Support requires proof review and every applicable check. Partial support is confined to a verified subdomain. Any valid contradiction is not supported; empty eligible sets or unresolved numerical problems are inconclusive. Also report reversals and erasures outside the box rather than presenting the conditional statement as universal.
+
+**Novelty and illustration.** Plot cycle and response envelopes before and after each disclosure for the first eligible country-date, the first out-of-box case if any, and the interior-extremum fixture. Show the skew term, the dissipation term, the zero-cycle comparison and the full re-encoding. No independent training curves or classification embedding apply; reuse the learning diagnostics of the linked trial. Discussion type: interpretability and failure-analysis. Expected report: nested diagrams, then event counts.
+
+| Method | Compatible | Strict reports | Reversals | Erasures | Non-nested | Out of box | Largest expansion | Storage error |
+|---|---|---|---|---|---|---|---|---|
+| Frozen masked context | | | | | | | | |
+| Re-encoded predecessor | | | | | | | | |
+| Re-encoded proposed model | | | | | | | | |
+
+**Comparison.** Use [the prior architecture](../datasets/ia-hln-v3/MODEL.md) and [the proposed response](../datasets/ia-hln-v4/CAYLEY.md) as controlled in-project mechanisms, with the implementation reference in the methods table. A conditional proof cannot establish that first-release data obey the assumed box.
+
+## Experiment [exp:E7] — Reporting coverage and forecast non-inferiority
+
+**Claim and priority.** Core H6, [claims:4], [claims:5], [claims:6], [claims:7], [claims:8]. Vary the structural architecture and disclosure policy on the same linked observations. Hold timing, anchors, mask assignments, encoders and random starts matched. Do not confuse a smaller correction with proof of better forecasting. Estimated proof-of-concept cost: 10 minutes on one local CPU, neural fits shared with the nested checks.
+
+**Procedure.** Use the [v3 data interface](../datasets/ia-hln-v3/README.md) and [v4 settings](../datasets/ia-hln-v4/plan.json). For v4 use only three historical tables ending before the table revised, including a shrunk country term and the lagged stress proxy. A new economy uses the shared component. Train on paired full and cycling masked windows. Use the same windows and validation selection rule for the matched v3 comparator, keeping its mask-aware encoding. Both versions receive identical visible cells and the same pre-2015 calibrated tolerances. Re-estimate v3 rather than reuse the pilot weights. Log the older v3 fixed-band configuration as sensitivity only. Replay the archived v3 training mixture separately as a historical check. A different training mixture is not an architectural contrast. The same observable OLS forecast underlies both, using only the training partition, previous-cell carry and availability flags. Preserve every anchor-only prediction on abstention. In F freeze the models selected before the first new origin. Advance available inputs, not hyperparameters or weights. Compute full-release responses under the exact original history and checkpoint.
+
+**Primary estimands.** Within target date, encoder and seed, rank nonzero structural corrections by absolute size before unmasking. Match the smaller count among the two methods, breaking ties by ISO code and then mask identifier. Freeze both ordered lists before observing the completion. Evaluate these lists at the same quota even though cases may differ. In F include only genuine partial first releases; there is no synthetic replacement. Mark unresolved declarations unknown and show both extremes of their possible loss. Use the adverse assignment for the proposed method and the favourable one for its comparator for a positive claim. If both methods are silent, the date contributes zero numerator and zero denominator, never a zero risk observation. Require at least 5% matched coverage of eligible partial releases per encoder and seed, nonempty quotas on at least half the dates and at least one declaration in each full annual block. The coverage threshold is an operational safeguard against degeneracy, not a field norm.
+
+Report the difference in matched retraction rates: reversals plus erasures divided by issued counts, pooled over dates and seeds within encoder, v4 minus v3. Also report unmatched coverage, shared-case results, natural gaps, out-of-box failures and the probability of zero corrections. A truth-based correction cannot be declared for an unobserved full table. Separately compare U MAE for v4 minus OLS over all eligible targets including every abstention. A matched sign selection must never reduce the MAE denominator. In F require both models to have prospective predictions for all target labels and at least 90% target coverage of the fixed country-date grid; otherwise report attrition and withhold confirmation.
+
+**Success criterion:** For each encoder require a one-sided upper bound below zero for retraction risk difference and strictly below +0.020 pp for U MAE difference, the coverage conditions and Holm-adjusted rejection of each required null. The joint H6 verdict requires both encoders, never a best-of-two selection. Apply the common date procedure and family H below. The 0.020 pp margin is an inherited proposal threshold, equivalent in rate units to two persons per ten thousand labour-force members. That scale is not a welfare valuation. Require written stakeholder justification before calling it a tolerable loss for deployment. If not justified, retain a sensitivity screen only.
+
+**Decision matrix.** Supported requires all gates in F. Partially supported means some encoder-specific components clear their gates while the conjunction does not; never rename that full support. A decisive adverse bound against a required component refutes the conjunction. If intervals cross a decision boundary or there are too few matched releases, report inconclusive for that component. D cannot receive a prospective verdict.
+
+**Novelty contrast and illustration.** Compare actual re-encoding with v3 rather than only the old fixed-mask metric. Plot the earliest admissible partial and complete pair per encoder and the first reversal or erasure if any. Show the cycle, latent response and released correction, separate from the anchor. Record point, endpoint and embedding losses by epoch plus the total. The loss surface and reporting threshold are not an independent reference mechanism. Discussion type: comparative, generalization and interpretability.
+
+| Method | Matched counts | Coverage | Reversals | Erasures | Unknown | U MAE | Upper bound | Decision |
+|---|---|---|---|---|---|---|---|---|
+| Predecessor | | | | | | | | |
+| Proposed | | | | | | | | |
+| Observable regression | | | | | | | | |
+
+**Comparison.** Reference controls are observable OLS, no structural flow, pooled effects, static regime, no robust term, free rational response and linear slope. Use the common statistical and neural sources below. Give each encoder's effective parameter count; no claim of equal functional capacity is made for distinct classes. Check direction accuracy against released net cycles, not against the subsequent sign of unemployment change.
+
+## Experiment [exp:E8] — Linked accounting and the training intervention
+
+**Claim and priority.** Core jury check J1, [claims:6], [claims:7], [claims:8]. Change whether the accounting identity affects the gradient, not the underlying data or which seeds are scored. Estimate 10 minutes on one local CPU for the paired development fits. Distinguish the U-only correction in r13 from a new three-output control. No treatment of an old pilot as independent replication.
+
+**Control ladder.** Use common eligible linked windows for a one-quarter horizon. Compare the previous same quarter, the dynamic regression with SARIMA errors, the observable OLS, four variants of the same neural outputs and the published v4 decoder. The quarterly seasonal control carries P, E and U at lag four. Fit the seasonal-error regression separately at each origin with at least eight preceding quarters in the current continuous segment. Exclude the first short date for all peers from its balanced D comparison; disclose its calendar and length. Report other methods again on this restricted set. Never substitute OLS for that regression.
+
+**Isolated training contrast.** Use one shared encoder architecture per family with an identical three-output affine residual head on the same observable features and statistical anchor. Provide both arms with the same three pre-release tokens, the same visible-cell carry and release indicators, country inputs and calendar. The shared free head must expose three trainable channels. In both encoders use the final hidden vector and the same linear three-channel head for all arms; add each residual to its corresponding raw OLS prediction. Optimize this matched experiment separately from the original structural loss. Match initialization, batches, learning schedule, validation score and total weights. Use a common raw P/E/U triplet and mean squared triplet loss with equal weights. Bound the raw rates to the physical range in both arms. Free training evaluates the raw triplet. Exact training replaces E with P times one minus U divided by one hundred inside the loss and at prediction. This removes an active E readout, so include a second exact-training sensitivity projecting P and E jointly at fixed U inside the loss, which keeps both channels in the computation. Do not attribute any gain to the identity alone if it disappears in this control.
+
+**Post-processing.** Apply a nearest feasible triplet projection in squared percentage points and a separate fixed-U projection to each identical free forecast without retraining. Apply the decoder-only substitution to that same free triplet as an algebraic equality check for U. Also replay the [fixed-anchor sensitivity](../proposals/discussion-draft-jury-audit-r13.md) as a separate contrast: it adds an E gradient through U while the P and raw E regression channels are fixed. It cannot replace the end-to-end control. Train-time closure is not the published U-only objective.
+
+**Primary measure and test.** Compare the share of predictions violating the accounting tolerance and paired U MAE differences in pp. Secondary: P and E MAE, mean absolute gap and maximum absolute change in each rate. Apply family J below. A retraction rate is undefined for a method that issues no structural claim.
+
+**Success criterion:** Require fewer violations than the matched free network and a one-sided upper U MAE difference strictly below +0.020 pp versus each of free and nonlinear post within each encoder. Require Holm-adjusted rejection of the corresponding nulls. Also publish fixed-U, seasonal and SARIMA differences, including adverse outcomes. Equal zero violations against exact post-processing are a tie, not a gain. Any claim of better accuracy than post separately requires an upper bound below zero; non-inferiority cannot authorize that statement.
+
+**Decision matrix.** Supported only if all required comparisons clear both endpoints for both encoders. Partial support is specific to an encoder or endpoint. A decisive violation of the margin or absence of an incoherence reduction under a zero-violation free control means not supported. Intervals spanning the thresholds, failed fitting or insufficient dates mean inconclusive. D remains exploratory.
+
+**Novelty contrast and illustration.** Plot the same first eligible window under free, both projections, published closure and trained closure. Plot the displacement in P, E and U and the three supervised loss terms; no causal reading. Discussion type: ablation and failure-analysis.
+
+| Arm | Origins | P MAE | E MAE | U MAE | Violation share | Mean gap | Upper vs free | Upper vs post |
+|---|---|---|---|---|---|---|---|---|
+| Free | | | | | | | | |
+| Nonlinear post | | | | | | | | |
+| Immutable U | | | | | | | | |
+| Exact training | | | | | | | | |
+
+**Comparison.** Use the regression, seasonal, PyTorch and immutable-reconciliation references below. The identity is nonlinear in rates. Do not apply a linear hierarchy projection to this surface without a derivation.
+
+## Experiment [exp:E9] — Literal monthly jury benchmark for Colombia
+
+**Claim and priority.** Core national check J2, [claims:6] and [claims:8]. Keep the same monthly triplet and one-month target for every method. Estimate 8 minutes locally for the pilot. This study addresses the original accounting question and does not validate quarterly circulation or causal policy effects.
+
+**Protocol.** Reproduce the [monthly input and modelling choices](../datasets/flow-value-poc/MONTHLY.md). Use eight monthly history tokens, month indicators, lagged economic channels and masks. At each eligible origin refresh statistical estimates from the available history. Use one shared additive residual model with the same weights at initialization for free and exact training. Use the existing fixed-U P/E projection in the training loss for the exact arm and train the free arm without that projection. Apply nonlinear and immutable-U reconciliation only after free training to the same stored free forecasts. Save both the unreconciled and reconciled dynamic regression. Compare the same month of the previous year, not the previous December or a quarterly surrogate. Use an identical explicitly dated information set; unresolved revisions remain missing. Never replace this arm by the European cohort.
+
+**Primary measure and test.** Use U MAE and accounting violation share, with the same J1 criteria, one national network family, date blocks of twelve months and family J. Also report P and E errors, descriptive monthly and annual breakdowns, and the paired differences against the best statistical control. The historical 24-month evaluation contains only two nonoverlapping annual blocks and is descriptive. No confirmatory verdict follows from repeating it with more seeds.
+
+**Success criterion:** Require upper bounds below zero for violations versus free and below +0.020 pp for U MAE versus free and nonlinear post, with the common Holm rule. The strongest statistical alternative is separately named: for a practical non-inferiority claim also require the U margin versus the prespecified protected SARIMA regression. The latter has the same U forecast as its raw source by construction; only its P/E predictions can change. A failure here blocks a deployment recommendation even if the neural-only contrast is favourable.
+
+**Decision matrix.** Supported, partially supported, not supported and inconclusive follow J1 separately for the national question. State the statistical benchmark verdict alongside the neural verdict. Never select a monthly conclusion based on linked quarterly results.
+
+**Novelty and illustration.** For the first available Colombian origin and first post-break eligible origin, show input history, seasonal, regression, free and projected forecasts, and the reference rates. Inspect projection displacement and loss components. No worker-flow interpretation is available from these stocks. Discussion type: comparative and generalization.
+
+| Method | Months | U MAE | P MAE | E MAE | Mean gap | Violations | Upper vs protected regression |
+|---|---|---|---|---|---|---|---|
+| Prior year | | | | | | | |
+| Regression | | | | | | | |
+| Protected regression | | | | | | | |
+| Free network | | | | | | | |
+| Reconciled forecast | | | | | | | |
+| Training projection | | | | | | | |
+
+**Comparison.** The fixed seasonal and SARIMA forms, immutable benchmark and neural implementation are specified below; preserve the raw prediction identifiers so each projection can be traced to the same fitted network.
+
+## Shared reporting and execution boundaries
+
+**Statistical references.** At horizon one, regress each national rate on an intercept and the other two rates at lag s. For the linked U reference use lagged P and E. The residual has SARIMA order (1,0,0) by (1,0,0) with period s. Use s=12 for Colombia and s=4 for linked quarters. Reuse the [conditional grid and penalties](../datasets/peer-coherence-pilot/CONTROLS.md) and the [monthly extension](../datasets/flow-value-poc/monthly.py): reset innovations at breaks, estimate from the origin prefix, never from subsequent data. In a masked quarter use the same previous-cell carry predictor for both the neural and regression inputs. On incompatible releases discard current information for the fallback. OLS is a separate, training-only anchor. Define a violation by the absolute gap between E and P times one minus U divided by one hundred exceeding 0.002 pp. Report the raw continuous gap too; the tolerance is a rounding convention, not the MAE margin.
+
+| Parameter | Locked design |
+|---|---|
+| Neural budget | GRU or single-block attention, width 8, two attention heads, 24 epochs, AdamW, learning rate 0.005, weight decay 0.01, no dropout, one CPU thread, float64; country penalty 0.01 and worst-case weight 0.25 for the linked structural arm |
+| Monthly correction | Shared additive head, width 8, 40 epochs, AdamW with learning rate 0.005 and weight decay 0.01; same anchor for every paired comparison |
+| Development split | Frozen training-only transforms. Validation U MAE for the structural trial, validation triplet MSE for matched accounting arms, earliest epoch on ties |
+| Uncertainty box | Fit the higher empirical 99th percentile of E, U and fractional total discrepancies separately on the eligible pre-2015 adjacent pairs; no destination bounds. Report zero and doubled tolerance as sensitivity, not tuning |
+| Statistical budget | Deterministic controls once per eligible forecast origin. Sign tolerance 1e−9 pp. Forecast margin 0.020 pp. Seeds and repetitions as declared above |
+
+**No hyperparameter search.** Fix shared settings from the [earlier configuration](../datasets/ia-hln-v4/plan.json) and [national settings](../datasets/flow-value-poc/settings.json) to avoid exploiting already observed dates. No per-arm extra trials. Rule out tuning on stress, synthetic test or F. Repeating seeds measures optimization variation, not extra statistical units. Include failed runs, convergence, parameter counts, compute time and peak memory.
+
+**Inference.** On the common roster first average losses within origin over masks with their template multiplicity, then countries with equal weight and seeds with equal weight. For retractions retain date-level numerators and denominators; recompute rates from sums in every resample. Resample paired dates in contiguous circular blocks of four quarters or twelve months, keeping the full within-date vector together. Sensitivity uses doubled block length. A repeat with an empty rate denominator is undefined; report its incidence. More than 5% undefined replicates, fewer than six complete primary blocks, failed design-power check or unexplained missing comparisons make the affected verdict inconclusive. These are proposed safeguards, not universal thresholds.
+
+For each smaller-is-favourable difference D versus boundary b, test the null D at least b. Use the paired centered bootstrap: if e is resampled difference minus the observed difference, the lower-tail p-value is the add-one fraction of e at most observed D minus b. The upper bound is observed D minus the fifth percentile of e. Use the corresponding two-sided basic interval for descriptive effect sizes. This is a new inferential plan, not the percentile intervals in the legacy replay. Estimate precision from training and validation dates only. Simulate power for a two-percentage-point smaller retraction risk, a five-percentage-point smaller violation rate and zero excess MAE against the margin; if the development design lacks enough eligible dates for the calculation, withhold confirmation. For each of 2000 simulated trials with generator seed 43001, sample blocks from the joint panel of development loss differences, counts and availability, preserving the seasonal clock. Center the simulated effect contrasts at these alternatives; flag unattainable binary-rate shifts instead of clipping them to an easier effect. Use independent resampling indices in the inner bootstrap. Run the full precision study only after a separate cost check; a pilot may verify the implementation on a small deterministic subset, never estimate power from that subset. Use the same multiplicity and coverage rules in the power study.
+
+Family H contains two endpoints per encoder: matched retraction difference against v3 with b=0 and U MAE difference against OLS with b=0.020 pp. Family J contains, per linked encoder and the national network, the violation difference with b=0 and the two MAE differences with b=0.020 pp against free and post, plus the national protected-regression comparison. Use Holm at 0.05 separately in each family. Report all nominal bounds and adjusted p-values. Treat remaining controls and doubled block lengths as descriptive; if testing supplementary comparisons report Benjamini–Hochberg-adjusted p-values separately. Never upgrade an exploratory p-value into a primary decision. For deterministic checks use pass, counterexample or unresolved instead of significance.
+
+**Report sequence for each fitted experiment.** Before aggregate scores show the first eligible real window and the fixed toy witness with identical masks for each comparator. For deterministic controls use point paths; for neural arms show all paired seed paths and the seed range, a variability illustration not a confidence interval. Do not manufacture toy national unemployment values. Use the common published count fixture for the projection and nested-release diagram; the national example uses real rates only. Classification separability maps are not applicable to a continuous forecasting task. Report the source file, calendar key, information set and reason for every excluded case. Then produce the following empty table templates separately per experiment and save machine-readable rows.
+
+| Arm | Epoch | Component | Training mean | Training SD | Validation mean | Validation SD | Selected checkpoint |
+|---|---|---|---|---|---|---|---|
+| Loss trajectory | | | | | | | |
+
+| Comparison | Test | Statistic | Raw p | Adjusted p | Correction | Effect | CI lower | CI upper | Upper one-sided | n | Alpha | Verdict |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Paired primary | | | | | | | | | | | | |
+
+Use stable comparison names H6-risk-GRU, H6-risk-attention, H6-MAE-GRU, H6-MAE-attention and J1 or J2 plus encoder and comparator. Store a full run manifest, model versions, split hashes, release calendar, ordered masks, exact seeds, controls, unrounded P/E/U predictions, errors, handling of abstention, per-seed checkpoints and per-epoch logs. Record signed differences in pp or percentage points of risk rather than only ranks. Save the reason for an untestable claim; an empty row is not evidence. No raw individual survey data are needed.
+
+**Cost and stop.** Pilot estimates are per task, not measurements. Time one fold before scheduling expansion. Cap each local job at 20 minutes and the combined pilot at 5 hours. If a projected unit exceeds the local cap, stop that unit pending an independently authorized compute plan; do not move data, start cloud jobs or request credentials automatically.
+
+## Method references and limits
+
+External methods are references for the controls, not claims that those repositories contain this linked-table implementation. No exact external suite for the combined disclosure and labour-rate problem was identified. The local code and transformation rules above define the executable comparison.
+
+| Baseline | Reference implementation and venue | Role and deviation |
+|---|---|---|
+| Seasonal naive | [forecast](https://github.com/robjhyndman/forecast) [verified: 2026-12-16], Journal of Statistical Software 2008 | Same month or quarter of the prior year, identical historical triplet |
+| Dynamic regression with SARIMA errors and OLS | [statsmodels](https://github.com/statsmodels/statsmodels) [verified: 2026-12-16], Python in Science Conference 2010 | Reference model families; use the declared conditional grid for the controlled comparison, not automatic order search |
+| Immutable forecast reconciliation | [chf](https://github.com/AngelPone/chf) [verified: 2026-12-16], European Journal of Operational Research 2023 | Motivation for preserving U; use the nonlinear labour identity rather than a linear hierarchy |
+| Constrained projection analogue | [mtsreco](https://github.com/danigiro/mtsreco) [verified: 2026-12-16], Statistical Methods and Applications 2024 | General constrained reconciliation reference; use the local nonlinear projection on exactly the free outputs |
+| Free, closed, masked, linear and rational neural controls | [PyTorch](https://github.com/pytorch/pytorch) [verified: 2026-12-16], NeurIPS 2019 | Framework reference only. Local v3 and v4 plus matched internal controls are study designs, not attributed to the framework paper |
+| Independent optimization oracle | [SoPlex](https://github.com/scipopt/soplex) [verified: 2026-12-16], ZIB, SCIP Optimization Suite release 2025; exact LP methods in Operations Research Letters 2026 | Independent rational arithmetic reference, not the network under test; venue refers to exact LP methods, not a SoPlex evaluation |
+
+**Threats and exclusions.** Survey revisions, nonresponse, the number of truly nested releases, small effective time samples, prior inspection, country selection and effects of choosing the publication mechanism all limit interpretation. The empirical uncertainty box is not a confidence band. Paid data, unverifiable vacancy proxies, causal policy interpretation and unrestricted hyperparameter sweeps are excluded. The earlier ETS, automatic ARIMA, ARX, optional NHITS, selective Shapley experiments, multi-month simulator and dropout exercises remain documented in [v03](experiments-retrospective-unemployment-forecasting-and-selective-shapley-v03.md); they do not test the new release-specific hypotheses. No prior approval or finding transfers. This is not authorization to execute the plan.
+
+## Reference Sources
+
+- [Eurostat longitudinal labour-flow metadata](https://ec.europa.eu/eurostat/cache/metadata/en/lfsi_long_esms.htm) [verified: 2026-12-16] and [ILOSTAT Labour Force Statistics](https://ilostat.ilo.org/databases/lfs/) [verified: 2026-12-16]. Use the local input manifests for actual survey codes and hashes; a data portal is not a vintage history.
+- [Forecast evaluation principles](https://pmc.ncbi.nlm.nih.gov/articles/PMC9718476/) [verified: 2026-12-16] and [regression with ARIMA errors](https://otexts.robjhyndman.com/fpp3/regarima.html) [verified: 2026-12-16]. Report one-step error in pp and use rolling information sets, rather than importing a long-horizon benchmark or randomly splitting dates.
+- [Immutable reconciliation](https://ideas.repec.org/a/eee/ejores/v308y2023i2p650-660.html) [verified: 2026-12-16] and [linear constraint reconciliation](https://link.springer.com/article/10.1007/s10260-023-00738-6) [verified: 2026-12-16] are analogues only.
+- [Linear-fractional programming](https://economics.mit.edu/sites/default/files/inline-files/Theory_Transfer_07.24.pdf) [verified: 2026-12-16] and [exact LP methods](https://soplex.zib.de/) [verified: 2026-12-16] motivate a solver independent of the finite-envelope routine.
+- [Target-quarter block resampling](https://www.federalreserve.gov/econres/feds/files/2026068pap.pdf) [verified: 2026-12-16], [forecast-loss bootstrap](https://cran.ma.imperial.ac.uk/web/packages/RCtest/RCtest.pdf) [verified: 2026-12-16] and [Holm adjustment](https://cran.rstudio.org/doc/manuals/r-devel/packages/stats/refman/stats.html) [verified: 2026-12-16]. The choice of blocks, precision gate, alternatives, quotas and seeds is specific to this design.
+- [Paired multi-seed time-series comparison](https://www.mdpi.com/2227-9717/14/14/2276) [verified: 2026-12-16] is precedent for reporting variability, not a labour-market seed standard. Archive every paired run instead of presenting only the best initialization.

@@ -1,0 +1,10 @@
+country,frequency,lookback,horizon,usable_origin_periods,candidate_forecasts,disjoint_full_blocks
+COL,Q,1,2,0,0,0
+MEX,M,3,6,33,25,3
+CHL,Q,1,2,8,6,2
+PER,Q,1,2,0,0,0
+MKD,Q,1,2,80,76,26
+SRB,Q,1,2,56,44,15
+MNE,Q,1,2,52,36,14
+BIH,Q,1,2,20,18,6
+ALB,Q,1,2,0,0,0

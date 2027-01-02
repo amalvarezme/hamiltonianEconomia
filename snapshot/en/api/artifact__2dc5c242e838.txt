@@ -1,0 +1,148 @@
+# Revision-Stable Explainable Neural Forecasting of Labour Market Dynamics under Partial Identification
+
+**Discussion draft for r13, not the active revision.** [Preview the proposal in the SOTA atlas](discussion-draft-ia-hln-v4.graph.html).
+
+**Scope.** Quarterly unemployment forecasting from linked employment, unemployment and inactivity tables. This study asks what a forecasting system may say about a labour mechanism before an agency releases all transition cells. The primary outcome is one-quarter-ahead unemployment in the linked survey sample, not the national headline. This redesign replaces the Colombian demographic-group study in [r12](research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r12.md). Colombia remains a peer and a test of identification limits. No quarterly Colombian transitions are inferred from national stocks.
+
+## Research question and provisional contribution
+
+**Question.** When missing worker transitions become available, can a forecaster retain the direction of its original explanation without materially increasing unemployment forecast error?
+
+**General objective.** Develop and evaluate a release-stable neural forecaster that quantifies what partial labour tables identify, reports a signed structural correction only when every admissible completion supports it, and measures the predictive cost of that decision against comparable alternatives.
+
+**Proposed contribution.** A joint certificate links the feasible direction of a normalized net cycle to the sign of its nonlinear forecast contribution under nested disclosures. The focus is the combination of a finite reduction under an uncertain denominator, an exact response range and an encoder that cannot change its structural map on receipt of the missing cells. An earlier aggregate sum of net balances need not be a directed cycle. Testing an explanation with a fixed masked representation need not predict what the network says after it processes the complete table.
+
+**Working abstract.** Accurate forecasts can carry explanations that reverse when survey agencies disclose additional data. We study a residual cycle in employment, unemployment and inactivity flows. We derive sharp bounds over real-valued tables with missing cells and uncertain origin and population totals. A neural encoder conditioned on earlier history links this cycle to a skew component of a latent dynamical system. The model abstains from a directional claim unless both the measured cycle and its forecast contribution have invariant signs. In a retrospective study of 20 European economies, we mask complete quarterly tables using historical release patterns and separately audit five naturally incomplete cases. At matched declaration counts, Transformer retractions fell from 145 to 30, but GRU retractions rose from zero to 30 in 2023–25. The 2026 stress test showed zero retractions for both v4 encoders, but covered only three dates. Forecast differences against the observable regression were small. A strict certificate holds for nested compatible releases; population discrepancies can invalidate it. These results motivate evaluating revision stability alongside accuracy and disclosure coverage.
+
+**Keywords.** Labour flows; partial identification; selective explanation; port-Hamiltonian networks; unemployment forecasting; data revisions.
+
+## Problem tree
+
+- **Central problem.** Unstable signs of flow-based explanations when incomplete labour tables are updated in quarterly unemployment forecasting.
+  - **DC1.** Missing transitions and uncertain population totals leave opposite or zero net cycles compatible with the same published evidence.
+  - **DC2.** Mask-dependent encoders can change the mapping from a measured flow to a forecast correction when additional cells arrive.
+  - **DC3.** Frozen-mask evaluations overlook retractions after re-encoding, and unpaired reporting rates confound stability with abstention.
+- **EF1 (DC1, DC2).** A reported direction can disappear or reverse after disclosure, even when the original projected unemployment rate was accurate.
+- **EF2 (DC2, DC3).** Model comparisons can favour methods that issue fewer explanations rather than more reliable ones.
+
+The empirical symptom is a reversal or erasure of a previously issued correction. Report its frequency among declarations and the fraction of eligible cases receiving any declaration. Distinguish changes in the statistical anchor from changes in the claimed mechanism.
+
+## Pillars and hypotheses
+
+The identifiers start at four to keep the previous demographic hypotheses distinct. The first two claims are conditional mathematical statements. The third is an empirical prediction for a new release, not a retrospective success criterion.
+
+**P4 — Identify the observable cycle.** Bound the normalized residual triangle jointly over missing cells, origin-row intervals and an uncertain total, without assuming known destination margins.
+
+**H4.** Conditional on the stated release constraints, the normalized cycle bounds are sharp, never wider than independent edge bounds, and strictly tighter for some admissible releases.
+
+**Refutation.** A feasible completion outside either endpoint, an unattainable extreme or failure of the strict example invalidates the corresponding assertion.
+
+**P5 — Keep the structural response stable.** Fix the historical encoder before the table under revision. Propagate the admissible cycle range through a skew-dependent midpoint step and separate the structural correction from the forecast anchor.
+
+**H5.** With fixed history and parameters, every strict joint declaration retains both signs under any nonempty nested disclosure, including full release when the table lies in the initial set.
+
+**Refutation.** A sign reversal or erasure under a verified nested refinement falsifies the implementation or the result. Report infeasible releases separately; do not silently drop them.
+
+**P6 — Test stability at a predictive cost.** Count reversals and erasures after actual re-encoding, compare models at equal declaration counts, and measure forecast loss on every case, including abstentions.
+
+**H6.** On new releases, v4 lowers retractions against v3 at matched declaration counts for both encoders, while the one-sided 95% upper MAE difference versus the observable regression stays below 0.020 percentage points.
+
+**Refutation.** Failure for either encoder at the matched quota or failure of the prespecified margin rules out the joint advantage. The primary development sample already contradicts a universal improvement.
+
+## Model
+
+**Observation and timing.** For a forecast target quarter $q$, condition the structural encoder only on three completed tables through $q-2$, a shrunk country term and the known calendar. The table into $q-1$ is the object of disclosure. Let $F$ contain nonnegative real masses for employed, unemployed and inactive states in that order. A release specifies observed cells $O$, their values $v$, row bounds and a positive total range. There are no destination constraints. For $T(F)=\sum_{ij}F_{ij}$ define
+
+$$
+\mathcal B=\{F\geq 0:F_{ij}=v_{ij}\ \text{for }(i,j)\in O,\ L_i\leq\sum_j F_{ij}\leq U_i,\ 0<T_-\leq T(F)\leq T_+\}.
+\tag{1}
+$$
+
+Here $U_i$ is an upper bound, distinct from the unemployment state $U$. If the set is empty, withhold the structural interpretation. Missing cells are not observed zeros. Keep a forecast through a statistical fallback.
+
+**Measured direction.** Write $[x]_+=\max(0,x)$ and $[x]_-=\min(0,x)$. Cancel opposing flows on each pair before measuring the remaining triangle. The signed bottleneck in percentage points of the linked population is
+
+$$
+n(F)=(F_{EU}-F_{UE},F_{UI}-F_{IU},F_{IE}-F_{EI}),\qquad k(F)=100\,\frac{[\min_i n_i(F)]_+ + [\max_i n_i(F)]_-}{T(F)}.
+\tag{2}
+$$
+
+The positive cycle goes from employment to unemployment, then to inactivity and back to employment. This is a property of a weighted table, not the number of workers completing a circuit. Unlike the sum of the three net balances, mixed directions give zero.
+
+**Sharp range.** At fixed feasible total $T$, let $\mathcal B_T$ be the slice of (Ec. 1) with that total. The support calculation reduces to seven nonempty subsets of the three directed edges:
+
+$$
+\max_{F\in\mathcal B_T}\min_i n_i(F)=\min_{\varnothing\neq S\subseteq\{1,2,3\}}\frac{1}{|S|}\max_{F\in\mathcal B_T}\sum_{i\in S}n_i(F).
+\tag{3}
+$$
+
+Within an ordering of the three simplex weights, the same greedy filling order maximizes the weighted sum. The extreme weights on each ordered region are uniform on a subset. Each subset support has at most three affine branches in excess mass, with slopes drawn from $1,0,-1$ before averaging. Hold the denominator common and maximize the normalized lower envelope over endpoints and crossings. Optimizing each ratio first need not be sharp. Combine the positive bottleneck and the singleton extrema for the signed upper endpoint and reverse orientation for the lower endpoint. Continuity on the nonempty compact convex set gives the full interval $[a,b]$. See the [reduction and independent vertex checks](../datasets/ia-hln-v4/BOTTLENECK.md). Do not extend this proof to integer counts or simultaneous row and column releases.
+
+**Release-invariant response.** A GRU or Transformer generates a two-dimensional historical state $z$, latent drive $u$, readout $r$, nonnegative diagonal decay $D$, offset $a_0$ and gain $g$. The stress proxy is the hyperbolic tangent of the absolute preceding change in linked unemployment, in percentage points. It conditions decay and offset; it is not a business-cycle classification. With $m=(z'+z)/2$ and $H(z)=z^\top z/2$,
+
+$$
+z'-z=(J(k)-D)m+u,\qquad J(k)=\begin{pmatrix}0&-(a_0+gk)\\a_0+gk&0\end{pmatrix},\qquad H(z')-H(z)=-m^\top Dm+m^\top u.
+\tag{4}
+$$
+
+The port-Hamiltonian structure constrains the latent response, not the dynamics of the economy. The balance follows by multiplying by the midpoint. It is not an auxiliary prediction residual, a free costate equation, an observed utility or a welfare law.
+
+Let $s=\sqrt{(1+D_{11}/2)(1+D_{22}/2)}$ and $x(k)=(a_0+gk)/(2s)$. Solving (Ec. 4) yields real coefficients $A,B$ determined by the fixed history, as specified in the [response derivation](../datasets/ia-hln-v4/CAYLEY.md). The change from the zero-cycle forecast is
+
+$$
+d(k)=r^\top(z'(k)-z'(0))=f(x(k))-f(x(0)),\qquad f(x)=\frac{A+Bx}{1+x^2}.
+\tag{5}
+$$
+
+Evaluate endpoints and every admissible critical point solving $B-2Ax-Bx^2=0$. This gives the exact range $[\ell,h]$ of the response. For $d(k)=2k/(1+k^2)$, both endpoints of $[0.5,2]$ give $0.8$, but the interior value at $1$ is $1$. Endpoint-only magnitude checks fail. On a strictly one-sided cycle interval the response sign alone can be simpler to certify; do not attribute the sign result to finding interior extrema.
+
+**Reporting and forecast.** A joint declaration requires both intervals to exclude zero. Choose the closest-to-zero admissible correction. Otherwise make no signed assertion. For observable regression anchor $u_0$ and clipped participation forecast $\widehat P$, the coherent rate triplet uses
+
+$$
+c=\mathbf 1_{\{0\notin[a,b]\}}\bigl([\ell]_+ + [h]_-\bigr),\qquad
+\widehat U=\operatorname{clip}(u_0+c,0,100),\qquad
+\widehat E=\widehat P(1-\widehat U/100).
+\tag{6}
+$$
+
+A zero correction is not evidence of zero movement. A new release that only narrows the feasible set cannot enlarge either interval when the historical map is unchanged. Thus a strict declaration survives any nonempty nested refinement. The statistical anchor can change. The guarantee covers the structural correction inside the assumed set, not the total forecast, a causal effect or the probability of future unemployment.
+
+**Learning.** At a training observation with realised unemployment $y$ and $\lambda=0.25$, mix supervised error with the worst conditional endpoint error, before clipping:
+
+$$
+\mathcal L=(1-\lambda)(u_0+c-y)^2+\lambda\max\{(u_0+\ell-y)^2,(u_0+h-y)^2\}.
+\tag{7}
+$$
+
+Average across the training sample and add $0.01$ times the mean squared country embedding. Incompatible masks use the anchor without a structural term. Compare with no robustness term. Two gains can fit the same zero-cycle observation but incur different worst-case penalties over plausible missing transitions. The [equal-fit examples](../datasets/ia-hln-v4/JOINT.md) establish discrimination under a measurement assumption, not a structural law. Keep a direct rational control because the same scalar response can be written without Hamiltonian notation.
+
+## Data and evaluation
+
+**Information sets.** Incomplete worker flows limit what can be inferred from updates to labour market statistics. The European panel uses Eurostat quarterly unadjusted linked tables, ages 15–74. Training targets span 2015–20, validation 2021–22, development evaluation 2023–25 and retrospective stress 2026 Q1–Q3. The 20 selected economies yield 393, 65, 240 and 59 windows, respectively. The statistic is computed on linked samples. These are revised observations, not archived first releases.
+
+**Measurement.** Calibrate separate origin-count and total tolerances at the empirical 99th percentile of 328 pre-2015 adjacent pairs. E and U have tolerances of two thousand persons each, total mass about 0.828 percent. No probability coverage follows. Apply all 28 historical masks to each complete evaluation window. Five genuine partial windows, each with one missing cell, form a separate check without hidden ground truth. Record invalid assumptions instead of deleting observations.
+
+**Scope of transfer.** Colombia's 73 quarterly stock pairs admit both orientations and zero in a hypothetical common cohort. The separate historical ten-city table contains rounded annual averages, not national quarterly labels. Retain [the national study](../datasets/ia-hln-pilot/README.md) with participation, occupation, unemployment, inflation, exchange rate, industrial production, education and availability masks as contextual evidence only. Do not infer unobserved Colombian flows, pool incompatible target populations or substitute synthetic vacancies.
+
+**Controls.** Compare the observable regression, zero correction, a learned linear slope, free rational response, pooled and static versions, and removal of the robust loss. Match information windows, origin sets, encoders and seeds. The separate national evaluation retains seasonal prediction, dynamic regression with SARIMA errors, free dynamics, unconstrained triplets and post-hoc reconciliation. It does not establish the linked-model claim.
+
+**Stability comparison.** A retraction is a reversal or erasure of a strict structural correction when the complete table is re-encoded. Compare versions within each encoder, period and seed, ranking by absolute issued correction at equal retrospective quotas. Report both raw coverage and matched counts. They can select different cases. A first-release evaluation must specify the decision threshold in advance rather than borrowing a future quota.
+
+**Forecast comparison.** Average absolute errors over repeated masks, countries and seeds within target dates; keep all abstentions. Define $\Delta$ as the mean paired absolute-error difference of v4 minus the observable regression. The exploratory rule is
+
+$$
+U_{0.95}(\Delta)<\delta,\qquad \delta=0.020\ \text{percentage points}.
+\tag{8}
+$$
+
+The historical screen uses four-quarter circular blocks and 5,000 draws. Twelve dates, prior inspection and multiple comparisons preclude confirmatory inference. A new protocol must justify the margin and fix the unit, horizon, comparators, sign tolerance, coverage rule and previously unused releases before scoring. Count identity violations separately; the earlier national monthly benchmark is not a substitute for a new linked comparison.
+
+## Evidence and boundaries
+
+**Development evidence, not a prospective test.** At matched declaration counts, Transformer retractions fell from 145 to 30, but GRU retractions rose from zero to 30 in 2023–25. Neither v4 encoder retracted a declaration in the 2026 stress test. Those counts are repeated mask and seed decisions, not independent observations. On the primary masked panel the GRU issued 1,881 and attention 1,873 corrections out of 20,160 replicas each. Each set of 30 erasures traces to three Czech target quarters whose realised table fell outside the initial box. All five genuine gaps resulted in no strict joint declaration.
+
+The primary MAEs were 0.36412 and 0.36352 percentage points for the GRU and Transformer respectively, against 0.36461 for the regression. Some simpler controls performed better. Accuracy does not establish explanatory stability, and stability does not imply a uniquely identified Hamiltonian. The earlier v3 metric evaluated a frozen masked representation rather than re-encoding after disclosure; both must be reported.
+
+**Scientific positioning.** A selective neural explanation should survive re-encoding when a richer release satisfies the initial constraints. [Cycle decomposition](https://arxiv.org/abs/1507.04247), [subset fairness](https://arxiv.org/abs/cs/0606099), [passivity-consistent discretization](https://arxiv.org/abs/1706.08621) and [sufficient reasons](https://doi.org/10.1007/s10849-022-09377-8) are precedents. The proposed novelty is conditional on the specific joint guarantee and its implementation, not on any individual ingredient. The [priority challenge](../datasets/ia-hln-v4/PRIORITY.md) is targeted, not exhaustive.
+
+**Reproducibility.** [Protocol](../datasets/ia-hln-v4/PLAN.md), [configuration and seeds](../datasets/ia-hln-v4/plan.json), [implementation](../datasets/ia-hln-v4/joint.py), [matched counts](../datasets/ia-hln-v4/Revision.csv), [score archive](../datasets/ia-hln-v4/Results/summary.csv). These exploratory runs are not the managed v03 protocol. A successor protocol and independent review must precede a confirmatory manuscript.

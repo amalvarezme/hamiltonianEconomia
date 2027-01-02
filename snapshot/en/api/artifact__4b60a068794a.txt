@@ -1,0 +1,93 @@
+<!-- proposal-workspace:artifact:v1 -->
+# Hamiltonian-informed neural forecasting of unemployment
+
+## A matched test of the incremental predictive value of labor-market Pontryagin conditions
+
+Hamiltonian-informed neural forecasting of unemployment. A matched test of the incremental predictive value of labor-market Pontryagin conditions. The concept map connects observed labor flows, forecast performance and synthetic parameter recovery without attributing policy effects.
+
+**Proposal constellation:** [View this proposal in the SOTA atlas](research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r02.graph.html).
+
+## Paper Guide Reference
+
+### guidance/paper-guide/hamiltonian-unemployment-model.md
+
+**Scientific problem and proposed novelty**
+
+Aggregate unemployment forecasts can match the unemployment rate while misrepresenting whether workers are entering unemployment or finding jobs. Gross flows are not determined by the unemployment stock alone, their observed coverage and publication histories are uneven, and rate-only losses do not distinguish the two flows. Errors in explaining a rise in unemployment can persist even when the rate forecast is accurate.
+
+The proposed novelty is a matched test of the incremental forecasting value of enforcing the necessary conditions of a discrete-time labor-market Hamiltonian, beyond shared stock-flow accounting and temporal regularization. This is a hypothesis, not an experimental finding or a claim to be the first use of Hamiltonians in labor economics.
+
+**Pillars and hypotheses**
+
+- **C1: Observed labor flows.** H1: The residual-augmented forecaster reduces joint out-of-sample error on independently measured inflows to and outflows from unemployment relative to the matched no-residual model. Report both errors separately. Test only in eligible panels with comparable independent measurements.
+- **C2: Incremental forecasting value.** H2 (primary): Adding the residual reduces out-of-sample unemployment-rate MAE on the same release-available rolling origins, holding architecture, shared losses and tuning budget fixed. Report a flow-only economic benchmark separately.
+- **C3: Synthetic recovery and failure modes.** H3: In synthetic regimes with distinguishable vacancy policies, the residual-based estimator recovers the relative vacancy cost within a tolerance fixed before evaluation. An inverse dynamic-programming estimator using the same observed actions is the cost-sensitive benchmark; compare recovery error without assuming the residual outperforms the oracle-matched estimate.
+
+**Minimal labor market for the proof of concept**
+
+Normalize the labor force to one and abstract from participation flows in the toy model. Let $u_t$ be the unemployment share, $s_t$ the separation probability among employed workers, $v_t$ bounded vacancy effort, and $a>0$ the job-finding sensitivity. The toy generator records separations and hires separately:
+
+$$
+i_t=s_t(1-u_t),\qquad o_t=(1-e^{-a v_t})u_t,\qquad
+F_t(u_t,v_t)=u_t+i_t-o_t=u_{t+1}.
+\tag{1}
+$$
+
+For $u_t,s_t\in[0,1]$ and $v_t\in[0,\bar v]$, both flows are feasible and the transition preserves the state bounds. A stylized controller balances unemployment and vacancy effort over a finite horizon. This controller is a synthetic reference, not a model of a real policy intervention:
+
+$$
+\ell(u,v)=\tfrac12(u^2+\rho v^2),\qquad
+J=\sum_{t=0}^{T-1}\ell(u_t,v_t)+\tfrac12 u_T^2,
+\qquad \rho>0 .
+\tag{2}
+$$
+
+The unemployment cost is normalized: scaling all running and terminal costs by the same positive factor leaves the minimizing controls unchanged. Parameter recovery therefore targets the relative vacancy cost $\rho$, not both absolute cost weights.
+
+$$
+\mathcal H_t(u_t,v_t,p_{t+1})
+=\ell(u_t,v_t)+p_{t+1}F_t(u_t,v_t).
+\tag{3}
+$$
+
+Here $p_{t+1}$ is the co-state for the next unemployment stock. For the smooth transition and box-constrained control, the model uses the following necessary conditions, not a claim of global sufficiency:
+
+$$
+u_{t+1}=F_t(u_t,v_t),\quad
+p_t=\partial_{u_t}\mathcal H_t,\quad p_T=u_T,\quad
+v_t=\Pi_{[0,\bar v]}\!\left(v_t-\eta\,\partial_{v_t}\mathcal H_t\right),\quad
+\eta>0.
+\tag{4}
+$$
+
+The projection handles boundary controls without requiring an interior zero derivative. The same stock-flow structure or penalty is present in both forecasting variants. The test adds only the weighted adjoint, terminal and projected optimality residuals, with those residuals disabled in the matched ablation:
+
+$$
+\mathcal L_{\lambda}=\mathcal L_{\mathrm{shared}}
++\lambda\mathcal R_{\mathrm{PMP}},\qquad\lambda\geq0.
+\tag{5}
+$$
+
+**Fair synthetic recovery comparison**
+
+The forecast ablation in (Ec. 5) remains the H1–H2 comparator only. The relative vacancy cost enters the objective in (Ec. 2) but does not enter the transition in (Ec. 1); turning off the residual does not by itself define a cost estimator for H3.
+
+For the minimal recovery test, take the simulated transition parameters and horizon as known to both estimators. Give both the same observed vacancy actions, states and decision-time information in the calibration trajectories; neither sees the true cost. The non-PMP comparator first solves the discrete toy control problem by dynamic programming for each candidate cost $r$ in a prespecified grid $\mathcal G\subset(0,\infty)$. For trajectory $j$ at time $t$, let $\xi_{j,t}$ encode only the separation-rate information available when the vacancy action was chosen. The comparator fits its solved policy $\pi^{\mathrm{DP}}_r$ by action error:
+
+$$
+\widehat\rho_{\mathrm{DP}}\in
+\mathop{\arg\min}_{r\in\mathcal G}
+\frac{1}{|\mathcal I_{\mathrm{fit}}|}
+\sum_{(j,t)\in\mathcal I_{\mathrm{fit}}}
+\left(v^{\mathrm{obs}}_{j,t}-
+\pi^{\mathrm{DP}}_r(t,u^{\mathrm{obs}}_{j,t};\xi_{j,t})\right)^2.
+\tag{6}
+$$
+
+The PMP estimator uses the same action observations in its fit and substitutes projected optimality conditions for repeated policy solves. Keep the feasible vacancy domain, cost range and information sets aligned. Refine the state and control grids to check sensitivity to numerical discretization; the oracle solver is separate from the implementation of the learning residual, not assumed infallible.
+
+Use the action-loss profile to identify ties or practically indistinguishable candidate policies, including boundary-heavy and weakly informative cases. Report those runs as inconclusive for point recovery rather than resolving ties using the planted value. Use held-out trajectories for validation, and reveal the synthetic true cost only when scoring recovery. A correctly specified noiseless oracle match is a sanity check, not a setting where the PMP estimator is expected to beat the oracle. Noise and policy misspecification are reported separately.
+
+**Validation limits**
+
+Use dynamic programming, not the forecasting residual implementation, to produce the synthetic optimal reference. Include departures from optimal behavior and distinct holdout trajectories. The optimizer and forecaster may not use realized future shocks that were unavailable at the forecast origin. The toy transition and controller do not establish the structure of any real labor market. For empirical tests, audit flow coverage, definitions and release histories first; derived flow proxies and future-informed interpolation do not qualify as independent validation. Recovery on synthetic data does not establish causal effects or identify empirical shadow values.
