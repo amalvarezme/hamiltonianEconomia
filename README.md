@@ -12,7 +12,7 @@ Article, LaTeX sources and research workspace of *Explainable Pooled Hybrid Fore
 | Version for a journal, two columns | [`paper/journal/article.pdf`](paper/journal/article.pdf) | [`paper/journal/article.tex`](paper/journal/article.tex) |
 | Its online appendix | [`paper/journal/online-appendix.pdf`](paper/journal/online-appendix.pdf) | [`paper/journal/online-appendix.tex`](paper/journal/online-appendix.tex) |
 
-To compile any of them, run `latexmk -pdf` on its `.tex` file inside its folder. The article here was revised on 1 January 2027 and is newer than version 1 on arXiv.
+To compile any of them, run `latexmk -pdf` on its `.tex` file inside its folder. The article here was revised on 2 January 2027 and is newer than version 1 on arXiv.
 
 ## Code and tests
 
@@ -27,7 +27,7 @@ Its README says how to install it and how to read or repeat each result. The pil
 
 ## Workspace
 
-The study is managed with [papersmith](https://github.com/LIAUNAL/papersmith-ai) (`smith`, 0.93.2). [Its dashboard](https://amalvarezme.github.io/hamiltonianEconomia/) is a dated, read-only snapshot of the complete workspace. After cloning, run `npm install` once, then `smith status .` checks the workspace and `smith ui .` opens it.
+The study is managed with [papersmith](https://github.com/LIAUNAL/papersmith-ai) (`smith`, 0.94.0). [Its dashboard](https://amalvarezme.github.io/hamiltonianEconomia/) is a dated, read-only snapshot of the complete workspace. After cloning, run `npm install` once, then `smith status .` checks the workspace and `smith ui .` opens it.
 
 | Path | Content |
 |---|---|
