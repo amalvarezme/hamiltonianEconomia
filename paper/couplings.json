@@ -1,0 +1,271 @@
+{
+  "artefacts": {
+    "results_artefacts": [
+      "Forecast illustrations",
+      "Forecast accuracy",
+      "Seasonal stability",
+      "Forecast attribution",
+      "Cycle structure",
+      "Exploratory lenses",
+      "Interval calibration",
+      "Computational cost"
+    ],
+    "setup_cells": [
+      "Forecast accuracy",
+      "Forecast illustrations",
+      "Seasonal stability",
+      "Interval calibration",
+      "Cycle structure",
+      "Forecast attribution",
+      "Exploratory lenses",
+      "Computational cost"
+    ]
+  },
+  "blocks": {
+    "block-1": {
+      "qualified_id": "introduction.block-1"
+    },
+    "block-2": {
+      "qualified_id": "introduction.block-2"
+    },
+    "block-3": {
+      "qualified_id": "introduction.block-3"
+    },
+    "block-4a": {
+      "qualified_id": "introduction.block-4a"
+    },
+    "block-4b": {
+      "qualified_id": "introduction.block-4b"
+    },
+    "block-5": {
+      "qualified_id": "introduction.block-5"
+    },
+    "block-6": {
+      "qualified_id": "introduction.block-6"
+    },
+    "bm-abbreviations": {
+      "qualified_id": "back-matter.bm-abbreviations"
+    },
+    "bm-acknowledgments": {
+      "qualified_id": "back-matter.bm-acknowledgments"
+    },
+    "bm-ai-use-declaration": {
+      "qualified_id": "back-matter.bm-ai-use-declaration"
+    },
+    "bm-appendices": {
+      "qualified_id": "back-matter.bm-appendices"
+    },
+    "bm-author-contributions": {
+      "qualified_id": "back-matter.bm-author-contributions"
+    },
+    "bm-code-availability": {
+      "qualified_id": "back-matter.bm-code-availability"
+    },
+    "bm-conflicts-of-interest": {
+      "qualified_id": "back-matter.bm-conflicts-of-interest"
+    },
+    "bm-data-availability": {
+      "qualified_id": "back-matter.bm-data-availability"
+    },
+    "bm-ethics-statement": {
+      "qualified_id": "back-matter.bm-ethics-statement"
+    },
+    "bm-funding": {
+      "qualified_id": "back-matter.bm-funding"
+    },
+    "bm-graphical-abstract": {
+      "qualified_id": "back-matter.bm-graphical-abstract"
+    },
+    "bm-highlights": {
+      "qualified_id": "back-matter.bm-highlights"
+    },
+    "bm-informed-consent": {
+      "qualified_id": "back-matter.bm-informed-consent"
+    },
+    "bm-supplementary-materials": {
+      "qualified_id": "back-matter.bm-supplementary-materials"
+    },
+    "concl-block-1": {
+      "qualified_id": "conclusions.concl-block-1"
+    },
+    "concl-block-2": {
+      "qualified_id": "conclusions.concl-block-2"
+    },
+    "concl-block-3": {
+      "qualified_id": "conclusions.concl-block-3"
+    },
+    "concl-block-4": {
+      "qualified_id": "conclusions.concl-block-4"
+    },
+    "es-assessment": {
+      "qualified_id": "experimental-setup.es-assessment"
+    },
+    "es-dataset": {
+      "qualified_id": "experimental-setup.es-dataset"
+    },
+    "es-preamble": {
+      "qualified_id": "experimental-setup.es-preamble"
+    },
+    "es-training-details": {
+      "qualified_id": "experimental-setup.es-training-details"
+    },
+    "keywords": {
+      "qualified_id": "title-and-keywords.keywords"
+    },
+    "lim-closing": {
+      "qualified_id": "limitations.lim-closing"
+    },
+    "lim-failure-mode": {
+      "qualified_id": "limitations.lim-failure-mode"
+    },
+    "lim-opening-concession": {
+      "qualified_id": "limitations.lim-opening-concession"
+    },
+    "lim-proposal-items": {
+      "qualified_id": "limitations.lim-proposal-items"
+    },
+    "lim-validation-items": {
+      "qualified_id": "limitations.lim-validation-items"
+    },
+    "mm-borrowed-machinery": {
+      "qualified_id": "materials-and-methods.mm-borrowed-machinery"
+    },
+    "mm-preamble": {
+      "qualified_id": "materials-and-methods.mm-preamble"
+    },
+    "mm-proposal": {
+      "qualified_id": "materials-and-methods.mm-proposal"
+    },
+    "rd-contribution-blocks": {
+      "qualified_id": "results-and-discussion.rd-contribution-blocks"
+    },
+    "rd-cost": {
+      "qualified_id": "results-and-discussion.rd-cost"
+    },
+    "rd-general-task": {
+      "qualified_id": "results-and-discussion.rd-general-task"
+    },
+    "rd-illustrative": {
+      "qualified_id": "results-and-discussion.rd-illustrative"
+    },
+    "rw-closing": {
+      "qualified_id": "related-work.rw-closing"
+    },
+    "rw-panorama": {
+      "qualified_id": "related-work.rw-panorama"
+    },
+    "rw-preamble": {
+      "qualified_id": "related-work.rw-preamble"
+    },
+    "rw-problem-blocks": {
+      "qualified_id": "related-work.rw-problem-blocks"
+    },
+    "rw-synthesis-artefact": {
+      "qualified_id": "related-work.rw-synthesis-artefact"
+    },
+    "slot-1": {
+      "qualified_id": "abstract.slot-1"
+    },
+    "slot-2": {
+      "qualified_id": "abstract.slot-2"
+    },
+    "slot-3": {
+      "qualified_id": "abstract.slot-3"
+    },
+    "slot-4": {
+      "qualified_id": "abstract.slot-4"
+    },
+    "slot-5": {
+      "qualified_id": "abstract.slot-5"
+    },
+    "slot-6": {
+      "qualified_id": "abstract.slot-6"
+    },
+    "slot-7": {
+      "qualified_id": "abstract.slot-7"
+    },
+    "title": {
+      "qualified_id": "title-and-keywords.title"
+    }
+  },
+  "chain": {
+    "links": [
+      {
+        "word": "Data-driven seasonal levels"
+      },
+      {
+        "word": "Pooled hybrid forecaster"
+      },
+      {
+        "word": "Post-hoc economic lenses"
+      },
+      {
+        "word": "Group-conditional conformal intervals"
+      }
+    ]
+  },
+  "entities": {
+    "datasets": [
+      {
+        "name": "ILOSTAT",
+        "slug": "mixed-panel"
+      },
+      {
+        "name": "Eurostat",
+        "slug": "mixed-panel"
+      }
+    ],
+    "methods": [
+      {
+        "name": "PSANH",
+        "own": true
+      },
+      {
+        "name": "LSTNet"
+      },
+      {
+        "name": "SARIMA"
+      }
+    ],
+    "metrics": [
+      {
+        "name": "MAE"
+      },
+      {
+        "name": "RMSE"
+      },
+      {
+        "name": "MASE"
+      }
+    ]
+  },
+  "facts": {
+    "contributions": [
+      "Data-driven starting levels",
+      "Pooled hybrid forecaster",
+      "Post-hoc economic lenses",
+      "Group-conditional conformal prediction"
+    ],
+    "limitations": [
+      "data vintage",
+      "calibration by group",
+      "fixed pandemic weight",
+      "attribution scope",
+      "informality sample"
+    ]
+  },
+  "future_work": {
+    "directions": [
+      {
+        "cite_key": "clements2022bvar",
+        "id": "real-time revisions",
+        "limitation": "data vintage"
+      },
+      {
+        "cite_key": "gibbs2021adaptive",
+        "id": "sequential recalibration",
+        "limitation": "calibration by group"
+      }
+    ]
+  }
+}

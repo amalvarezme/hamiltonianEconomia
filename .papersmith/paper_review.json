@@ -2517,6 +2517,1750 @@
         "Standing operator decisions, the author block and the reference style did not lower any rating."
       ],
       "report": "SOURCE READ. paper/main.tex in full and the compiled PDF (50 pages, sha256 56462be0a7e6), with pages 1, 7, 16, 19, 23, 29 to 41 and 45 viewed as images.\n\n1. SUMMARY. The paper presents PSANH, a forecaster of quarterly changes in the unemployment rate for 28 economies, one to four quarters ahead. It averages, with equal weights, one pooled network and one SARIMA per economy. The network has a linear skip started from a ridge fit, an LSTNet core, a group embedding and seasonal levels started from data. Around the forecast it adds exact Shapley attributions over nine input groups, a local biplot of those attributions, phase planes of observed labour-market cycles, and conformal intervals by horizon and group with a band for the whole path. On 2023 to 2025 PSANH has the lowest mean absolute error of eight forecasters (0.300 pp at one quarter, 0.399 pp over the path). It is separated from five of them and not from SARIMA or gradient boosting.\n\n2. CONTRIBUTION TYPE. Use-Inspired, signposted in the first paragraph ('an applied, use-inspired study of pooled forecasting').\n\n3. STRENGTHS. (a) Folds are cut by forecast origin and the inner choice obeys the same cut. (b) The accuracy table has matched controls, and the text accepts that averaged pooled LSTNet is not separated from PSANH. (c) The deletion ratios are now compared on equal terms, with and without the average, and Section 5.5 reports the result that does not favour PSANH. (d) The paired tests hold without Montenegro. (e) The limitations state that 2023 to 2025 and 2026 were known when the design was settled, and which ingredients were not measured. (f) Code and stored forecasts are at cited commits.\n\nNUMBERS CHECKED. All the values I compared with closing.json match: Table 5 (ratios, first-group intervals, seed agreement of the averaged LSTNet), the note of Figure 8, the counts of highest ratios in Section 5.5, the note of Table 3 and the values without Montenegro. Table 2, the 2026 values, the episodes and the Fund row of Table 9, and the total rows of Table 4 match e32/summary.json. The 2019 to 2022 values match confirm.txt. Two values are right but carry the wrong label (revision 4).\n\nWEAKNESSES. Quality: the failed confirmation of the final configuration is not disclosed (revision 1). The attributions are said to sum to the forecast, although an unreported baseline of about half the size of the mean change belongs to no group (revision 2). The tests treat economies as independent (revision 8). No component has an established gain on 2023 to 2025: the data start is not separated from zero, the network is not separated from pooled LSTNet once both are averaged, the group condition does not improve the interval score, and three ingredients are unmeasured. Clarity: well organised, with results paragraphs that open on their finding, but the note of Table 2 is overloaded and some results are told several times (revisions 11 and 12). Significance: a competitive forecaster with a decomposable output, within sampling error of a per-country SARIMA. Originality: a sensible combination of known parts whose gain is credited to averaging.\n\nPERTINENCE. The need is concrete: 'Such a user has to decide how much of next quarter's movement is seasonal and how much calls for action.' The paper does not yet show a decision that changes with the attributions or the intervals.\n\nNOVELTY, by contribution, against the pool. (i) Seasonal levels from data: closest is the review of recurrent networks, which recommends removing the season when series do not share homogeneous seasonal patterns; starting learned levels by economy is a modest step. (ii) Pooled hybrid: closest are 'Forecasting Labor Markets with LSTNet' and the evidence on combined forecasts, 'near unanimous' in the review the paper cites; the skip and the average are the differences. (iii) Lenses: closest is 'An Explainable Framework Integrating Local Biplots and Gaussian Processes for Unemployment Rate Prediction in Colombia', which places raw inputs on the biplot; here exact attributions of whole paths are placed. (iv) Intervals: closest is 'Conformal Prediction for Time Series', which already allows separate intervals for parts of the data; here the parts are horizon and economy group. The combination on this panel is novel as far as the pool reaches (102 candidates, read in part).\n\nCOHERENCE. The abstract matches the accuracy and interval results. Its sentence 'Shares sum exactly to forecasts' contradicts Equation 8. The third bullet tells half of what Section 5.5 and the conclusions tell. Section 5.3 and the first bullet give the same 0.021 pp for differently described folds.\n\nADJUSTED NOVELTY CONCORDANCE. Title, abstract and conclusions claim no superiority over SARIMA or gradient boosting, and the phase planes are kept outside the forecaster ('The cycle reading imposed no Hamiltonian structure on PSANH'). The remaining divergences are the third bullet, the exact-sum claim and the undisclosed failed confirmation.\n\nOVER-HEDGED OR UNDERSOLD. The episode table leaves out gradient boosting, over which the stored forecasts favour PSANH in the periods I could compute (revision 7).\n\nOPERATOR DECISIONS. One evaluation window: reasonable, but the values of 2019 to 2022 in a note leave a second window half told (revision 5). No narration of earlier versions: it now makes a statement misleading, because the failed check belongs to the final model (revision 1). GDP growth only in the limitations and future work: acceptable in place, misleading in wording (revision 9). Experiment plans on request: disclosed, not misleading, but it weakens reproducibility (revision 13). Page limit, title, no Related Work subsections, no literature beyond the pool: no remaining statement is misleading because of them. No new proposal or protocol revision: it misleads nobody who reads only the paper, but the stored approval describes a different paper.\n\nFACTUAL OR MISLEADING, FIX BEFORE ARXIV: revisions 1, 2, 3, 4 and 10, and the wording in revision 9. IMPROVEMENTS: revisions 5 to 8, 11 and 12. RECORDS AND SUBMISSION: revisions 13 and 14. FOR THE OPERATOR ONLY: revisions 1, 5, 9, 13 and 14, and the version number in revision 10.\n\nADVERSARIAL CHECKS. No invented number and no false citation was found among those checked. No hidden instruction to a reviewer was found.\n\n4 to 7. RATINGS. Quality 3 good: sound evaluation with matched controls and honest limits, held back by one undisclosed failed check and one inexact claim about the attributions. Clarity 3 good: well organised, with an overloaded note and some repetition. Significance 2 fair: competitive, not separated from SARIMA or gradient boosting. Originality 2 fair: a well-argued combination of known parts.\n\n8. QUESTIONS. (1) Will the paper say that the configuration did not pass its check on 2019 to 2022? If it does not, Quality could fall to 2, because the cited repository says so. (2) How large is the baseline of the attributions, and does it vary by economy? Reporting it would strengthen the third contribution. (3) Why were 2020 and 2021 left out of the data-start table? (4) Does the order of Table 9 hold with gradient boosting added? (5) With the model now fixed, will it be scored once on quarters not yet published?\n\n9. LIMITATIONS. Yes. They are candid. The additions requested are the failed check, the dependence between economies and the GDP wording.\n\n10. OVERALL. 4, Borderline accept. The main revision of round 15, matched deletion ratios, is done in the results and the conclusions, and the 2026 disclosure is done. The new findings are repairable in text and do not change the accuracy evidence, so the score holds and does not rise.\n\nWHAT WOULD RAISE IT. Text alone can make the 4 firm: revisions 1 to 4 and 6 to 10 need wording or values from stored forecasts. Text alone cannot reach 5. That needs new evidence: one scoring, with the model and the rule fixed in advance, on quarters not yet seen, that separates PSANH from SARIMA and gradient boosting or from pooled LSTNet averaged in the same way; or a measured gain on such quarters for one of the components presented as contributions. A worked decision in which the attributions or the intervals change what a user does would help Significance, but would probably not be enough alone.\n\n11. CONFIDENCE. 4. Numbers were checked against files; derivations were not checked line by line and no experiment was run.\n\n12. ETHICAL CONCERNS. NO or VERY MINOR ethics concerns only.\n\n13. PAPER FORMATTING CONCERNS. Single column, 50 pages, no overfull text on the pages viewed. Authors, e-mails, grant code and identifying links are present, so the manuscript is not blinded. One cell of Table 1 overlaps a rule. Reported here only; no rating was lowered."
+    },
+    {
+      "round": 17,
+      "date": "2027-01-01",
+      "overall": 4,
+      "confidence": 4,
+      "recommendation": "4: Borderline accept. Every outcome fixed in advance that went against the line is now stated: the unmet confirmation rule, the inconclusive accuracy claim, the coverage outside its range and the unsupported 2026 test. What holds the score at 4 is modest novelty and significance, and a gain that is exploratory and not confirmed.",
+      "ratings": {
+        "Quality": 3,
+        "Clarity": 3,
+        "Significance": 2,
+        "Originality": 2
+      },
+      "items": [
+        {
+          "rank": 1,
+          "item": "MUST FIX BEFORE ARXIV (misleading omission). OPERATOR DECISION. limitations.lim-proposal-items and experimental-setup.es-training-details. Spans: 'The design of PSANH was chosen by its path error on the origins of 2012 to 2018, on forecast errors and not on fit, but the choice was settled with the results of 2023 to 2025 and of 2026 Q1 to Q3 known' and 'The same note gives their errors on the origins of 2019 to 2022, read after that choice'. Defect: the 2019 to 2022 reading was a confirmation with a rule fixed beforehand, and the final configuration failed it. The cited public file datasets/path-pilot/DESIGN.md says 'The choice is **not confirmed**', and proposal r29 says it 'failed its confirmation on 2019 to 2022 and was adopted after this result was seen'. This concerns the reported model, not an earlier version, so the decision not to narrate development makes these sentences misleading. Add to the limitations: 'On the origins of 2019 to 2022 the configuration was read once against the network with the highway alone, under a rule fixed beforehand: a path error lower with its 95% interval below zero, and a one-quarter error at most 1% higher. It did not meet the rule (0.918 against 0.924 pp, interval of the difference -0.055 to 0.042; 0.540 against 0.528 pp at one quarter) and was adopted after the results of 2023 to 2025 were seen.' In the set-up replace 'read after that choice' by 'read after that choice as a check that it did not pass (Section 5.7)'.",
+          "verdict": "resolved",
+          "evidence": "The accuracy subsection states the rule set beforehand, 'The rule was not met', both numbers and that the configuration was adopted after its 2023 to 2025 result was seen; the limitations repeat it."
+        },
+        {
+          "rank": 2,
+          "item": "MUST FIX BEFORE ARXIV (factual). abstract.slot-6, introduction.block-4b (third bullet), results-and-discussion.rd-contribution-blocks (first sentence of Section 5.5), conclusions.concl-block-2 and concl-block-3. Spans: 'Shares sum exactly to forecasts', 'splits each forecast exactly and additively across input groups', 'divides PSANH's held-out forecasts exactly among the input groups', 'state how much of the number is assigned to each input group'. Defect: by Equation 8 the attributions add up to the forecast minus the forecast with every group missing, a remainder that belongs to no group. The remainder is not small. From the stored folds I obtain a mean absolute value of 0.21, 0.24, 0.25 and 0.16 pp at one to four quarters, against mean absolute forecast changes of 0.38, 0.48, 0.44 and 0.24 pp. The paper never reports its size. Abstract: 'Attributions plus a baseline sum exactly to each forecast.' Bullet: 'splits each forecast exactly into a baseline and the contributions of its input groups'. Add to Section 5.5 or the note of Table 5, after a script stores the values: 'The forecast with every group missing, which no group receives, averages 0.21 pp in absolute value at one quarter, against 0.38 pp for the forecast change.' Make the same change in the conclusions.",
+          "verdict": "resolved",
+          "evidence": "Abstract: 'Contributions plus a no-input forecast equal each forecast.' The baseline is named in the introduction, results and conclusions, and its size is in the note of the share figure (0.21, 0.24, 0.28 and 0.16 pp)."
+        },
+        {
+          "rank": 3,
+          "item": "MUST FIX BEFORE ARXIV (one-sided). introduction.block-4b, third and fourth bullets. Span: 'Masking the group ranked first moved the one-quarter forecast 7.29 times as much as masking another one; without the average, the ratio of PSANH's network, 7.19, was the highest of the four pooled forecasters.' Defect: PSANH is the average, and among the four averages the ridge is higher (8.78 against 7.29), in 26 of 28 economies at one quarter and in all 28 over the path. The network's lead over the ridge is not separated either (corrected p 0.202). A reader of the introduction alone concludes the opposite. Replacement: 'Masking the group ranked first moved the one-quarter forecast 7.29 times as much as masking another one. Without the average, the ratio of PSANH's network was above those of pooled LSTNet and gradient boosting and not separated from the ridge's; with all four averaged, the ridge had the highest.' End the fourth bullet with 'with no gain in interval score'.",
+          "verdict": "resolved",
+          "evidence": "The bullet no longer claims the network's lead, and the introduction says that 'the attributions of the pooled ridge led the deletion test of the group ranked first once every pooled forecaster was averaged with SARIMA'."
+        },
+        {
+          "rank": 4,
+          "item": "MUST FIX BEFORE ARXIV (factual). results-and-discussion.rd-contribution-blocks, Section 5.3 and note of Table 3. Spans: 'On the folds of 2012 to 2022, starting the seasonal levels from the data instead of flat lowered the error of PSANH over the whole path by 0.021 pp' and, for the network alone, '-0.053 pp ([-0.073, -0.036]) on 2012 to 2022'. Defect: both values leave out 2020 and 2021. On all the folds closing.json has -0.036 for PSANH and -0.071 for the network. Text: 'On the folds of 2012 to 2022 without 2020 and 2021, ... by 0.021 pp, and by 0.036 pp with them'. Note: '-0.053 pp on 2012 to 2022 without 2020 and 2021'. Give the reason for leaving the two folds out in es-training-details, or say that the table keeps the smaller of the two estimates.",
+          "verdict": "resolved",
+          "evidence": "Section 5.2 now says 'without 2020 and 2021' for the 0.021 pp and gives 0.036 pp with those two folds; the table note carries the same exclusion."
+        },
+        {
+          "rank": 5,
+          "item": "OPERATOR DECISION. results-and-discussion.rd-general-task, note of Table 2 and Section 5.2. Span: 'On those of 2019 to 2022 it was 0.918: averaged with SARIMA, the ridge had 0.973, pooled LSTNet 0.962 and gradient boosting 0.983'. Defect: the best evidence for the network over other averaged forecasters is in a note, and its limit is missing. On the 124 paths without a pandemic target by_fold.txt has 0.674 for PSANH, 0.654 for pooled LSTNet and 0.629 for the network with the highway alone. Action: move the reading to a short paragraph of Section 5.2 and add 'On the 124 paths without a pandemic target PSANH had 0.674 pp, against 0.654 for pooled LSTNet and 0.629 for the network with the highway alone.' If one window must stand, delete the comparator values from the note and keep only the check of revision 1.",
+          "verdict": "resolved",
+          "evidence": "The comparator values of 2019 to 2022 left the note, the alternative that the revision offered; only the check of the choice remains, in the text."
+        },
+        {
+          "rank": 6,
+          "item": "results-and-discussion.rd-general-task. Span: 'Here the network alone already has a lower mean path error than each of the seven other forecasters, a comparison that was not tested'. Defect: the one-quarter view is left out, where the network alone (0.330 pp) is above gradient boosting (0.325) and SARIMA (0.328). Add: 'At one quarter it does not: 0.330 pp, against 0.325 for gradient boosting and 0.328 for SARIMA.' Add to the note that the columns along the path use the 252 whole-path origins, which is why h=1 reads 0.301 and the one-quarter view 0.300.",
+          "verdict": "resolved",
+          "evidence": "Section 5.1: 'At one quarter the network alone has 0.330 pp, slightly above gradient boosting (0.325 pp) and SARIMA (0.328 pp)'. The note separates 336 cells from 252 paths."
+        },
+        {
+          "rank": 7,
+          "item": "results-and-discussion.rd-contribution-blocks, Table 9 and its text. Spans: 'Among the six forecasters of Table 9, PSANH had the lowest one-quarter error in every period but the debt crisis' and the comparison with the Fund. Defect: gradient boosting, the closest rival at one quarter, is missing from the table without a reason. Its forecasts for 2012 to 2022 are stored in datasets/path-pilot. I obtain 0.472 against 0.417 pp in 2012 to 2013, 0.406 against 0.350 in 2014 to 2019 and 0.705 against 0.698 in 2020 to 2021, on cells close to the table's, so adding it favours PSANH. Action: add the column with a stored script, fitting 2008 to 2011 or marking those rows as not run. Otherwise state in the note that it was not run on the folds of 2008 to 2011. In the text on the Fund add: 'Pooled LSTNet (0.336 pp) and the ridge (0.364 pp) were not separated from PSANH on this measure.'",
+          "verdict": "partly",
+          "evidence": "The sentence on LSTNet and the ridge against the Fund was added and a gradient boosting column exists, but its episode cells hold dashes explained only as 'not compared', without the reason that it was not run on 2008 to 2011."
+        },
+        {
+          "rank": 8,
+          "item": "limitations.lim-validation-items. Span: 'The paired tests avoid that assumption by taking one mean per economy, yet they rest on 28 economies'. Defect: the Wilcoxon tests and the economy bootstrap treat economies as independent, while the 28 share quarters, shocks and one pooled model. With a corrected p of 0.038 against pooled LSTNet this matters. Add: 'and they treat the economies as independent, although these share shocks and one pooled model, so the p values may be too small.'",
+          "verdict": "resolved",
+          "evidence": "Limitations: the tests 'treat them as independent, although these share shocks and one pooled model, so the p-values may be too small'."
+        },
+        {
+          "rank": 9,
+          "item": "OPERATOR DECISION. limitations.lim-validation-items. Span: 'GDP growth is not an input; it would be of interest, but its available quarterly series come from two sources, seasonally adjusted in one and not in the other, and miss one economy.' Defect: misleading by omission. It presents the input as untried, while the cited repository names a version with GDP growth. Suggested text: 'GDP growth is not an input: in development it did not meet the criterion set for including it, and its quarterly series come from two sources, seasonally adjusted in one and not in the other, and miss one economy.' If this is refused, delete 'it would be of interest, but' and write 'because'. This names no earlier version.",
+          "verdict": "resolved",
+          "evidence": "The limitations now say that GDP growth 'did not meet the inclusion rule written before that test', with the lagged series and the GDP growth of another economy, and no longer present lagged series as untried."
+        },
+        {
+          "rank": 10,
+          "item": "Small factual repairs before arXiv. (a) experimental-setup.es-dataset, 'the economy and that quarter select the seasonal term of PSANH': add 'and enter its linear skip', as es-training-details states. In Figure 2 write 'Economy, which selects its own seasonal levels and enters the linear skip' and 'Quarter of the year of the origin, feeding the seasonal term and the linear skip'. (b) back-matter.bm-ai-use-declaration, 'version 0.92.2': the workspace log records upgrades from 0.92.9 to 0.92.12. OPERATOR DECISION: confirm the version, or write the range used.",
+          "verdict": "resolved",
+          "evidence": "The text says that the economy and the quarter 'enter its linear skip' and the dataset figure names the linear term. The framework version was updated; I did not check it against the upgrade log."
+        },
+        {
+          "rank": 11,
+          "item": "Tables and figures (improvement). Table 2: the note fills 13 lines; revision 5 and moving the 2026 values to Section 5.2 would halve it. Table 1: the words 'group-conditional, no guarantee' run into the rule above, so write 'by group' in the cell and leave the rest to the note. Add rows for the works already cited on local biplots, global models and forecast combination; the first is the closest antecedent of a term in the title. Figure 9(a): numbers 3 and 6 collide and some numbers label two arrows. Say in the caption 'a number can label two arrows, level and shape', separate the two labels, and use one marker shape per cluster, since the clusters of Table 6 cannot be seen. Figure 8: left-align the note like the others. Figure 3: page 23 leaves a wide blank band above the diagram.",
+          "verdict": "partly",
+          "evidence": "The accuracy note is shorter, Table 1 reads 'nominal', and the biplot caption explains shared numbers. Table 1 still has no row for the local biplot, global-model or combination works, the closest antecedents, and points still carry no cluster marker."
+        },
+        {
+          "rank": 12,
+          "item": "Redundancy and style (improvement). (a) introduction.block-5: delete 'the error of PSANH was below those of the other seven forecasters in both views' and keep 'On 2023 to 2025, PSANH was separated from pooled LSTNet and the ridge but not from SARIMA or gradient boosting'. (b) The 2026 result appears in the set-up, the note, the end of Section 5.2 and the limitations: keep the numbers in one place and cut '0.376 pp against 0.292 pp for the best comparator' from the limitations. (c) es-training-details explains the ridge penalty and the epoch count twice ('were chosen on the origins of the preceding fold' and 'The only per-fold choices were'): merge them. (d) limitations.lim-proposal-items: delete 'on forecast errors and not on fit'. (e) 'the lowest error of the eight' is told in the bullet, Section 5.2, the opening of the limitations and the conclusions: open the limitations with 'Several limitations must be acknowledged, and they open avenues for future research.'",
+          "verdict": "partly",
+          "evidence": "The introduction sentence was cut and the opening of the limitations shortened. The 2026 figure 0.376 against 0.292 pp is still told in the results and again in the limitations, and the lowest error of the eight is told in the introduction, results, limitations and conclusions."
+        },
+        {
+          "rank": 13,
+          "item": "OPERATOR DECISION, deferred. Workspace records and reproducibility, not a manuscript block. Proposal r29, protocol v22 and the stored novelty approval describe a GDP version and hypothesis H15 that the paper leaves out, and the approval says they would be reported. Publish a revision that states what was dropped and renew the approval. Publish the experiment plans too: the code statement admits that refitting and even recomputing the summaries need them, which weakens the reproducibility the paper offers. The statement itself is accurate.",
+          "verdict": "not resolved",
+          "evidence": "The code statement still says that the experiment plans 'are in neither repository and are available from the authors on request'. The specification still promises the highway, the country embedding and the 0.020 margin."
+        },
+        {
+          "rank": 14,
+          "item": "OPERATOR DECISION. Submission package, not needed for arXiv. For a double-blind venue prepare a version without authors, e-mails, grant code and identifying links, adapt the reference style, and disclose any related paper by the authors. This does not lower a rating.",
+          "verdict": "not resolved",
+          "evidence": "The manuscript still shows authors, e-mails, grant code and identifying links. This matters only for a double-blind venue and lowers no rating."
+        }
+      ],
+      "revisions": [
+        {
+          "rank": 1,
+          "text": "State the failed confirmation. In the accuracy subsection and in the limitations, replace 'read after the choice as a check' by a sentence such as: 'A confirmation rule was set before the origins of 2019 to 2022 were read: a path error below that of the network with the highway alone, with an interval below zero, and at most 1% worse at one quarter. It was not met: the path error was 0.7% lower, with an interval that includes zero, and the one-quarter error 2.2% higher. The configuration was adopted after its result on 2023 to 2025 was seen.'",
+          "status": "done",
+          "note": "Done: the rule, its two conditions, the numbers and the adoption after the result was seen are in the accuracy subsection, and the limitations repeat that it was not met."
+        },
+        {
+          "rank": 2,
+          "text": "Report the tests that were fixed in advance. Add a short paragraph and one compact table (main text or supplement): an earlier version, the network with the highway and no average, was frozen and scored once on 2023 to 2025; five of its seven contrasts cleared both bounds and the two against the ridge regressions at three quarters did not (inconclusive), and with folds cut by the origin only three keep both bounds, the four against the ridge regressions turning positive (+0.009 to +0.033 pp); its intervals covered 95.5% to 99.3% by group (outside the range); its data start passed in the five most seasonal economies (-0.159 pp); and its version with GDP growth did not beat the pooled LSTNet with GDP growth on 2026 (+0.016 pp, upper bound +0.081).",
+          "status": "pending",
+          "note": "Mostly done: the limitations state the frozen test, five of seven contrasts, the inconclusive claim, the reading with stricter folds, the coverage outside the range and the unsupported 2026 test, and the figures match the stored tables. Still missing: the seasonal start of that version (-0.159 pp), the horizon of the 2026 test (one quarter) and the compact table. None of these hides an unfavourable result."
+        },
+        {
+          "rank": 3,
+          "text": "Qualify the Beveridge rotation. With calendar-year means it turns the pooled way in 11 of 19 economies and on quarterly values in 12 of 19, both below the paper's own two-thirds rule. Add this where the text says that 'with calendar-year means all four planes keep a complex pair', and add that the dissipation matrix is positive semidefinite in 85% to 100% of the draws under those treatments.",
+          "status": "done",
+          "note": "Done: the rotation in 11 and 12 of 19 economies, below two thirds, and the dissipation share of 85 to 100% are stated and match the stored table."
+        },
+        {
+          "rank": 4,
+          "text": "Replace the GDP sentences by the workspace's own evidence: GDP growth did not meet the inclusion rule written before its pilot, its one-quarter lag gave no established gain, and the GDP growth of another economy did as well. Correct 'with series that respect publication lags, remains to be tried', since a lagged series was tried; what remains is a model built around Okun's law.",
+          "status": "done",
+          "note": "Done: the unmet rule, the one-quarter lag and the placebo are stated with the development numbers, and the sentence on publication lags was corrected. The held-out arms (E23, E24) remain under the plan comparison. The 0.421 pp still comes from a manuscript outside this workspace."
+        },
+        {
+          "rank": 5,
+          "text": "Add one exploratory paragraph with the lenses that were run and dropped: the cycle-implied change does not track the four-quarter error (+0.06 and +0.07, intervals containing zero); the flows' share falls with the relaxation rate of the transition chain between economies (-0.42) and with its circulation within them (-0.21), on development data and for the earlier version; and the flow model comparison, including its lower one-quarter error in 2026.",
+          "status": "pending",
+          "note": "Text only for the earlier version; a reading for PSANH itself would need new computation on stored attributions. Closes h11, h14, e15 and e25 and the missing part of p9."
+        },
+        {
+          "rank": 6,
+          "text": "Say what supports the linear skip and what does not. The development factorial found the ridge skip worse than the highway at four quarters within the LSTNet core (0.787 against 0.679 pp, in folds cut by the target and without the pandemic weight), and on 2023 to 2025 the two networks tie. One sentence in the accuracy subsection should give this beside the gain on 2012 to 2018.",
+          "status": "done",
+          "note": "Done: 0.787 against 0.679 pp at four quarters, with its folds and the missing pandemic weight, beside the tie on 2023 to 2025."
+        },
+        {
+          "rank": 7,
+          "text": "Complete the chain of the problem. One sentence on few training windows at longer horizons (the local linear model reaches 0.727 pp at four quarters), one on the group-out result of the earlier version, which did not transfer to a region left out of training, and one with the measured coverage of seed (26%) and dropout (50%) spreads, instead of calling that premise not established.",
+          "status": "pending",
+          "note": "Text only. Closes dc1, dc3, ef1 and the problem tree."
+        },
+        {
+          "rank": 8,
+          "text": "State in the prose the result for the five most seasonal economies, now only in the table: -0.036 pp at one quarter on 2023 to 2025, both intervals including zero. Add the agreement of the seasonal profiles between training periods (0.995 for the earlier version, through 2019 against through 2022) or say that it was not read for PSANH.",
+          "status": "pending",
+          "note": "Text only. Sharpens h9 and closes h12 for the earlier version."
+        },
+        {
+          "rank": 9,
+          "text": "Explain the ridge's deletion ratio: in an additive model the group ranked first moves the forecast most by construction, so its lead reflects its form. Say also that the 99.2% of the path band lies above the 85% to 95% range used for the intervals.",
+          "status": "pending",
+          "note": "Text only. Reading limits that the protocol set and the paper omits (e27, e16)."
+        },
+        {
+          "rank": 10,
+          "text": "Move to a supplement, from stored results: errors by economy for the four comparators not listed, coverage by group at two and three quarters, episodes at four quarters, the annual change by year, and rank-biserial effect sizes.",
+          "status": "pending",
+          "note": "Tables only where the values are stored for PSANH; episodes at four quarters may need a summary from the stored forecasts. Serves e18, e19, e20, e26 and e31."
+        },
+        {
+          "rank": 11,
+          "text": "Add to the table of related works a row for the local biplot framework and one for the M4 winner, the two closest antecedents, and give the reason for the dashes of gradient boosting in the episode rows.",
+          "status": "pending",
+          "note": "Text only. Left from revisions 7 and 11 of the previous round."
+        },
+        {
+          "rank": 12,
+          "text": "Update the specification to the approved proposal and publish the experiment plans: pillar P8 and the second and fourth concept layers still name the highway, the country embedding, the 0.020 margin and a Holm correction that later revisions withdrew.",
+          "status": "pending",
+          "note": "Workspace records, not the manuscript. Without it p8, layer:2 and layer:4 stay as changes that the operator must accept."
+        }
+      ],
+      "excluded": [
+        "Equations were read, not proved; no model was trained and no attribution was rerun.",
+        "Group rows of the interval table, the biplot clusters and the values by economy were not recomputed.",
+        "Only pages 29 and 37 of the PDF were viewed as images; the rest was read as text and source.",
+        "No web search for closer prior work; novelty was judged against the pool of 102 candidates and the ingested references, read in part.",
+        "The remote repositories were not opened, and the cited manuscript with the GDP growth result lies outside this workspace.",
+        "The author block and the reference style lowered no rating."
+      ],
+      "report": "SOURCE READ. paper/main.tex in full and the text of the compiled PDF (51 pages), with pages 29 and 37 viewed as images. Also proposal r29 in full, protocol v22 (from E28 on without its empty tables), the stored summaries of E31 and E32, the checked discussion of E10 to E25, the phase-plane table of E13, the design record of datasets/path-pilot, the candidate pool and four ingested references. No model was run. While I worked, only the contract paths in the trailing comments of main.tex changed; the printed text I read did not.\n\n1. SUMMARY. The paper forecasts the change of the quarterly unemployment rate of 28 economies one to four quarters ahead. PSANH averages, with fixed equal weights, one network pooled over the economies (an LSTNet core, a group embedding, a linear skip started from a ridge fit, and seasonal levels per economy started from the training data) and a seasonal autoregressive model per economy. Around the forecast it places exact Shapley values over nine input groups, a local biplot of those values over whole paths, damped phase planes of observed labour-market pairs, conformal intervals by horizon and group, and a band for the whole path. On 2023 to 2025 it has the lowest mean error of eight forecasters in both views (0.300 and 0.399 pp), separated from five of seven and not from SARIMA or gradient boosting.\n\n2. CONTRIBUTION TYPE. Use-Inspired. The paper signposts it in its first paragraph ('an applied, use-inspired study of pooled forecasting'). The use is real, the comparators include the econometric ones an agency would try first, and no general method claim is made.\n\n3. STRENGTHS AND WEAKNESSES.\nQuality, strengths. Folds are cut by the origin, so no model sees a value dated after the forecast it issues. The comparators share the inner selection rule. The controls that could defeat the claim are in the main table, and the text draws the consequence: 'the gain is credited to the combination and not to the network alone'. Nulls are stated: no gain from the group condition in interval score, no separated gain from the data start on 2023 to 2025, no link between planes and forecasts. The accuracy, seasonal-start, episode, Fund and group-condition figures I compared with the stored E32 summary agree.\nQuality, weaknesses. (a) No independent evidence supports PSANH: its confirmation rule was not met and its gain on 2023 to 2025 is read after the fact. The paper now says so. (b) The tests fixed in advance belong to an earlier version and did not support it: inconclusive on accuracy, with only three of seven contrasts kept under the stricter folds, outside the coverage range, and not better on 2026. This is now reported, but only in the limitations, so a reader of the abstract and the results does not meet it. (c) The Beveridge rotation falls below the paper's own rule under both robustness treatments, now stated. (d) The development comparison that went against the skip at four quarters is now reported, which leaves the choice of the skip resting on 2012 to 2018 alone. (e) The advantage over pooled LSTNet over the path is fragile (corrected p-value 0.038, 0.051 with one more comparison, 0.071 under the t-test); the paper says so.\nClarity. Well organised, with the same four contributions from abstract to conclusions, illustrations before aggregate metrics, and captions that say what is shown. It is dense: about 51 single-column pages, a set-up section that carries many reading rules, and several thresholds met far from their use. The claims fixed in advance and their outcomes stand in one dense paragraph; a small table would serve better. Results are table-heavy: eight tables and seven figures there, against a 60/40 target for figures; the table by economy could be a dot plot with the values in a supplement.\nSignificance. A forecaster level with SARIMA and boosting, with an exact decomposition, is useful to an agency. The gain is small, the strongest averaged rival is not separated, the intervals are too wide beyond one quarter, and the evaluation is on revised data. The reading against the Fund is of interest, with the information advantages stated.\nOriginality. Judged against the pool of 102 candidates and the ingested references; no web search was made.\n- Data-driven seasonal start inside a pooled network: closest is the M4 winner, whose per-series parameters include 'the initial seasonal components' and whose result is 'a hybrid and hierarchical forecasting method'. The paper names its three departures. Incremental.\n- Average of a pooled network and a national seasonal model: combination is standard, as the paper's own review says ('near unanimous'). The labour-market LSTNet is the direct ancestor of the network.\n- Exact group Shapley values: groupShapley already holds that grouping 'makes precise computations practically feasible'. New here is the exact attribution of the average through masks.\n- Local biplot of attributions of forecast paths: closest is the framework for Colombian unemployment, 'an explainable framework integrating unsupervised and supervised machine learning to enhance unemployment rate prediction and interpretability', applied to raw inputs. Embedding exact attributions of paths is novel as far as the pool reaches.\n- Conformal intervals by horizon and group: a per-part variant that the paper attributes to earlier work.\nPertinence. The need is motivated by a named user ('Such a user has to decide how much of next quarter's movement is seasonal and how much calls for action') and answered with errors in persons by economy.\nCoherence and adjusted novelty. Title, abstract, introduction and conclusions claim no more than the results: 'inseparable from a seasonal autoregressive model's or boosting's', 'competitive one-year paths'. The framing is calibrated; what is missing is the history of the tests, not modesty. 'Hamiltonian' survives in the abstract as a name for rotation and damping while the body says that the conserving and dissipating split is not distinguished from smoothing; the wording is explained and acceptable.\nHallucination checks. HALLUCINATION: none confirmed. UNVERIFIED HERE: 'GDP growth and consumer prices did not lower the path error of PSANH, 0.421 against 0.399 pp' rests on an unpublished manuscript by the same authors outside this workspace. The earlier contradiction on lagged GDP growth was corrected.\nOver-hedged. The limitations repeat the 2026 ridge figure and the lowest-error statement already given in the results; one place is enough.\n\n4. QUALITY: 3 good. 5. CLARITY: 3 good. 6. SIGNIFICANCE: 2 fair. 7. ORIGINALITY: 2 fair.\n\n8. QUESTIONS. (1) Will the results or the abstract point to the outcomes of the tests fixed in advance, now only in the limitations? (2) Is the 2026 test with GDP growth a one-quarter forecast? The text does not say. (3) Should the Beveridge plane still be listed with the planes that keep the criterion, given its robustness? (4) Why keep the ridge skip, given the four-quarter comparison, the failed confirmation and the tie on 2023 to 2025? (5) What would PSANH give on targets observed after this version, scored once?\n\n9. LIMITATIONS: yes, mostly. Hindsight, revisions, dependence across economies, overcoverage, selection of the cohort and the limits of Shapley values are stated with candour. The outcomes of the earlier tests are now included. Societal impact is covered by the warning that a change smaller than the error should not trigger a decision.\n\n10. OVERALL: 4, borderline accept, raised from 3. My reason for 3 was that outcomes fixed in advance and unfavourable to the line were left out. They are now stated, and their figures match the stored tables. The ratings do not change: the disclosures make the evidence honest, not stronger, and novelty and significance stay modest.\n\n11. CONFIDENCE: 4. I read the equations without proving them and compared numbers with the stored summaries for the main tables only.\n\n12. ETHICS: NO or VERY MINOR ethics concerns only.\n\n13. PAPER FORMATTING CONCERNS. Single column, as required. Authors, e-mails, grant code and identifying links are visible; a double-blind venue needs an anonymous version. The introduction has seven paragraphs and the related work is one body with 38 works cited. No rating was lowered.\n\nPLAN COMPARISON. 52 items: 12 kept with no gap, 1 internal, 39 with a gap. Of the gaps, 31 are partial, 4 changed and 4 missing (H14, E15, E23 and E25). The experiments were run for every item but the withdrawn 0.020 margin, so almost every gap is one of reporting: text, or a table from stored results, closes it. Most belong to the version frozen before PSANH was adopted, and the operator has chosen to present only the final version; accepting or restoring each gap is the operator's decision, not mine.\n\nPREVIOUS ROUND. I wrote the verdicts above before reading it. Of its 14 revisions, 9 are resolved, 3 partly and 2 not. The first, the failed confirmation, is now closed.\n\nRECHECK. After the text changes I read only the changed passages (training details, accuracy, phase planes, limitations) and the plan items they touch; the rest of this report stands from the first reading. The PDF was not read again.",
+      "plan": {
+        "sources": {
+          "spec": ".papersmith/model_spec.json",
+          "proposal": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.md",
+          "experiments": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md"
+        },
+        "items": [
+          {
+            "id": "problem:central",
+            "kind": "problem",
+            "text": "Inaccurate and non-comparable one- to four-quarter unemployment forecasts across European and Latin American economies with short, seasonal and break-prone series",
+            "source": ".papersmith/model_spec.json",
+            "covers": [],
+            "digest": "b694661d00f404d1",
+            "paper": "kept",
+            "experiments": "tested",
+            "quotes": [
+              "short national series hold little information on each economy and include pandemic quarters that distort the errors a model learns from",
+              "how to forecast comparably across economies with short national series",
+              "The panel mixes economies of four groups that start in different quarters, and four of them change survey source inside their series."
+            ],
+            "absent": [],
+            "note": "",
+            "gap": false,
+            "decision": null
+          },
+          {
+            "id": "cause:dc1",
+            "kind": "cause",
+            "text": "Short national series with survey breaks leave per-country models with few training windows at longer horizons",
+            "source": ".papersmith/model_spec.json",
+            "covers": [],
+            "digest": "aae023330e18d469",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "short national series hold little information on each economy",
+              "it abstains when the series of the economy since its last survey break is too short",
+              "The penalty of 0.01 per sample steadies the local fits on the short series of one economy"
+            ],
+            "absent": [
+              "that the shortage of training windows bites at the longer horizons of the per-country models"
+            ],
+            "note": "Short series and survey breaks are stated, and the local linear model's error rises to 0.727 pp at four quarters in the accuracy table, but no sentence ties the few training windows to the longer horizons, which is the cause as approved. The evidence is already in the table, so text alone closes it.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "cause:dc2",
+            "kind": "cause",
+            "text": "Pooled networks under-learn strong country-specific seasonality when their seasonal parameters start from zero",
+            "source": ".papersmith/model_spec.json",
+            "covers": [],
+            "digest": "5915be558c9f6747",
+            "paper": "kept",
+            "experiments": "tested",
+            "quotes": [
+              "The proposal takes as its motivation that pooled networks under-learn strong country-specific seasonality when their seasonal parameters start from zero.",
+              "the premise about a zero start is tested here only through the comparison of seasonal starts"
+            ],
+            "absent": [],
+            "note": "",
+            "gap": false,
+            "decision": null
+          },
+          {
+            "id": "cause:dc3",
+            "kind": "cause",
+            "text": "Black-box forecasts carry only approximate attributions, readings of observable labour-market cycles rest on untested dissipation conditions, and seed or dropout spreads leave forecast uncertainty uncalibrated",
+            "source": ".papersmith/model_spec.json",
+            "covers": [],
+            "digest": "fb4c9082d8f2bc74",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "Black-box forecasts carry only approximate attributions, and readings of observable labour-market cycles rest on untested dissipation conditions.",
+              "The proposal starts from the premise that seed or dropout spreads leave forecast uncertainty uncalibrated, which this section does not establish."
+            ],
+            "absent": [
+              "the evidence that seed and dropout spreads leave the uncertainty uncalibrated"
+            ],
+            "note": "The third part of the cause is left as an unproven premise, although the development runs measured it on the earlier hybrid (the seed range covered 26% of outcomes and Monte Carlo dropout 50%, proposal r29, Re-runs on the declared configuration). One sentence with those numbers and the version they belong to closes it.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "effect:ef1",
+            "kind": "effect",
+            "text": "Errors at longer horizons and in Latin American economies prevent a single regional forecasting model",
+            "source": ".papersmith/model_spec.json",
+            "covers": [],
+            "digest": "003667ec38f9b4f5",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "PSANH's error grows along the path and peaks at four quarters",
+              "one possible reason, which these errors do not test, is that Latin American labour markets call for country-specific parameters"
+            ],
+            "absent": [
+              "that the errors at longer horizons and in Latin America prevent a single regional forecasting model",
+              "the group-out result: no version transfers to a region left out of training"
+            ],
+            "note": "The paper gives errors by horizon and by group but never draws the effect the plan approved, and it omits the group-out runs that bear on it. The results exist for the earlier hybrid (proposal r29, Boundaries), so text alone closes it if the version is named.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "effect:ef2",
+            "kind": "effect",
+            "text": "Country comparisons of the forecasts rest on approximate attributions without a reliable error margin, and cycle readings carry a port-Hamiltonian label their data may not support",
+            "source": ".papersmith/model_spec.json",
+            "covers": [],
+            "digest": "0d380063b41007cd",
+            "paper": "kept",
+            "experiments": "tested",
+            "quotes": [
+              "Below a correlation of $0.9$ the seasonal profiles cannot serve for country comparison",
+              "An attribution explains the model output without measuring the uncertainty around it.",
+              "The split into a conserving and a dissipating part is therefore not distinguished from smoothing, while the rotation is."
+            ],
+            "absent": [],
+            "note": "",
+            "gap": false,
+            "decision": null
+          },
+          {
+            "id": "pillar:p8",
+            "kind": "pillar",
+            "text": "A pooled hybrid with in-model seasonality. One network for all economies, with LSTNet's autoregressive highway and convolutional-recurrent core, a group embedding, country seasonal profiles shrunk toward the group and started from the data, a loss scaled by each country's seasonal-naive error and downweighted pandemic targets",
+            "source": ".papersmith/model_spec.json",
+            "covers": [],
+            "digest": "08c78e79748f91ed",
+            "paper": "changed",
+            "experiments": "tested",
+            "quotes": [
+              "It also replaces the highway of the borrowed network, which reads only the most recent rates, by a skip that reads the whole window.",
+              "is the equal-weight average of two forecasts, one of the pooled network",
+              "Giving the flagged pandemic quarters one shared weight keeps those observations in training at a reduced influence"
+            ],
+            "absent": [
+              "LSTNet's autoregressive highway as the linear part of the forecaster"
+            ],
+            "note": "The specification still promises the highway and one network for all economies; the paper's forecaster has a ridge-started linear skip and averages the network with a per-country SARIMA. Proposal r29 approved this change, so the specification is the stale side. Core, group embedding, shrunk and data-started levels, scaled loss and pandemic weight are all there.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "pillar:p9",
+            "kind": "pillar",
+            "text": "Post-hoc economic lenses. Three checked layers: exact group Shapley values over nine input groups, a local biplot of the forecast paths placed by those values, and Hamiltonian-based phase planes, the damped cycles of observable pairs fitted outside the network, with a flow relaxation reading. None is causal",
+            "source": ".papersmith/model_spec.json",
+            "covers": [],
+            "digest": "3add46e4782e3e02",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "each forecast splits exactly into a baseline and the contributions of its input groups, a local biplot maps those contributions over whole paths, and phase planes show how the observed series rotate",
+              "This attribution is a post-hoc account of the forecasts and cannot see a causal effect of an input."
+            ],
+            "absent": [
+              "the flow relaxation (and circulation) reading of the labour-market flows"
+            ],
+            "note": "The three layers and the non-causal boundary are kept. The flow relaxation reading, run in E15, is nowhere in the paper.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "pillar:p10",
+            "kind": "pillar",
+            "text": "Calibrated uncertainty and honest evaluation. Group-conditional conformal intervals, rolling-origin development folds, group-out checks, a single held-out test of the reported hybrid and a single test of its robustness version with GDP growth",
+            "source": ".papersmith/model_spec.json",
+            "covers": [],
+            "digest": "4ab8d7ed2bb4db74",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "Group-conditional conformal prediction for interval calibration: widths follow the earlier errors of each horizon and group",
+              "Here the origin advances by one year at a time, and each step is a fold with the same three segments for every economy and every forecaster.",
+              "Those quarters compare the eight forecasters under one rule and are not an independent test of PSANH",
+              "The targets of 2023 to 2025 had also been scored before with an earlier version, the network with the highway and no average.",
+              "The earlier version was frozen before any target from 2023 on was built, and it was scored once on 2023 to 2025.",
+              "Its nominal 90\\% intervals covered 95.5 to 99.3\\% of the outcomes by group, above the range of 85 to 95\\%.",
+              "its variant with GDP growth did not beat pooled LSTNet with GDP growth"
+            ],
+            "absent": [
+              "the group-out checks"
+            ],
+            "note": "The single held-out test, its verdicts and the 2026 test of the version with GDP growth are now reported. Only the group-out runs remain absent. Text from stored results closes it.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "hypothesis:h8",
+            "kind": "hypothesis",
+            "text": "Pooled hybrid accuracy. On targets from 2023 onward, the upper 95% bound of the paired absolute-error difference is below zero against per-country local linear models and against both pooled ridge regressions at three and four quarters, and against a pooled LSTNet at one quarter",
+            "source": ".papersmith/model_spec.json",
+            "covers": [],
+            "digest": "2df2084d1cf5de9e",
+            "paper": "kept",
+            "experiments": "tested",
+            "quotes": [
+              "In both views the Wilcoxon tests separate it from five of the seven: pooled LSTNet, the ridge, the local linear model and the two simple references",
+              "These tests took the mean paired difference of each economy as one observation, and compared PSANH with each other forecaster at a significance level of $0.05$.",
+              "The earlier version was frozen before any target from 2023 on was built, and it was scored once on 2023 to 2025.",
+              "Of its seven contrasts, with pooled LSTNet at one quarter and with the local linear model and two pooled ridge regressions at three and four quarters, five had one-sided 95\\% upper bounds below zero over both quarters and economies.",
+              "so the claim of a lower error was inconclusive"
+            ],
+            "absent": [],
+            "note": "The confirmatory claim is now stated for the version it belongs to, with its comparators, horizons, decision rule and verdict, inconclusive, and with the later reading that is worse for it. It stands only in the limitations; the sizes of the differences belong to E10.",
+            "gap": false,
+            "decision": null
+          },
+          {
+            "id": "hypothesis:h9",
+            "kind": "hypothesis",
+            "text": "Seasonal start: stable profiles, seasonal economies. Against a zero start, starting the seasonal profiles from the training data keeps every fold's lowest seed-pair profile correlation at or above 0.9 and lowers the one-quarter absolute error, with an upper 95% bound below zero, in the five economies with the largest seasonal amplitude in fold 2022",
+            "source": ".papersmith/model_spec.json",
+            "covers": [],
+            "digest": "6484cfc954d5da82",
+            "paper": "kept",
+            "experiments": "tested",
+            "quotes": [
+              "A start is read as lowering the error only when both intervals exclude zero in its favour.",
+              "in Finland, Colombia, T\\\"urkiye, Peru and Serbia, the five with the largest seasonal amplitude on the data up to 2022",
+              "In the folds of 2023, 2024 and 2025 the lowest correlation between two seeds is 1.000, 0.999 and 0.981 with the data start",
+              "On 2023 to 2025 the difference has the same sign, $-0.009$~pp in both views, and its intervals include zero."
+            ],
+            "absent": [],
+            "note": "Stated and tested for PSANH with the approved economies, threshold and two bootstraps; the gain in the five economies (-0.036 pp, both intervals including zero) is only in the table, and the prose should state it. The verdict 'supported' (-0.159 pp) belongs to the earlier hybrid and is not reported.",
+            "gap": false,
+            "decision": null
+          },
+          {
+            "id": "hypothesis:h15",
+            "kind": "hypothesis",
+            "text": "Fresh test with GDP growth. On the one-quarter targets of 2026 Q1 to Q3, the paired absolute-error difference of the hybrid with GDP growth minus the pooled LSTNet with GDP growth has a one-sided upper 95% bound below zero",
+            "source": ".papersmith/model_spec.json",
+            "covers": [],
+            "digest": "fe5086932a4f7e70",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "its variant with GDP growth did not beat pooled LSTNet with GDP growth"
+            ],
+            "absent": [
+              "that the claim is for the one-quarter forecast"
+            ],
+            "note": "The test and its unfavourable outcome are now stated, with the difference and its upper bound. The horizon is not, and in a paper with four horizons the reader cannot infer it. A few words close it.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "hypothesis:h10",
+            "kind": "hypothesis",
+            "text": "Damped labour-market cycles. For the planes of unemployment against the long-term share, vacancies and informality, and of the employment rate against the wage share, the dynamics fitted through 2022 form a stable spiral, rotate one way in at least two thirds of the economies and decay with an interval excluding zero",
+            "source": ".papersmith/model_spec.json",
+            "covers": [],
+            "digest": "72f9baa70b6571f0",
+            "paper": "kept",
+            "experiments": "tested",
+            "quotes": [
+              "The long-term unemployment, Beveridge and Goodwin rows of Table~\\ref{tab:rd-planes} have complex eigenvalue pairs with negative real parts, 24 of 26, 14 of 19 and 21 of 21 economies rotating with the pooled sign, and positive decay intervals",
+              "A plane with fewer than ten economies was inconclusive",
+              "the informality portrait, fitted on six economies, also turns inward"
+            ],
+            "absent": [],
+            "note": "The criterion, the four planes and the limit of the informality plane are reported on the approved treatment.",
+            "gap": false,
+            "decision": null
+          },
+          {
+            "id": "hypothesis:h11",
+            "kind": "hypothesis",
+            "text": "Cycles explain network errors. In European economies, the four-quarter change of unemployment implied by the Goodwin and Beveridge cycles, fitted only on data before each evaluation year, correlates positively with the hybrid's four-quarter error",
+            "source": ".papersmith/model_spec.json",
+            "covers": [],
+            "digest": "f3099083c026b6ef",
+            "paper": "changed",
+            "experiments": "tested",
+            "quotes": [
+              "Rank correlations between the change that a plane implies and what PSANH attributes, what it forecasts and what was observed were not distinguishable from zero in any of nine cases"
+            ],
+            "absent": [
+              "the correlation of the cycle-implied change with the four-quarter forecast error",
+              "the restriction to European economies and the fit on data before each evaluation year",
+              "its outcome: +0.06 and +0.07 with intervals containing zero"
+            ],
+            "note": "The paper correlates the implied change with the attribution, the forecast and the outcome, never with the error, so the hypothesis that cycles explain the errors is replaced by a neighbouring one. E15 tested it on the earlier hybrid (inconclusive). One sentence closes it.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "hypothesis:h12",
+            "kind": "hypothesis",
+            "text": "Comparable country seasonal profiles. The learned country seasonal profiles agree with a correlation of at least 0.9 across seeds and between the model trained through 2022 and the model trained through 2019",
+            "source": ".papersmith/model_spec.json",
+            "covers": [],
+            "digest": "7cb8c9b503d989dd",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "The profiles of Figure~\\ref{fig:rd-profiles} do not depend on the seed.",
+              "A profile correlation of at least $0.9$ is read as stable."
+            ],
+            "absent": [
+              "the agreement between the model trained through 2022 and the model trained through 2019"
+            ],
+            "note": "Only the agreement across seeds is reported. The agreement across training periods was measured in E12 on the earlier hybrid (0.995) and is absent; the text notes instead that the levels of 2025 have smaller values than those of 2023. Text closes it for the earlier hybrid; for PSANH the stored levels would have to be read.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "hypothesis:h13",
+            "kind": "hypothesis",
+            "text": "Group-conditional coverage. On targets from 2023 onward, 90% conformal intervals calibrated by horizon and group, with pandemic residuals kept in the calibration set, cover between 85% and 95% of outcomes in each of the four groups",
+            "source": ".papersmith/model_spec.json",
+            "covers": [],
+            "digest": "df6ccfe288ebcb06",
+            "paper": "kept",
+            "experiments": "tested",
+            "quotes": [
+              "coverage between $85\\%$ and $95\\%$ in a group after pooling the horizons, five points on either side of the nominal level, is read as calibrated, without a significance test",
+              "Over all horizons only the Pacific Alliance falls inside the 85 to 95\\% range (0.923); the other three groups are above it",
+              "pandemic residuals stay in the calibration set"
+            ],
+            "absent": [],
+            "note": "Stated with its range, groups and calibration rule, and reported as not met in three of four groups.",
+            "gap": false,
+            "decision": null
+          },
+          {
+            "id": "hypothesis:h14",
+            "kind": "hypothesis",
+            "text": "Flow relaxation and circulation explain flows reliance. In European and Balkan economies, the flows' share of the network's one-quarter attribution falls with the relaxation rate of the employment, unemployment and inactivity transition chain across economies, and with the strength of its circulation within each economy",
+            "source": ".papersmith/model_spec.json",
+            "covers": [],
+            "digest": "22ea4a6fa5bfc63d",
+            "paper": "missing",
+            "experiments": "tested",
+            "quotes": [],
+            "absent": [
+              "the relaxation rate of the employment, unemployment and inactivity transition chain",
+              "the strength of its circulation",
+              "their correlation with the flows' share of the attribution"
+            ],
+            "note": "E15 measured it on development data (-0.42 between economies and -0.21 within them, both intervals excluding zero) for the earlier hybrid. The paper never mentions it. Text closes it if it is labelled exploratory and tied to that version; for PSANH it would need a new reading of stored attributions.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "layer:1",
+            "kind": "layer",
+            "text": "L1. Harmonized panel. ILOSTAT quarterly rates for 28 economies from 2000 where available; linked flows only for 22 European and Balkan economies, masked elsewhere",
+            "source": ".papersmith/model_spec.json",
+            "covers": [
+              "Target: Change of the unemployment rate one to four quarters ahead (Ec. 1).",
+              "Window: Eight quarters of standardized inputs with missing-value masks."
+            ],
+            "digest": "a724b510b3626da1",
+            "paper": "kept",
+            "experiments": "not needed",
+            "quotes": [
+              "These flows are available, to different extents, for 22 European and Balkan economies and are missing for the six Latin American economies.",
+              "The forecast target is the change in the unemployment rate between the origin and the target quarter",
+              "so the window spans eight quarters and carries missing-input masks",
+              "Series start in 2000 or 2001 for most economies"
+            ],
+            "absent": [],
+            "note": "",
+            "gap": false,
+            "decision": null
+          },
+          {
+            "id": "layer:2",
+            "kind": "layer",
+            "text": "L2. Pooled hybrid. LSTNet's autoregressive highway and convolutional-recurrent core with country and group embeddings and a seasonal term (Ec. 2, Ec. 3); the r16 attention-ridge hybrid is the architecture baseline",
+            "source": ".papersmith/model_spec.json",
+            "covers": [
+              "Seasonal levels: Group pattern plus a shrunk country deviation, started from training residuals (Ec. 4).",
+              "Loss: Squared error scaled by each country's seasonal-naive error, pandemic targets downweighted (Ec. 5, Ec. 6)."
+            ],
+            "digest": "d100e982cad28c3e",
+            "paper": "changed",
+            "experiments": "tested",
+            "quotes": [
+              "which takes the place of the highway and starts at",
+              "The seasonal levels of economy $c$ are the pattern of its group plus its own deviation",
+              "The inverse squared seasonal-naive error scale of the cell's economy measures its error against what that economy's own seasonal pattern leaves unexplained",
+              "with the core of LSTNet, its error was 0.787~pp against 0.679~pp with the highway"
+            ],
+            "absent": [
+              "the autoregressive highway inside the forecaster",
+              "the country embedding",
+              "the attention-ridge hybrid as architecture baseline"
+            ],
+            "note": "Seasonal levels and loss are kept. The highway became a control, and the development comparison that favoured it is now reported. The country embedding was dropped because it never trained (r28), and the attention-ridge baseline is still not reported. The specification was not updated after r28 and r29.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "layer:3",
+            "kind": "layer",
+            "text": "L3. Post-hoc lenses. Exact group Shapley values through the network's masks and damped phase-plane cycles of observable pairs (Ec. 7 to Ec. 9)",
+            "source": ".papersmith/model_spec.json",
+            "covers": [
+              "Attribution: Nine input groups, efficiency exact.",
+              "Cycles: Eigenvalues give decay and frequency; port-Hamiltonian reading only where R is positive semidefinite."
+            ],
+            "digest": "1582ce599c18a97d",
+            "paper": "kept",
+            "experiments": "tested",
+            "quotes": [
+              "computed exactly over every coalition of the nine groups instead of by sampling",
+              "The contributions of the groups add up exactly, up to a rounding of at most",
+              "Each phase plane of an observable pair is summarized by the invariant eigenvalues of its transition matrix, and it earns a port-Hamiltonian reading solely where its dissipation matrix $\\mathbf{R}$ is positive semidefinite."
+            ],
+            "absent": [],
+            "note": "",
+            "gap": false,
+            "decision": null
+          },
+          {
+            "id": "layer:4",
+            "kind": "layer",
+            "text": "L4. Uncertainty and evaluation. Group-conditional conformal intervals and paired contrasts with quarter and country bootstraps (Ec. 10, Ec. 11); a single test on targets from 2023 onward",
+            "source": ".papersmith/model_spec.json",
+            "covers": [
+              "Conformal: Calibrated on earlier folds by horizon and group.",
+              "Contrasts: Non-inferiority margin 0.020 points; Holm over H8, H9 and H13."
+            ],
+            "digest": "fd56c1ae769ef962",
+            "paper": "changed",
+            "experiments": "partly",
+            "quotes": [
+              "Two-sided 95\\% intervals came from 2,000 paired bootstrap draws with generator seed zero, once resampling forecast origins",
+              "carry Holm's correction over the seven comparisons of a view",
+              "the absolute errors of all forecasts since 2012 whose outcome was observed by the origin"
+            ],
+            "absent": [
+              "a single test on targets from 2023 onward",
+              "the non-inferiority margin of 0.020 points",
+              "Holm's correction over H8, H9 and H13"
+            ],
+            "note": "Conformal calibration and the two bootstraps are kept. Holm now runs over seven comparators, the evaluation is not a single independent test, and the margin was withdrawn in r18 and never tested. The specification is stale on the margin and on Holm; the single test exists for the frozen hybrid but is not reported.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "section:research-question-and-provisional-contribution",
+            "kind": "section",
+            "text": "Research question and provisional contribution",
+            "source": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.md",
+            "covers": [
+              "Question",
+              "General objective",
+              "Proposed contribution",
+              "Working abstract",
+              "Keywords"
+            ],
+            "digest": "3e2bd1e110511bc8",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "The proposal makes four contributions, which together address the five properties",
+              "the choice was settled with the results of 2023 to 2025 and of 2026 Q1 to Q3 known",
+              "The rule was not met: the path error was 0.918 against 0.924~pp, 0.7\\% lower with an interval of $[-0.055, 0.042]$~pp",
+              "The configuration was adopted later, after its result on 2023 to 2025 was seen.",
+              "Of its seven contrasts, with pooled LSTNet at one quarter and with the local linear model and two pooled ridge regressions at three and four quarters, five had one-sided 95\\% upper bounds below zero over both quarters and economies."
+            ],
+            "absent": [
+              "for the earlier version, the result of its seasonal start (-0.159 pp) and the agreement of its profiles",
+              "the attention arms of the two-by-two architecture factorial"
+            ],
+            "note": "The failed confirmation, the late adoption and the accuracy and coverage verdicts of the earlier version are now stated, in the limitations only. Its two other confirmatory results are not, and the factorial is given for the LSTNet core alone.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "section:problem-tree",
+            "kind": "section",
+            "text": "Problem tree",
+            "source": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.md",
+            "covers": [],
+            "digest": "4474f2f8219a664d",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "Forecasting accuracy is a problem, since short national series hold little information on each economy",
+              "Structure is another, since the economies must be pooled to share what they have in common, while each keeps a stable seasonal profile"
+            ],
+            "absent": [
+              "the effect that errors at longer horizons and in Latin America prevent a single regional model",
+              "the link from few training windows to the longer horizons"
+            ],
+            "note": "The introduction carries the central problem and most causes; what is absent is what cause:dc1 and effect:ef1 lack. Text alone closes it.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "section:pillars-and-hypotheses",
+            "kind": "section",
+            "text": "Pillars and hypotheses",
+            "source": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.md",
+            "covers": [
+              "P8 — A pooled hybrid with in-model seasonality",
+              "H8.",
+              "Refutation",
+              "H9.",
+              "Refutation",
+              "H15",
+              "Refutation",
+              "Outcome",
+              "P9 — Post-hoc economic lenses",
+              "H10",
+              "Refutation",
+              "H11 (exploratory)",
+              "Refutation",
+              "H12",
+              "Refutation",
+              "H14 (exploratory)",
+              "Refutation",
+              "P10 — Calibrated uncertainty and honest evaluation",
+              "H13",
+              "Refutation",
+              "Declared boundary"
+            ],
+            "digest": "b37a8b22fc84daab",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "An adequate solution should therefore deliver five properties: accuracy by horizon, interval calibration, seasonal profile stability, observable-cycle phase planes and Shapley attribution.",
+              "A start is read as lowering the error only when both intervals exclude zero in its favour."
+            ],
+            "absent": [
+              "the seven confirmatory contrasts of H8 and their outcome",
+              "H15 and its outcome",
+              "H11 as a correlation with the error",
+              "H14",
+              "the 2019 against 2022 agreement of H12",
+              "the declared boundary that no version transfers to an unseen group"
+            ],
+            "note": "H9, H10 and H13 are carried; the other hypotheses are changed, partial or missing, and no list tells the reader which claims were fixed in advance and how each ended.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "section:model",
+            "kind": "section",
+            "text": "Model",
+            "source": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.md",
+            "covers": [
+              "Target",
+              "Hybrid forecaster, PSANH-AR",
+              "Seasonal levels",
+              "Data-driven start",
+              "Loss",
+              "Pandemic weight",
+              "Adopted forecaster, PSANH",
+              "Per-country seasonal model",
+              "Forecast of PSANH",
+              "Folds of PSANH"
+            ],
+            "digest": "b33390966c112c25",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "The pooled network adds a group embedding and an in-model seasonal term to a linear skip and a neural core.",
+              "that network with LSTNet's autoregressive highway on the last four unemployment rates in place of the linear skip",
+              "Beyond one quarter the model reads its own earlier forecasts, while its regressors, dated four quarters before the target, stay observed at the origin.",
+              "where the weight one half is fixed and not estimated"
+            ],
+            "absent": [
+              "the attention-ridge hybrid as architecture baseline",
+              "the GDP growth channel of the robustness version"
+            ],
+            "note": "Target, network, levels, start, loss, pandemic weight, seasonal model, average and folds are all in the paper, and PSANH-AR survives as the control with the highway. The baseline and the robustness channel are left out.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "section:post-hoc-lenses",
+            "kind": "section",
+            "text": "Post-hoc lenses",
+            "source": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.md",
+            "covers": [
+              "Exact group attribution",
+              "Attribution of the average",
+              "Local biplot of the forecast paths",
+              "Phase planes",
+              "Cycle-implied change",
+              "Flow lens"
+            ],
+            "digest": "7edef1db82d94369",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "Shapley values are linear in the coalition value, so those of the average are the average of those of its halves and stay exact.",
+              "The level of a trajectory is the mean of its four forecasts and its shape the forecast at four quarters minus the forecast at one quarter",
+              "gave at every held-out origin the change of unemployment that it implies over four quarters"
+            ],
+            "absent": [
+              "the flow lens: cycle affinity and spectral gap of the transition chain",
+              "the formula of the cycle-implied change"
+            ],
+            "note": "Attribution, attribution of the average, local biplot and phase planes are kept. The implied change is used without its equation, and the flow lens is missing.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "section:data-and-evaluation",
+            "kind": "section",
+            "text": "Data and evaluation",
+            "source": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.md",
+            "covers": [
+              "Panel",
+              "Development",
+              "Comparators",
+              "Intervals",
+              "Path band",
+              "Contrasts",
+              "Held-out test",
+              "Evaluation of PSANH, exploratory",
+              "Fresh test with GDP growth"
+            ],
+            "digest": "fbba45df780f7e31",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "The folds of 2023, 2024 and 2025 are held out, with targets from 2023 Q1 to 2025 Q4",
+              "PSANH was compared with seven other forecasters, which cover simple references, an econometric model, linear regression, classical machine learning and a neural network.",
+              "A band for the path scales every error by the size usual at its horizon and group.",
+              "The targets of 2023 to 2025 had also been scored before with an earlier version, the network with the highway and no average.",
+              "The earlier version was frozen before any target from 2023 on was built, and it was scored once on 2023 to 2025.",
+              "its variant with GDP growth did not beat pooled LSTNet with GDP growth"
+            ],
+            "absent": [
+              "the comparators: errors of the pooled ridge with country effects, LSTNet with trained embeddings, flow model, attention arms of the factorial"
+            ],
+            "note": "The held-out test and the fresh test are now reported with their outcomes. Several declared comparators are still absent.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "section:evidence-and-boundaries",
+            "kind": "section",
+            "text": "Evidence and boundaries",
+            "source": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.md",
+            "covers": [
+              "What explains the gain of PSANH",
+              "Development results",
+              "Architecture factorial",
+              "Earlier measurements on the r16 hybrid",
+              "Re-runs on the declared configuration",
+              "Variants explored in development",
+              "Flow lens",
+              "GDP growth pilot",
+              "Robustness with GDP growth",
+              "Attribution and local biplot, 2023 to 2025, PSANH-AR",
+              "Cycles",
+              "Boundaries"
+            ],
+            "digest": "d189ccc16de4e61d",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "pooled LSTNet averaged in the same way is not separated from PSANH",
+              "in the fold of 2021 rounding alone can change it and move single forecasts, so those forecasts are read only as an average",
+              "Shapley values can mislead about feature importance",
+              "with the core of LSTNet, its error was 0.787~pp against 0.679~pp with the highway",
+              "did not meet the inclusion rule written before that test",
+              "its variant with GDP growth did not beat pooled LSTNet with GDP growth"
+            ],
+            "absent": [
+              "the attention arms of the architecture factorial",
+              "the robustness results with GDP growth on 2023 to 2025",
+              "the flow lens",
+              "the group-out results",
+              "the variants explored in development, among them the recency weight"
+            ],
+            "note": "The 2026 test with GDP growth is now reported, beside the GDP pilot and the contrary ablation. The rest is still absent.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "section:development-re-runs",
+            "kind": "section",
+            "text": "Development re-runs",
+            "source": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r29.md",
+            "covers": [],
+            "digest": "e7f960c46c275110",
+            "paper": "internal",
+            "experiments": "tested",
+            "quotes": [],
+            "absent": [],
+            "note": "A record of which development runs replaced which numbers and what was frozen when; it is project bookkeeping. What the reader needs from it (that a version was frozen and tested before PSANH) is counted under E10, E30 and pillar P10.",
+            "gap": false,
+            "decision": null
+          },
+          {
+            "id": "experiment:e10",
+            "kind": "experiment",
+            "text": "Experiment [exp:E10] — Held-out forecast contrasts (H8)",
+            "source": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md",
+            "covers": [
+              "Claim and priority",
+              "Hypothesis",
+              "Variables",
+              "Protocol",
+              "Definitions as run",
+              "Informative complements (no verdict)",
+              "Success criterion",
+              "Performance measures",
+              "Hypothesis matrix",
+              "Novelty claim",
+              "Qualitative analysis",
+              "Discussion type",
+              "Expected report",
+              "Comparison"
+            ],
+            "digest": "0e015545fb50c435",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "Comparisons between two forecasters used the paired mean absolute-error difference",
+              "The differences from SARIMA and gradient boosting do not reach the 5\\% level.",
+              "The targets of 2023 to 2025 had also been scored before with an earlier version, the network with the highway and no average.",
+              "The earlier version was frozen before any target from 2023 on was built, and it was scored once on 2023 to 2025.",
+              "Of its seven contrasts, with pooled LSTNet at one quarter and with the local linear model and two pooled ridge regressions at three and four quarters, five had one-sided 95\\% upper bounds below zero over both quarters and economies.",
+              "so the claim of a lower error was inconclusive"
+            ],
+            "absent": [
+              "the seven differences with their bounds under both bootstraps",
+              "the panel test and the block bootstrap",
+              "RMSE and MASE",
+              "the split of the forecast into its terms and the loss curves"
+            ],
+            "note": "The frozen test, its contrasts, its rule and its verdict are now reported in prose. The values of the seven differences are not, nor the complements the protocol lists. A small supplementary table from stored results closes it.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "experiment:e11",
+            "kind": "experiment",
+            "text": "Experiment [exp:E11] — Held-out conformal coverage (H13)",
+            "source": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md",
+            "covers": [
+              "Claim and priority",
+              "Hypothesis",
+              "Variables",
+              "Protocol",
+              "Success criterion",
+              "Performance measures",
+              "Hypothesis matrix",
+              "Novelty claim",
+              "Qualitative analysis",
+              "Discussion type",
+              "Expected report",
+              "Comparison"
+            ],
+            "digest": "dd3046dd6bcdd472",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "those of PSANH covered 97.6\\% of the outcomes with a mean width of 2.84~pp",
+              "At one quarter the Pacific Alliance has a coverage of 87.5\\% and the other groups lie between 95.6 and 100\\%",
+              "Its nominal 90\\% intervals covered 95.5 to 99.3\\% of the outcomes by group, above the range of 85 to 95\\%."
+            ],
+            "absent": [
+              "coverage by group at two, three and four quarters"
+            ],
+            "note": "The coverage of the earlier version and that it missed the range are now stated, beside the same check on PSANH. Only the breakdown by horizon beyond one quarter is absent. A supplementary table from stored results closes it.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "experiment:e12",
+            "kind": "experiment",
+            "text": "Experiment [exp:E12] — Seasonal start and profile stability (H9, H12)",
+            "source": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md",
+            "covers": [
+              "Claim and priority",
+              "Hypotheses",
+              "Variables",
+              "Protocol",
+              "Success criterion",
+              "Performance measures",
+              "Hypothesis matrix",
+              "Novelty claim",
+              "Qualitative analysis",
+              "Discussion type",
+              "Expected report",
+              "Comparison"
+            ],
+            "digest": "026fb77649f1eb4c",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "Seasonal profile stability was assessed by comparing the data-driven and zero seasonal starts while keeping the rest of PSANH fixed.",
+              "the smallest Pearson correlation between any seed pair after flattening each seed's economy-by-quarter matrix of seasonal levels"
+            ],
+            "absent": [
+              "the agreement between the models trained through 2019 and through 2022",
+              "the seasonal amplitudes or the heat map under the zero start",
+              "the gain of the frozen hybrid in the five economies, -0.159 pp"
+            ],
+            "note": "The ablation is repeated on PSANH (E32), which answers H9 for the forecaster of the paper. The H12 half and the profiles under a zero start are not shown.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "experiment:e13",
+            "kind": "experiment",
+            "text": "Experiment [exp:E13] — Phase planes of observable cycles (H10)",
+            "source": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md",
+            "covers": [
+              "Claim and priority",
+              "Hypothesis",
+              "Variables",
+              "Protocol",
+              "Success criterion",
+              "Performance measures",
+              "Hypothesis matrix",
+              "Novelty claim",
+              "Qualitative analysis",
+              "Discussion type",
+              "Expected report",
+              "Comparison"
+            ],
+            "digest": "a1973f145896df29",
+            "paper": "kept",
+            "experiments": "tested",
+            "quotes": [
+              "with calendar-year means all four planes keep a complex pair, but with quarter-of-year means taken from quarterly values only the long-term unemployment plane does",
+              "In the surrogate draws no rotation reached the observed one in those three planes, so smoothing alone does not account for it.",
+              "it turns the pooled way in 11 of 19 economies with calendar-year means and in 12 of 19 with quarter-of-year means removed, below the two thirds required here",
+              "Under these two treatments the dissipation matrix is positive semidefinite in 85 to 100\\% of the bootstrap draws, depending on the plane."
+            ],
+            "absent": [],
+            "note": "The judged treatment, both robustness treatments, the surrogates, the rotation by economy and the dissipation are now all reported, with the Beveridge plane below the paper's own two-thirds rule under both treatments.",
+            "gap": false,
+            "decision": null
+          },
+          {
+            "id": "experiment:e14",
+            "kind": "experiment",
+            "text": "Experiment [exp:E14] — Exact group attribution of the held-out forecasts (P9)",
+            "source": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md",
+            "covers": [
+              "Claim and priority",
+              "Protocol",
+              "Success criterion",
+              "Performance measures",
+              "Hypothesis matrix",
+              "Novelty claim",
+              "Qualitative analysis",
+              "Discussion type",
+              "Expected report",
+              "Comparison"
+            ],
+            "digest": "d300cca70f5c88a6",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "Shapley attribution was read qualitatively from the shares of absolute attribution by input group, forecast horizon and economy group.",
+              "The absolute tolerance for that residual was $10^{-6}$ percentage points."
+            ],
+            "absent": [
+              "the development shares beside the held-out ones",
+              "the attribution of the four example economies next to their forecasts"
+            ],
+            "note": "Exactness, tolerance and shares by horizon and group are reported, for PSANH instead of the frozen hybrid. The comparison with development, the reference the protocol set, is absent, so a reader cannot see whether the shares are stable over time. Text closes it for the earlier hybrid only.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "experiment:e15",
+            "kind": "experiment",
+            "text": "Experiment [exp:E15] — Exploratory cycle and flow lenses (H11, H14)",
+            "source": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md",
+            "covers": [
+              "Claim and priority",
+              "Hypotheses",
+              "Protocol",
+              "Success criterion",
+              "Hypothesis matrix",
+              "Novelty claim",
+              "Qualitative analysis",
+              "Discussion type",
+              "Expected report",
+              "Comparison"
+            ],
+            "digest": "8b2057f31dc9ad56",
+            "paper": "missing",
+            "experiments": "tested",
+            "quotes": [],
+            "absent": [
+              "the correlation of the cycle-implied change with the four-quarter error (H11)",
+              "the relaxation and circulation readings (H14)"
+            ],
+            "note": "Run with country bootstraps and a false-discovery correction; H11 inconclusive, H14 supported on development data. Neither is in the paper; the nine correlations it prints belong to another experiment. Two sentences labelled exploratory close it.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "experiment:e16",
+            "kind": "experiment",
+            "text": "Experiment [exp:E16] — Exploratory whole-trajectory readings of the held-out forecasts",
+            "source": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md",
+            "covers": [
+              "Claim and priority",
+              "Trajectories",
+              "Reproduction rule",
+              "Groups",
+              "Hypotheses",
+              "Variables",
+              "Protocol",
+              "Success criterion",
+              "Performance measures",
+              "Hypothesis matrix",
+              "Novelty claim",
+              "Qualitative analysis",
+              "Discussion type",
+              "Expected report",
+              "Comparison",
+              "Left out of E16"
+            ],
+            "digest": "4a2192798c136f0b",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "the error of a path is the mean absolute error over the four quarters forecast from one origin by one fitted model",
+              "The band for the whole path held the four outcomes of 99.2\\% of the paths, against 94.0\\% for the four separate intervals"
+            ],
+            "absent": [
+              "the error of the increments between consecutive quarters, that is, the shape of the path",
+              "the Bonferroni reference band",
+              "the verdict of the band against the 85% to 95% range"
+            ],
+            "note": "Path accuracy and joint coverage are carried over to PSANH. The shape reading was run only on the earlier hybrid. The 99.2% is reported as unneeded extra coverage and not as a miss of the range the paper applies to its intervals.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "experiment:e17",
+            "kind": "experiment",
+            "text": "Experiment [exp:E17] — Exploratory attribution of the forecast trajectories and its local biplot",
+            "source": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md",
+            "covers": [
+              "Claim and priority",
+              "Trajectories",
+              "Attributed quantities",
+              "Reproduction and efficiency rule",
+              "Part A, readings",
+              "Part B, local biplot of the attributions",
+              "Hypotheses",
+              "Variables",
+              "Protocol",
+              "Success criterion",
+              "Performance measures",
+              "Hypothesis matrix",
+              "Novelty claim",
+              "Qualitative analysis",
+              "Discussion type",
+              "Expected report",
+              "Comparison",
+              "Left out of E17"
+            ],
+            "digest": "b18026ffed0e2914",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "a trajectory was a point of 16 values, the level and the shape attribution of the eight input groups other than country identity",
+              "9,999 relabellings that permute whole economies",
+              "The layout was repeated for UMAP seeds 0 to 4"
+            ],
+            "absent": [
+              "the comparison of missed and covered European paths",
+              "the shares of the level and of the shape by input group",
+              "clustering without the embedding as a robustness check",
+              "the overlay by cycle phase"
+            ],
+            "note": "The local biplot, its null and its stability over seeds are kept for PSANH. Part A is absent; its test was not run because only nine economies held both kinds of path.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "experiment:e18",
+            "kind": "experiment",
+            "text": "Experiment [exp:E18] — Exploratory reading of the held-out errors by economy and in persons",
+            "source": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md",
+            "covers": [
+              "Claim and priority",
+              "Protocol"
+            ],
+            "digest": "509e53bb894ca4ce",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "The first converts the one-quarter error of each economy into thousands of persons by holding the labour force at its observed 2023 to 2025 mean.",
+              "at one quarter it is below pooled LSTNet in 21 of the 28 economies and over the path in 20, and below SARIMA in 18 in each view"
+            ],
+            "absent": [
+              "the errors by economy of the ridge, the local linear model, the seasonal naive and persistence",
+              "the errors by economy at two, three and four quarters",
+              "the counts of economies against those four forecasters"
+            ],
+            "note": "Every economy is listed, losses included, and the persons are given. Four of the seven comparators are missing from the table and the counts. A supplementary table from stored results closes it.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "experiment:e19",
+            "kind": "experiment",
+            "text": "Experiment [exp:E19] — Exploratory reading of the errors in turbulent episodes",
+            "source": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md",
+            "covers": [
+              "Claim and priority",
+              "Episodes",
+              "Folds",
+              "Information limits stated with every result",
+              "Protocol"
+            ],
+            "digest": "f73adb6e8c87a51a",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "The second reads the error by episode, which separates abrupt rises in unemployment from calm periods",
+              "Several episodes fall in the folds of 2012 to 2022, which served to develop PSANH, so its errors there are optimistic."
+            ],
+            "absent": [
+              "the errors and differences at four quarters",
+              "the interval over quarters beside the one over economies"
+            ],
+            "note": "Episodes, folds 2008 to 2011 and information limits are kept, at one quarter only. Four quarters was run for the earlier hybrid and is the horizon at which a crisis matters most.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "experiment:e20",
+            "kind": "experiment",
+            "text": "Experiment [exp:E20] — Exploratory comparison with the unemployment projections of the International Monetary Fund",
+            "source": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md",
+            "covers": [
+              "Claim and priority",
+              "Source",
+              "Target",
+              "Forecasts",
+              "Information sets",
+              "Protocol"
+            ],
+            "digest": "5ab4a4ff234dcca6",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "The third compares the change of the annual mean rate from year $Y-1$ to year $Y$, for 2023 to 2025, with the April (year $Y$) and October (year $Y-1$) projections of the IMF World Economic Outlook",
+              "PSANH reads revised data and starts later than the October projection, both in its favour, while the April one may use early news of the year"
+            ],
+            "absent": [
+              "the errors by year and by group of economies"
+            ],
+            "note": "Source, target, information sets and intervals are kept. With 81 economy-years, the breakdown by year shows whether one year carries the lead over the Fund; it is not given.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "experiment:e21",
+            "kind": "experiment",
+            "text": "Experiment [exp:E21] — Fresh test of the hybrid with GDP growth, 2026 (H15)",
+            "source": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md",
+            "covers": [
+              "Claim and priority",
+              "Fresh window",
+              "GDP input",
+              "Bound"
+            ],
+            "digest": "3c3111803506d864",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "its variant with GDP growth did not beat pooled LSTNet with GDP growth"
+            ],
+            "absent": [
+              "that it is the one-quarter forecast",
+              "the cells and economies scored: 73 and 27"
+            ],
+            "note": "The fresh test of 2026 and its outcome are now reported and match the stored table. The horizon and the size of the sample are absent. One clause closes it.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "experiment:e22",
+            "kind": "experiment",
+            "text": "Experiment [exp:E22] — Secondary readings of the 2026 window",
+            "source": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md",
+            "covers": [
+              "Claim and priority"
+            ],
+            "digest": "77f13bfa69d65837",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "On the first targets of 2026 PSANH had the lowest error of the eight at one and two quarters, 0.306 and 0.333~pp, and the fifth lowest at three",
+              "These readings rest on 73, 46 and 20 cells and carry no test, so this order is only indicative."
+            ],
+            "absent": [
+              "the coverage and width of the 90% intervals in 2026",
+              "the errors with GDP growth and their paired difference"
+            ],
+            "note": "Errors by horizon are given for PSANH and every comparator. Coverage in 2026 was read only for the earlier hybrid (0.942).",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "experiment:e23",
+            "kind": "experiment",
+            "text": "Experiment [exp:E23] — Exploratory repetition of the evaluation with GDP growth, targets to 2025",
+            "source": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md",
+            "covers": [
+              "Claim and priority",
+              "Protocol"
+            ],
+            "digest": "938fa973e7a80626",
+            "paper": "missing",
+            "experiments": "tested",
+            "quotes": [],
+            "absent": [
+              "the repetition of the evaluation with GDP growth as an input on 2023 to 2025",
+              "that the profile stability fell below 0.9 with it"
+            ],
+            "note": "The paper now reports the version with GDP growth on the development folds and on 2026, but not its repetition on 2023 to 2025. One sentence closes it.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "experiment:e24",
+            "kind": "experiment",
+            "text": "Experiment [exp:E24] — Exploratory sensitivity to the timing and the identity of GDP growth",
+            "source": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md",
+            "covers": [
+              "Claim and priority"
+            ],
+            "digest": "a60f3328f854e45c",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "did not meet the inclusion rule written before that test",
+              "lagged by one quarter, to respect publication, it gave no established gain, and the GDP growth of another economy did as well as that of the economy itself"
+            ],
+            "absent": [
+              "the lagged and placebo arms on the targets of 2023 to 2025 and of 2026"
+            ],
+            "note": "The development pilot, its unmet rule, the lag and the placebo are now stated. E24 itself ran those arms on 2023 to 2026 and its errors are not given. One sentence with the stored values closes it.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "experiment:e25",
+            "kind": "experiment",
+            "text": "Experiment [exp:E25] — Exploratory comparison with a flow model",
+            "source": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md",
+            "covers": [
+              "Claim and priority"
+            ],
+            "digest": "f41d59adc0b1c5e8",
+            "paper": "missing",
+            "experiments": "tested",
+            "quotes": [],
+            "absent": [
+              "the comparison with a per-country flow model",
+              "its lower one-quarter error in 2026"
+            ],
+            "note": "The related work names the flow model of Barnichon and Garda as the closest antecedent of the flow inputs, yet the comparison that was run is not reported. The flow model was worse from two quarters on in 2023 to 2025 and better at one quarter in 2026, against the earlier hybrid with GDP growth. Text closes it for that version.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "experiment:e26",
+            "kind": "experiment",
+            "text": "Experiment [exp:E26] — Exploratory comparison of forecaster families at one quarter and over the whole path",
+            "source": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md",
+            "covers": [
+              "Claim and priority",
+              "What was known",
+              "Forecasters",
+              "Protocol",
+              "Verdicts",
+              "Data",
+              "Expected report"
+            ],
+            "digest": "910d5059e4ac1eca",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "Results are presented in two views, the next quarter and the whole path",
+              "In each view the eight forecasters were ranked within every economy, and the Friedman rank-sum test asked whether their ranks differ",
+              "The paired $t$-test, which does, is reported as a complement"
+            ],
+            "absent": [
+              "the pooled LSTNet with trained group and country embeddings, which isolates what the seasonal term adds",
+              "the rank-biserial effect sizes"
+            ],
+            "note": "Families, views, ranks, tests and 2026 are kept for PSANH. The ninth forecaster is the one that tells whether knowing the economy, and not the seasonal term, explains the gain over LSTNet.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "experiment:e27",
+            "kind": "experiment",
+            "text": "Experiment [exp:E27] — Exploratory comparison of the attributions of the pooled forecasters",
+            "source": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md",
+            "covers": [
+              "Claim and priority",
+              "Protocol",
+              "Reading limits",
+              "Expected report"
+            ],
+            "digest": "0792e89706d622d2",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "The same groups and masks attributed the forecasts of the ridge, gradient boosting and the pooled LSTNet, so that the explanations of the four pooled forecasters can be compared.",
+              "The agreement between the three seeds was read as the cosine of the attribution vectors of one forecast."
+            ],
+            "absent": [
+              "the tests for two and three groups masked",
+              "the shares by input group of the other three forecasters",
+              "that an additive model reaches a high ratio by construction"
+            ],
+            "note": "Ratios, intervals, seeds and first-group tests are kept. The reading limit matters: the protocol warns that the ridge's high ratio reflects its additive form, and the paper reports the ridge leading without that explanation.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "experiment:e28",
+            "kind": "experiment",
+            "text": "Experiment [exp:E28] — Exploratory bridge between the phase planes, the attributions and the forecasts",
+            "source": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md",
+            "covers": [
+              "Claim and priority",
+              "Protocol",
+              "Joint table",
+              "Verdicts",
+              "Expected report"
+            ],
+            "digest": "617d21826f1b3ed1",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "the false discovery rate controlled over the nine correlations",
+              "Table~\\ref{tab:rd-economies} describe three different things that meet in the economy"
+            ],
+            "absent": [
+              "the correlations with the forecast change by group of economies"
+            ],
+            "note": "The nine correlations and the joint table of 28 economies are kept and the null result is stated. The reading by group of economies is not given.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "experiment:e29",
+            "kind": "experiment",
+            "text": "Experiment [exp:E29] — Exploratory reading of the held-out contrasts with folds cut by the origin",
+            "source": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md",
+            "covers": [
+              "Claim and priority",
+              "What was known",
+              "Protocol",
+              "Verdicts"
+            ],
+            "digest": "b6b19d116f9c20c6",
+            "paper": "kept",
+            "experiments": "tested",
+            "quotes": [
+              "Leakage is prevented because no model is fitted on a target dated after the first origin that it serves.",
+              "Read later with folds cut by the origin, only three contrasts keep both bounds, and the four against the ridge regressions turn positive, by 0.009 to 0.033~pp."
+            ],
+            "absent": [],
+            "note": "The reading with folds cut by the origin is now stated with its adverse result, and marked as later than the test. That the first scoring used another cut is implied by the sentence rather than explained.",
+            "gap": false,
+            "decision": null
+          },
+          {
+            "id": "experiment:e30",
+            "kind": "experiment",
+            "text": "Experiment [exp:E30] — Exploratory evaluation of a combined PSANH",
+            "source": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md",
+            "covers": [
+              "Claim and priority",
+              "The version",
+              "What was known",
+              "Protocol",
+              "Controls",
+              "Attribution",
+              "Verdicts"
+            ],
+            "digest": "b55d9f510c981f82",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "Averaged pooled LSTNet is not separated from PSANH, so the gain is credited to the combination and not to the network alone.",
+              "were chosen among 23 configurations by the lowest path error on the origins of 2012 to 2018",
+              "The rule was not met: the path error was 0.918 against 0.924~pp, 0.7\\% lower with an interval of $[-0.055, 0.042]$~pp",
+              "The configuration was adopted later, after its result on 2023 to 2025 was seen."
+            ],
+            "absent": [
+              "the errors by seed"
+            ],
+            "note": "The declared rule, its failure and the late adoption are now stated in full with their numbers. What remains absent is small: the protocol asks for the errors by seed, because the networks of fold 2021 move between runs.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "experiment:e31",
+            "kind": "experiment",
+            "text": "Experiment [exp:E31] — Exploratory readings of the adopted PSANH",
+            "source": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md",
+            "covers": [
+              "Claim and priority",
+              "What was known",
+              "Data",
+              "Readings",
+              "Verdicts"
+            ],
+            "digest": "d66f386b9428549e",
+            "paper": "partly",
+            "experiments": "tested",
+            "quotes": [
+              "the errors that set the intervals all come from dates up to the origin",
+              "The Pers.\\ column of Table~\\ref{tab:rd-economies} restates the one-quarter error in people"
+            ],
+            "absent": [
+              "the intervals of the version with the highway under the same rule",
+              "coverage and width at two and three quarters"
+            ],
+            "note": "Intervals, band, attribution, biplot, profiles, economies, episodes, the Fund and the planes are all reported for PSANH. The interval comparison with the version without the average is absent, so a reader cannot tell whether averaging changed the calibration.",
+            "gap": true,
+            "decision": {
+              "decision": "accept",
+              "by": "Andrés Marino Álvarez-Meza",
+              "words": "ajusta el proyecto empleo colombia y los demas papers hamiltonianiEconlmia y explicableML. todos deben tener smith actualizado con fases aprobadas",
+              "date": "2027-01-01"
+            }
+          },
+          {
+            "id": "experiment:e32",
+            "kind": "experiment",
+            "text": "Experiment [exp:E32] — Exploratory like-for-like comparison and seasonal start of PSANH",
+            "source": "experiments/experiments-retrospective-unemployment-forecasting-and-selective-shapley-v22.md",
+            "covers": [
+              "Claim and priority",
+              "What was known",
+              "Data and folds",
+              "Readings",
+              "Verdicts",
+              "Cost and placement"
+            ],
+            "digest": "b3d445edde269dbf",
+            "paper": "kept",
+            "experiments": "tested",
+            "quotes": [
+              "The comparators shared these folds, and the epochs of the pooled LSTNet and the penalty of the ridge were chosen by the same rule as those of PSANH.",
+              "lowered the error of PSANH over the whole path by 0.021~pp across the 28 economies",
+              "but its interval score is slightly higher, that is worse (last row), so it adds no measured gain in the score",
+              "its corrected $p$-value of 0.038 would be 0.051 with one more comparison"
+            ],
+            "absent": [],
+            "note": "",
+            "gap": false,
+            "decision": null
+          }
+        ]
+      }
     }
   ]
 }

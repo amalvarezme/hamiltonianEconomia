@@ -69,3 +69,50 @@ backup/proposals/
 backup/experiments/
 backup/protocol/
 # <<< papersmith managed block ends: lines below this marker are this workspace's own, and upgrade keeps them
+
+# Shared content of this study: the article with its LaTeX sources, the current
+# proposal and experiment protocol, and the pool of references.
+!paper/main.tex
+!paper/refs.bib
+!paper/main.bbl
+!paper/main.pdf
+!paper/couplings.json
+!paper/Figures/
+!paper/Figures/**
+!paper/arxiv/
+!paper/arxiv/**
+!paper/journal/
+!paper/journal/**
+!proposals/*-r29.md
+!proposals/*-r29.sky.json
+!experiments/*-v22.md
+!sota-pool/candidates.json
+!sota-pool/atlas.json
+!sota-pool/journal-ranks.json
+# The verdict of the last local audit names local paths.
+.papersmith/audit.json
+# LaTeX build products
+*.aux
+*.log
+*.blg
+*.out
+*.fls
+*.fdb_latexmk
+*.spl
+# State of the current proposal and protocol, so that `smith status` recognises them in a clone.
+!.proposal-deliberation/
+.proposal-deliberation/*
+!.proposal-deliberation/state/
+.proposal-deliberation/state/*
+!.proposal-deliberation/state/*-r29.md.json
+!.proposal-deliberation/receipts/
+.proposal-deliberation/receipts/*
+!.proposal-deliberation/receipts/*-r29.md.json
+!.experimental-deliberation/
+.experimental-deliberation/*
+!.experimental-deliberation/state/
+.experimental-deliberation/state/*
+!.experimental-deliberation/state/*-v22.md.json
+!.experimental-deliberation/receipts/
+.experimental-deliberation/receipts/*
+!.experimental-deliberation/receipts/*-v22.md.json

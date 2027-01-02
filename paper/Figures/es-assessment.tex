@@ -1,0 +1,105 @@
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usetikzlibrary{arrows.meta,calc,positioning}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\definecolor{ink}{HTML}{21364A}
+\definecolor{accent}{HTML}{255E77}
+\definecolor{rulegray}{HTML}{A7BBC9}
+\definecolor{pale}{HTML}{EAF2F6}
+\definecolor{warm}{HTML}{B8741A}
+\tikzset{
+  every node/.style={font=\fontsize{8.5}{10}\selectfont, text=ink, align=center, inner xsep=3pt, inner ysep=3pt},
+  source/.style={draw=accent, fill=pale, rounded corners=2pt, line width=.6pt},
+  card/.style={draw=rulegray, fill=white, rounded corners=2pt, line width=.6pt, text width=96pt, minimum height=47pt},
+  chip/.style={draw=rulegray, fill=white, rounded corners=2pt, text width=66pt, minimum height=31pt},
+  route/.style={-{Stealth[length=4.5pt]}, draw=accent, line width=.7pt},
+  link/.style={draw=accent, densely dashed, line width=.7pt},
+  sk/.style={draw=accent, line width=.8pt},
+  sk2/.style={draw=warm, line width=.8pt},
+  axis/.style={draw=rulegray, line width=.5pt}
+}
+\newcommand{\hd}[1]{\textbf{#1}\\[1pt]}
+\begin{document}
+\begin{tikzpicture}[x=1pt,y=1pt]
+% node: Panel data
+\node[source, text width=100pt, minimum height=54pt, anchor=north west] (panel) at (0,0)
+  {\hd{Panel data}28 economies, four groups\\quarterly labour-market\\series};
+% node: Eight forecasters
+\node[source, minimum width=322pt, minimum height=54pt, anchor=north west] (models) at (124,0) {};
+\node[anchor=north, inner ysep=2pt] at ($(models.north)+(0,-4)$) {\textbf{Eight forecasters}, scored on 2023 to 2025};
+\node[chip, draw=warm, line width=.8pt, anchor=south west] (c1) at ($(models.south west)+(5,4)$) {\textbf{PSANH}};
+\node[chip, anchor=west] (c2) at ($(c1.east)+(7,0)$) {ridge, boosting,\\LSTNet (pooled)};
+\node[chip, anchor=west] (c3) at ($(c2.east)+(7,0)$) {local linear,\\SARIMA};
+\node[chip, anchor=west] (c4) at ($(c3.east)+(7,0)$) {persistence,\\seasonal naive};
+\draw[route] (panel) -- (models);
+% two views
+\node[source, minimum width=322pt, anchor=north west] (views) at (124,-70)
+  {\textbf{Two views:}\quad next quarter\quad $|$\quad whole four-quarter path};
+\draw[route] (models) -- (views);
+
+% column anchors
+\coordinate (A) at (53,-106);
+\coordinate (B) at (177,-106);
+\coordinate (C) at (285,-106);
+\coordinate (D) at (393,-106);
+\draw[route] (panel.south -| A) -- ($(A)+(0,2)$);
+\foreach \k in {B,C,D} \draw[route] (views.south -| \k) -- ($(\k)+(0,2)$);
+
+% sketch A: damped rotation
+\begin{scope}[shift={($(A)+(0,-20)$)}]
+  \draw[axis] (-26,0) -- (26,0) (0,-17) -- (0,17);
+  \draw[sk, -{Stealth[length=3.5pt]}] plot[domain=0:760, samples=130, variable=\t]
+    ({23*exp(-0.0024*\t)*cos(\t)},{16*exp(-0.0024*\t)*sin(\t)});
+\end{scope}
+% sketch B: a forecast split into signed parts
+\begin{scope}[shift={($(B)+(0,-20)$)}]
+  \draw[axis] (-8,-20) -- (-8,17);
+  \fill[accent] (-8,8) rectangle (30,14);
+  \fill[accent!55] (-8,-1) rectangle (12,5);
+  \fill[warm] (-8,-10) rectangle (-28,-4);
+  \fill[accent!30] (-8,-19) rectangle (2,-13);
+\end{scope}
+% sketch C: path with intervals
+\begin{scope}[shift={($(C)+(0,-20)$)}]
+  \fill[accent!18] (-28,0) -- (-9,7) -- (10,12) -- (29,17) -- (29,-11) -- (10,-9) -- (-9,-5) -- cycle;
+  \draw[sk] (-28,0) -- (-9,1) -- (10,2) -- (29,3);
+  \foreach \x/\y/\w in {-9/1/4,10/2/7,29/3/10}
+    \draw[sk] (\x,\y-\w) -- (\x,\y+\w) (\x-2.5,\y-\w) -- (\x+2.5,\y-\w) (\x-2.5,\y+\w) -- (\x+2.5,\y+\w);
+\end{scope}
+% sketch D: forecast against outcome
+\begin{scope}[shift={($(D)+(0,-20)$)}]
+  \draw[axis] (-30,-16) -- (30,-16);
+  \draw[draw=ink, line width=.8pt] (-30,-6) -- (-18,6) -- (-6,-2) -- (6,8) -- (18,1) -- (30,12);
+  \draw[sk2, densely dashed] (-6,-2) -- (6,3) -- (18,-4) -- (30,4);
+\end{scope}
+
+% cards
+% node: Phase planes of observable cycles
+\node[card, anchor=north, text width=100pt, minimum height=100pt] (planes) at ($(A)+(0,-42)$)
+  {\hd{Phase planes of\\observable cycles}four pairs of\\observed series\\[1pt]rotation, decay,\\surrogate check};
+% node: Shapley attribution
+\node[card, anchor=north] (shap) at ($(B)+(0,-42)$) {\hd{Shapley attribution}shares, deletion test,\\seed agreement};
+% node: Local biplot
+\node[card, anchor=north] (biplot) at ($(B)+(0,-95)$) {\hd{Local biplot}clusters of whole paths\\against the groups};
+% node: Interval calibration
+\node[card, anchor=north] (interval) at ($(C)+(0,-42)$) {\hd{Interval calibration}coverage, width, score,\\path band};
+% node: Seasonal profile stability
+\node[card, anchor=north] (season) at ($(C)+(0,-95)$) {\hd{Seasonal profile\\stability}data or zero start since\\2012, seed correlation};
+% node: Accuracy by horizon
+\node[card, anchor=north] (accuracy) at ($(D)+(0,-42)$) {\hd{Accuracy by horizon}MAE, ranks,\\paired tests, controls};
+% node: Errors by economy and episode
+\node[card, anchor=north] (errors) at ($(D)+(0,-95)$) {\hd{Errors by economy\\and episode}episodes since 2008,\\IMF projections};
+% node: Forecast illustrations
+\node[card, anchor=north, minimum height=28pt] (examples) at ($(D)+(0,-148)$) {\hd{Forecast illustrations}one economy per group};
+\draw[link] (planes.east |- shap) -- (shap.west);
+
+% node: Repetition units
+\node[source, text width=440pt, anchor=north west] (units) at (0,-298)
+  {\textbf{Repetition units:}\quad economy, origin and horizon after averaging three seeds;\quad resampled by quarter and by economy};
+\draw[route] (planes.south) -- (units.north -| planes);
+\draw[route] (biplot.south) -- (units.north -| biplot);
+\draw[route] (season.south) -- (units.north -| season);
+\draw[route] (examples.south) -- (units.north -| examples);
+\end{tikzpicture}
+\end{document}

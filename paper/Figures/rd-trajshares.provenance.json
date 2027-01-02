@@ -1,0 +1,15 @@
+{
+  "run": "implementations/unemployment-forecast/Unemployment-Forecast-Heldout/Results (held-out run of 2026-12-18, folds 2023-2025)",
+  "script": {
+    "path": "implementations/unemployment-forecast/Unemployment-Forecast-Heldout/paper_figures.py",
+    "sha256": "62d6f37df5c7be97e21ed3bf834cb16d4a465e6e61c1b38e87192da1252015e4"
+  },
+  "printedWidthFraction": 0.95,
+  "inputs": [
+    {
+      "path": "implementations/unemployment-forecast/Unemployment-Forecast-Heldout/Results/e17/tables/e17-shares.csv",
+      "sha256": "c6763927ddb5de2c489b1f0325b300fdddac28bb496fdc5c47c06851057d701d"
+    }
+  ],
+  "bodyFontPt": 11
+}

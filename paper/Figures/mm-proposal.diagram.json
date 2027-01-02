@@ -1,0 +1,23 @@
+{
+  "components": [
+    "Data-driven starting levels for seasonal profile stability",
+    "Pooled hybrid forecaster for accuracy by horizon",
+    "Post-hoc economic lenses for phase planes of observable cycles and Shapley attribution",
+    "Group-conditional conformal prediction for interval calibration"
+  ],
+  "encodings": [
+    "numbered panels",
+    "solid arrows",
+    "dashed arrows",
+    "Pale blue nodes"
+  ],
+  "caption": "The numbered panels show (1) Data-driven starting levels for seasonal profile stability, (2) Pooled hybrid forecaster for accuracy by horizon, (3) Post-hoc economic lenses for phase planes of observable cycles and Shapley attribution and (4) Group-conditional conformal prediction for interval calibration. The solid arrows convey data and derived quantities; dashed arrows mark conditioning, that is, supervision or calibration. Pale blue nodes mark inputs and outputs.",
+  "widthFraction": 1.0,
+  "provenance": {
+    "script": {
+      "path": "paper/Figures/mm-proposal.tex",
+      "sha256": "2ebb65181e4ef682e0f9c2aba71555bd600dfb9dfbd1dd448e615f448b2b1cd7"
+    },
+    "inputs": []
+  }
+}

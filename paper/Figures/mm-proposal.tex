@@ -1,0 +1,169 @@
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta,positioning}
+\tikzset{
+  ps-afad9a69/.style={condition},
+  ps-c9e9f452/.style={sideflow},
+  ps-8e885be0/.style={spine},
+}
+\DeclareMathSizes{9}{9}{8.5}{8.5}
+\DeclareMathSizes{9.5}{9.5}{8.7}{8.7}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+\definecolor{ink}{HTML}{20252B}
+\definecolor{bluewash}{HTML}{EAF2F9}
+\definecolor{blueline}{HTML}{6E8FA8}
+\definecolor{amberline}{HTML}{B47C25}
+\definecolor{amberwash}{HTML}{FFF8E9}
+\definecolor{quiet}{HTML}{66727D}
+
+\tikzset{
+  textbody/.style={
+    font=\fontsize{9}{11}\selectfont, text=ink, align=center,
+    inner xsep=7pt, inner ysep=5pt, outer sep=0pt
+  },
+  paneltitle/.style={font=\fontsize{9.5}{11.4}\selectfont\bfseries},
+  focal/.style={textbody, rounded corners=4pt, draw=amberline,
+    fill=amberwash, line width=1.45pt},
+  state/.style={textbody, rounded corners=5pt, draw=blueline,
+    fill=bluewash, line width=.9pt, minimum height=32pt},
+  stage/.style={textbody, rounded corners=3pt, draw=quiet, fill=white,
+    line width=.7pt, inner xsep=5pt, inner ysep=3pt, minimum height=27pt},
+  spine/.style={-{Stealth[length=4.5pt]}, draw=ink, line width=1.4pt},
+  sideflow/.style={-{Stealth[length=4pt]}, draw=quiet, line width=.85pt},
+  condition/.style={sideflow, densely dashed},
+  opticalgap/.style={shorten <=2pt, shorten >=2pt},
+  panelnote/.style={textbody, inner sep=0pt},
+  loss/.style={stage, text width=95pt},
+  lensstate/.style={state, text width=91pt, minimum height=32pt},
+  readout/.style={focal, text width=210pt, minimum height=89pt}
+}
+\newcommand{\panelname}[2]{{\bfseries\fontsize{9.5}{11.4}\selectfont #1\enspace #2}}
+
+\begin{document}
+\begin{tikzpicture}
+\node[state, text width=118pt] (train) {Training windows\\
+  $\tilde{\mathbf X}_{c,o}$\\
+  Target $y_{c,o,h}\in\mathbb R$};
+\node[state, text width=143pt, right=14pt of train] (window) {Masked standardized window\\
+  $\tilde{\mathbf X}_{c,o}\in\mathbb R^{T\times F}$};
+\node[state, text width=122pt, right=12pt of window] (index) {Economy, group, quarter\\
+  $c$, $g(c)$, $\operatorname{qtr}(o)$};
+
+% node: Data-driven starting levels for seasonal profile stability
+\node[focal, text width=118pt, minimum height=108pt, below=16pt of train] (season) {
+  \panelname{1}{Data-driven starting\\levels for seasonal\\profile stability}\\[3pt]
+  Ridge residuals by quarter\\
+  Center, cumulate, recenter\\
+  Set trainable starting levels\\[3pt]
+  $\mathbf S_c=\mathbf S^{\mathrm G}_{g(c)}+\mathbf S^{\mathrm D}_c$\\
+  Group + economy deviation
+};
+
+% node: Pooled hybrid forecaster for accuracy by horizon
+\node[focal, minimum width=305pt, minimum height=108pt, right=14pt of season] (hybrid) {};
+\node[panelnote, paneltitle, anchor=north]
+  at ([yshift=-7pt]hybrid.north) {2\enspace Pooled hybrid forecaster for accuracy by horizon};
+\node[stage, text width=92pt, anchor=north west] (highway)
+  at ([xshift=9pt,yshift=-23pt]hybrid.north west)
+  {Linear skip: window,\\quarter and economy};
+\node[stage, text width=164pt, right=11pt of highway] (core)
+  {Convolution, GRU and seasonal skip\\Group embedding};
+\node[panelnote, anchor=south] at ([yshift=16pt]hybrid.south)
+  {$\begin{aligned}
+  \hat y^{\mathrm{net}}_{c,o,h}={}&\mathbf w_h^{\mathrm{sk}\top}\boldsymbol\varpi_{c,o}
+    +\mathbf v_h'^{\top}
+    [\operatorname{Core}(\tilde{\mathbf X}_{c,o});\,\boldsymbol\varepsilon_{g(c)}]\\
+   &+b_h+s_{c,o,h}\qquad\text{(14)}
+  \end{aligned}$};
+\node[panelnote, anchor=south] at ([yshift=4pt]hybrid.south)
+  {Network forecast of the unemployment change};
+
+\draw[ps-afad9a69, opticalgap] (train.south) -- (season.north);
+\draw[ps-8e885be0, opticalgap] (window.south) -- (window.south |- hybrid.north);
+\draw[ps-8e885be0, opticalgap] (index.south) -- (index.south |- hybrid.north);
+\draw[ps-8e885be0, opticalgap] (season.east) -- (hybrid.west);
+
+\node[loss, anchor=north west] (fitloss)
+  at ([yshift=-14pt]hybrid.south -| season.west)
+  {Scaled squared error\\Economy and pandemic};
+\node[loss, text width=140pt, right=14pt of fitloss] (devloss)
+  {Economy deviation\\penalty};
+\node[loss, text width=140pt, right=14pt of devloss] (grouploss)
+  {Group seasonal pattern\\penalty};
+\draw[ps-afad9a69] (hybrid.south) -- ++(0,-6pt) -| (fitloss.north);
+
+\node[stage, text width=440pt, anchor=north west] (objective)
+  at ([yshift=-10pt]fitloss.south west) {
+  \textbf{Total training objective}\\[-1pt]
+  $\begin{aligned}
+  \mathcal L(\boldsymbol\theta)
+    ={}& \frac{1}{n_{\mathrm{tr}}}
+       \sum_{(c,o,h)\in\mathcal I_{\mathrm{tr}}}
+       \tilde\sigma_c^{-2}\rho_{c,o,h}(y_{c,o,h}-\hat y^{\mathrm{net}}_{c,o,h})^2\\
+     &+\beta_{\mathrm D}\operatorname{msq}(\mathbf S^{\mathrm D})
+      +\beta_{\mathrm G}\operatorname{msq}(\mathbf S^{\mathrm G})
+      \qquad\text{(15)}
+  \end{aligned}$\\[2pt]
+  Minimize from the ridge start of the skip and the data-driven seasonal start.
+};
+\draw[ps-c9e9f452] (fitloss.south) -- (fitloss.south |- objective.north);
+\draw[ps-c9e9f452] (devloss.south) -- (devloss.south |- objective.north);
+\draw[ps-c9e9f452] (grouploss.south) -- (grouploss.south |- objective.north);
+
+\node[stage, text width=118pt, anchor=north west] (sarima)
+  at ([yshift=-14pt]objective.south west)
+  {SARIMA fitted to each\\economy: $\hat y^{\mathrm{sar}}_{c,o,h}$\quad(18)};
+\node[focal, text width=290pt, right=15pt of sarima] (average)
+  {\panelname{2}{PSANH forecast}, the equal-weight average\\
+  $\hat y_{c,o,h}=\tfrac12\big(\hat y^{\mathrm{net}}_{c,o,h}+\hat y^{\mathrm{sar}}_{c,o,h}\big)$\quad(19)};
+\draw[ps-8e885be0, opticalgap] (sarima.east) -- (average.west);
+\draw[ps-8e885be0, opticalgap] (objective.south -| average.north) -- (average.north);
+\node[lensstate, anchor=north west] (trained)
+  at ([yshift=-58pt]objective.south west)
+  {PSANH with inputs\\masked $\nu_{c,o,h}(\mathcal B)$\enspace(20)};
+\node[lensstate, right=9pt of trained] (observable)
+  {Observable pairs\\$\mathbf z_{c,k}$};
+\node[lensstate, right=21pt of observable] (centers)
+  {Point forecast\\$\hat y_{c,o,h}$};
+\draw[ps-c9e9f452] (centers.north |- average.south) -- (centers.north);
+\node[lensstate, right=9pt of centers] (earlier)
+  {Earlier absolute errors\\$\mathcal E_{h,g}$};
+
+% node: Post-hoc economic lenses for phase planes of observable cycles and Shapley attribution
+\node[readout, anchor=north west] (lens)
+  at ([yshift=-13pt]trained.south west) {
+  \panelname{3}{Post-hoc economic lenses for phase planes\\of observable cycles and Shapley attribution}\\[4pt]
+  Exact Shapley attribution from masked forecasts\\
+  $\sum_{j\in N}\varphi_j=\nu(N)-\nu(\emptyset)$\quad(8)\\[4pt]
+  Local biplot of forecast paths: level and shape\\[4pt]
+  Separate fits on observable pairs\\
+  $\mathbf A=\mathbf J-\mathbf R$\quad(10)\\
+  Conserving and dissipating parts of the cycle\\
+  Port-Hamiltonian only if stable and $\mathbf R\succeq 0$\quad(21)
+};
+
+% node: Group-conditional conformal prediction for interval calibration
+\node[readout, anchor=north west] (interval)
+  at ([xshift=14pt]lens.north east) {
+  \panelname{4}{Group-conditional conformal prediction\\for interval calibration}\\[4pt]
+  Rank resolved errors by horizon and group;\\
+  use the horizon alone when there are too few group errors.\\[5pt]
+  $\hat y_{c,o,h}\pm\hat q_{h,g(c)}$\quad(22)\\
+  Band for the whole path: $\hat y_{c,o,h}\pm Q\,a_{h,g(c)}$\quad(23)
+};
+\draw[ps-c9e9f452] (trained.south) -- (trained.south |- lens.north);
+\draw[ps-c9e9f452] (observable.south) -- (observable.south |- lens.north);
+\draw[ps-c9e9f452] (centers.south) -- (centers.south |- interval.north);
+\draw[ps-afad9a69] (earlier.south) -- (earlier.south |- interval.north);
+
+\node[panelnote, draw=quiet, densely dashed, inner sep=4pt, anchor=north east]
+  at ([yshift=-8pt]lens.south -| interval.east)
+  {Solid: data or readout\hspace{9pt}
+   Dashed: conditioning\hspace{9pt}
+   Pale blue: input or output\hspace{9pt}
+   Numbered: contribution};
+\end{tikzpicture}
+\end{document}

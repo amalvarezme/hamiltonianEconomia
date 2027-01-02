@@ -1,0 +1,3 @@
+[submodule "implementations/unemployment-forecast"]
+	path = implementations/unemployment-forecast
+	url = https://github.com/amalvarezme/unemployment-forecast.git

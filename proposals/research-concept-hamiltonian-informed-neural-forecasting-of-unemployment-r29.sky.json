@@ -1,0 +1,372 @@
+{
+ "problem_tree": {
+  "central": {
+   "text": "Inaccurate and non-comparable one- to four-quarter unemployment forecasts across European and Latin American economies with short, seasonal and break-prone series."
+  },
+  "causes": [
+   {
+    "id": "DC1",
+    "text": "Short national series with survey breaks leave per-country models with few training windows at longer horizons."
+   },
+   {
+    "id": "DC2",
+    "text": "Pooled networks under-learn strong country-specific seasonality when their seasonal parameters start from zero."
+   },
+   {
+    "id": "DC3",
+    "text": "Black-box forecasts carry only approximate attributions, readings of observable labour-market cycles rest on untested dissipation conditions, and seed or dropout spreads leave forecast uncertainty uncalibrated."
+   }
+  ],
+  "effects": [
+   {
+    "id": "EF1",
+    "text": "Errors at longer horizons and in Latin American economies prevent a single regional forecasting model.",
+    "caused_by": [
+     "DC1",
+     "DC2"
+    ]
+   },
+   {
+    "id": "EF2",
+    "text": "Country comparisons of the forecasts rest on approximate attributions without a reliable error margin, and cycle readings carry a port-Hamiltonian label their data may not support.",
+    "caused_by": [
+     "DC3"
+    ]
+   }
+  ]
+ },
+ "pillars": [
+  {
+   "id": "P8",
+   "label": "A pooled hybrid with in-model seasonality",
+   "detail": "PSANH averages one network for all economies with a seasonal autoregressive model per economy. The network joins a ridge-started linear skip, LSTNet's convolutional-recurrent core, a group embedding, country seasonal profiles started from the data and a loss scaled by economy and pandemic period.",
+   "contribution": "pooled_hybrid"
+  },
+  {
+   "id": "P9",
+   "label": "Post-hoc economic lenses",
+   "detail": "Three checked layers: exact group Shapley values over nine input groups, a local biplot of the forecast paths placed by those values, and Hamiltonian-based phase planes, the damped cycles of observable pairs fitted outside the network, with a flow relaxation reading. None is causal.",
+   "contribution": "posthoc_lenses"
+  },
+  {
+   "id": "P10",
+   "label": "Calibrated uncertainty and honest evaluation",
+   "detail": "Group-conditional conformal intervals and a band for the whole path, folds cut by the forecast origin, the held-out test of the earlier hybrid (PSANH-AR), the single test of its version with GDP growth, and one exploratory evaluation of PSANH.",
+   "contribution": "calibrated_intervals"
+  }
+ ],
+ "hypotheses": [
+  {
+   "id": "H8",
+   "pillar": "P8",
+   "statement": "On targets from 2023 onward, the upper 95% bound of the paired absolute-error difference is below zero against per-country local linear models and against both pooled ridge regressions at three and four quarters, and against a pooled LSTNet at one quarter.",
+   "experiments": []
+  },
+  {
+   "id": "H9",
+   "pillar": "P8",
+   "statement": "Against a zero start, starting the seasonal profiles from the training data keeps every fold's lowest seed-pair profile correlation at or above 0.9 and lowers the one-quarter absolute error, with an upper 95% bound below zero, in the five economies with the largest seasonal amplitude in fold 2022.",
+   "experiments": []
+  },
+  {
+   "id": "H15",
+   "pillar": "P8",
+   "statement": "On the one-quarter targets of 2026 Q1 to Q3, the paired absolute-error difference of the hybrid with GDP growth minus the pooled LSTNet with GDP growth has a one-sided upper 95% bound below zero.",
+   "experiments": []
+  },
+  {
+   "id": "H10",
+   "pillar": "P9",
+   "statement": "For the planes of unemployment against the long-term share, vacancies and informality, and of the employment rate against the wage share, the dynamics fitted through 2022 form a stable spiral, rotate one way in at least two thirds of the economies and decay with an interval excluding zero.",
+   "experiments": []
+  },
+  {
+   "id": "H11",
+   "pillar": "P9",
+   "statement": "In European economies, the four-quarter change of unemployment implied by the Goodwin and Beveridge cycles, fitted only on data before each evaluation year, correlates positively with the hybrid's four-quarter error.",
+   "experiments": []
+  },
+  {
+   "id": "H12",
+   "pillar": "P9",
+   "statement": "The learned country seasonal profiles agree with a correlation of at least 0.9 across seeds and between the model trained through 2022 and the model trained through 2019.",
+   "experiments": []
+  },
+  {
+   "id": "H13",
+   "pillar": "P10",
+   "statement": "On targets from 2023 onward, 90% conformal intervals calibrated by horizon and group, with pandemic residuals kept in the calibration set, cover between 85% and 95% of outcomes in each of the four groups.",
+   "experiments": []
+  },
+  {
+   "id": "H14",
+   "statement": "In European and Balkan economies, the flows' share of the network's one-quarter attribution falls with the relaxation rate of the employment, unemployment and inactivity transition chain across economies, and with the strength of its circulation within each economy.",
+   "pillar": "P9",
+   "experiments": []
+  }
+ ],
+ "system": {
+  "id": "pooled_hybrid_proposal",
+  "identifier": "proposal-r16",
+  "title": "Explainable Pooled Forecasting of Quarterly Unemployment with Shapley Attributions, Local Biplots and Phase-Plane Cycles",
+  "planets": [
+   {
+    "id": "sun",
+    "slot": "sun",
+    "orbit": 0,
+    "label": "Explainable Pooled Forecasting of Quarterly Unemployment with Shapley Attributions, Local Biplots and Phase-Plane Cycles",
+    "detail": "Explainable Pooled Forecasting of Quarterly Unemployment with Shapley Attributions, Local Biplots and Phase-Plane Cycles",
+    "provenance": "stated",
+    "evidence": {
+     "origin": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r20.md",
+     "quote": "Explainable Pooled Forecasting of Quarterly Unemployment with Shapley Attributions, Local Biplots and Phase-Plane Cycles",
+     "retrieved": "2026-12-18"
+    }
+   },
+   {
+    "id": "topic_app",
+    "slot": "topic_app",
+    "orbit": 1,
+    "label": "Unemployment forecasting across Europe and Latin America",
+    "detail": "One pooled model serves every economy.",
+    "provenance": "stated",
+    "evidence": {
+     "origin": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r20.md",
+     "quote": "One pooled model serves every economy.",
+     "retrieved": "2026-12-18"
+    }
+   },
+   {
+    "id": "topic_ai",
+    "slot": "topic_ai",
+    "orbit": 1,
+    "label": "Pooled hybrid network with in-model seasonality",
+    "detail": "The network learns country seasonal profiles that shrink toward their regional group; starting them from the training data leaves the average error unchanged and keeps the profiles stable across seeds; in the most seasonal economies, among them Colombia and Peru, it lowers the one-quarter error by 0.039, a gain that only the country bootstrap separates from zero.",
+    "provenance": "stated",
+    "evidence": {
+     "origin": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r20.md",
+     "quote": "The network learns country seasonal profiles that shrink toward their regional group",
+     "retrieved": "2026-12-18"
+    }
+   },
+   {
+    "id": "problem",
+    "slot": "problem",
+    "orbit": 1,
+    "label": "Inaccurate, non-comparable multi-horizon forecasts",
+    "detail": "Inaccurate and non-comparable one- to four-quarter unemployment forecasts across European and Latin American economies with short, seasonal and break-prone series.",
+    "provenance": "stated",
+    "evidence": {
+     "origin": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r20.md",
+     "quote": "Inaccurate and non-comparable one- to four-quarter unemployment forecasts across European and Latin American economies with short, seasonal and break-prone series.",
+     "retrieved": "2026-12-18"
+    }
+   },
+   {
+    "id": "application",
+    "slot": "application",
+    "orbit": 1,
+    "label": "28 economies, ILOSTAT unemployment, one to four quarters",
+    "detail": "Quarterly forecasting of the harmonized ILOSTAT unemployment rate, ages 15 and over, one to four quarters ahead, for 28 economies in four groups",
+    "provenance": "stated",
+    "evidence": {
+     "origin": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r20.md",
+     "quote": "Quarterly forecasting of the harmonized ILOSTAT unemployment rate, ages 15 and over, one to four quarters ahead, for 28 economies in four groups",
+     "retrieved": "2026-12-18"
+    }
+   },
+   {
+    "id": "family",
+    "slot": "family",
+    "orbit": 2,
+    "label": "ML for macro and labor forecasting and its interpretation",
+    "detail": "ML for macro and labor forecasting and its interpretation",
+    "provenance": "stated",
+    "evidence": {
+     "origin": "sota-pool/atlas.json",
+     "quote": "ML for macro and labor forecasting and its interpretation",
+     "retrieved": "2026-12-18"
+    }
+   },
+   {
+    "id": "novelty",
+    "slot": "novelty",
+    "orbit": 1,
+    "label": "One pooled hybrid with economic lenses and calibrated intervals",
+    "detail": "The combination of four elements, each measured against comparable alternatives.",
+    "provenance": "stated",
+    "evidence": {
+     "origin": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r20.md",
+     "quote": "The combination of four elements, each measured against comparable alternatives.",
+     "retrieved": "2026-12-18"
+    }
+   },
+   {
+    "id": "pooled_hybrid",
+    "slot": "contribution",
+    "orbit": 1,
+    "label": "Pooled LSTNet-core hybrid with in-model seasonality",
+    "detail": "One network for all economies, with LSTNet's autoregressive highway and convolutional-recurrent core, a group embedding, country seasonal profiles shrunk toward the group and started from the data, a loss scaled by each country's seasonal-naive error and downweighted pandemic targets.",
+    "provenance": "stated",
+    "evidence": {
+     "origin": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r20.md",
+     "quote": "One network for all economies, with LSTNet's autoregressive highway and convolutional-recurrent core, country and group embeddings",
+     "retrieved": "2026-12-18"
+    }
+   },
+   {
+    "id": "seasonal_start",
+    "slot": "contribution",
+    "orbit": 1,
+    "label": "Data-driven seasonal start",
+    "detail": "Removing the drift makes one year of seasonal changes return to its start; only training labels enter.",
+    "provenance": "stated",
+    "evidence": {
+     "origin": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r20.md",
+     "quote": "Removing the drift makes one year of seasonal changes return to its start; only training labels enter.",
+     "retrieved": "2026-12-18"
+    }
+   },
+   {
+    "id": "posthoc_lenses",
+    "slot": "contribution",
+    "orbit": 1,
+    "label": "Exact attributions and damped phase-plane cycles",
+    "detail": "Exact group Shapley values over ten input groups, and damped phase-plane cycles of observable pairs fitted outside the network.",
+    "provenance": "stated",
+    "evidence": {
+     "origin": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r20.md",
+     "quote": "Exact group Shapley values over ten input groups, and damped phase-plane cycles of observable pairs fitted outside the network.",
+     "retrieved": "2026-12-18"
+    }
+   },
+   {
+    "id": "calibrated_intervals",
+    "slot": "contribution",
+    "orbit": 1,
+    "label": "Group-conditional conformal intervals",
+    "detail": "Group-conditional conformal intervals, rolling-origin development folds, group-out checks and a single held-out test.",
+    "provenance": "stated",
+    "evidence": {
+     "origin": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r20.md",
+     "quote": "Group-conditional conformal intervals, rolling-origin development folds, group-out checks and a single held-out test.",
+     "retrieved": "2026-12-18"
+    }
+   },
+   {
+    "id": "accuracy",
+    "slot": "result",
+    "orbit": 3,
+    "label": "Beats local and pooled models at long horizons, LSTNet at one quarter",
+    "detail": "Against per-country SARIMA at one quarter the difference is $-0.008$ $[-0.046,+0.029]$.",
+    "provenance": "stated",
+    "evidence": {
+     "origin": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r20.md",
+     "quote": "the hybrid beats per-country local linear models and pooled ridge regressions at three and four quarters, is within sampling error of per-country SARIMA at one quarter",
+     "retrieved": "2026-12-18"
+    }
+   },
+   {
+    "id": "cycles",
+    "slot": "result",
+    "orbit": 3,
+    "label": "Four damped counterclockwise spirals",
+    "detail": "All four planes are stable spirals with eigenvalues",
+    "provenance": "stated",
+    "evidence": {
+     "origin": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r20.md",
+     "quote": "All four planes are stable spirals with eigenvalues",
+     "retrieved": "2026-12-18"
+    }
+   },
+   {
+    "id": "coverage",
+    "slot": "result",
+    "orbit": 3,
+    "label": "Group coverage 88% to 94% for a 90% target",
+    "detail": "Conformal intervals by horizon and group covered 91.5% of outcomes without pandemic targets in the scoring, with group coverage between 0.88 and 0.94 and mean width 2.68 percentage points.",
+    "provenance": "stated",
+    "evidence": {
+     "origin": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r20.md",
+     "quote": "Group-conditional conformal intervals with a 90% target covered between 88% and 94% of development outcomes by group",
+     "retrieved": "2026-12-18"
+    }
+   },
+   {
+    "id": "limits",
+    "slot": "conclusion",
+    "orbit": 3,
+    "label": "No transfer to unseen groups",
+    "detail": "No learned model transfers to an unseen group",
+    "provenance": "stated",
+    "evidence": {
+     "origin": "proposals/research-concept-hamiltonian-informed-neural-forecasting-of-unemployment-r20.md",
+     "quote": "No learned model transfers to an unseen group",
+     "retrieved": "2026-12-18"
+    }
+   }
+  ]
+ },
+ "links": [
+  {
+   "from": "family",
+   "to_system": "howml",
+   "to": "family",
+   "rel": "shares-family-with"
+  },
+  {
+   "from": "pooled_hybrid",
+   "to_system": "jae_2910",
+   "to": "topic_ai",
+   "rel": "extends"
+  },
+  {
+   "from": "pooled_hybrid",
+   "to_system": "lstnet",
+   "to": "topic_ai",
+   "rel": "about"
+  },
+  {
+   "from": "posthoc_lenses",
+   "to_system": "shap",
+   "to": "topic_ai",
+   "rel": "extends"
+  },
+  {
+   "from": "posthoc_lenses",
+   "to_system": "shapley_inadequacy",
+   "to": "topic_ai",
+   "rel": "about"
+  },
+  {
+   "from": "posthoc_lenses",
+   "to_system": "robust_phrep",
+   "to": "topic_ai",
+   "rel": "about"
+  },
+  {
+   "from": "calibrated_intervals",
+   "to_system": "tpami_3272339",
+   "to": "topic_ai",
+   "rel": "extends"
+  },
+  {
+   "from": "calibrated_intervals",
+   "to_system": "aci",
+   "to": "topic_ai",
+   "rel": "about"
+  },
+  {
+   "from": "application",
+   "to_system": "arepas_tacos",
+   "to": "topic_app",
+   "rel": "about"
+  },
+  {
+   "from": "application",
+   "to_system": "latam_covid_transitions",
+   "to": "topic_app",
+   "rel": "about"
+  }
+ ]
+}

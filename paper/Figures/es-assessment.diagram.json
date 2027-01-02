@@ -1,0 +1,28 @@
+{
+  "components": [
+    "Panel data",
+    "Eight forecasters",
+    "Accuracy by horizon",
+    "Forecast illustrations",
+    "Errors by economy and episode",
+    "Shapley attribution",
+    "Local biplot",
+    "Interval calibration",
+    "Seasonal profile stability",
+    "Phase planes of observable cycles",
+    "Repetition units"
+  ],
+  "encodings": [
+    "dashed line",
+    "Sketches"
+  ],
+  "caption": "Path of the evaluation from the panel data to the repetition units. The eight forecasters feed accuracy by horizon, some of them feed forecast illustrations and errors by economy and episode, and the four pooled ones feed Shapley attribution. Interval calibration, seasonal profile stability and local biplot read PSANH alone. Phase planes of observable cycles use the observed series, and the dashed line is a rank correlation. Sketches are schematic.",
+  "widthFraction": 1.0,
+  "provenance": {
+    "script": {
+      "path": "paper/Figures/es-assessment.tex",
+      "sha256": "bf0df455ba9f164922ef9e5c123b1830b8a60356cf39da72d176d312ed8feb21"
+    },
+    "inputs": []
+  }
+}

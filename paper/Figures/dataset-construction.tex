@@ -1,0 +1,206 @@
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage{fix-cm}
+\usetikzlibrary{arrows.meta}
+\tikzset{
+  ps-d8f7e9c7/.style={flow},
+  ps-f93065d3/.style={lab, text width=4.8cm},
+  ps-88d9b15e/.style={labl, text width=2.5cm},
+  ps-0b613a2d/.style={labl, text width=3.1cm},
+  ps-a083e4dd/.style={labl, text width=3.2cm},
+  ps-c2d54a3c/.style={labr, text width=2.5cm},
+  ps-a88d6d3e/.style={pg ink},
+  ps-94703b3f/.style={pg ink, fill=white},
+  ps-c83185ef/.style={pg ink, line width=0.7pt},
+  ps-cb18b109/.style={pg ink, pg fill cool},
+  ps-37063063/.style={pg ink, pg fill warm},
+  ps-6ca0fa26/.style={thin},
+}
+\definecolor{pgink}{HTML}{20252B}
+\definecolor{pgcool}{HTML}{4F7CAC}
+\definecolor{pgwarm}{HTML}{D96855}
+\hyphenpenalty=10000 \exhyphenpenalty=10000
+\begin{document}
+\tikzset{
+  pg ink/.style={draw=pgink, line width=0.9pt, line cap=round, line join=round},
+  pg fill cool/.style={fill=pgcool!18},
+  pg fill warm/.style={fill=pgwarm!20},
+  pics/pg signal traces/.style={code={
+    \foreach \y/\h in {0.45/0.12,0/0.2,-0.45/0.08}{
+      \draw[ps-a88d6d3e] (-0.75,\y) sin (-0.56,\y+\h) cos (-0.375,\y) sin (-0.19,\y-\h) cos (0,\y)
+        sin (0.19,\y+\h) cos (0.375,\y) sin (0.56,\y-\h) cos (0.75,\y);}
+  }},
+  pics/pg database/.style={code={
+    \draw[ps-cb18b109] (-0.5,0.45) -- (-0.5,-0.45) arc (180:360:0.5 and 0.16) -- (0.5,0.45);
+    \draw[ps-94703b3f] (0,0.45) ellipse (0.5 and 0.16);
+    \draw[ps-a88d6d3e] (-0.5,0.05) arc (180:360:0.5 and 0.16);
+  }},
+  pics/pg globe/.style={code={
+    \draw[ps-cb18b109] (0,0) circle (0.6);
+    \draw[ps-a88d6d3e] (0,0) ellipse (0.28 and 0.6);
+    \draw[ps-a88d6d3e] (-0.6,0) -- (0.6,0) (-0.52,0.3) -- (0.52,0.3) (-0.52,-0.3) -- (0.52,-0.3);
+  }},
+  pics/pg table/.style={code={
+    \draw[ps-94703b3f] (-0.6,-0.45) rectangle (0.6,0.45);
+    \draw[ps-cb18b109] (-0.6,0.2) rectangle (0.6,0.45);
+    \draw[ps-a88d6d3e] (-0.6,-0.05) -- (0.6,-0.05) (-0.6,-0.25) -- (0.6,-0.25) (-0.2,0.2) -- (-0.2,-0.45) (0.2,0.2) -- (0.2,-0.45);
+  }},
+  pics/pg file hash/.style={code={
+    \draw[ps-94703b3f] (-0.4,-0.55) -- (0.4,-0.55) -- (0.4,0.25) -- (0.1,0.55) -- (-0.4,0.55) -- cycle;
+    \draw[ps-a88d6d3e] (0.1,0.55) -- (0.1,0.25) -- (0.4,0.25);
+    \draw[pg ink, pgwarm, line width=1.1pt] (-0.12,0.1) -- (-0.18,-0.35) (0.06,0.1) -- (0.0,-0.35)
+      (-0.25,-0.05) -- (0.15,-0.05) (-0.27,-0.22) -- (0.13,-0.22);
+  }},
+  pics/pg calendar/.style={code={
+    \draw[ps-94703b3f] (-0.55,-0.5) rectangle (0.55,0.4);
+    \draw[ps-37063063] (-0.55,0.15) rectangle (0.55,0.4);
+    \draw[ps-a88d6d3e] (-0.3,0.4) -- (-0.3,0.55) (0.3,0.4) -- (0.3,0.55);
+    \foreach \x in {-0.35,0,0.35}{\foreach \y in {-0.05,-0.28}{\fill[pgink] (\x-0.07,\y-0.07) rectangle (\x+0.07,\y+0.07);}}
+  }},
+  pics/pg vector five/.style={code={
+    \foreach \i/\p in {0/15,1/55,2/30,3/70,4/40}{
+      \draw[pg ink, fill=pgcool!\p] ({-0.425+0.17*\i},-0.085) rectangle ({-0.255+0.17*\i},0.085);}
+  }},
+  pics/pg vector four/.style={code={
+    \foreach \i/\p in {0/60,1/20,2/45,3/15}{
+      \draw[pg ink, fill=pgwarm!\p] ({-0.34+0.17*\i},-0.085) rectangle ({-0.17+0.17*\i},0.085);}
+  }},
+  pics/pg quarter wheel/.style={code={
+    \draw[ps-94703b3f] (0,0) circle (0.3);
+    \fill[pgwarm!45] (0,0) -- (0.3,0) arc (0:90:0.3) -- cycle;
+    \draw[ps-a88d6d3e] (0,0) circle (0.3) (-0.3,0) -- (0.3,0) (0,-0.3) -- (0,0.3);
+  }},
+  frame/.style={draw=pgink, line width=1.2pt, rounded corners=3pt, fill=white, inner sep=0pt},
+  lab/.style={font=\fontsize{8.5}{10.2}\selectfont, inner sep=0pt, align=center},
+  labl/.style={font=\fontsize{8.5}{10.2}\selectfont, inner sep=0pt, align=left, anchor=west},
+  labr/.style={font=\fontsize{8.5}{10.2}\selectfont, inner sep=0pt, align=right, anchor=east},
+  flow/.style={-{Stealth[length=2.6mm]}, draw=pgink, line width=1.4pt},
+  thin/.style={draw=pgink, line width=0.6pt},
+}
+\newcommand{\trace}[4]{\begin{scope}[shift={({#1},{#2})},yscale=#4]
+  \draw[#3, line width=0.9pt, line cap=round]
+    (0,0) .. controls (0.25,0.25) and (0.4,-0.2) .. (0.65,0.05)
+    .. controls (0.85,0.25) and (1.05,-0.15) .. (1.3,0.12);
+  \end{scope}}
+\begin{tikzpicture}
+  % node: sources
+  \node[frame, minimum width=4.5cm, minimum height=3.0cm] (src) at (2.25,0) {};
+  \draw[ps-6ca0fa26] (0.2,0) -- (4.3,0);
+  \pic[scale=0.7] at (0.65,0.75) {pg signal traces};
+  \node[ps-0b613a2d] at (1.25,0.75) {\textbf{ILOSTAT}: quarterly labour-force-survey series};
+  \pic[scale=0.7] at (0.65,-0.75) {pg table};
+  \node[ps-0b613a2d] at (1.25,-0.75) {\textbf{Eurostat}: lfsi\_long\_q flow tables};
+
+  % node: download
+  \node[frame, minimum width=3.0cm, minimum height=3.0cm] (dl) at (6.7,0) {};
+  \pic[scale=0.85] at (6.05,0.85) {pg database};
+  \pic[scale=0.85] at (7.35,0.85) {pg file hash};
+  \node[lab, text width=2.7cm, anchor=north] at (6.7,0.15) {Download of 18 December 2026};
+
+  % node: economy panel
+  \node[frame, minimum width=7.1cm, minimum height=3.0cm] (pan) at (12.45,0) {};
+  \pic[scale=0.4] at (9.2,1.23) {pg globe};
+  \node[labl, text width=6.2cm] at (9.55,1.23) {Panel of 28 economies, quarterly};
+  \foreach \k/\tint/\lab in {0/pgcool!15/{19 Europe},1/pgcool!35/{3 Balkans},2/pgwarm!25/{4 Pacific Alliance},3/pgwarm!10/{2 other Latin America}}{
+    \draw[pg ink, line width=0.7pt, rounded corners=2pt, fill=\tint]
+      ({9.2+1.65*\k},0.95) rectangle ({10.75+1.65*\k},-1.35);
+    \trace{9.35+1.65*\k}{0.55}{pgink}{1}
+    \trace{9.35+1.65*\k}{0.15}{pgink}{-0.8}
+    \node[lab, text width=1.45cm, anchor=north] at ({9.975+1.65*\k},-0.12) {\lab};
+  }
+
+  \draw[ps-d8f7e9c7] (src.east) -- (dl.west);
+  \draw[ps-d8f7e9c7] (dl.east) -- (pan.west);
+
+  % node: input tensor
+  \node[frame, minimum width=10.2cm, minimum height=4.9cm] (ten) at (5.1,-5.05) {};
+  \node[lab, text width=9.6cm] at (5.1,-2.88) {Input tensor: economies by lags by variables};
+  \foreach \k in {4,3,2,1}{
+    \draw[pg ink, line width=0.7pt, fill=white]
+      ({2.8+0.17*\k},{-6.87+0.17*\k}) rectangle ({6.05+0.17*\k},{-3.95+0.17*\k});}
+  \fill[pgcool!35] (2.8,-3.95) rectangle (5.6,-4.65);
+  \fill[pgcool!12] (2.8,-4.65) rectangle (5.6,-5.63);
+  \fill[pgwarm!28] (2.8,-5.63) rectangle (5.6,-6.47);
+  \fill[pgink!30] (2.8,-6.47) rectangle (5.6,-6.87);
+  \fill[pgink!16] (5.6,-3.95) rectangle (6.05,-6.47);
+  \foreach \i in {1,...,7}{\draw[pgink!45, line width=0.4pt] ({2.8+0.35*\i},-3.95) -- ({2.8+0.35*\i},-6.87);}
+  \draw[ps-c83185ef] (2.8,-3.95) rectangle (6.05,-6.87);
+  \draw[ps-c83185ef] (5.6,-3.95) -- (5.6,-6.87) (2.8,-4.65) -- (6.05,-4.65) (2.8,-5.63) -- (6.05,-5.63) (2.8,-6.47) -- (5.6,-6.47);
+  \node[ps-c2d54a3c] at (2.65,-4.3) {5 ILOSTAT rates};
+  \node[ps-c2d54a3c] at (2.65,-5.14) {7 structure series};
+  \node[ps-c2d54a3c] at (2.65,-6.05) {6 Eurostat flow rates};
+  \node[ps-c2d54a3c] at (2.65,-6.67) {2 regime flags};
+  \draw[{Stealth[length=1.8mm]}-{Stealth[length=1.8mm]}, thin] (2.8,-7.0) -- (5.6,-7.0);
+  \node[lab, text width=3.4cm] at (4.2,-7.27) {8 lags, $o{-}7$ to $o$};
+  \draw[-{Stealth[length=1.8mm]}, thin] (6.25,-6.87) -- (6.93,-6.19);
+  \node[labl, text width=2.4cm] at (7.05,-6.5) {28 economies};
+  \draw[pg ink, line width=0.7pt, fill=pgink!16] (7.0,-3.95) rectangle (7.3,-4.25);
+  \node[ps-88d9b15e] at (7.6,-4.1) {availability mask for each of the 18 series};
+  \draw[pg ink, line width=0.7pt, fill=pgink!30] (7.0,-5.35) rectangle (7.3,-5.65);
+  \node[ps-88d9b15e] at (7.6,-5.5) {regime flags: survey break and pandemic};
+
+  % node: economy index
+  \node[frame, minimum width=5.2cm, minimum height=4.9cm] (sta) at (13.4,-5.05) {};
+  \node[ps-f93065d3] at (13.4,-2.88) {Static inputs};
+  \pic at (11.45,-4.0) {pg vector five};
+  \node[ps-a083e4dd] at (12.4,-4.0) {Economy: its seasonal levels and its linear term};
+  \pic at (11.45,-5.2) {pg vector four};
+  \node[ps-a083e4dd] at (12.4,-5.2) {Group embedding over the four groups};
+  \pic[scale=1.3] at (11.45,-6.5) {pg quarter wheel};
+  \node[ps-a083e4dd] at (12.4,-6.5) {Quarter of the year of the origin: seasonal and linear terms};
+
+  \draw[ps-d8f7e9c7] (pan.south) -- ++(0,-0.55) -| (ten.north);
+  \draw[ps-d8f7e9c7] (sta.west) -- (ten.east);
+
+  % node: forecast horizon
+  \node[frame, minimum width=8.7cm, minimum height=4.8cm] (hor) at (4.35,-10.8) {};
+  \draw[pgink, line width=0.9pt, line cap=round] (0.5,-10.4) .. controls (1.2,-9.8) and (1.9,-10.8) .. (2.6,-10.3)
+    .. controls (3.3,-9.8) and (4.35,-10.7) .. (5.4,-10.25);
+  \draw[pgwarm, line width=0.9pt, line cap=round, dashed] (5.4,-10.25) .. controls (5.95,-9.9) and (6.3,-10.7) .. (6.8,-10.3)
+    .. controls (7.3,-9.9) and (7.85,-10.5) .. (8.2,-10.2);
+  \draw[pg ink, line width=0.6pt, dotted] (5.4,-11.3) -- (5.4,-10.25);
+  \draw[-{Stealth[length=2mm]}, pgink, line width=0.9pt] (0.2,-11.3) -- (8.55,-11.3);
+  \foreach \k/\t in {0/{o{-}7},1/{o{-}6},2/{o{-}5},3/{o{-}4},4/{o{-}3},5/{o{-}2},6/{o{-}1},7/{o},8/{o{+}1},9/{o{+}2},10/{o{+}3},11/{o{+}4}}{
+    \node[lab, anchor=north] at ({0.5+0.7*\k},-11.5) {$\t$};
+  }
+  \foreach \k in {0,...,6}{\draw[ps-cb18b109] ({0.5+0.7*\k},-11.3) circle (0.1);}
+  \fill[pgink] (5.4,-11.3) circle (0.12);
+  \foreach \k in {8,...,11}{\draw[ps-37063063] ({0.5+0.7*\k},-11.3) circle (0.1);}
+  \draw[ps-6ca0fa26] (0.35,-9.6) -- (0.35,-9.5) -- (5.55,-9.5) -- (5.55,-9.6);
+  \draw[ps-6ca0fa26] (5.95,-9.6) -- (5.95,-9.5) -- (8.35,-9.5) -- (8.35,-9.6);
+  \node[lab, text width=5cm, anchor=south] at (2.95,-9.45) {Input window of eight lags};
+  \node[lab, text width=2.6cm, anchor=south] at (7.15,-9.45) {Forecast horizon $h=1,2,3,4$};
+  \node[lab, text width=8.2cm, anchor=north] at (4.35,-11.95) {Target: rate at $o{+}h$ minus rate at the origin $o$, in percentage points, ages 15 and above};
+
+  % node: chronological partition
+  \node[frame, minimum width=6.7cm, minimum height=4.8cm] (par) at (12.65,-10.8) {};
+  \node[lab, text width=6.3cm] at (12.65,-8.68) {Time-series cross-validation};
+  \draw[pg ink, line width=0.7pt, fill=pgcool!30] (9.6,-9.32) rectangle (9.85,-9.07);
+  \node[labl] at (9.95,-9.195) {training};
+  \draw[pg ink, line width=0.7pt, fill=pgink!16] (11.75,-9.32) rectangle (12.0,-9.07);
+  \node[labl] at (12.1,-9.195) {validation};
+  \draw[pg ink, line width=0.7pt, fill=pgwarm!35] (14.25,-9.32) rectangle (14.5,-9.07);
+  \node[labl] at (14.6,-9.195) {test};
+  \node[labl] at (9.5,-9.65) {Test year};
+  \foreach \y/\fold/\a/\b/\c/\ntr/\nva/\nte in {
+    -10.07/2023/12.4/13.25/14.1/{8,105}/268/448,
+    -10.68/2024/13.25/14.1/14.95/{8,523}/280/448,
+    -11.29/2025/14.1/14.95/15.8/{8,971}/280/280}{
+    \node[labl] at (9.5,\y) {\fold};
+    \draw[pg ink, line width=0.7pt, fill=pgcool!30] (10.45,{\y-0.21}) rectangle (\a,{\y+0.21});
+    \draw[pg ink, line width=0.7pt, fill=pgink!16] (\a,{\y-0.21}) rectangle (\b,{\y+0.21});
+    \draw[pg ink, line width=0.7pt, fill=pgwarm!35] (\b,{\y-0.21}) rectangle (\c,{\y+0.21});
+    \node[lab] at ({(10.45+\a)/2},\y) {\ntr};
+    \node[lab] at ({(\a+\b)/2},\y) {\nva};
+    \node[lab] at ({(\b+\c)/2},\y) {\nte};
+  }
+  \draw[-{Stealth[length=1.8mm]}, thin] (10.45,-11.72) -- (15.95,-11.72);
+  \fill[white] (10.98,-11.8) rectangle (11.1,-11.64);
+  \draw[ps-6ca0fa26] (10.94,-11.82) -- (11.02,-11.62) (11.06,-11.82) -- (11.14,-11.62);
+  \foreach \x in {10.45,11.55,12.4,13.25,14.1,14.95,15.8}{\draw[ps-6ca0fa26] (\x,-11.66) -- (\x,-11.78);}
+  \foreach \x/\t in {10.62/2000,11.975/2021,12.825/2022,13.675/2023,14.525/2024,15.375/2025}{\node[lab, anchor=north] at (\x,-11.86) {\t};}
+  \node[lab, text width=6.3cm, anchor=north] at (12.65,-12.32) {Year of the first forecast quarter; numbers are target cells};
+
+  \draw[ps-d8f7e9c7] (4.35,-7.5) -- (4.35,-8.4);
+  \draw[ps-d8f7e9c7] (hor.east) -- (par.west);
+\end{tikzpicture}
+\end{document}

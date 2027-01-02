@@ -1,0 +1,339 @@
+\begin{thebibliography}{57}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Köse(2025)]{kose2025hysteresis}
+Tuna Köse.
+\newblock Hysteresis effects on unemployment rates: A comparative study of the baltic states before and after eu accession.
+\newblock \emph{Organizations and Markets in Emerging Economies}, 16\penalty0 (1 (32)):\penalty0 89--110, 2025.
+\newblock \doi{https://doi.org/10.15388/omee.2025.16.4}.
+
+\bibitem[Simmons(2023)]{simmons2022jobtransitions}
+Michael Simmons.
+\newblock Job-to-job transitions, job finding and the ins of unemployment.
+\newblock \emph{Labour Economics}, 80:\penalty0 102304, 2023.
+\newblock \doi{https://doi.org/10.1016/j.labeco.2022.102304}.
+
+\bibitem[Aristizábal-Ramírez et~al.(2024)Aristizábal-Ramírez, Santos, and Torres]{aristizabal2024arepas}
+María Aristizábal-Ramírez, Cezar Santos, and Alejandra Torres.
+\newblock Arepas are not tacos: On the labor markets of latin america.
+\newblock \emph{International Finance Discussion Paper}, \penalty0 (1396):\penalty0 1--29, 2024.
+\newblock \doi{https://doi.org/10.17016/ifdp.2024.1396}.
+
+\bibitem[Hutter and Weber(2015)]{hutter2015indicator}
+C.~Hutter and Enzo Weber.
+\newblock Constructing a new leading indicator for unemployment from a survey among german employment agencies.
+\newblock \emph{Applied Economics}, 47:\penalty0 3540--3558, 2015.
+\newblock \doi{10.1080/00036846.2015.1018672}.
+
+\bibitem[Coulombe et~al.(2022)Coulombe, Leroux, Stevanović, and Surprenant]{goulet2022macroforecasting}
+Philippe~Goulet Coulombe, Maxime Leroux, Dalibor Stevanović, and Stéphane Surprenant.
+\newblock How is machine learning useful for macroeconomic forecasting?
+\newblock \emph{Journal of Applied Econometrics}, 37\penalty0 (5):\penalty0 920--964, 2022.
+\newblock \doi{https://doi.org/10.1002/jae.2910}.
+
+\bibitem[Coulombe(2024)]{goulet2024randomforest}
+Philippe~Goulet Coulombe.
+\newblock The macroeconomy as a random forest.
+\newblock \emph{Journal of Applied Econometrics}, 39\penalty0 (3):\penalty0 401--421, 2024.
+\newblock \doi{https://doi.org/10.1002/jae.3030}.
+
+\bibitem[Gogas et~al.(2022)Gogas, Papadimitriou, and Sofianos]{gogas2021unemployment}
+Periklis Gogas, Théophilos Papadimitriou, and Emmanouil Sofianos.
+\newblock Forecasting unemployment in the euro area with machine learning.
+\newblock \emph{Journal of Forecasting}, 41\penalty0 (3):\penalty0 551--566, 2022.
+\newblock \doi{https://doi.org/10.1002/for.2824}.
+
+\bibitem[Nelson-Archer et~al.(2025)Nelson-Archer, Sen, Hasani, Davila, Le, and Abbouchi]{nelsonarcher2025lstnet}
+Adam Nelson-Archer, Aleia Sen, Meena~Al Hasani, Sofia Davila, Jessica Le, and Omar Abbouchi.
+\newblock Forecasting labor markets with lstnet: A multi-scale deep learning approach.
+\newblock \emph{arXiv}, 2025.
+
+\bibitem[Vera-Jaramillo(2025)]{verajaramillo2025subnational}
+Jaime Vera-Jaramillo.
+\newblock Reconstructing subnational labor indicators in colombia: An integrated machine and deep learning approach.
+\newblock \emph{arXiv}, 2025.
+
+\bibitem[Eidnes et~al.(2023)Eidnes, Stasik, Sterud, Bøhn, and Riemer–Sørensen]{eidnes2023external}
+Sølve Eidnes, Alexander~Johannes Stasik, Camilla Sterud, Eivind Bøhn, and Signe Riemer–Sørensen.
+\newblock Pseudo-hamiltonian neural networks with state-dependent external forces.
+\newblock \emph{Physica D: Nonlinear Phenomena}, 446:\penalty0 133673, 2023.
+\newblock \doi{https://doi.org/10.1016/j.physd.2023.133673}.
+
+\bibitem[Lundberg and Lee(2017)]{lundberg2017shap}
+Scott Lundberg and Su-In Lee.
+\newblock A unified approach to interpreting model predictions.
+\newblock \emph{arXiv}, 2017.
+
+\bibitem[Xu and Xie(2023)]{xu2023conformal}
+Chen Xu and Yao Xie.
+\newblock Conformal prediction for time series.
+\newblock \emph{IEEE Transactions on Pattern Analysis and Machine Intelligence}, 45\penalty0 (10):\penalty0 11575--11587, 2023.
+\newblock \doi{https://doi.org/10.1109/tpami.2023.3272339}.
+
+\bibitem[Hyndman and Khandakar(2008)]{hyndman2008forecast}
+Rob~J. Hyndman and Yeasmin Khandakar.
+\newblock Automatic time series forecasting: The forecast package for r.
+\newblock \emph{Journal of Statistical Software}, 27\penalty0 (3), 2008.
+\newblock \doi{https://doi.org/10.18637/jss.v027.i03}.
+
+\bibitem[Pérez-Rosero et~al.(2025)Pérez-Rosero, Manrique-Cabezas, Triana-Martinez, {\relax Á}lvarez-Meza, and Castellanos-Dominguez]{perezrosero2025biplots}
+Diego~Armando Pérez-Rosero, Diego~Alejandro Manrique-Cabezas, Jenniffer~Carolina Triana-Martinez, Andrés~Marino {\relax Á}lvarez-Meza, and German Castellanos-Dominguez.
+\newblock An explainable framework integrating local biplots and gaussian processes for unemployment rate prediction in colombia.
+\newblock \emph{Computation}, 13\penalty0 (5):\penalty0 116, 2025.
+\newblock \doi{https://doi.org/10.3390/computation13050116}.
+
+\bibitem[Maurizio et~al.(2023)Maurizio, Monsalvo, Catania, and Martínez]{maurizio2023informality}
+Roxana Maurizio, Ana~Paula Monsalvo, Sol Catania, and Silvana Martínez.
+\newblock Short-term labour transitions and informality during the covid-19 pandemic in latin america.
+\newblock \emph{Journal for Labour Market Research}, 57\penalty0 (1):\penalty0 15, 2023.
+\newblock \doi{https://doi.org/10.1186/s12651-023-00342-x}.
+
+\bibitem[Barnichon and Garda(2016)]{barnichon2016forecasting}
+Régis Barnichon and Paula Garda.
+\newblock Forecasting unemployment across countries: The ins and outs.
+\newblock \emph{European Economic Review}, 84:\penalty0 165--183, 2016.
+\newblock \doi{10.1016/J.EUROECOREV.2015.10.006}.
+
+\bibitem[Montgomery et~al.(1998)Montgomery, Zarnowitz, Tsay, and Tiao]{montgomery1998forecasting}
+Alan~L. Montgomery, Victor Zarnowitz, Ruey~S. Tsay, and George~C. Tiao.
+\newblock Forecasting the u.s. unemployment rate.
+\newblock \emph{Journal of the American Statistical Association}, 93\penalty0 (442):\penalty0 478--493, 1998.
+\newblock \doi{https://doi.org/10.1080/01621459.1998.10473696}.
+
+\bibitem[Petropoulos et~al.(2022)Petropoulos, Apiletti, Assimakopoulos, Babai, Barrow, Taieb, Bergmeir, Bessa, Bijak, Boylan, Browell, Carnevale, Castle, Cirillo, Clements, Cordeiro, Oliveira, Baets, Dokumentov, Ellison, Fiszeder, Franses, Frazier, Gilliland, Gönül, Goodwin, Grossi, Grushka‐Cockayne, Guidolin, Guidolin, Gunter, Guo, Guseo, Harvey, Hendry, Hollyman, Januschowski, Jeon, Jose, Kang, Koehler, Kolassa, Kourentzes, Leva, Li, Litsiou, Makridakis, Martin, Martinez, Meeran, Modis, Nikolopoulos, {\relax Ö}nkal, Paccagnini, Panagiotelis, Panapakidis, Pavía, Pedio, Pedregal, Pinson, Ramos, Rapach, Reade, Rostami-Tabar, Rubaszek, Sermpinis, Shang, Spiliotis, Syntetos, Talagala, Talagala, Tashman, Thomakos, Thorarinsdottir, Todini, Trapero, Wang, Winkler, Yusupova, and Ziel]{petropoulos2022forecasting}
+Fotios Petropoulos, Daniele Apiletti, Vassilios Assimakopoulos, Mohamed~Zied Babai, Devon~K. Barrow, Souhaib~Ben Taieb, Christoph Bergmeir, Ricardo~Jorge Bessa, Jakub Bijak, John~E. Boylan, Jethro Browell, Claudio Carnevale, Jennifer~L. Castle, Pasquale Cirillo, Michael~P. Clements, Clara Cordeiro, Fernando Luiz~Cyrino Oliveira, Shari~De Baets, Alexander Dokumentov, Joanne Ellison, Piotr Fiszeder, Philip~Hans Franses, David~T. Frazier, Michael Gilliland, M.~Sinan Gönül, Paul~B. Goodwin, Luigi Grossi, Yael Grushka‐Cockayne, Mariangela Guidolin, Massimo Guidolin, Ulrich Gunter, Xiaojia Guo, Renato Guseo, Nigel Harvey, David~F. Hendry, Ross Hollyman, Tim Januschowski, Jooyoung Jeon, Victor Richmond~R. Jose, Yanfei Kang, Anne~B. Koehler, Stephan Kolassa, Nikolaos Kourentzes, Sonia Leva, Feng Li, Konstantia Litsiou, Spyros Makridakis, Gael~M. Martin, Andrew~B. Martinez, Sheik Meeran, Theodore Modis, Konstantinos~I. Nikolopoulos, Dilek {\relax Ö}nkal, Alessia Paccagnini, Anastasios Panagiotelis, Ioannis~P. Panapakidis, José~M. Pavía, Manuela Pedio, Diego~J. Pedregal, Pierre Pinson, Patrícia Ramos, David~E. Rapach, J.~James Reade, Bahman Rostami-Tabar, Michał Rubaszek, Georgios Sermpinis, Han~Lin Shang, Evangelos Spiliotis, Aris~A Syntetos, Priyanga~Dilini Talagala, Thiyanga~S. Talagala, Len Tashman, Dimitrios~D. Thomakos, Thordis~Linda Thorarinsdottir, Ezio Todini, Juan~R. Trapero, Xiaoqian Wang, Robert~L. Winkler, Alisa Yusupova, and Florian Ziel.
+\newblock Forecasting: theory and practice.
+\newblock \emph{International Journal of Forecasting}, 38\penalty0 (3):\penalty0 705--871, 2022.
+\newblock \doi{https://doi.org/10.1016/j.ijforecast.2021.11.001}.
+
+\bibitem[Lai et~al.(2018)Lai, Chang, Yang, and Liu]{lai2017lstnet}
+Guokun Lai, Wei-Cheng Chang, Yiming Yang, and Hanxiao Liu.
+\newblock Modeling long- and short-term temporal patterns with deep neural networks.
+\newblock In \emph{International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)}, pages 95--104, 2018.
+\newblock \doi{10.1145/3209978.3210006}.
+
+\bibitem[Hewamalage et~al.(2021)Hewamalage, Bergmeir, and Bandara]{hewamalage2021recurrent}
+Hansika Hewamalage, Christoph Bergmeir, and Kasun Bandara.
+\newblock Recurrent neural networks for time series forecasting: Current status and future directions.
+\newblock \emph{International Journal of Forecasting}, 37\penalty0 (1):\penalty0 388--427, 2021.
+\newblock \doi{10.1016/j.ijforecast.2020.06.008}.
+
+\bibitem[Smyl(2020)]{smyl2020hybrid}
+Slawek Smyl.
+\newblock A hybrid method of exponential smoothing and recurrent neural networks for time series forecasting.
+\newblock \emph{International Journal of Forecasting}, 36\penalty0 (1):\penalty0 75--85, 2020.
+\newblock \doi{10.1016/j.ijforecast.2019.03.017}.
+
+\bibitem[{\relax Č}apek et~al.(2025){\relax Č}apek, Cuaresma, Chalmovianský, and Reichel]{capek2025realtime}
+Jan {\relax Č}apek, Jesús~Crespo Cuaresma, Jakub Chalmovianský, and Vlastimil Reichel.
+\newblock Real‐time data, revisions and the predictive ability of dsge models.
+\newblock \emph{Oxford Bulletin of Economics and Statistics}, 87:\penalty0 1059--1080, 2025.
+\newblock \doi{https://doi.org/10.1111/obes.12677}.
+
+\bibitem[Clements and Galvão(2023)]{clements2022bvar}
+Michael~P. Clements and Ana~Beatriz Galvão.
+\newblock Density forecasting with bayesian vector autoregressive models under macroeconomic data uncertainty.
+\newblock \emph{Journal of Applied Econometrics}, 38\penalty0 (2):\penalty0 164--185, 2023.
+\newblock \doi{https://doi.org/10.1002/jae.2944}.
+
+\bibitem[Barbaglia et~al.(2023)Barbaglia, Frattarolo, Onorante, Pericoli, Ratto, and Pezzoli]{barbaglia2022nowcasting}
+Luca Barbaglia, Lorenzo Frattarolo, Luca Onorante, Filippo~Maria Pericoli, Marco Ratto, and Luca~Tiozzo Pezzoli.
+\newblock Testing big data in a big crisis: Nowcasting under covid-19.
+\newblock \emph{International Journal of Forecasting}, 39\penalty0 (4):\penalty0 1548--1563, 2023.
+\newblock \doi{https://doi.org/10.1016/j.ijforecast.2022.10.005}.
+
+\bibitem[Heinrich and Reif(2025)]{heinrich2025mixedfrequency}
+Markus Heinrich and Magnus Reif.
+\newblock Real‐time forecasting using mixed‐frequency vars with time‐varying parameters.
+\newblock \emph{Journal of Forecasting}, 44\penalty0 (7):\penalty0 2055--2066, 2025.
+\newblock \doi{https://doi.org/10.1002/for.3276}.
+
+\bibitem[Olivares et~al.(2024)Olivares, Meetei, Ma, Reddy, Cao, and Dicker]{olivares2021poisson}
+Kin~G. Olivares, O.~Nganba Meetei, Ruijun Ma, Rohan Reddy, Mengfei Cao, and Lee Dicker.
+\newblock Probabilistic hierarchical forecasting with deep poisson mixtures.
+\newblock \emph{International Journal of Forecasting}, 40\penalty0 (2):\penalty0 470--489, 2024.
+\newblock \doi{10.1016/j.ijforecast.2023.04.007}.
+
+\bibitem[Mancuso et~al.(2021)Mancuso, Piccialli, and Sudoso]{mancuso2020hierarchical}
+Paolo Mancuso, Veronica Piccialli, and Antonio~M. Sudoso.
+\newblock A machine learning approach for forecasting hierarchical time series.
+\newblock \emph{Expert Systems with Applications}, 182:\penalty0 115102, 2021.
+\newblock \doi{10.1016/j.eswa.2021.115102}.
+
+\bibitem[Zhou et~al.(2023)Zhou, Pan, Ma, Liu, Wang, Zhang, Zhu, Hu, Hu, Zheng, Lei, and Hu]{zhou2023sloth}
+Fan Zhou, Chen Pan, Lintao Ma, Yu~Liu, Shiyu Wang, James Zhang, Xinxin Zhu, Xuanwei Hu, Yunhua Hu, Yangfei Zheng, Lei Lei, and Yun Hu.
+\newblock Sloth: Structured learning and task-based optimization for time series forecasting on hierarchies.
+\newblock In \emph{Proceedings of the AAAI Conference on Artificial Intelligence}, volume~37, pages 11417--11425, 2023.
+\newblock \doi{10.1609/aaai.v37i9.26350}.
+
+\bibitem[Roth et~al.(2025)Roth, Klein, Kannapinn, Peters, and Weeger]{roth2025stable}
+Fabian~J. Roth, Dominik~K. Klein, Maximilian Kannapinn, Jan Peters, and Oliver Weeger.
+\newblock Stable port-hamiltonian neural networks.
+\newblock \emph{neural information processing systems}, 38:\penalty0 56483--56508, 2025.
+\newblock \doi{10.52202/085713-1693}.
+
+\bibitem[Bhardwaj and Bajaj(2026)]{bhardwaj2026phast}
+Shubham Bhardwaj and Chandrajit Bajaj.
+\newblock Phast: Port-hamiltonian architecture for structured temporal dynamics forecasting.
+\newblock \emph{arXiv}, 2026.
+
+\bibitem[Rettberg et~al.(2025)Rettberg, Kneifl, Herb, Buchfink, Fehr, and Haasdonk]{rettberg2024latent}
+Johannes Rettberg, Jonas Kneifl, Julius Herb, Patrick Buchfink, Jörg Fehr, and Bernard Haasdonk.
+\newblock Data-driven identification of latent port-hamiltonian systems.
+\newblock \emph{Computational Science and Engineering}, 2\penalty0 (1):\penalty0 4, 2025.
+\newblock \doi{10.1007/s44207-025-00007-2}.
+
+\bibitem[Beattie et~al.(2019)Beattie, Mehrmann, and Dooren]{beattie2018robust}
+Christopher~A. Beattie, Volker Mehrmann, and Paul M.~Van Dooren.
+\newblock Robust port-hamiltonian representations of passive systems.
+\newblock \emph{Automatica}, 100:\penalty0 182--186, 2019.
+\newblock \doi{https://doi.org/10.1016/j.automatica.2018.11.013}.
+
+\bibitem[Jullum et~al.(2021)Jullum, Redelmeier, and Aas]{jullum2021groupshapley}
+Martin Jullum, Annabelle Redelmeier, and Kjersti Aas.
+\newblock groupshapley: Efficient prediction explanation with shapley values for feature groups.
+\newblock \emph{ArXiv}, abs/2106.12228, 2021.
+\newblock \doi{10.48550/arXiv.2106.12228}.
+
+\bibitem[Zheng et~al.(2026)Zheng, Allam, Schürch, Chen, Komninou, Schüpbach, Bartussek, and Krauthammer]{zheng2026clustering}
+Xiaochen Zheng, Ahmed Allam, Manuel Schürch, Xingyu Chen, Maria~Angeliki Komninou, Reto~Andreas Schüpbach, Jan Bartussek, and Michael~O. Krauthammer.
+\newblock Clustering of disease trajectories with explainable machine learning: A case study on postoperative delirium phenotypes.
+\newblock \emph{PLOS Digital Health}, 5\penalty0 (3):\penalty0 e0001267, 2026.
+\newblock \doi{https://doi.org/10.1371/journal.pdig.0001267}.
+
+\bibitem[Huang and Marques-Silva(2023)]{huang2023shapley}
+Xuanxiang Huang and Joao Marques-Silva.
+\newblock The inadequacy of shapley values for explainability.
+\newblock \emph{arXiv}, 2023.
+
+\bibitem[Coulombe(2025)]{goulet2022phillips}
+Philippe~Goulet Coulombe.
+\newblock A neural phillips curve and a deep output gap.
+\newblock \emph{Journal of Business and Economic Statistics}, 43\penalty0 (3):\penalty0 669--683, 2025.
+\newblock \doi{10.1080/07350015.2024.2421279}.
+
+\bibitem[Zaffran et~al.(2022)Zaffran, Dieuleveut, Féron, Goude, and Josse]{zaffran2022adaptive}
+Margaux Zaffran, Aymeric Dieuleveut, Olivier Féron, Yannig Goude, and Julie Josse.
+\newblock Adaptive conformal predictions for time series.
+\newblock \emph{arXiv}, 2022.
+
+\bibitem[Gibbs and Candès(2021)]{gibbs2021adaptive}
+Isaac Gibbs and Emmanuel Candès.
+\newblock Adaptive conformal inference under distribution shift.
+\newblock \emph{arXiv}, 2021.
+
+\bibitem[Gibbs and Candès(2022)]{gibbs2022distributionshift}
+Isaac Gibbs and Emmanuel Candès.
+\newblock Conformal inference for online prediction with arbitrary distribution shifts.
+\newblock \emph{arXiv}, 2022.
+
+\bibitem[Barber et~al.(2023)Barber, Candes, Ramdas, and Tibshirani]{barber2023conformal}
+Rina~Foygel Barber, Emmanuel~J. Candes, Aaditya Ramdas, and Ryan~J. Tibshirani.
+\newblock Conformal prediction beyond exchangeability.
+\newblock \emph{The Annals of Statistics}, 51\penalty0 (2):\penalty0 816--845, 2023.
+\newblock \doi{10.1214/23-aos2276}.
+
+\bibitem[Chen(2025)]{chen2025deeprl}
+Ru-Xin Chen.
+\newblock Deep reinforcement learning in a search-matching model of labor market fluctuations.
+\newblock \emph{Economies}, 13\penalty0 (10):\penalty0 302, 2025.
+\newblock \doi{10.3390/economies13100302}.
+
+\bibitem[Aickin and Gensler(1996)]{aickin1996holm}
+Mikel~G. Aickin and H~Gensler.
+\newblock Adjusting for multiple testing when reporting research results: the bonferroni vs holm methods.
+\newblock \emph{American Journal of Public Health}, 86\penalty0 (5):\penalty0 726--728, 1996.
+\newblock \doi{https://doi.org/10.2105/ajph.86.5.726}.
+
+\bibitem[Köhler and Jump(2022)]{kohler2022linearvar}
+Karsten Köhler and Robert~Calvert Jump.
+\newblock Estimating nonlinear business cycle mechanisms with linear vector autoregressions: A monte carlo study.
+\newblock \emph{Oxford Bulletin of Economics and Statistics}, 84\penalty0 (5):\penalty0 1077--1100, 2022.
+\newblock \doi{https://doi.org/10.1111/obes.12498}.
+
+\bibitem[Che et~al.(2018)Che, Purushotham, Cho, Sontag, and Liu]{che2018recurrent}
+Zhengping Che, Sanjay Purushotham, Kyunghyun Cho, David~Alexander Sontag, and Yan Liu.
+\newblock Recurrent neural networks for multivariate time series with missing values.
+\newblock \emph{Scientific Reports}, 8\penalty0 (1):\penalty0 6085, 2018.
+\newblock \doi{https://doi.org/10.1038/s41598-018-24271-9}.
+
+\bibitem[Carriero et~al.(2024)Carriero, Clark, Marcellino, and Mertens]{carriero2024covid}
+Andrea Carriero, Todd~E. Clark, Massimiliano~Giuseppe Marcellino, and Elmar Mertens.
+\newblock Addressing covid-19 outliers in bvars with stochastic volatility.
+\newblock \emph{The Review of Economics and Statistics}, 106\penalty0 (5):\penalty0 1403--1417, 2024.
+\newblock \doi{https://doi.org/10.1162/rest_a_01213}.
+
+\bibitem[Samek et~al.(2017)Samek, Binder, Montavon, Lapuschkin, and Müller]{samek2017evaluating}
+Wojciech Samek, Alexander Binder, Grégoire Montavon, Sebastian Lapuschkin, and Klaus‐Robert Müller.
+\newblock Evaluating the visualization of what a deep neural network has learned.
+\newblock \emph{IEEE Transactions on Neural Networks and Learning Systems}, 28\penalty0 (11):\penalty0 2660--2673, 2017.
+\newblock \doi{https://doi.org/10.1109/tnnls.2016.2599820}.
+
+\bibitem[Mehrer et~al.(2020)Mehrer, Spoerer, Kriegeskorte, and Kietzmann]{mehrer2020individual}
+Johannes Mehrer, Courtney~J. Spoerer, N.~Kriegeskorte, and Tim~C Kietzmann.
+\newblock Individual differences among deep neural network models.
+\newblock \emph{Nature Communications}, 11, 2020.
+\newblock \doi{10.1038/s41467-020-19632-w}.
+
+\bibitem[Lancaster et~al.(2018)Lancaster, Iatsenko, Pidde, Ticcinelli, and Stefanovska]{lancaster2018surrogate}
+G.~Lancaster, D.~Iatsenko, Aleksandra Pidde, V.~Ticcinelli, and A.~Stefanovska.
+\newblock Surrogate data for hypothesis testing of physical systems.
+\newblock \emph{Physics Reports}, 748:\penalty0 1--60, 2018.
+\newblock \doi{10.1016/J.PHYSREP.2018.06.001}.
+
+\bibitem[Benjamini and Hochberg(1995)]{benjamini1995fdr}
+Yoav Benjamini and Yosef Hochberg.
+\newblock Controlling the false discovery rate: A practical and powerful approach to multiple testing.
+\newblock \emph{Journal of the Royal Statistical Society Series B (Statistical Methodology)}, 57\penalty0 (1):\penalty0 289--300, 1995.
+\newblock \doi{https://doi.org/10.1111/j.2517-6161.1995.tb02031.x}.
+
+\bibitem[Romano et~al.(2015)Romano, Vinh, Bailey, and Verspoor]{romano2016adjusting}
+Simone Romano, Nguyen~Xuan Vinh, James Bailey, and Karin Verspoor.
+\newblock Adjusting for chance clustering comparison measures.
+\newblock \emph{J. Mach. Learn. Res.}, 2015.
+
+\bibitem[Nguyen et~al.(2010)Nguyen, Epps, and Bailey]{vinh2010information}
+X.~Nguyen, J.~Epps, and James Bailey.
+\newblock Information theoretic measures for clusterings comparison: Variants, properties, normalization and correction for chance.
+\newblock \emph{J. Mach. Learn. Res.}, 11:\penalty0 2837--2854, 2010.
+\newblock \doi{10.5555/1756006.1953024}.
+
+\bibitem[Kaski et~al.(2003)Kaski, Nikkilä, Oja, Venna, Törönen, and Castrén]{kaski2003trustworthiness}
+Samuel Kaski, Janne Nikkilä, M.~Oja, J.~Venna, P.~Törönen, and E.~Castrén.
+\newblock Trustworthiness and metrics in visualizing similarity of gene expression.
+\newblock \emph{BMC Bioinformatics}, 4:\penalty0 48--48, 2003.
+\newblock \doi{10.1186/1471-2105-4-48}.
+
+\bibitem[An et~al.(2019)An, Ball, Jalles, and Loungani]{an2019forecasts}
+Zi-Dong An, Laurence~M. Ball, J.~Jalles, and Prakash Loungani.
+\newblock Do imf forecasts respect okun’s law? evidence for advanced and developing economies.
+\newblock \emph{International Journal of Forecasting}, 35\penalty0 (3):\penalty0 1131--1142, 2019.
+\newblock \doi{10.1016/J.IJFORECAST.2019.03.001}.
+
+\bibitem[Künsch(1989)]{kunsch1989bootstrap}
+Hans~Rudolf Künsch.
+\newblock The jackknife and the bootstrap for general stationary observations.
+\newblock \emph{The Annals of Statistics}, 17\penalty0 (3):\penalty0 1217--1241, 1989.
+\newblock \doi{https://doi.org/10.1214/aos/1176347265}.
+
+\bibitem[Manrique-Cabezas et~al.(2026)Manrique-Cabezas, Muñetón-Santa, and {\relax Á}lvarez-Meza]{manrique2026ptah}
+Diego~Alejandro Manrique-Cabezas, Guberney Muñetón-Santa, and Andrés~Marino {\relax Á}lvarez-Meza.
+\newblock Hybrid unemployment forecasting and explainability with evidence from public reports.
+\newblock Manuscript, 2026.
+\newblock URL \url{https://github.com/amalvarezme/ptah-dlea}.
+
+\bibitem[Ball et~al.(2017)Ball, Leigh, and Loungani]{ball2017okun}
+Laurence~M. Ball, Daniel Leigh, and Prakash Loungani.
+\newblock Okun's law: Fit at 50?
+\newblock \emph{Journal of money, credit and banking}, 49\penalty0 (7):\penalty0 1413--1441, 2017.
+\newblock \doi{https://doi.org/10.1111/jmcb.12420}.
+
+\bibitem[Pérez-Rosero et~al.(2026)Pérez-Rosero, Pérez-Aguirre, Iturriago-Salas, Méndez-Rondón, Canamejoy-Alegría, Caicedo-Ultengo, Montes-Monsalve, Castellanos-Domínguez, and {\relax Á}lvarez-Meza]{perezrosero2026papersmith}
+D.~A. Pérez-Rosero, C.~A. Pérez-Aguirre, L.~M. Iturriago-Salas, J.~S. Méndez-Rondón, C.~A. Canamejoy-Alegría, A.~F. Caicedo-Ultengo, J.~I. Montes-Monsalve, G.~Castellanos-Domínguez, and A.~M. {\relax Á}lvarez-Meza.
+\newblock Papersmith: Agent tutors and workspace orchestration for researcher-led scientific paper production, 2026.
+
+\end{thebibliography}

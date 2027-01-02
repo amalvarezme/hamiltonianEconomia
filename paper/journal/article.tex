@@ -1,0 +1,565 @@
+\documentclass[final,5p,times,twocolumn,authoryear]{elsarticle}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,english]{babel}
+\usepackage{setspace}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\renewcommand{\topfraction}{0.95}
+\renewcommand{\textfraction}{0.05}
+
+\renewcommand{\dbltopfraction}{0.95}\renewcommand{\topfraction}{0.95}\renewcommand{\textfraction}{0.05}\renewcommand{\dblfloatpagefraction}{0.8}\setcounter{dbltopnumber}{3}\begin{document}
+\begin{frontmatter}
+\title{Explainable Pooled Hybrid Forecasting of Unemployment with Shapley Attributions and Phase-Plane Cycles}
+\author[unal]{Diego Alejandro Manrique-Cabezas\corref{cor1}}\ead{dimanriquec@unal.edu.co}
+\author[udea]{Guberney Mu\~{n}et\'{o}n-Santa}\ead{guberney.muneton@udea.edu.co}
+\author[unal]{Andr\'{e}s Marino \'{A}lvarez-Meza}\ead{amalvarezme@unal.edu.co}
+\cortext[cor1]{Corresponding author.}
+\affiliation[unal]{organization={Laboratorio de Inteligencia Artificial (LIA-UNAL) and Signal Processing and Recognition Group, Universidad Nacional de Colombia, Sede Manizales}, city={Manizales}, country={Colombia}}
+\affiliation[udea]{organization={Instituto de Estudios Regionales (INER), Universidad de Antioquia}, city={Medell\'{i}n}, country={Colombia}}
+\begin{abstract}
+Unemployment rates underpin policymakers' decisions.
+Yet short seasonal series hinder joint accuracy and explanation.
+We introduce a pooled seasonal autoregressive--neural hybrid (PSANH) forecaster that learns each economy's seasonality for accurate, explainable forecasts.
+Its four components are: (i) data-driven starting levels for seasonality; (ii) a pooled hybrid forecaster; (iii) post-hoc lenses: Shapley shares per input group and Hamiltonian (rotation and damping) planes of observed cycles; and (iv) conformal intervals from past group errors.
+Changes in 28 economies' unemployment (ILOSTAT, Eurostat) were scored against seven statistical, machine-learning and neural baselines, with interval coverage and a map (local biplot) of forecast explanations.
+On 2023--2025, its four-quarter path error (0.399 percentage points) was lowest, though inseparable from a seasonal autoregressive model's or boosting's; intervals beyond one quarter were too wide.
+Contributions plus a no-input forecast equal each forecast.
+PSANH offers competitive one-year paths and a decomposable forecast.
+\end{abstract}
+\begin{keyword}
+labour market \sep input attribution \sep local biplot \sep conformal prediction \sep LSTNet
+\end{keyword}
+\end{frontmatter}
+\section{Introduction}\label{sec:introduction}
+The unemployment rate shows how well a labour market performs, and it supports the design and evaluation of labour market policy. It also ranks among the most significant economic issues of many countries \citep{kose2025hysteresis}. Worker flows into and out of unemployment shape its movements, and they differ across labour markets in the United Kingdom, the United States and Latin America \citep{simmons2022jobtransitions,aristizabal2024arepas}. An agency that plans over the coming quarters has to decide how much of the next movement is seasonal and how much calls for action. It therefore needs an accurate forecast, a margin for its error and an account of what drives it. This paper studies such forecasts for the quarterly unemployment rate of 28 economies, 22 of them European and Balkan and six Latin American.
+
+Short national series make the first need hard to meet. Among machine learning methods, a random forest gave the best forecasts of the direction of the euro-area rate \citep{gogas2021unemployment}, and one with time-varying parameters predicted the sharp rise in unemployment of the Great Recession \citep{goulet2024randomforest}. For the United States rate, an earlier comparison of time series models measured their performance separately in expansions and contractions \citep{montgomery1998forecasting}. The gains of nonlinear methods, however, are associated with high uncertainty and financial stress \citep{goulet2022macroforecasting}. A review finds the evidence on the best unemployment model inconclusive, and near-unanimous evidence that combining forecasts improves accuracy \citep{petropoulos2022forecasting}. Worker flows carry information as well: a two-state model of inflows and outflows improved on professional forecasts, with large gains one year ahead in Europe \citep{barnichon2016forecasting}. One response to short series is to learn a single model from many of them, although recurrent networks could model seasonality directly if the series shared homogeneous seasonal patterns, and removing the season first was recommended otherwise \citep{hewamalage2021recurrent}. The winner of the M4 forecasting competition mixed exponential smoothing with recurrent networks: the initial seasonal components belong to each series and are fitted together with network weights learned across many series \citep{smyl2020hybrid}. LSTNet joins convolutional and recurrent layers to an autoregressive part \citep{lai2017lstnet}. Its application to short-term employment changes in the United States outperformed baseline models in most sectors, and the authors of that application name interpretability and generalization as directions still to improve \citep{nelsonarcher2025lstnet}. The data add their own difficulty. Revisions are a central determinant of predictive accuracy in models of the United States and the euro area \citep{capek2025realtime}, and the forecasting performance of standard models deteriorated rapidly during the pandemic \citep{barbaglia2022nowcasting}.
+
+Structure can also be imposed on what is learned. Hierarchical methods make related series coherent \citep{olivares2021poisson}, as in a reconstruction of Colombian labour statistics \citep{verajaramillo2025subnational}, but coherence does not show that each economy keeps a stable seasonal profile when the series are pooled. Port-Hamiltonian networks separate a part that conserves energy from one that dissipates it \citep{roth2025stable}. The related pseudo-Hamiltonian networks have been demonstrated on a spring and a tank system \citep{eidnes2023external}. For linear passive systems, port-Hamiltonian representations are typically far from unique \citep{beattie2018robust}, and identifying a dissipative system from positions alone is ill-posed without further anchors \citep{bhardwaj2026phast}. Whether observed labour series support such a reading is an open question.
+
+The other two needs concern trust. Shapley additive explanations (SHAP) assign the inputs of a model their contributions to one prediction \citep{lundberg2017shap}, and grouping the inputs makes exact values feasible \citep{jullum2021groupshapley}, although Shapley values can rank an irrelevant feature above a relevant one \citep{huang2023shapley}. Attributions also describe groups of cases: on synthetic data, clustering cases by their attributions recovered the true subgroups better than clustering them by their raw features \citep{zheng2026clustering}. Interpretability can instead be built into the model, as in a neural Phillips curve whose components are read as latent states \citep{goulet2022phillips}. A local biplot has been used to keep samples and inputs readable for Colombian unemployment \citep{perezrosero2025biplots}. Conformal prediction gives intervals from past errors but presumes exchangeable data, which time series are not \citep{zaffran2022adaptive}; extensions reach approximate marginal coverage \citep{xu2023conformal}, adapt to distribution shift \citep{gibbs2021adaptive} or weight past errors to limit the loss of coverage under drift \citep{barber2023conformal}. The work reviewed leaves open whether a single design can deliver accuracy by horizon, stable seasonal profiles, a checkable attribution, a reading of the cycle and calibrated intervals for a panel of short national series. Online Appendix~A reviews this literature in full.
+
+This paper introduces a pooled seasonal autoregressive--neural hybrid (PSANH) forecaster. It averages a seasonal autoregressive model of each economy with one network that all economies share, an extension of LSTNet. It departs from the winning hybrid of the M4 competition in three ways: its seasonal levels start from ridge residuals of the training data, the economies of a group share a seasonal pattern, and the network is averaged with a seasonal model that is fitted separately. The paper makes four contributions:
+\begin{itemize}
+\item \emph{Data-driven starting levels for seasonal profile stability.} The seasonal profile of each economy starts from its own training data. The pattern of each group and the deviation of each economy are then learned from that start and not from zero.
+\item \emph{Pooled hybrid forecaster for accuracy by horizon.} The two forecasts enter with the same fixed weight, so no weight is estimated. It is scored at the next quarter and over the four-quarter path against seven other forecasters.
+\item \emph{Post-hoc economic lenses for phase planes and Shapley attribution.} Each forecast splits exactly into a baseline and the contributions of its input groups, a local biplot maps those contributions over whole paths, and phase planes show how the observed series rotate.
+\item \emph{Group-conditional conformal prediction for interval calibration.} Interval widths follow the earlier errors of each horizon and group, and a band covers the whole path. Their coverage is measured on held-out years.
+\end{itemize}
+
+PSANH is compared on held-out years with seven forecasters, from simple references and a seasonal autoregressive model per economy \citep{hyndman2008forecast} to pooled LSTNet. Section~\ref{sec:materials-and-methods} presents the methods, Section~\ref{sec:experimental-setup} the data and the evaluation, Section~\ref{sec:results-and-discussion} the results and their limits, and Section~\ref{sec:conclusions} concludes.
+
+
+\section{Materials and Methods}\label{sec:materials-and-methods}
+The pooled seasonal autoregressive--neural hybrid (PSANH) has four parts, one for each contribution, and Figure~\ref{fig:mm-proposal} shows how they connect. Online Appendix~B gives every definition and derivation in full.
+\subsection{Target and pooled network}
+
+Let $u_{c,o}$ be the unemployment rate of economy $c\in\{1,\dots,C\}$ in quarter $o$, the forecast origin. The target at horizon $h=1,\dots,4$ is the change
+\begin{equation}
+y_{c,o,h}=u_{c,o+h}-u_{c,o}.
+\label{eq:target}
+\end{equation}
+The input $\tilde{\mathbf{X}}_{c,o}\in\mathbb{R}^{T\times F}$ holds $T=8$ quarters of standardized series, with missing entries set to zero and flagged by masks. As in LSTNet, a convolution of width $K$ along the quarters gives the states $[\mathbf{w}_1,\dots,\mathbf{w}_T]^{\top}=\operatorname{ReLU}(\operatorname{Conv}_K(\tilde{\mathbf{X}}_{c,o}))$. A gated recurrent layer reads them in order, and a second one links states $p=4$ quarters apart, so that each of its sequences stays in one quarter of the year:
+\begin{equation}
+\begin{aligned}
+\operatorname{Core}(\tilde{\mathbf{X}}_{c,o})=\big[&\operatorname{GRU}(\mathbf{w}_{1},\dots,\mathbf{w}_{T});\\
+&\operatorname{GRU}'(\mathbf{w}_{m},\mathbf{w}_{m+p},\dots,\mathbf{w}_{m+T-p})_{m=1}^{p}\big].
+\end{aligned}
+\label{eq:core}
+\end{equation}
+
+The network adds a linear skip, a group embedding and a seasonal shift to this core. Let $\boldsymbol{\varpi}_{c,o}$ stack a constant, the flattened window, the indicators of the quarter of the year $\operatorname{qtr}(o)$ and of the economy, and let $\boldsymbol{\varepsilon}_{g(c)}$ be a trainable embedding of the group $g(c)$ of economy $c$. The forecast of the network is
+\begin{equation}
+\begin{aligned}
+\hat{y}^{\mathrm{net}}_{c,o,h}={}&\mathbf{w}^{\mathrm{sk}\top}_{h}\boldsymbol{\varpi}_{c,o}+\mathbf{v}^{\top}_{h}\big[\operatorname{Core}(\tilde{\mathbf{X}}_{c,o});\boldsymbol{\varepsilon}_{g(c)}\big]+b_{h}\\
+&+s_{c,o,h},\qquad s_{c,o,h}=S_{c,\operatorname{qtr}(o+h)}-S_{c,\operatorname{qtr}(o)},
+\end{aligned}
+\label{eq:hybrid}
+\end{equation}
+where $\mathbf{w}^{\mathrm{sk}}_{h}$, $\mathbf{v}_{h}$ and $b_{h}$ are learned for each horizon. The seasonal levels $\mathbf{S}_{c}=\mathbf{S}^{\mathrm{G}}_{g(c)}+\mathbf{S}^{\mathrm{D}}_{c}\in\mathbb{R}^{4}$ add the deviation of the economy to the pattern of its group. The seasonal shift $s_{c,o,h}$ vanishes at $h=4$, where the target falls in the same quarter of the year as the origin. The linear skip reads the whole window and replaces the autoregressive highway of LSTNet, which reads only the most recent rates.
+\subsection{Data-driven starting levels}
+
+Seasonal parameters that start from zero may leave strong national seasonality under-learned, so PSANH starts them from the training data. A ridge regression of the target on $\boldsymbol{\varpi}_{c,o}$ is fitted for each horizon, and its solutions start the linear skip. For the one-quarter ridge, let $\tilde{\zeta}_{c,\tau}$ be the mean residual of economy $c$ over the training targets that fall in quarter of the year $\tau$, centred over the four quarters. Since these residuals are quarter-to-quarter changes, their cumulative sum gives a level:
+\begin{equation}
+\ell_{c,\tau}=\sum_{\tau'=1}^{\tau}\tilde{\zeta}_{c,\tau'}-\frac{1}{4}\sum_{t=1}^{4}\sum_{\tau'=1}^{t}\tilde{\zeta}_{c,\tau'}.
+\label{eq:start}
+\end{equation}
+The pattern of a group starts at the mean of $\boldsymbol{\ell}_{c}$ over its members, and the deviation of each economy starts at the difference between $\boldsymbol{\ell}_{c}$ and that mean. The ridge already absorbs the seasonality that the panel shares, so the start carries the departures of each economy and group from it.
+
+\subsection{Training and the average with a seasonal model}
+
+The network is trained on squared errors that are scaled by economy and by pandemic period:
+\begin{equation}
+\begin{aligned}
+\mathcal{L}(\boldsymbol{\theta})={}&\frac{1}{n_{\mathrm{tr}}}\sum_{(c,o,h)}\tilde{\sigma}_{c}^{-2}\rho_{c,o,h}\big(y_{c,o,h}-\hat{y}^{\mathrm{net}}_{c,o,h}\big)^{2}\\
+&+\beta_{\mathrm{D}}\operatorname{msq}(\mathbf{S}^{\mathrm{D}})+\beta_{\mathrm{G}}\operatorname{msq}(\mathbf{S}^{\mathrm{G}}),
+\end{aligned}
+\label{eq:loss}
+\end{equation}
+where the sum runs over the $n_{\mathrm{tr}}$ training cells, $\tilde{\sigma}_{c}^{-2}$ is the normalized inverse square of the seasonal-naive error scale of the economy, $\operatorname{msq}$ is a mean of squared entries, and $\beta_{\mathrm{D}}=0.1$ and $\beta_{\mathrm{G}}=0.01$ weigh the penalties on the seasonal deviations and group patterns, so that each economy stays near its group. The weight $\rho_{c,o,h}$ equals one except for targets from 2020 Q2 to 2021 Q1. There it is the inverse of the ratio between the mean squared scaled seasonal-naive error of those quarters and that of the others, so pandemic quarters stay in training, with less influence when their errors are larger.
+
+The second forecast comes from a seasonal autoregressive model with regressors, SARIMA for short \citep{hyndman2008forecast}, fitted to one economy at a time:
+\begin{equation}
+u_{c,k}=\mu_{c}+\boldsymbol{\gamma}_{c}^{\top}\mathbf{p}_{c,k-4}+\varsigma_{c,k},\qquad (1-\phi_{c}\mathsf{B})(1-\Phi_{c}\mathsf{B}^{4})\varsigma_{c,k}=\epsilon_{c,k},
+\label{eq:sarima}
+\end{equation}
+where $\mathbf{p}_{c,k}$ holds the participation and employment rates, $\mathsf{B}$ is the lag operator and $\epsilon_{c,k}$ the innovation. The coefficients $\boldsymbol{\gamma}_{c}$, $\phi_{c}$ and $\Phi_{c}$ carry a ridge penalty that keeps the fit stable on short series. Beyond one quarter the model reads its own earlier forecasts, while its regressors, dated four quarters before the target, stay observed at the origin. The model gives no forecast when the series since the last survey break is too short. PSANH is the average of the two,
+\begin{equation}
+\hat{y}_{c,o,h}=\tfrac{1}{2}\big(\hat{y}^{\mathrm{net}}_{c,o,h}+\hat{y}^{\mathrm{sar}}_{c,o,h}\big),
+\label{eq:average}
+\end{equation}
+and equals $\hat{y}^{\mathrm{net}}_{c,o,h}$ when the seasonal model abstains. The weight of one half is fixed and not estimated. The network is pooled over the economies, and the seasonal model is fitted to one of them at a time.
+
+\subsection{Post-hoc economic lenses}
+
+The first lens is an exact attribution. The inputs form nine groups: country identity, regime flags, labour-market flows, unemployment by education, education composition, the long-term share, participation with employment, youth and adult (25 and over) rates, and the unemployment history. For a coalition $\mathcal{B}$ of these groups $N$, the value $\nu(\mathcal{B})$ is the forecast of PSANH itself when the other groups are masked: the network reads them as missing, and the fitted seasonal model reads them at their past means. The attribution of group $j$ is its Shapley value,
+\begin{equation}
+\varphi_{j}=\sum_{\mathcal{B}\subseteq N\setminus\{j\}}\frac{|\mathcal{B}|!\,(|N|-|\mathcal{B}|-1)!}{|N|!}\big(\nu(\mathcal{B}\cup\{j\})-\nu(\mathcal{B})\big),
+\label{eq:shap}
+\end{equation}
+computed over every coalition, so that $\sum_{j}\varphi_{j}=\nu(N)-\nu(\emptyset)$ holds exactly. Only two groups reach the seasonal model, the unemployment history and participation with employment. When country identity is masked the network reads an unknown economy, so its attribution holds the level and the season of the country. The attributions describe the forecast and not a causal effect.
+
+The second lens applies the same values to whole paths. The level of a path is the mean of its four forecasts, and its shape is the fourth minus the first. Shapley values are linear, so both are attributed from those of each horizon. A local biplot then embeds each path by its attributions, so that each arrow is the level or the shape of an input group and not a raw variable.
+
+The third lens reads the observed series and not PSANH. For a pair of series $\mathbf{z}_{c,k}\in\mathbb{R}^{2}$, standardized within each economy, a damped planar system is fitted by pooling the economies:
+\begin{equation}
+\mathbf{z}_{c,k+1}-\mathbf{z}_{c,k}=\mathbf{A}\mathbf{z}_{c,k}+\boldsymbol{\eta}_{c,k},\qquad \mathbf{A}=\mathbf{J}-\mathbf{R},
+\label{eq:phase}
+\end{equation}
+where $\boldsymbol{\eta}_{c,k}$ is the residual, $\mathbf{J}=\tfrac12(\mathbf{A}-\mathbf{A}^{\top})$ rotates the state and $\mathbf{R}=-\tfrac12(\mathbf{A}+\mathbf{A}^{\top})$ dissipates it. Complex eigenvalues $-\delta\pm i\omega$ of $\mathbf{A}$ with $\delta>0$ mark a damped rotation with a period of about $2\pi/\omega$ quarters. The sign of $\tfrac12(A_{21}-A_{12})$ gives the direction of rotation. With the energy fixed as $\tfrac12\lVert\mathbf{z}\rVert^{2}$, the fit earns a port-Hamiltonian reading only if $\mathbf{R}$ is positive semidefinite and every eigenvalue of $\mathbf{I}+\mathbf{A}$ lies inside the unit circle. The planes are Hamiltonian-based in this sense only: no such structure is imposed on PSANH.
+
+\subsection{Group-conditional conformal intervals}
+
+Let $\xi^{h,g}_{(r)}$ be the $r$-th smallest of the $n_{h,g}$ absolute errors of earlier forecasts at horizon $h$ in group $g$ whose outcome was observed by the origin. The interval at miscoverage rate $\alpha$ is
+\begin{equation}
+\hat{y}_{c,o,h}\pm\hat{q}_{h,g(c)},\qquad \hat{q}_{h,g}=\xi^{h,g}_{(\lceil (n_{h,g}+1)(1-\alpha)\rceil)},
+\label{eq:gcp}
+\end{equation}
+and the groups are pooled when a cell holds fewer than 20 errors. Four separate intervals do not promise that a whole path stays inside them, so a band covers the path. With $a_{h,g}$ the mean earlier absolute error at a horizon and group, the score of an earlier path with signed errors $e_{c,o,h}$ is $\max_{h}|e_{c,o,h}|/a_{h,g(c)}$, and the band is $\hat{y}_{c,o,h}\pm Q\,a_{h,g(c)}$, with $Q$ the same conformal quantile of those scores over all groups. Both rules guarantee coverage only for exchangeable errors, so their calibration is measured and not assumed.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{Figures/mm-proposal.pdf}
+\caption{Overview of PSANH. The numbered panels are the starting levels, the pooled forecaster, the post-hoc lenses and the conformal prediction. Solid arrows convey data and derived quantities; dashed arrows mark training or calibration. Pale blue nodes mark inputs and outputs.}
+\label{fig:mm-proposal}
+\end{figure*}
+
+
+\section{Experimental Set-Up}\label{sec:experimental-setup}
+Online Appendix~C describes the data, the partition, the comparators, every setting and every check in enough detail to repeat the evaluation.
+\subsection{Data and time-series cross-validation}\label{sec:partition}
+
+The target is the unemployment rate for persons aged 15 and above, from the labour-force surveys collected by ILOSTAT \citep{ilo2026ilostat}, quarterly and not seasonally adjusted. Adjusted rates are not offered for all 28 economies by one source, and where they exist their methods differ. Since analysts usually follow the adjusted figure, a reader needs either to set each forecast against the value observed four quarters earlier or to remove the seasonal component afterwards. The panel has four groups: 19 European economies, three Balkan ones, the four of the Pacific Alliance (Colombia, Chile, Mexico and Peru), and Uruguay and the Dominican Republic. Most series start in 2000 or 2001 and the latest in 2010. The input holds 18 series: five unemployment, participation and employment rates, seven series on education and long-term unemployment, and six Eurostat transition rates between employment, unemployment and inactivity \citep{eurostat2026transitions}, available only for the European and Balkan economies. Survey-break and pandemic flags and one mask per series accompany them. No missing value was imputed; a gap enters as a zero beside its mask, which a recurrent network can read directly \citep{che2018recurrent}. Pandemic quarters were kept, since omitting them discards their information \citep{carriero2024covid}. Both sources were downloaded on 18 December 2026.
+
+A random split would let a forecaster learn from quarters later than those it predicts, so the windows are divided in chronological order. The forecast origin advances by one year at a time, and each step is a fold. The fold of year $Y$ is tested on the four origins from the last quarter of $Y-1$ to the third quarter of $Y$, and validated on the same origins one year earlier. After the choices made on the validation year, each forecaster is refitted on every target dated before $Y$; the per-country seasonal model is refitted at every origin. No model is fitted on a target dated after the first origin that it serves, and the scaling of the inputs, the choices made on the validation year and the errors that set the intervals all come from dates up to the origin. The folds of 2023, 2024 and 2025 are held out and give 1,176 test cells, of which 336 are at one quarter, and 252 whole paths. They are the three most recent calendar years that ILOSTAT covers in full for the 28 economies, so every quarter of the year enters the one-quarter error equally often. They hold no broad recession, so the crises since 2008 are read apart, by episode. The folds of 2012 to 2022 served to develop PSANH and to start the calibration of its intervals. The design approximates an agency that refits its network once a year and its seasonal model every quarter, and forecasts four quarters from the latest observed one (Figure~\ref{fig:dataset-construction}). It differs from that situation in two ways: it uses revised figures, and the design was settled with the test results known.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{Figures/dataset-construction.pdf}
+\caption{The diagram shows how the sources become the economy panel and the input tensor with its masks and static inputs. The dashed line marks the horizons of one to four quarters forecast from the origin. The last panel shows the held-out folds: each trains on the past, validates on the next year and is tested on the year after, once refitted on every target dated before the test year.}
+\label{fig:dataset-construction}
+\end{figure*}
+\subsection{Comparators and measures}
+
+PSANH was compared with seven forecasters, each on the cells common to both. Persistence carries the last rate forward, and the seasonal naive repeats the rate of the same quarter of the previous year. Two models are fitted to one economy at a time: a local linear regression of the change on the last four rates and quarter dummies, and the SARIMA of Equation~\ref{eq:sarima} on its own. Three are pooled over the economies. A ridge regression reads the flattened window, quarter dummies and country terms, including country-by-quarter dummies. Gradient boosting reads the same inputs with one model of 200 trees per horizon. Pooled LSTNet is trained on the windows, folds and seeds of PSANH, without its group embedding, seasonal term or pandemic weight.
+
+Five controls separate what each part brings: LSTNet, the ridge and boosting averaged with the same SARIMA forecasts, the network of PSANH alone, and that network with the autoregressive highway of LSTNet. The network was trained with three seeds, whose forecasts were averaged before scoring.
+
+Accuracy is the mean absolute error (MAE) at one quarter and over the whole path, the mean of the four errors of one origin. Paired differences carry two-sided 95\% intervals from 2,000 bootstrap draws, once over forecast origins and once over economies. Forecasters were ranked within each economy, and the Friedman test was followed by Wilcoxon signed-rank tests of PSANH against each comparator, with one mean difference per economy as an observation and no assumption of normality, and with Holm's correction over the seven comparisons of a view \citep{aickin1996holm}. A paired $t$-test, which assumes normal differences, is reported as a complement. The Diebold--Mariano test reads differences over time, and there are only 12 target quarters and nine path origins here against 28 economies. The controls carry uncorrected values. A difference that is not significant is not read as equality.
+
+The data-driven start was compared with a zero start, with the rest of PSANH fixed. Seasonal stability is the smallest correlation of the learned levels between two seeds, and at least 0.9 is read as stable. A start is read as lowering the error only when both bootstrap intervals exclude zero. Intervals are calibrated on the absolute errors of all forecasts since 2012 whose outcome was observed by the origin, the pandemic quarters included. They are nominal at 90\%, and coverage from 85 to 95\% in a group is read as calibrated; the interval score is the width plus $2/\alpha$ times the distance by which an outcome falls outside. The attribution was checked with a deletion test \citep{samek2017evaluating}: the groups ranked first are masked, and the mean change of the forecast is divided by its mean over every other choice of as many groups. In the phase planes, unemployment is paired with the long-term share, vacancies (Beveridge) and informality, and employment, taken as 100 minus the unemployment rate, with the wage share (Goodwin), as four-quarter moving averages through 2022 (sources in Online Appendix~C). Such averages can create rotation by themselves, so 500 surrogate draws \citep{lancaster2018surrogate} shift one series of each pair in time, which keeps its smoothness and breaks the alignment. A plane is read as a damped rotation when it has a complex eigenvalue pair with a negative real part, at least two thirds of the economies turn with the pooled sign and the bootstrap interval of its decay excludes zero. With fewer than ten economies it is inconclusive. The local biplot embeds the 252 held-out paths with UMAP and clusters them with K-means, over five seeds, and leaves country identity out so that the paths are not sorted by economy. Its clusters were compared with the groups of economies by adjusted mutual information \citep{romano2016adjusting}, against relabellings of whole economies.
+
+Three further readings place the errors in use. The first converts the one-quarter error of each economy into persons, with the labour force held at its observed mean of 2023 to 2025. The second reads the error by episode since 2008, with the folds of 2008 to 2011 fitted for this reading, which separates abrupt rises in unemployment from calm years. The third compares the change of the annual mean rate with the April and October projections of the World Economic Outlook \citep{imf2026weo}. The annual value of PSANH is the mean of its four forecasts from the last quarter of the year before, minus the observed mean of that year.
+
+The configuration was chosen among 23 by the path error on the origins of 2012 to 2018, and no search was run on the evaluation years. The convolution has width 3 and 32 channels, each recurrent layer 32 units and the group embedding dimension 4, with a dropout of 0.2. Training used AdamW with a learning rate of 0.005 for at most 300 epochs. The epoch count and the ridge penalty were chosen on the validation year of each fold, for PSANH and for the comparators that have them.
+
+
+\section{Results and Discussion}\label{sec:results-and-discussion}
+\subsection{Accuracy by horizon}\label{sec:rd-accuracy}
+
+Online Appendix~D reports all results and checks in full. Figure~\ref{fig:rd-examples} shows four paths issued from the last quarter of 2022, one economy per group, selected by median seasonal amplitude on earlier data and not by forecast error. PSANH lies between its two halves by construction, so it stays close to SARIMA wherever the network agrees with it, as in panels (a) and (d). In panels (c) and (d) the forecasts of PSANH, SARIMA and pooled LSTNet stay below the observed rate. In panel (b) the source repeats one rate for Montenegro across the year, yet the forecasts keep a seasonal bend that the target does not show. The band for the whole path is wider than the separate intervals, since it is built to hold the four outcomes at once, and its width follows the usual errors of each group, which are largest in the Balkans.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{Figures/rd-examples.pdf}
+\caption{Unemployment-rate paths (\%) from a common forecast origin, with the 90\% interval of each horizon and the 90\% band for the whole path of PSANH.}
+\label{fig:rd-examples}
+\end{figure*}
+
+Over all the held-out forecasts, PSANH has the lowest error of the eight forecasters in both views, 0.300 percentage points (pp) at one quarter and 0.399~pp over the whole path, and at each quarter along the path (Table~\ref{tab:rd-mae}). It also has the best mean rank over the economies in both views, 2.79 and 2.96, and the Friedman test rejects equal ranks ($p<0.001$ at one quarter and $p=0.004$ over the path). At four quarters the lead is narrow, with 0.488~pp against 0.490~pp for the ridge.
+
+\begin{table*}[t]
+\centering\scriptsize
+\caption{Held-out error in the two views, 2023 to 2025, with the mean ranks and the $p$-values of the paired Wilcoxon signed-rank tests of PSANH against the forecaster of each row. Bold marks the lowest MAE among the forecasters above the rule.}
+\label{tab:rd-mae}
+\vspace{4pt}
+\setlength{\tabcolsep}{3.2pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{@{}lrrrrrrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{One quarter} & \multicolumn{3}{c}{Whole path} & \multicolumn{4}{c}{MAE along the path} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(l){8-11}
+Forecaster & MAE & Rank & \shortstack[r]{$p$-value\\vs.\ PSANH} & MAE & Rank & \shortstack[r]{$p$-value\\vs.\ PSANH} & $h=1$ & $h=2$ & $h=3$ & $h=4$ \\
+\midrule
+PSANH & \textbf{0.300} & 2.79 & -- & \textbf{0.399} & 2.96 & -- & \textbf{0.301} & \textbf{0.376} & \textbf{0.431} & \textbf{0.488} \\
+SARIMA$^{a}$ & 0.328 & 3.64 & 0.060 & 0.449 & 4.14 & 0.056 & 0.325 & 0.414 & 0.487 & 0.571 \\
+Gradient boosting & 0.325 & 3.07 & 0.194 & 0.493 & 4.71 & 0.056 & 0.339 & 0.470 & 0.522 & 0.642 \\
+Pooled LSTNet & 0.368 & 4.71 & 0.002 & 0.457 & 4.46 & 0.038 & 0.388 & 0.461 & 0.487 & 0.494 \\
+Pooled ridge & 0.367 & 4.29 & 0.010 & 0.461 & 4.07 & 0.035 & 0.390 & 0.478 & 0.486 & 0.490 \\
+Local linear & 0.358 & 4.54 & 0.006 & 0.543 & 5.32 & 0.015 & 0.355 & 0.473 & 0.616 & 0.727 \\
+Seasonal naive & 0.543 & 6.64 & $<0.001$ & 0.531 & 4.82 & 0.017 & 0.552 & 0.525 & 0.518 & 0.527 \\
+Persistence & 0.449 & 6.32 & $<0.001$ & 0.531 & 5.50 & $<0.001$ & 0.469 & 0.563 & 0.566 & 0.527 \\
+\midrule
+PSANH's network alone & 0.330 & -- & 0.016$^{b}$ & 0.422 & -- & 0.126$^{b}$ & 0.340 & 0.410 & 0.457 & 0.482 \\
+Network with highway & 0.324 & -- & 0.038$^{b}$ & 0.423 & -- & 0.060$^{b}$ & 0.334 & 0.414 & 0.461 & 0.482 \\
+Boosting and SARIMA & 0.296 & -- & 1.000$^{b}$ & 0.424 & -- & 0.264$^{b}$ & -- & -- & -- & -- \\
+LSTNet and SARIMA & 0.323 & -- & 0.115$^{b}$ & 0.410 & -- & 0.316$^{b}$ & -- & -- & -- & -- \\
+Ridge and SARIMA & 0.324 & -- & 0.264$^{b}$ & 0.427 & -- & 0.022$^{b}$ & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}}
+\par\smallskip\raggedright\textit{Note:} MAE is in percentage points (pp), over 336 cells at one quarter; the columns along the path use the 252 paths; $h$ is in quarters and Rank averages 28 economies. A $p$-value below 0.05 marks a significant difference between PSANH and the row, with Holm's correction over seven comparisons. $^{a}$~324 cells, 240 paths. $^{b}$~Not corrected. A dash: not computed.
+\end{table*}
+
+The paired tests separate PSANH from five of the seven comparators in both views: pooled LSTNet, the ridge, the local linear model and the two simple references. They do not separate it from SARIMA or gradient boosting, with a corrected $p$-value of 0.056 for both over the path. The bootstrap intervals of the mean difference from SARIMA lie below zero in both views, and so do those from boosting over the path (Figure~\ref{fig:rd-contrasts}), without a correction for several comparisons. The verdicts hold without Montenegro, whose 2023 rates repeat one value in the source. The advantage over pooled LSTNet over the path is the most fragile of the five: the paired $t$-test, reported as a complement, gives the same verdicts except for this one, where its corrected $p$-value is 0.071.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{Figures/rd-contrasts.pdf}
+\caption{Paired differences in absolute error, PSANH minus the forecaster of each row, in percentage points (pp), (a) at one quarter and (b) over the whole path. Points are means and whiskers two-sided 95\% intervals from the origin and the economy bootstrap; values to the left of zero favour PSANH, an interval that excludes zero marks a significant difference at the 0.05 level, uncorrected, and the rows below the rule are controls.}
+\label{fig:rd-contrasts}
+\end{figure*}
+
+The controls show where the gain comes from. The network of PSANH alone has a path error of 0.422~pp and SARIMA alone 0.449~pp, and their average is below both. PSANH is separated from its network alone at one quarter (uncorrected $p$-value of 0.016) and not over the path (0.126). Averaging with SARIMA also lowers the path error of pooled LSTNet to 0.410~pp, of gradient boosting to 0.424~pp and of the ridge to 0.427~pp. PSANH keeps the lowest path error of the four averages, but only its difference from the averaged ridge has an uncorrected $p$-value below 0.05. At one quarter averaged gradient boosting is slightly lower, 0.296~pp. Averaged pooled LSTNet is not separated from PSANH, so the gain is credited to the combination and not to the network alone, in line with the evidence on combined forecasts. At one quarter the network alone has 0.330~pp, slightly above gradient boosting and SARIMA.
+
+The last control keeps the autoregressive highway of LSTNet in place of the linear skip. The linear skip lowered the path error against the highway of LSTNet on the origins used to choose it, 0.554 against 0.582~pp once each is averaged with SARIMA. A confirmation rule had been set before the origins of 2019 to 2022 were read for the chosen configuration: against the highway network without the average, a lower path error, with a 95\% interval over economies below zero, and a one-quarter error at most 1\% higher. It was not met. The path error was 0.918 against 0.924~pp, with an interval of $[-0.055, 0.042]$~pp, and the one-quarter error 0.540 against 0.528~pp, 2.2\% higher. The configuration was adopted later, after its result on 2023 to 2025 was seen. On those years, without the average, the two networks have path errors of 0.422 and 0.423~pp, and the highway is lower at one quarter, 0.324 against 0.330~pp. An earlier comparison of network parts, on the folds of 2012 to 2022 without 2020 and 2021, cut by the date of the target and without the pandemic weight, also went against the skip at four quarters: with the core of LSTNet, its error was 0.787~pp against 0.679~pp with the highway. On the first targets of 2026, few and untested, PSANH had the lowest error at one and two quarters and the fifth lowest at three (Table~\ref{tab:rd-episodes}).
+\subsection{Seasonal profiles and prediction intervals}
+
+Starting the seasonal levels from the data lowered the path error of PSANH by 0.021~pp on the folds of 2012 to 2022 without 2020 and 2021, and both intervals exclude zero (Table~\ref{tab:rd-seasonal}). With those two folds the reduction is 0.036~pp. On 2023 to 2025 the difference has the same sign, $-0.009$~pp in both views, and its intervals include zero. The learned profiles are stable in both cases: the lowest correlation between two seeds is 0.981 with the data start and 0.995 with the zero start, so stability is not credited to the data start.
+
+\begin{table*}[t]
+\centering\scriptsize
+\caption{Error of PSANH, in percentage points (pp), with the data start of the seasonal levels minus its error with a zero start, and stability of the levels across seeds.}
+\label{tab:rd-seasonal}
+\vspace{4pt}
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+& & \multicolumn{3}{c}{One quarter} & \multicolumn{3}{c}{Whole path} \\
+\cmidrule(lr){3-5}\cmidrule(l){6-8}
+Folds & Economies & Diff. & Economy & Quarter & Diff. & Economy & Quarter \\
+\midrule
+2023--2025 & Five & $-0.036$ & $[-0.119, 0.035]$ & $[-0.094, 0.025]$ & $-0.030$ & $[-0.082, 0.016]$ & $[-0.062, 0.005]$ \\
+ & All 28 & $-0.009$ & $[-0.028, 0.004]$ & $[-0.024, 0.005]$ & $-0.009$ & $[-0.022, 0.001]$ & $[-0.020, 0.001]$ \\
+2012--2022$^{a}$ & Five & $-0.039$ & $[-0.072, -0.006]$ & $[-0.083, 0.002]$ & $-0.014$ & $[-0.029, 0.001]$ & $[-0.041, 0.010]$ \\
+ & All 28 & $-0.009$ & $[-0.020, 0.000]$ & $[-0.019, 0.000]$ & $-0.021$ & $[-0.036, -0.009]$ & $[-0.034, -0.010]$ \\
+\midrule
+\multicolumn{8}{@{}l}{Lowest correlation of the levels between two seeds in the folds of 2023, 2024 and 2025:} \\
+\multicolumn{8}{@{}l}{\quad data start 1.000, 0.999 and 0.981; zero start 0.995, 0.998 and 1.000} \\
+\bottomrule
+\end{tabular}}
+\par\smallskip\raggedright\textit{Note:} Negative values favour the data start. Economy and Quarter are two-sided 95\% bootstrap intervals. Five are the economies with the largest seasonal amplitude: Finland, Colombia, T\"urkiye, Peru and Serbia. $^{a}$~Without the folds of 2020 and 2021.
+\end{table*}
+
+Figure~\ref{fig:rd-profiles} shows the levels that the network learned. The first quarter is positive for most economies in both folds, while Finland peaks in the second quarter and drops in the third. Colombia, Peru, Serbia and T\"urkiye hold the strongest first-quarter levels in 2023, and the same economies stand out in 2025 with smaller values. The forecast uses the difference between the levels of two quarters, so the signs describe a profile within the year and not a drift.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{Figures/rd-profiles.pdf}
+\caption{Learned seasonal levels of the network of PSANH in the first and the last held-out fold, in percentage points (pp); columns are economies and rows are calendar quarters.}
+\label{fig:rd-profiles}
+\end{figure*}
+
+The nominal 90\% intervals are close to their level at one quarter, where they cover 94.9\% of the outcomes with a mean width of 1.84~pp (Table~\ref{tab:rd-coverage}). They grow too wide with the horizon: they cover 98.7\% of the outcomes beyond one quarter and every outcome at four quarters, with a mean width of 3.95~pp. Over all horizons only the Pacific Alliance falls inside the 85 to 95\% range, and the Balkans have the widest intervals, 5.50~pp. The calibration errors include the pandemic quarters, which is consistent with overcoverage in calmer years. Calibrating by group brings coverage closer to the nominal level than calibrating by horizon alone, 97.6\% against 98.5\%, but its interval score is slightly worse, so it adds no measured gain in the score.
+
+The band for the whole path held the four outcomes of 99.2\% of the paths, against 94.0\% for the four separate intervals. It answers a user who reads the year as a whole, but on these years the separate intervals already held more than 90\% of the paths, so its extra coverage was not needed.
+
+\begin{table*}[t]
+\centering\scriptsize
+\caption{Coverage, width and score of the nominal 90\% intervals of PSANH, and coverage and width of its path band.}
+\label{tab:rd-coverage}
+\vspace{4pt}
+\setlength{\tabcolsep}{3.8pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+& \multicolumn{5}{c}{Intervals by horizon} & \multicolumn{4}{c}{Whole paths} \\
+\cmidrule(lr){2-6}\cmidrule(l){7-10}
+Group & Outcomes & Coverage & $h=1$ & Width & Score & Paths & In band & Width & In intervals \\
+\midrule
+Europe & 798 & 0.982 & 0.956 & 2.47 & 2.55 & 171 & 0.988 & 3.55 & 0.942 \\
+Balkans & 126 & 0.992 & 0.972 & 5.50 & 5.53 & 27 & 1.000 & 7.48 & 0.963 \\
+Pacific Alliance & 168 & 0.923 & 0.875 & 2.40 & 2.70 & 54$^{a}$ & 1.000 & 4.25 & 0.926 \\
+Other Latin America & 84 & 1.000 & 1.000 & 3.26 & 3.26 & $^{a}$ &  &  &  \\
+\midrule
+All & 1,176 & 0.976 & 0.949 & 2.84 & 2.94 & 252 & 0.992 & 4.12 & 0.940 \\
+All at $h=1$ & 336 & 0.949 & 0.949 & 1.84 & 2.09 & -- & -- & -- & -- \\
+All at $h=4$ & 252 & 1.000 & -- & 3.95 & 3.95 & -- & -- & -- & -- \\
+All, by horizon alone & 1,176 & 0.985 & -- & 2.81 & 2.90 & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}}
+\par\smallskip\raggedright\textit{Note:} Widths and interval scores are means in percentage points (pp), and a lower score is better. Column $h=1$ is the coverage at one quarter; In band and In intervals are the shares of paths with all four outcomes inside the band and inside the four intervals. $^{a}$~Both Latin American groups. A dash: not reported.
+\end{table*}
+
+\subsection{What drives a forecast}\label{sec:rd-lenses}
+
+The attributions add up to each forecast minus a baseline, the forecast with every group masked, with a rounding error of at most $1.4\times10^{-14}$~pp. Figure~\ref{fig:rd-shares} shows that the drivers differ between groups of economies. The unemployment history and participation with employment, shown together as the main rates, lead in Europe and the Balkans at every horizon. In the Pacific Alliance the level and season of the country come first up to three quarters, with about 40\% of the attribution. In the other two Latin American economies the main rates hold 27 to 31\% and unemployment by education 22 to 27\%. At four quarters the country row falls to between 2 and 4\%, where the seasonal shift cancels by construction, and the education groups take its place. Unemployment series are highly non-stationary, so a large share of the history can reflect a long-run trend and not a cause.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{Figures/rd-shares.pdf}
+\caption{Share of the absolute group Shapley attribution of PSANH on held-out forecasts (\%), by input group, horizon and economy group. The first row joins the unemployment history with participation and employment.}
+\label{fig:rd-shares}
+\par\smallskip{\footnotesize\raggedright\textit{Note:} At one to four quarters the mean absolute baseline is 0.21, 0.24, 0.28 and 0.16 percentage points, and the mean absolute change that PSANH forecasts is 0.38, 0.47, 0.45 and 0.24.\par}
+\end{figure*}
+
+The drivers also differ within a group. Figure~\ref{fig:rd-economies-map} gives them by economy. The main rates lead the path forecast in 23 of the 28 economies, unemployment by education in Germany, Poland and Uruguay, and the level and season of the country in Norway and Mexico. The share of worker flows is largest in Romania, at 27\%, where the main rates still lead. A large share of the country row can reflect lasting differences between economies.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{Figures/rd-economies-map.pdf}
+\caption{Attribution by economy on held-out forecasts, ordered by group. Panel (a) gives the shares of PSANH and panel (b) the deletion ratio of the group ranked first without the average, with a frame on the highest of the four in each view.}
+\label{fig:rd-economies-map}
+\par\smallskip{\footnotesize\raggedright\textit{Note:} Panel (a) joins the unemployment history with participation and employment as the main rates; panel (b) masks the nine input groups one at a time.\par}
+\end{figure*}
+
+The deletion test asks whether the forecast really leans on the groups ranked first (Table~\ref{tab:rd-faithfulness}). Masking the first group of the network of PSANH moves its forecast 7.19 times as much as masking another one at one quarter and 5.24 times over the path, the highest ratios of the four pooled forecasters before averaging. Compared by economy (panel (b) of Figure~\ref{fig:rd-economies-map}), the ratio of the network is above that of pooled LSTNet in 24 economies at one quarter and 25 over the path, and above that of gradient boosting in 19 and 20, differences that the Wilcoxon test separates ($p$-value of at most 0.002). Against the ridge it is higher in 17 and 12, which is not separated. After averaging with SARIMA, PSANH has 7.29 and 6.58, below the averaged ridge. The attributions are also nearly the same from one seed to another, with a cosine at one quarter of 0.93 for the network against 0.47 for pooled LSTNet, and of 0.98 against 0.78 once both are averaged with SARIMA.
+
+Some limits qualify this reading. With two or three groups masked the ratios of PSANH fall to between 0.87 and 1.52, which comes from a single economy: in North Macedonia the two groups of main rates contribute to the one-quarter forecast with opposite signs and nearly offset each other, so masking both cancels most of the change. A masked series stands at its past mean in the seasonal model, and the unemployment of that country at the end of 2022 lay far below its own, a likely reason. Without it, an exclusion made after seeing its attributions, every ratio of PSANH is at least 1.37. The test uses the masks of the attribution, so it checks their agreement with the forecast and is not independent evidence. A high ratio says that one group carries the forecast and that the attribution finds it, not that the forecast is more accurate.
+
+\begin{table*}[t]
+\centering\scriptsize
+\caption{Faithfulness and seed agreement of the attributions of the pooled forecasters. Bold marks the highest ratio of each column within each part.}
+\label{tab:rd-faithfulness}
+\vspace{4pt}
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+& \multicolumn{4}{c}{One quarter} & \multicolumn{4}{c}{Whole path} \\
+\cmidrule(lr){2-5}\cmidrule(l){6-9}
+Forecaster & Top one & Two & Three & Seeds & Top one & Two & Three & Seeds \\
+\midrule
+\multicolumn{9}{@{}l}{\textit{Without the average}} \\
+PSANH's network & \textbf{7.19} [5.91, 8.72] & \textbf{2.78} & \textbf{2.09} & 0.93 & \textbf{5.24} [4.44, 6.26] & \textbf{2.57} & \textbf{1.94} & 0.97 \\
+Pooled ridge & 5.38 [5.00, 5.75] & 2.44 & 1.94 & -- & 4.81 [4.40, 5.20] & 2.25 & 1.92 & -- \\
+Gradient boosting & 4.54 [4.16, 4.96] & 2.11 & 1.60 & -- & 3.81 [3.40, 4.23] & 2.38 & 1.88 & -- \\
+Pooled LSTNet & 3.85 [3.48, 4.30] & 2.15 & 1.79 & 0.47 & 3.50 [3.23, 3.78] & 2.04 & 1.69 & 0.59 \\
+\midrule
+\multicolumn{9}{@{}l}{\textit{Averaged with SARIMA}} \\
+PSANH & 7.29 [6.05, 7.92] & \textbf{1.52} & \textbf{1.21} & 0.98 & 6.58 [5.08, 7.40] & 1.04 & 0.87 & 0.99 \\
+Pooled ridge & \textbf{8.78} [8.01, 9.75] & 1.29 & 1.03 & -- & \textbf{7.81} [6.83, 8.22] & 0.92 & 0.76 & -- \\
+Gradient boosting & 6.82 [5.78, 7.42] & 1.29 & 1.03 & -- & 5.88 [4.61, 6.77] & \textbf{1.14} & \textbf{1.01} & -- \\
+Pooled LSTNet & 6.82 [5.62, 7.52] & 1.34 & 1.10 & 0.78 & 5.99 [4.57, 6.95] & 1.02 & 0.85 & 0.84 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip\raggedright\textit{Note:} Top one, Two and Three are deletion ratios: the mean change of the forecast when the groups ranked first are masked, over that for any other choice of as many groups; brackets hold 95\% intervals over economies. Seeds is the mean cosine between the attributions under two seeds, and a dash marks a model without seeds.
+\end{table*}
+
+The local biplot of Figure~\ref{fig:rd-ulbiplot} maps the 252 paths by their attributions. Each cluster has its own biplot, whose arrows leave its centre and name the inputs that lead it. The local biplot was applied earlier to raw inputs for Colombian unemployment; the step taken here is to embed exact attributions of forecast paths. Read on the network alone (panel (a)), worker flows lead two of the three clusters and unemployment by education the third (Table~\ref{tab:rd-clusters}), and their match with the groups of economies is not distinguishable from relabelling in four of five seeds. Each arrow was checked by the correlation, over the paths of its cluster, between the contribution of the input and the position along the arrow. It is 0.57 to 0.88 for 16 of the 18 arrows; the two dashed ones, on participation with employment in panel (b), have 0.14 and 0.46 and are not read. 
+
+Read on the whole of PSANH (panel (b)), the map is ordered by the seasonal model: the nine paths of North Macedonia stand apart, for the offset described above, and the clusters agree weakly with the groups, with an adjusted mutual information of 0.17 to 0.23 over the five seeds (relabelling $p$-value of at most 0.013). The layouts keep the neighbourhoods of the attributions, with a trustworthiness of 0.94 to 0.95. Flows are never observed in Latin America, so a cluster led by them says nothing about its Latin American members.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{Figures/rd-ulbiplot.pdf}
+\caption{Local biplots of the 252 held-out paths by their attribution vectors, coloured by group of economies: (a) the network of PSANH and (b) the whole of it. Shaded areas are clusters. From the centre of a cluster (dot), a path toward the head of an arrow has a larger contribution of that input than the cluster mean. One number serves two arrows that point the same way; dashed arrows (weak) are not read.}
+\label{fig:rd-ulbiplot}
+\end{figure*}
+
+\begin{table*}[t]
+\centering\scriptsize
+\caption{Clusters of the local biplot on the 252 held-out paths, for the network half of PSANH and for the whole of it (seed 0).}
+\label{tab:rd-clusters}
+\vspace{4pt}
+\setlength{\tabcolsep}{4pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{@{}llrrrrl@{}}
+\toprule
+Attribution read & Cluster & Paths & Europe & Balkans & Latin America & Leading input group \\
+\midrule
+PSANH's network & A & 89 & 66 & 6 & 17 & Worker flows \\
+ & B & 84 & 44 & 21 & 19 & Worker flows \\
+ & C & 79 & 61 & 0 & 18 & Unemployment by education \\
+& \multicolumn{6}{l}{Agreement with the groups over five seeds: 0.06 to 0.26, relabelling $p$-value 0.001 to 0.334} \\
+\midrule
+Whole of PSANH & A & 9 & 0 & 9 & 0 & Participation and employment \\
+ & B & 141 & 97 & 1 & 43 & Unemployment history \\
+ & C & 102 & 74 & 17 & 11 & Participation and employment \\
+& \multicolumn{6}{l}{Agreement with the groups over five seeds: 0.17 to 0.23, relabelling $p$-value 0.004 to 0.013} \\
+\bottomrule
+\end{tabular}}
+\par\smallskip\raggedright\textit{Note:} Agreement is the adjusted mutual information between the clusters and Europe, the Balkans and Latin America. The $p$-value tests it against random relabellings of the economies: the agreement is significant when the $p$-value is below 0.05. The trustworthiness of the ten layouts lies between 0.94 and 0.95.
+\end{table*}
+
+\subsection{Phase planes of observed cycles}\label{sec:rd-planes}
+
+The phase planes show which way the labour-market series turn; they stand beside the forecast and do not explain it. Complex eigenvalues of a first-order system in two series indicate genuine oscillations \citep{kohler2022linearvar}. The planes of long-term unemployment, Beveridge and Goodwin have such pairs with negative real parts, and 24 of 26, 14 of 19 and 21 of 21 economies turn with the pooled sign (Figure~\ref{fig:rd-planes} and Table~\ref{tab:rd-planes}).
+
+No surrogate draw reached the rotation observed in these three planes, so smoothing alone does not account for it. The implied periods of 18 to 35 years are longer than the average series behind each plane, and at most about 15\% of the amplitude would remain after one turn, so the planes give the direction of a slow damped rotation and not a repeating cycle. The informality plane also turns inward, but with six economies it is inconclusive.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{Figures/rd-planes.pdf}
+\caption{Phase planes of four-quarter moving averages through 2022, standardized within each economy (std.), where $u$ is the unemployment rate. Arrows show the pooled drift; each coloured path is the trajectory of one economy, drawn for the first five economies of each plane by ISO code, with one colour per economy in the four panels.}
+\label{fig:rd-planes}
+\end{figure*}
+
+\begin{table*}[t]
+\centering\scriptsize
+\caption{Phase-plane diagnostics of four-quarter moving averages through 2022.}
+\label{tab:rd-planes}
+\vspace{4pt}
+\scriptsize\setlength{\tabcolsep}{4pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{@{}lcccccccccc@{}}
+\toprule
+Plane & \shortstack{Eigenvalues\\of $A$} & \shortstack{Period\\(years)} & \shortstack{Data\\(years)} & Rotation & \shortstack{Decay\\interval} & \shortstack{PSD\\share} & \shortstack{Surrogate\\share} & \shortstack{Surrogate\\decay} & \shortstack{Smallest\\eigenvalue\\of $R$} & \shortstack{Surrogate\\dissipation} \\
+\midrule
+\shortstack[l]{Long-term\\unemployment} & $-0.042\pm0.089i$ & 17.7 & 16.8 & 24/26 & $[0.032,0.055]$ & 0.01 & 0.000 & $[0.052,0.057]$ & $-0.024$ & 1.000 \\
+Beveridge & $-0.022\pm0.045i$ & 34.8 & 14.1 & 14/19 & $[0.009,0.038]$ & 0.02 & 0.000 & $[0.065,0.073]$ & $-0.044$ & 1.000 \\
+Goodwin & $-0.023\pm0.068i$ & 23.2 & 18.8 & 21/21 & $[0.016,0.033]$ & 0.98 & 0.000 & $[0.039,0.042]$ & $+0.019$ & 0.878 \\
+Informality & $-0.054\pm0.075i$ & 21.0 & 8.7 & 6/6 & $[0.020,0.098]$ & 0.77 & 0.026 & $[0.077,0.126]$ & $+0.020$ & 0.986 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip\raggedright\textit{Note:} Eigenvalues and decay are per quarter; data is the mean series length. Rotation counts the economies with the pooled sign, and PSD the draws with positive semidefinite dissipation. The surrogate columns give the share of draws that reaches the rotation (a $p$-value, significant below 0.05), the 95\% decay range and the share that reaches the eigenvalue.
+\end{table*}
+
+Two results bound this reading. The finding rests on Europe. Fitted on its economies alone, the three planes keep the criterion, with 19 of 19, 14 of 18 and 19 of 19 economies turning with the pooled sign, and no surrogate draw reaches their rotation. No other group has ten economies in any plane. The finding also holds only for averages over a year: when quarter-of-year means are removed instead, only the plane of long-term unemployment keeps a complex pair. The Beveridge plane is the least robust: it turns the pooled way in 11 of 19 economies with calendar-year means and in 12 of 19 with quarter-of-year means removed, below the two thirds required here. Under these two treatments the dissipation matrix is positive semidefinite in 85 to 100\% of the bootstrap draws, depending on the plane. 
+
+The damping, in contrast, is not distinguished from smoothing, since the surrogates decay faster than the data in every plane. They also reproduce the positive semidefinite dissipation of the Goodwin and informality fits, and the other two fits are indefinite (last two columns of Table~\ref{tab:rd-planes}), so no plane is read as a port-Hamiltonian system. Read one economy at a time, no fit is significant after controlling the false discovery rate \citep{benjamini1995fdr}, so the turn of a single economy is a direction and not an established cycle. The change that a plane implies was also not found to correlate with what PSANH attributes or forecasts, or with what was observed (smallest corrected $p$-value of 0.72 over nine cases).
+
+\subsection{Economies, episodes and official projections}\label{sec:rd-economies}
+
+The lower error of PSANH is spread over the panel. Over the path it is below pooled LSTNet in 20 of the 28 economies, gradient boosting also in 20 and SARIMA in 18 (Table~\ref{tab:rd-economies}). By group, it has the lowest mean of these four in Europe and the Pacific Alliance in both views, while pooled LSTNet has it in the Balkans in both views. The clearest losses are those of Montenegro to pooled LSTNet, of Mexico and T\"urkiye to SARIMA, and of Finland, Colombia and Peru to boosting. In people, the one-quarter error adds to 861 thousand over the panel, with 123.4 thousand each in Colombia and T\"urkiye. A projected change smaller than the error of PSANH in that economy cannot be told apart from no change and should not by itself trigger a decision.
+
+\begin{table*}[t]
+\centering\scriptsize
+\caption{Forecast error by economy, in percentage points (pp), beside the readings of the lenses. Bold marks the lowest listed error of each view in a row.}
+\label{tab:rd-economies}
+\vspace{4pt}
+\setlength{\tabcolsep}{1.8pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{@{}lrrrrrrrrrlll@{}}
+\toprule
+& \multicolumn{4}{c}{One quarter} & \multicolumn{4}{c}{Whole path} & & \multicolumn{2}{c}{Network half} & \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}\cmidrule(lr){11-12}
+Economy & PSANH & SAR. & Bst. & LST. & PSANH & SAR. & Bst. & LST. & Pers. & Cl. & Leads & Turns \\
+\midrule
+Colombia$^{a}$ & \textbf{0.483} & 0.830 & 0.514 & 0.922 & 0.837 & 1.471 & \textbf{0.683} & 1.015 & 123.4 & B & Education & 2/2 \\
+Chile & 0.306 & 0.348 & \textbf{0.301} & 0.419 & \textbf{0.342} & 0.382 & 0.450 & 0.441 & 31.2 & B & Youth & 2/2 \\
+Mexico & 0.147 & \textbf{0.088} & 0.299 & 0.196 & 0.170 & \textbf{0.089} & 0.496 & 0.258 & 90.6 & A & Education & 1/1 \\
+Peru$^{a}$ & 0.482 & 0.527 & \textbf{0.362} & 0.581 & 0.476 & 0.498 & \textbf{0.390} & 0.641 & 89.4 & C & Education & -- \\
+Uruguay$^{a}$ & 0.351 & 0.367 & \textbf{0.259} & 0.322 & 0.472 & 0.750 & 0.436 & \textbf{0.424} & 6.6 & A & Education & 1/2 \\
+Dominican Rep. & 0.272 & 0.304 & \textbf{0.235} & 0.254 & 0.411 & 0.530 & 0.446 & \textbf{0.333} & 14.4 & C & Education & 2/2 \\
+\midrule
+Austria & \textbf{0.171} & 0.214 & 0.192 & 0.291 & \textbf{0.230} & 0.343 & 0.238 & 0.299 & 8.1 & C & Education & 3/3 \\
+Belgium & 0.160 & 0.198 & \textbf{0.128} & 0.271 & 0.243 & \textbf{0.230} & 0.251 & 0.290 & 8.6 & A & Flows & 3/3 \\
+Switzerland & \textbf{0.170} & 0.222 & 0.186 & 0.241 & 0.266 & 0.304 & \textbf{0.201} & 0.291 & 8.7 & C & Education & 3/3 \\
+Cyprus & \textbf{0.216} & 0.287 & 0.358 & 0.259 & \textbf{0.377} & 0.425 & 0.938 & 0.386 & 1.1 & A & Flows & 3/3 \\
+Czechia & 0.276 & 0.338 & \textbf{0.204} & 0.218 & 0.245 & 0.299 & 0.295 & \textbf{0.202} & 14.6 & A & Education & 2/3 \\
+Germany & 0.171 & 0.218 & \textbf{0.162} & 0.164 & 0.237 & 0.403 & 0.237 & \textbf{0.171} & 75.6 & C & Education & 3/3 \\
+Finland & 0.371 & 0.462 & \textbf{0.342} & 0.453 & 0.768 & 0.767 & \textbf{0.543} & 0.734 & 10.6 & B & Flows & 3/3 \\
+Greece & \textbf{0.486} & 0.534 & 0.660 & 0.637 & \textbf{0.547} & 0.662 & 0.719 & 0.670 & 23.0 & B & Flows & 2/3 \\
+Hungary & 0.178 & \textbf{0.164} & 0.180 & 0.186 & \textbf{0.182} & 0.205 & 0.228 & 0.300 & 8.7 & A & Education & 3/3 \\
+Italy & 0.336 & \textbf{0.313} & 0.427 & 0.491 & 0.440 & \textbf{0.428} & 0.622 & 0.723 & 86.0 & A & Particip. & 3/3 \\
+Lithuania & 0.484 & \textbf{0.464} & 0.557 & 0.684 & 0.542 & \textbf{0.451} & 0.813 & 0.879 & 7.6 & B & Education & 2/3 \\
+Netherlands & 0.128 & 0.139 & \textbf{0.127} & 0.180 & \textbf{0.134} & 0.140 & 0.234 & 0.216 & 13.1 & C & Education & 3/3 \\
+Norway & \textbf{0.218} & 0.270 & 0.231 & 0.224 & 0.235 & 0.334 & 0.274 & \textbf{0.211} & 6.6 & C & Education & 3/3 \\
+Poland & \textbf{0.212} & 0.230 & 0.253 & 0.267 & \textbf{0.195} & 0.218 & 0.288 & 0.222 & 37.6 & A & Education & 2/3 \\
+Portugal & \textbf{0.219} & 0.269 & 0.255 & 0.352 & \textbf{0.247} & 0.288 & 0.328 & 0.426 & 12.0 & A & Education & 3/3 \\
+Romania & 0.279 & \textbf{0.223} & 0.269 & 0.249 & 0.445 & 0.387 & 0.403 & \textbf{0.354} & 23.0 & A & Flows & 3/3 \\
+Slovenia & 0.390 & 0.346 & \textbf{0.313} & 0.410 & 0.398 & \textbf{0.345} & 0.449 & 0.456 & 4.0 & C & Education & 3/3 \\
+Sweden & \textbf{0.257} & 0.285 & 0.362 & 0.350 & 0.557 & 0.496 & \textbf{0.419} & 0.701 & 14.9 & B & Flows & 3/3 \\
+T\"urkiye & 0.349 & \textbf{0.219} & 0.305 & 0.429 & 0.393 & \textbf{0.280} & 1.122 & 0.655 & 123.4 & B & Flows & 2/2 \\
+\midrule
+Serbia & 0.351 & 0.523 & 0.376 & \textbf{0.335} & 0.555 & 0.944 & \textbf{0.505} & 0.585 & 11.6 & A & Flows & 3/3 \\
+Montenegro & 0.669 & 0.813 & 0.805 & \textbf{0.606} & 0.991 & 1.291 & 1.228 & \textbf{0.619} & 4.3 & B & Education & 1/2 \\
+North Macedonia & 0.264 & \textbf{0.243} & 0.441 & 0.312 & 0.241 & \textbf{0.222} & 0.575 & 0.306 & 2.1 & B & Education & 1/2 \\
+\midrule
+Pacific Alliance & \textbf{0.354} & 0.448 & 0.369 & 0.529 & \textbf{0.456} & 0.610 & 0.505 & 0.589 & -- & -- & -- & -- \\
+Other Latin America & 0.311 & 0.335 & \textbf{0.247} & 0.288 & 0.442 & 0.640 & 0.441 & \textbf{0.378} & -- & -- & -- & -- \\
+Europe & \textbf{0.267} & 0.284 & 0.290 & 0.335 & \textbf{0.351} & 0.369 & 0.453 & 0.431 & -- & -- & -- & -- \\
+Balkans & 0.428 & 0.526 & 0.541 & \textbf{0.418} & 0.596 & 0.819 & 0.769 & \textbf{0.503} & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}}
+\par\smallskip\raggedright\textit{Note:} SAR., Bst.\ and LST.\ are SARIMA, boosting and pooled LSTNet; Pers.\ is PSANH's one-quarter error in thousands of persons; Cl.\ is the main cluster of the network, Leads its main input group, and Turns the planes, of those that cover it, that turn with the panel. $^{a}$~SARIMA forecasts fewer quarters. A dash: no value.
+\end{table*}
+
+The last columns of Table~\ref{tab:rd-economies} set the lenses beside the errors, and they describe three different things that meet in the economy. Attribution says which inputs the network uses: country identity aside, unemployment by education leads in 18 economies and worker flows in eight, all of them European or Balkan. The local biplot gathers economies whose paths are explained alike. Cluster C holds eight economies led by unemployment by education, Germany, Austria and the Netherlands among them, with a mean path error near 0.30~pp, while cluster B, with Montenegro, Colombia, Finland and Greece among its members, has the largest mean path error, 0.58~pp. The phase planes come from the observed series alone: most economies turn with the panel in every plane that covers them, and Montenegro, North Macedonia and Uruguay do so in one of two.
+
+PSANH also had the lowest one-quarter error among seven forecasters in the Great Recession (Table~\ref{tab:rd-episodes}), the calm years 2014 to 2019 and the pandemic, though not in the euro-area debt crisis, where the local linear model was slightly lower (0.415 against 0.419~pp). Its gain over SARIMA was largest in the pandemic, but the local linear model was nearly as accurate there, so that gain is not credited to nonlinearity. The pandemic error is read only as an average, since single forecasts of the fold of 2021 are unstable. Several of these episodes fall in the folds used to develop PSANH, so its errors there are optimistic.
+
+\begin{table*}[t]
+\centering\scriptsize
+\caption{Error by episode at one quarter, error on the first targets of 2026 by horizon $h$ in quarters, and error of the annual change, in percentage points (pp). Bold marks the lowest error in each row.}
+\label{tab:rd-episodes}
+\vspace{4pt}
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\ifdim\width>\linewidth\linewidth\else\width\fi}{!}{%
+\begin{tabular}{@{}lrrrrrrrrrr@{}}
+\toprule
+Period & Econ. & Cells & PSANH & SARIMA & Boost. & Local & Ridge & LSTNet & Naive & Persist. \\
+\midrule
+Great Recession, 2008--09 & 22 & 168 & \textbf{0.469} & 0.515$^{*}$ & -- & 0.547 & 0.563$^{*}$ & 0.576$^{*}$ & 1.205$^{*}$ & 0.651$^{*}$ \\
+Debt crisis, 2011--13 & 24 & 264 & 0.419 & 0.445$^{*}$ & -- & \textbf{0.415} & 0.478 & 0.497$^{*}$ & 1.078$^{*}$ & 0.637$^{*}$ \\
+Calm, 2014--19 & 28 & 612 & \textbf{0.344} & 0.401$^{*}$ & -- & 0.413$^{*}$ & 0.456$^{*}$ & 0.397$^{*}$ & 0.839$^{*}$ & 0.616$^{*}$ \\
+Pandemic, 2020--21 & 24 & 173 & \textbf{0.698} & 0.819$^{*}$ & -- & 0.708 & 0.780$^{*}$ & 0.752$^{*}$ & 1.328$^{*}$ & 0.819$^{*}$ \\
+Held-out, 2023--25 & 28 & 324 & \textbf{0.296} & 0.328$^{*}$ & -- & 0.357$^{*}$ & 0.360$^{*}$ & 0.363$^{*}$ & 0.535$^{*}$ & 0.442$^{*}$ \\
+\midrule
+Targets of 2026, $h=1$ & 27 & 73 & \textbf{0.306} & 0.347 & 0.329 & 0.372 & 0.382 & 0.373 & 0.410 & 0.482 \\
+Targets of 2026, $h=2$ & 26 & 46 & \textbf{0.333} & 0.383 & 0.370 & 0.469 & 0.368 & 0.361 & 0.407 & 0.480 \\
+Targets of 2026, $h=3$ & 20 & 20 & 0.376 & 0.406 & 0.392 & 0.464 & \textbf{0.292} & 0.361 & 0.326 & 0.354 \\
+\midrule
+Annual change, 2023--25 & 27 & 81 & \textbf{0.320} & -- & -- & 0.414$^{*}$ & 0.364 & 0.336 & 0.441$^{*}$ & 0.410$^{*}$ \\
+\multicolumn{11}{@{}l}{\quad Projections of the International Monetary Fund: April 0.418$^{*}$, October of the year before 0.457$^{*}$} \\
+\bottomrule
+\end{tabular}}
+\par\smallskip\raggedright\textit{Note:} Errors are on the cells common to the listed forecasters. $^{*}$~PSANH is significantly better than the forecaster of that column: the 95\% interval over economies of their paired difference excludes zero (0.05 level, uncorrected; not computed for 2026). Boost.\ is gradient boosting. A dash: not compared.
+\end{table*}
+
+For the change of the annual mean rate over 2023 to 2025, in the 27 economies covered by the International Monetary Fund, the error of PSANH was 0.320~pp, against 0.418~pp for the April projection and 0.457~pp for the October one. The intervals of both differences over economies exclude zero, $[-0.200,-0.005]$ and $[-0.229,-0.050]$~pp. PSANH reads revised data and starts later than the October projection, both in its favour, while the April projection may use early news of the year. The rates of the Fund can also follow national definitions that differ from the ILOSTAT rate scored here. Pooled LSTNet and the ridge are not separated from PSANH on this measure. Earlier work also found room for improvement in the forecasts of the Fund \citep{an2019forecasts}.
+
+
+\subsection{Limitations}\label{sec:limitations}
+Several limits bound these results, and Online Appendix~E discusses them in full.
+The configuration of PSANH was chosen on origins before 2019, but it was settled with the results of 2023 to 2025 and of 2026 Q1 to Q3 known, so those periods compare the forecasters under one rule and are not an independent test. The rule set to confirm the choice on the origins of 2019 to 2022 was not met (Section~\ref{sec:rd-accuracy}). The targets of 2023 to 2025 had also been scored before with an earlier version, the network with the highway and no average. The tests fixed in advance belong to that version and not to PSANH, which was chosen afterwards; two of its seven accuracy contrasts were not separated, its intervals covered more than the range, and Online Appendix~E gives the numbers. The separate contributions of the group embedding, the pandemic weight and the scaling by economy were not measured on them.
+The panel is one download of revised figures, so the errors are not evidence of accuracy in real time. The tests rest on 28 economies treated as independent although they share shocks, so the $p$-values may be too small, and resampling whole quarters of origin treats quarters as independent, which may narrow the intervals under serial dependence \citep{kunsch1989bootstrap}. The panel keeps the European and Balkan economies with complete flow data plus two chosen by design, and the results do not extend to those left out. Economic growth is not an input, although output and unemployment are strongly related in most advanced economies \citep{ball2017okun}. In a later study of the same panel \citep{manrique2026ptah}, GDP growth and consumer prices did not lower the path error of PSANH, 0.421 against 0.399~pp without them. GDP growth was also tried in the earlier version, on the folds of 2012 to 2022 without 2020 and 2021, and did not meet the inclusion rule written before that test. Read up to the origin it lowered the error by 0.013~pp at one quarter and by 0.024~pp at four, but lagged by one quarter, to respect publication, it gave no established gain, and the GDP growth of another economy did as well as that of the economy itself. One pandemic weight serves all economies, so it cannot register one that was hit harder than the rest. Finally, an attribution depends on the value given to a masked series, and it is less reliable where a series has moved far from its past mean, the likely case of North Macedonia.
+
+The error of PSANH grows along the path and peaks at four quarters. Its largest path errors are those of Montenegro, Colombia and Finland, and in each a comparator did better.
+
+
+\section{Conclusions}\label{sec:conclusions}
+
+This paper introduced PSANH, a forecaster of quarterly unemployment that averages a network pooled over 28 economies with a seasonal model of each one. Its seasonal profiles start from the data of each economy, its forecasts split exactly into a baseline and a contribution per input group, and its intervals follow the earlier errors of each horizon and group.
+
+On 2023 to 2025, years known when the design was settled, PSANH had the lowest mean absolute error of eight forecasters at one quarter and over the four-quarter path. It was separated from the other pooled neural and linear models, but not from a national seasonal model or gradient boosting, and its gain is credited to combining the two forecasts and not to the network alone. The intervals were close to nominal at one quarter and too wide beyond it. The data start lowered the path error on earlier years, a gain not separated from zero on these.
+
+For those who must justify a projection, the lenses add what the error alone cannot give. The exact split states how much of the number is assigned to each input group and how much to a baseline; these shares describe the forecast and not causes of unemployment. In the deletion test, masking the group ranked first moved the one-quarter forecast 7.29 times as much as masking another, although the averaged ridge reached a higher ratio. The phase planes add the direction in which the observed series turn, a rotation of four-quarter averages that smoothing alone did not reproduce and that rests on the European economies.
+
+Two extensions follow from the limits. PSANH could be estimated jointly with a model of data revisions, which improved density forecasts of vector autoregressions \citep{clements2022bvar}, and tested on data as first released. Its intervals could be updated as forecast errors arrive \citep{gibbs2021adaptive}, to test whether that corrects the overcoverage beyond one quarter.
+
+
+
+
+\section{Back Matter}
+
+\textbf{Data availability.} The ILOSTAT (CC BY 4.0) and Eurostat series are public. The panel built from them, with the instructions to rebuild it, is part of the anonymized supplementary material. The projections of the International Monetary Fund are series LUR of the World Economic Outlook, read through DBnomics on 23 December 2026.
+
+\textbf{Code availability.} The code of PSANH, its comparators, the evaluation and the figures is part of the anonymized supplementary material, with the stored forecasts, attributions and tests, and its public repositories will be named after review. Refitting the held-out years also needs the experiment plans, which are available through the editor.
+
+\textbf{Declaration of competing interest.} The authors declare no conflicts of interest.
+\section*{Declaration of generative AI and AI-assisted technologies in the manuscript preparation process}
+During the preparation of this work, the authors used AI agents orchestrated by the papersmith framework \citep{perezrosero2026papersmith} (version 0.92.14, \url{https://github.com/LIAUNAL/papersmith-ai}), run in Claude Code with Claude Opus 5.5 and 5.6 and Claude Sonnet 5.5 and 5.6, and in Codex with GPT-6.2 Sol and Astra 6.3, to screen and ingest the literature, deliberate the proposal and the experimental protocol, implement, review and run the experiments, and draft and audit the sections of the manuscript. After using these tools, the authors reviewed and edited all generated content and take full responsibility for the content of the published article.
+
+
+\bibliographystyle{elsarticle-harv}
+\bibliography{refs}
+
+
+\end{document}

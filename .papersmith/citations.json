@@ -132,11 +132,6 @@
         "quote": "Unlike most ML‐based methods, MRF is directly interpretable—via its GTVPs"
       },
       {
-        "id": "10.1002/jae.2944",
-        "why": "Standard density forecasts ignore a source of uncertainty, so their spread is not calibrated.",
-        "quote": "the usual way of generating real-time density forecasts from BVAR models makes no allowance for this form of data uncertainty"
-      },
-      {
         "id": "2202.04146",
         "why": "Neural forecasts can be read through economic latent states, which black-box attributions do not provide.",
         "quote": "forecasts are economically interpretable"
@@ -614,11 +609,6 @@
     ],
     "pillar:P10": [
       {
-        "id": "10.1002/jae.2944",
-        "why": "Accounting for data uncertainty improves density forecasts, the aim of calibrated intervals.",
-        "quote": "both these methods improve the accuracy of density forecasts"
-      },
-      {
         "id": "10.1111/iere.12619",
         "why": "Density and tail performance are evaluated beside point accuracy, as P10 asks.",
         "quote": "We evaluate density and tail forecast performance"
@@ -727,11 +717,6 @@
       }
     ],
     "hypothesis:H13": [
-      {
-        "id": "10.1002/jae.2944",
-        "why": "Density forecasts that account for uncertainty are more accurate, the calibration H13 measures.",
-        "quote": "both these methods improve the accuracy of density forecasts"
-      },
       {
         "id": "10.1111/iere.12619",
         "why": "Tail forecast accuracy is scored separately, as coverage is for each group.",

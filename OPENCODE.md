@@ -1,7 +1,7 @@
 # Hamiltonian-Informed Neural Forecasting of Unemployment — OpenCode Entrypoint
 
 Generated from the canonical `.claude/` agent definitions by `papersmith`
-0.92.16. Read the workspace configuration and the relevant skill before
+0.93.2. Read the workspace configuration and the relevant skill before
 changing research artifacts.
 
 ## Canonical context
@@ -286,7 +286,13 @@ instead.
       by round; `/paper-writing` records each round with `paper_cli.py review
       --input <round.json>` in `.papersmith/paper_review.json`, and the PDF
       tab shows the verdict per round. Its "Launch the final judge" button
-      types the next round's request into the agent.
+      types the next round's request into the agent. Every round also compares
+      the paper with the approved plan (problem, pillars, hypotheses, concept
+      layers, proposal sections and experiments; `review --plan` lists them)
+      and is refused without that comparison. The agent shows each gap to the
+      operator, who decides whether to put it back or accept the change
+      (`review --decide`); an agent never decides. The phase passes only when
+      no gap is open.
     - **Journal and venue**: `/journal-finder` ranks international journals
       by SJR quartile (the bundled SCImago 2025 snapshot) or, with `--scope
       national`, Colombian Publindex IBN 2026 journals (A1, A2, B) by

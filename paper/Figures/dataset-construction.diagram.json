@@ -1,0 +1,27 @@
+{
+  "components": [
+    "sources",
+    "download",
+    "economy panel",
+    "input tensor",
+    "economy index",
+    "forecast horizon",
+    "chronological partition"
+  ],
+  "encodings": [
+    "framed pictograms",
+    "arrows",
+    "tensor block",
+    "time axis",
+    "segmented bars"
+  ],
+  "caption": "Construction of the dataset, left to right and top to bottom. ILOSTAT and Eurostat tables enter one download with a SHA-256 hash per file, which defines the panel of 28 economies in four groups, drawn as schematic quarterly series; the input tensor of economies by lags by variables, with availability masks and regime flags, and the static inputs are cut from the panel. The time axis shows the eight-lag window ending at the origin o and the targets at horizons 1 to 4, and the last frame shows the time-series cross-validation: the held-out folds of 2023, 2024 and 2025, each with a training, a validation and a test segment in that order, placed by the year of the first forecast quarter and labelled with their target cells. Framed pictograms are stages, arrows follow the data, the stacked block is the tensor and the dashed segment marks the forecast horizon.",
+  "widthFraction": 1.0,
+  "provenance": {
+    "script": {
+      "path": "paper/Figures/dataset-construction.tex",
+      "sha256": "c4b44094976800577621d7804d855a05ec187588aa321eecfc81e0a07f57f4e0"
+    },
+    "inputs": []
+  }
+}
